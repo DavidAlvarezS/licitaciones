@@ -1,11 +1,11 @@
-# Contratación del Servicio de Asistencia Técnica para la internacionalización de la empresa extremeña 2026: FILIPINAS y área de influencia (Singapur y Vietnam).
+# Contratación del Servicio de consultoría informática para la gestión, el alojamiento, mantenimiento, soporte de incidencias, mejoras y migración de base de datos de la Herramienta online para elaboración de planes de empresas, integrando estándares de accesibilidad
 
 - Órgano: Consejería Delegada de Extremadura Avante Servicios Avanzados a Pymes, S.L.U.
 - Expediente: EASP26 038
 - Importe sin IVA: 40460 €
-- Fin de plazo: 2026-12-11 23:59:00
+- Fin de plazo: 2026-12-14 23:59:00
 - CPV: 72000000
-- Desarrollo (clasificación automática): no
+- Desarrollo (clasificación automática): quizá
 - Ficha en la plataforma: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gGdYMkH5l%2B6OUi78BmzhOQ%3D%3D
 
 ## Documentos

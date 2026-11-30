@@ -1,0 +1,3603 @@
+
+
+--- página 1 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+USO PUBLICO 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+ 
+ACUERDO MARCO PARA EL SUMINISTRO DE 
+SISTEMAS DE SIMULACIÓN PARA LA INSTRUCCIÓN 
+Y EL ADIESTRAMIENTO TÁCTICO DE LA UME 
+ 
+ 
+
+--- página 2 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+2 
+ 
+USO PUBLICO 
+ 
+IDENTIFICACIÓN 
+ 
+HISORIAL DE CAMBIOS 
+Versión Descripción Autor Fecha 
+01.00 Redacción inicial   
+02.00 Comentarios al documento e inclusión de requisitos 
+operativos de escenarios de riesgos 
+  
+03.00 Primera versión revisada   
+ 
+ 
+  
+ Nombre Firma Fecha 
+Elaborado por: Oficina de Programa de Simulación    
+Revisado por:    
+Aprobado por:    
+
+--- página 3 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+3 
+ 
+USO PUBLICO 
+ 
+Índice 
+1. SECCIÓN 1 – DEFINICIÓN DEL SUMINISTRO ......................................................... 6 
+1.1. OBJETO DEL PLIEGO DE PRESCRIPCIONES TÉCNICAS ............................................................................. 6 
+1.2. CUADRO DE SEGUIMIENTO DE REQUISITOS DEL PPT ............................................................................ 6 
+1.3. NORMATIVA Y DOCUMENTACIÓN APLICABLE ..................................................................................... 7 
+2. SECCIÓN 2 – REQUISITOS DEL SUMINISTRO ......................................................... 9 
+2.1. CONDICIONES DEL SUMINISTRO Y COSTES ......................................................................................... 9 
+2.2. DESCRIPCIÓN DEL SUMINISTRO ............................................................................................ 10 
+3. SECCIÓN 3: DEFINICIÓN DE ACTIVIDADES DEL CONTRATISTA ............................ 59 
+3.1. MARCADO .............................................................................................................................. 59 
+3.2. MANUALES DE OPERACIÓN Y MANTENIMIENTO ................................................................................ 59 
+3.3. FORMACIÓN Y TRANSFERENCIA TECNOLÓGICA ................................................................................... 61 
+3.4. REQUISITOS PARA EL SEGUIMIENTO Y CONTROL DEL CONTRATO ............................................................. 61 
+3.5. REQUISITOS PARA EL ASEGURAMIENTO DE LA CALIDAD DEL CONTRATO .................................................... 62 
+3.6. REQUISITOS PARA LA CATALOGACIÓN DEL CONTRATO ......................................................................... 62 
+3.7. REQUISITOS DE ENTREGABLES DE GESTIÓN A ENTREGAR POR EL CONTRATISTA ........................................... 64 
+3.8. REQUISITOS SOBRE GARANTÍA Y ASISTENCIA TÉCNICA .......................................................................... 64 
+3.9. REQUISITOS PARA LA SEGURIDAD .................................................................................................. 66 
+4. SECCIÓN 4: ACEPTACIÓN DEL OBJETO DEL CONTRATO ...................................... 67 
+4.1. CONDICIONES PREVIAS ............................................................................................................... 67 
+4.2. REQUISITOS DE PRESENTACIÓN A RECEPCIÓN .................................................................................... 67 
+4.3. PRUEBAS DE VERIFICACIÓN FINAL .................................................................................................. 68 
+4.4. CRITERIOS DE ACEPTACIÓN .......................................................................................................... 69 
+ANEXO I. GLOSARIO DE TERMINOS ........................................................................... 71 
+ANEXO II. ELEMENTOS DE CONFIGURACIÓN DE LOS SISTEMAS ................................ 73 
+ 
+ 
+ 
+ 
+ 
+  
+
+--- página 4 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+4 
+ 
+USO PUBLICO 
+ 
+Tablas 
+Tabla 1. Cuadro ejemplo de seguimiento de requisitos ....................................................................... 6 
+Tabla 2. Alcance del Suministro .......................................................................................................... 9 
+Tabla 3. Elementos del Alcance del Suministro ................................................................................... 9 
+Tabla 4. Requisitos en cuanto a la entrega ......................................................................................... 10 
+Tabla 5. Requisitos generales ............................................................................................................ 13 
+Tabla 6. Requisitos de Interoperabilidad ............................................................................................ 14 
+Tabla 7. Características de las salas de simulación.............................................................................. 16 
+Tabla 8. Requisitos de electrónica de red y equipamiento de la plataforma ........................................ 18 
+Tabla 9. Requisitos Software de la plataforma ................................................................................... 26 
+Tabla 10. Requisitos  del puesto de Simulación .................................................................................. 28 
+Tabla 11. Requisitos del puesto de simulador de dron ....................................................................... 30 
+Tabla 12. Requisitos técnicos y operativos para la recreación de las máquinas complejas ................... 34 
+Tabla 13. Requisitos y capacidades en la simulación de drones .......................................................... 39 
+Tabla 14. Requisitos técnicos para el desarrollo de Escenarios ........................................................... 42 
+Tabla 15. Requisitos para el desarrollo de Escenarios UME ................................................................ 45 
+Tabla 16. Requisitos operativos para Escenarios LCIF ......................................................................... 47 
+Tabla 17. Requisitos operativos para Escenarios de riesgos nucleares ................................................ 48 
+Tabla 18. Requisitos operativos para Escenarios de riesgos en Industrias SEVESO .............................. 49 
+Tabla 19. Otros Requisitos operativos aplicables a la generación de escenarios de riesgos. ................ 51 
+Tabla 20. Requisitos de Mantenimiento ............................................................................................. 57 
+Tabla 21. Modelo de gestión y definición de unidades de trabajo ...................................................... 57 
+Tabla 22. Requisitos de MARCADO .................................................................................................... 59 
+Tabla 23. Requisitos para Manuales de Operación y Mantenimiento ................................................. 60 
+Tabla 24. Requisitos de Formación .................................................................................................... 61 
+Tabla 25. Requisitos para el seguimiento y control del contrato ......................................................... 62 
+Tabla 26. Requisitos para aseguramiento de la Calidad ...................................................................... 62 
+Tabla 27. Requisitos de Catalogación ................................................................................................. 64 
+Tabla 28. Entregables en el acto de recepción .................................................................................... 64 
+Tabla 29. Requisitos de Garantía ....................................................................................................... 65 
+Tabla 30. Requisitos de Soporte ........................................................................................................ 66 
+Tabla 31. Requisitos de Seguridad ..................................................................................................... 66 
+Tabla 32. Requisitos de aceptación: Condiciones previas ................................................................... 67 
+
+--- página 5 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+5 
+ 
+USO PUBLICO 
+ 
+Tabla 33. Requisitos de aceptación: Presentación a recepción ........................................................... 68 
+Tabla 34. Requisitos de aceptación: Pruebas de verificación .............................................................. 69 
+Tabla 35. Requisitos de aceptación: Criterios Aceptación o rechazo ................................................... 69 
+ 
+ 
+ 
+Figuras 
+Figura 1. Descripción gráfica de un escenario de simulación ............................................................... 40 
+Figura 2. Ejemplo de Cálculo de un Mantenimiento ........................................................................... 57 
+ 
+
+--- página 6 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+6 
+ 
+USO PUBLICO 
+ 
+1. SECCIÓN 1 – DEFINICIÓN DEL SUMINISTRO 
+1.1. Objeto del Pliego de Prescripciones Técnicas 
+Es objeto del presente Pliego de Prescripciones Técnicas es establecer los requisitos 
+técnicos mínimos para el ACUERDO MARCO PARA EL SUMINISTRO DE SISTEMAS DE 
+SIMULACIÓN DE SALA PARA LA INSTRUCCIÓN Y ADIESTRAMIENTO TÁCTICO DE LA UME. 
+La Unidad Militar de Emergencias (UME), a través del Proyecto ATLANTIS, requiere 
+incorporar un Sistema de Simulación de Adiestramiento Táctico, y los suministros 
+relacionados para proporcionar capacidad de instrucción y adiestramiento para la 
+intervención operativa ante riesgos específicos y emergencias multirriesgo.  
+Para ello se pretende formalizar un Acuerdo Marco destinado a: 
+ Adquisición de Salas tácticas de simulación. 
+ Adquisición de Simuladores de Drones. 
+ Adquisición de Simuladores para Equipos y Sistemas Complejos. 
+ Adquisición de Escenarios de Simulación. 
+1.2. Cuadro de seguimiento de requisitos del PPT 
+El licitador entregará en su oferta técnica una copia del presente PPT, en la que debe 
+marcar con un “Sí” la columna A de cada requisito, suponiendo la aceptación al requisito 
+correspondiente, y cumplimentando el “Modo de cumplimiento”.  
+ 
+CUADRO DE SEGUIMIENTO DE REQUISITOS 
+Apartado Modo de Cumplimiento A 
+Requisito 1  SI 
+Requisito 2   
+…   
+Requisito n   
+(Ejemplo de marcado) 
+SI Se acepta el requisito 
+Tabla 1. Cuadro ejemplo de seguimiento de requisitos 
+
+--- página 7 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+7 
+ 
+USO PUBLICO 
+ 
+1.3. Normativa y documentación aplicable 
+El suministro objeto de este PPT cumplirá con la siguiente legislación y normativa: 
+ 
+Administrativa 
+ Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se 
+transponen al ordenamiento jurídico español las Directivas del Parlamento 
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.  
+ Real Decreto 166/2010, de 19 de febrero, por el que se aprueba el Reglamento 
+de catalogación de material de la defensa. 
+ Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el 
+texto refundido de la Ley de Contratos del Sector Público (TRLCSP).  
+ Ley 24/2011, de 1 de Agosto, de contratos del sector público en los ámbitos de 
+la defensa y de la seguridad (LCSPDS).  
+ 
+Aseguramiento de la Calidad 
+ Resolución 320/15555/2011, de 29 de septiembre, del Director General de 
+Armamento y Material, por la que se regula la incorporación de cláusulas de 
+calidad en algunos tipos de contratos de suministro y servicios. 
+ PECAL 2110 (edición 4) “Requisitos OTAN de Aseguramiento de la Calidad para 
+el Diseño, Desarrollo y Producción”. 
+ 
+Específicos a la Interoperabilidad 
+ Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de 
+Interoperabilidad en el ámbito de la Administración Electrónica. 
+ IEEE Std 1516-2010 Framework and Rules, que especifica diez reglas de 
+arquitectura que deben cumplir los componentes o toda la federación. 
+ IEEE Std 1516.1-2010 Federate Interface Specification, que especifica los 
+servicios que debe proporcionar el RTI. 
+ IEEE Std 1516.2-2010 Object Model Template Specification, que especifica el 
+formato de los modelos de objetos en HLA, como por ejemplo el FOM a usar.  
+ IEEE Std  1516.1-2025 Especificaciones del Interfaz HLA 4 de Federados para 
+Modelización y Simulación (M&S). 
+ 
+
+--- página 8 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+8 
+ 
+USO PUBLICO 
+ 
+De Prevención de Riesgos y Medio Ambiente 
+ Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales: Establece 
+las obligaciones en materia de seguridad y salud en el trabajo. 
+ Real Decreto 171/2004, de 30 de enero, por el que se desarrolla el artículo 24 de 
+la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, en 
+materia de coordinación de actividades empresariales. 
+ 
+Seguridad  
+ Real Decreto 311/2022, de 3 de Mayo, por el que se regula el Esquema Nacional 
+de Seguridad. 
+ Real Decreto 1801/2003, de 26 de diciembre, sobre seguridad general de los 
+productos. 
+ Real Decreto 1644/2008, de 10 de octubre, por el que se establecen las normas 
+para la comercialización y puesta en servicio de las máquinas. 
+ Reglamento General de Protección de Datos Reglamento (UE) 2016/679 del 
+Parlamento Europeo y del Consejo, de 27 de abril de 2016.  
+ Ley 3/2018, de 5 de diciembre, de Protección de Datos Personales y Derechos 
+Digitales, y normativa complementaria.  
+ Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos Personales 
+en aquellos aspectos aún en vigor. 
+ 
+De toda la normativa y documentación mencionadas en este PPT se utilizará la última 
+edición, incluyendo todas las modificaciones introducidas hasta la fecha de 
+formalización del contrato, y aquellos posteriores cuyo cumplimiento sea legalmente 
+imperativo, con independencia de las modificaciones contractuales a que pudieran dar 
+lugar. 
+Si alguno de estos documentos se refiere a otros documentos o parte de ellos (gráficos, 
+tablas, etc.), estos también serán considerados como parte del documento mencionado 
+en este PPT. 
+La relación normativa incluida es meramente enunciativa, de forma que la ausencia de 
+una norma de obligado cumplimiento en la relación que se indica no exime al contratista 
+de su cumplimiento. 
+  
+
+--- página 9 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+9 
+ 
+USO PUBLICO 
+ 
+2. SECCIÓN 2 – REQUISITOS DEL SUMINISTRO 
+2.1. Condiciones del suministro y costes 
+2.1.1. Alcance 
+Apartado Requisito A 
+2.1.1.1. El suministro comprende la entrega del material de las tablas de este apartado del PPT, que la UME requiera, con sus precios unitarios 
+máximos, o aquellos precios inferiores que, en su caso, haya ofertado 
+el contratista. 
+ 
+Tabla 2. Alcance del Suministro 
+ 
+ELEMENTOS Precio (€) Unitario 
+(IVA o impuestos 
+equivalentes excluidos) 
+Plataforma de gestión de simulación 
+(incluye HW, SW, Puesto Instructor y Observador) 
+251.535,86 € 
+Puesto de simulación de sala 27.195,47 € 
+Puesto de simulador de dron 58.800,00 € 
+Aeronave / Sensórica Específica 19.975,54 € 
+Recreación de Equipos y Sistemas Complejos  101.368,80 € 
+Escenarios complejos de simulación  943.920,00 € 
+Tabla 3. Elementos del Alcance del Suministro 
+ 
+  
+
+--- página 10 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+10 
+ 
+USO PUBLICO 
+ 
+2.1.2. Entrega 
+Apartado Requisito mínimo A 
+2.1.2.1. Se admiten entregas parciales. 
+El expediente se tramita al amparo del art. 16.3 a) y Disposición 
+adicional 33ª de la Ley de Contratos del Sector Público, de forma que, 
+en los Contratos basados (CB) en el Acuerdo Marco (AM), el empresario 
+se obliga a realizar el suministro de Unidades de forma sucesiva y por 
+precio unitario, sin que su número total se defina con exactitud al 
+tiempo de celebrarse el Acuerdo Marco y sus Contratos Basados, por 
+estar subordinadas a las necesidades de la UME, sin perjuicio de poder 
+establecer pedidos mínimos en cada Contrato Basado. 
+ 
+ 
+Tabla 4. Requisitos en cuanto a la entrega 
+2.2. DESCRIPCIÓN DEL SUMINISTRO 
+La Unidad Militar de Emergencias (UME) pretende incorporar a su Sistema de 
+Adiestramiento Táctico capacidad de preparación individual y colectiva, virtual e 
+inmersiva para la preparación en la intervención ante riesgos específicos y en 
+emergencias multirriesgo. 
+La preparación estará orientada a tres áreas diferenciadas: 
+• Mejorar el adiestramiento táctico de pelotones y/o secciones de la UME en su 
+intervención ante riesgos específicos y de emergencias. Para ello se dispondrá 
+de salas de simulación inmersivas mediante el uso de dispositivos 3D, que 
+permita la colaboración en escenarios de realidad virtual. 
+ 
+• Disponer de “gemelos digitales” de Equipos y Sistemas complejos existente en la 
+UME, como pudieran ser las motobombas de achique, o estaciones de 
+descontaminación, de forma que el interviniente se familiarice con dichos 
+equipos y sistemas, y sea capaz de instruirse en su operación, mediante 
+simulación, apoyándose en manuales de uso y asistentes virtuales.  
+ 
+• Mejorar la capacidad de instrucción de pilotos de dron y operadores de cargas 
+de pago de la UME, tanto de forma individual como colectiva, a partir de 
+simulación virtual inmersiva, y dispositivos 3D. El objetivo es que los alumnos 
+sean capaces de aprender mediante la técnica de “learning by doing”, pudiendo 
+realizar ejercicios de instrucción y adiestramiento táctico en el uso de los drones 
+y cargas de pago en posesión de la UME.  
+
+--- página 11 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+11 
+ 
+USO PUBLICO 
+ 
+Para ello requiere el suministro e instalación de plataformas de gestión de simulación 
+basadas en Realidad Virtual (VR) y/o Mixta (XR) en el entorno profesional, que entre 
+otros requisitos específicos permitirá:  
+ Capacidad para la gestión de hasta 15 puestos de simulación de sala. 
+ Capacidad para la gestión, de varios puestos de simulación de dron. 
+ Capacidad para la recreación de Equipos y Sistemas Complejos a través de 
+“gemelos digitales” de las unidades reales. 
+ Interoperabilidad (Soporte HLA 4 - High Level Architecture. Se utilizará la RTI 
+(Infraestructura de Tiempo Real) de Pitch para la interconexión de federados. La 
+limitación al uso de Pitch está motivada por la existencia previa en la UME, de 
+sistemas de simulación que ya utilizan dicho software y con los que se pretende 
+una conexión federada, a medio plazo. 
+ Uso de forma independiente, o interconectada con plataformas de gestión de 
+simulación instaladas en otras localizaciones, en el ámbito de este Acuerdo 
+Marco. 
+ Compatibilidad con distintos tipos de gafas duales (VR/XR) y accesorios para el 
+enriquecimiento de la experiencia (auriculares por conducción ósea, dispositivos 
+hápticos, etc.). 
+La solución propuesta debe garantizar de forma general un correcto rendimiento, 
+robustez, escalabilidad, interfaz de usuario avanzada y accesibilidad Web. 
+2.2.1. Requisitos Generales 
+A continuación, se detallan los requisitos generales que deben cumplir los componentes 
+a adquirir. 
+ 
+
+--- página 12 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+12 
+ 
+USO PUBLICO 
+ 
+Apartado Requisito mínimo A 
+2.2.1.1. Los bienes a suministrar deben ser nuevos, de primera adquisición.  
+2.2.1.2. El contratista será responsable de los daños causados por los defectos de su producto, en caso de ser defectuoso.  
+2.2.1.3. El equipo debe ser un Producto seguro y cumplir lo especificado en el Real Decreto 1801/2003.  
+2.2.1.4. El Contratista debe disponer, como mínimo de un punto de asistencia técnica que se comprometa a realizar las reparaciones en la 
+localización de la instalación de los elementos suministrados. 
+ 
+2.2.1.5. El Contratista debe de disponer de un servicio de atención telefónica y asistencia técnica remota durante el periodo de garantía ofertado.  
+2.2.1.6. Todo el equipamiento/software suministrado tendrá 3 años de garantía, a contar desde la fecha de recepción del último entregable 
+del sistema. 
+ 
+2.2.1.7. Durante el periodo de garantía, se suministrarán las actualizaciones que publiquen los fabricantes de los equipos.  
+2.2.1.8. El equipamiento hardware suministrado ha de ser eficiente en lo que respecta a consumo energético y a necesidades de climatización.  
+2.2.1.9. Todo el equipamiento que se suministre como parte de este sistema dispondrá de mecanismos de protección para poder dar servicio en 
+las condiciones de seguridad, integridad, temperatura, choque, 
+vibraciones y estanqueidad necesarias. 
+ 
+
+--- página 13 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+13 
+ 
+USO PUBLICO 
+ 
+2.2.1.10. Modelo de certificación o recepción de los trabajos realizados. 
+ La certificación o recepción definitiva de una plataforma de 
+simulación debe llevar consigo, la entrega un escenario DEMO o 
+escenario CERO que favorezca la certificación del correcto 
+funcionamiento de la plataforma de simulación en todos y cada 
+uno de los requisitos técnicos especificados para la plataforma 
+en este PPT. 
+ La instalación y certificación de una nueva Plataforma de 
+Simulación llevará asociada la integración de Escenarios 
+preexistentes en la UME en el ámbito de este Acuerdo Marco.  
+ La certificación o recepción de un nuevo Escenario llevará 
+implícito, la implantación de este en todas las Plataformas de 
+Simulación preexistentes, que así decida la UME.  
+ La certificación o recepción de una nueva recreación equipos y 
+sistemas complejos llevará implícita, la implantación de esta en 
+todas las Plataformas de Simulación preexistentes, que así decida 
+la UME. 
+ La adquisición de una aeronave o carga de pago, llevará consigo 
+la aplicación de sus capacidades a un escenario existente en la 
+UME, o en su defecto, se proveerá de un escenario de prueba o 
+DEMO para certificar el correcto funcionamiento. 
+ 
+2.2.1.11. El contratista facilitará el código fuente de la solución o producto adquirido, respetando la legislación vigente en materia de propiedad 
+intelectual, con el objetivo de garantizar la seguridad y continuidad 
+del proyecto durante todo su ciclo de vida y favoreciendo así su 
+evolución para asegurar nuevos requisitos que puedan surgir durante 
+su vida útil. 
+ 
+2.2.1.12.  El contratista deberá contar la certificación ENS nivel medio conforme al RD 311/2022. Dicha certificación debe estar orientada al 
+alcance propio del ámbito de aplicación a este Acuerdo Marco.  
+ 
+Tabla 5. Requisitos generales  
+ 
+2.2.2. Requisitos de Interoperabilidad 
+Con objeto de garantizar la compatibilidad HLA de las plataformas de gestión de 
+simulación, y la integración de otros sistemas y componentes tanto de soluciones 
+preexistentes, como de terceros, la solución propuesta ha de contener las siguientes 
+características: 
+
+--- página 14 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+14 
+ 
+USO PUBLICO 
+ 
+ 
+ 
+Apartado Requisito mínimo A 
+2.2.2.1. Infraestructura de simulación que implementa el estándar internacional abierto HLA4 IEEE 1516-2025. Facilita el intercambio de 
+datos y la sincronización de eventos entre simuladores, optimizado 
+tanto para despliegues locales en redes LAN como para entornos en 
+la nube y virtualizados. Ofrece capacidades de monitoreo y control 
+accesibles desde escritorios, navegadores web, tabletas o 
+smartphones. 
+Uso de Infraestructura (RTI) de Pitch, para garantizar la 
+compatibilidad de sistemas de simulación existentes en la UME. 
+ 
+ 
+Tabla 6. Requisitos de Interoperabilidad 
+2.2.3. Requisitos físicos de las estancias destinadas a simulación 
+Los requisitos de las estancias en las que se alojen los elementos destinados a la 
+simulación no son objeto del presente PPT, si bien, tienen que tenerse en cuenta por el 
+licitador en la solución ofertada. 
+A continuación, se detallan las especificaciones de las Salas destinadas a la simulación 
+en las que se instalarán los suministros y los requisitos asociados: 
+ 
+Apartado  
+2.2.3.1. Superficie para las salas tácticas de simulación 
+Se implantará un espacio totalmente diáfano, sin elementos que 
+puedan generar riesgos de caída ni obstáculos. Con el objetivo que las 
+salas puedan utilizarse tanto de forma individual como en 
+configuración colectiva, en adelante “Arena”, donde todos los 
+usuarios comparten un mismo espacio físico y virtual sincronizado, el 
+contratista garantizará la distribución de todos los puestos a lo largo 
+del perímetro de la sala, dejando despejada la mayor área posible. 
+2.2.3.2. Iluminación 
+La sala dispondrá de buena iluminación, uniforme y neutra mediante 
+luces de tipo LED que emitan solo en el espectro visible. Estará 
+protegida de fuentes de luz externas como ventanas o puertas 
+
+--- página 15 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+15 
+ 
+USO PUBLICO 
+ 
+Apartado  
+mediante cortinas opacas o materiales aislantes. El contratista 
+adaptará la solución a las condiciones de iluminación. 
+2.2.3.3. Climatización 
+Las condiciones ambientales de la sala son un factor fundamental para 
+la óptima experiencia del usuario en un entorno de realidad virtual, 
+evitando la fatiga del usuario, reduciendo la posibilidad de mareo, así 
+como reduciendo las incidencias por empañamiento de las lentes. El 
+contratista garantizará que la solución propuesta tenga un rango de 
+funcionamiento optimo entre 18-22 ºC con un % de humedad entre 
+el 40-60% en toda la sala de manera uniforme. 
+2.2.3.4. Potencia Eléctrica Equipamiento 
+Al contratista garantizará que cada puesto tenga un consumo medio 
+estimado de entre 1.500 -2.000 W, con el objetivo de que las salas 
+estén dimensionadas acorde con la potencia requerida. 
+2.2.3.5. Networking 
+El contratista garantizará que la propuesta de solución contemple que 
+los espacios tendrán implementada una red Ethernet Gigabit 
+mediante cableado estructurado de categoría 6, centralizada en un 
+rack estándar. El rack alojará el panel de parcheo, los equipos de 
+electrónica de red y el dispositivo UTM. Las salas podrán funcionar de 
+forma aislada ‘on premise’ o en modalidad de experiencias 
+compartidas multi-sala, para ello se dispondrá de visibilidad a nivel de 
+FW/VPN con otras salas ya sean internas o externas. De igual forma, 
+se garantizará la visibilidad para los servicios de actualizaciones de 
+Windows, EDR, UTM, etc. Para los servicios multiplayer se garantizará 
+una latencia inferior a 40 ms y el ancho de banda de al menos 50 Mbps 
+simétrica con el servidor del formador. 
+2.2.3.6. Señalética, decoración y elementos de Tracking 
+Para el correcto funcionamiento del sistema de posicionamiento de 
+las gafas Inside-Out, será necesario desplegar una serie de patrones y 
+marcas geométricas en suelo y paredes de las salas. Será por cuenta 
+del contratista el diseño e instalación de los patrones de tracking, así 
+como el resto de señalética, rotulación y decoración de las salas, 
+acorde al diseño aprobado por la UME. 
+2.2.3.7. División en unidades menores 
+Se habilitará la opción de dividir físicamente los espacios en grupos, 
+garantizando que se comparta virtualmente la misma experiencia 
+como si estuviesen físicamente en el mismo espacio, ya sea a nivel 
+
+--- página 16 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+16 
+ 
+USO PUBLICO 
+ 
+Apartado  
+local mediante conexión LAN o de forma remota mediante VPN o 
+cualquier otro tipo de conexión segura que se habilite al efecto. 
+Tabla 7. Características de las salas de simulación 
+ 
+2.2.3.8.Requisitos de la Plataforma de Gestión de Simulación 
+La plataforma de Gestión de Simulación supone el núcleo del sistema de simulación, 
+sobre el que correrán las diferentes simulaciones ya sean salas tácticas, drones o 
+Equipos y Sistemas Complejos. El producto o solución propuesto debe disponer de unas 
+capacidades mínimas recogidas más adelante, pero no es menos importante que 
+permita una evolución y mejora adaptada a las nuevas necesidades que puedan surgir. 
+Es por este motivo la importancia de que se facilite el acceso del código fuente por parte 
+de la UME.  
+La plataforma destinada a la Gestión de la Simulación debe contar con el Hardware y 
+Software necesario para ofrecer las capacidades gestión de simulación para: 
+• La gestión de Salas inmersivas 3D para un máximo de 15 usuarios. 
+• La gestión de Simuladores de drones.  
+• La gestión de la recreación de Equipos y Sistemas Complejos para la Simulación 
+en su funcionamiento/operativa. 
+• La gestión de los distintos escenarios para la simulación. 
+ 
+Se dotará de los elementos necesarios para la gestión de una sala táctica de hasta 15 
+puestos de simulación de sala y varios puestos de simulación de dron. Además, permitirá 
+que el instructor/formador pueda desarrollar su labor de gestión de todos los trabajos 
+derivados de la simulación y contará con los elementos necesario para poder ofrecer, a 
+un tercero (observador), el seguimiento de las sesiones formativas. 
+ 
+Apartado Requisito mínimo A 
+2.2.3.9. Equipo Computacional con características iguales o superiores a las siguientes: 
+ Supermicro SuperChassis CSE-732D3-1K26B (o superior). 
+ Supermicro SuperMotherboard MBD-X14SAE-F (o superior). 
+ Tarjeta Gráfica GeForce RTX 5090 32GB (o superior). 
+ 
+
+--- página 17 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+17 
+ 
+USO PUBLICO 
+ 
+ Intel Core Ultra 9 285; 15th Gen.; 2.5GHz / 5.6GHz; 40MB /36MB 
+L2 / SC cache; 8+16-core/24-threads; (o superior). 
+ 2x Memory 32GB DIMM DDR5-6400MHz. 
+ SSD 1TB M.2 NVMe PCIe 5.0 x4 with heatsink. 
+ IPMI LAN port. 
+ Tarjeta de Red 1 Puerto PoE de 2,5Gbps - Adaptador Ethernet LAN 
+RJ45. 
+ Nic PoE de 30W 802.3at. 
+ Microsoft Windows 11 Professional, x64; Español; OEM. 
+2.2.3.10. Pizarra Interactiva con características iguales o superiores a las siguientes: 
+ Tamaño mínimo: 85” Interactiva. 
+ Táctil: Multipunto (20). 
+ Latencia: 26 ms. 
+ Resolución mínima: 4K - 3840 x 2160. 
+ Contraste mínimo: 4000:1. 
+ Altavoces: Integrados. 
+ Angulo de visión: 178° (H) / 178° (V). 
+ Soporte con Rueda: 
+o Soporte con 4 ruedas giratorias, con capacidad de bloqueo. 
+o Hasta 120 kg de carga. 
+o Altura ajustable. 
+ 
+ 
+Apartado Requisito mínimo A 
+2.2.3.11. Switch de red, con características iguales o superiores a las siguientes: 
+ Tipo: Gestionado, Capa 3 (L3). 
+ Puertos de Acceso: 48 puertos SFP (1G). 
+ Uplink2 puertos 10GBASE-T (cobre) y 4 puertos 10G SFP+ (fibra) 
+integrados. 
+ Capacidad de Conmutación 216 Gbps. 
+ Tasa de Reenvío: 161 Mpps. 
+ 
+
+--- página 18 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+18 
+ 
+USO PUBLICO 
+ 
+2.2.3.12. Gestión unificada de amenazas (UTM), con características iguales o superiores a las siguientes:  
+ Rendimiento de inspección del firewall: 5,00 Gbps. 
+ Rendimiento de inspección de aplicaciones: 3,0 Gbps. 
+ Rendimiento de IPS: 3,0 Gbps. 
+ Rendimiento de prevención de amenazas: 2,50 Gbps. 
+ Rendimiento de VPN: 2,1 Gbps. 
+ Conexiones máximas: 1500000. 
+ Nuevas conexiones/seg: 25000. 
+ Puertos Ethernet: 8 x 1 GbE, 2 x 10 GbE. 
+ Puertos USB: 2 USB 3.0. 
+ 2 Puertos SFP/SFP+. 
+ Ranura de expansión Almacenamiento: hasta 256 GB con 32 GB 
+incluidos. 
+ Compatibilidad con módulos USB WWAN (5G/LTE/4G/3G). 
+ 
+ 
+Tabla 8. Requisitos de electrónica de red y equipamiento de la plataforma 
+La solución o producto propuesto para la Plataforma de Gestión de la Simulación debe 
+incluir el software con las herramientas necesarias para la correcta gestión de todos los 
+elementos que intervienen en una simulación: usuarios, comunicaciones, 
+interoperabilidad, análisis previo, análisis posterior, programación de sesiones, control 
+de aplicaciones, etc.  
+El gestor de la simulación debe ser el núcleo de la simulación, sobre el que corran todas 
+aquellas “aplicaciones” destinadas a la instrucción individual y al adiestramiento táctico 
+de los intervinientes, ya sean salas, drones o Equipos y Sistemas Complejos. 
+A continuación, se describen los requisitos exigidos: 
+De ámbito general 
+Apartado Requisito mínimo A 
+2.2.3.13. Solución basada en un entorno Microsoft Windows.  
+2.2.3.14. Desarrollada mediante el motor Unity 6 o superior.  
+
+--- página 19 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+19 
+ 
+USO PUBLICO 
+ 
+2.2.3.15. Capacidad multiplayer (2 o más jugadores).  
+2.2.3.16. Capacidad de integración HLA 4 – RTI(Pitch).  
+2.2.3.17. Escalable. El crecimiento del ecosistema, mediante la incorporación de otras plataformas/simuladores, iguales o distintos, debe ser admitido, 
+sin grandes cambios. 
+ 
+2.2.3.18. Evolutivo. Debe permitir una mejora tanto de nuevos requisitos funcionales como de nuevas exigencias tecnológicas de mercado. Por 
+lo tanto, el código fuente debe ser accesible y permitir la evolución, por 
+parte de la UME. 
+ 
+2.2.3.19. Abierto. La plataforma debe permitir que cualquier proveedor pueda generar escenarios para nuevos ejercicios/acciones formativas. En este 
+sentido el sistema propuesto contará con un SDK de uso para terceros 
+que permite integrar nuevos escenarios de simulación desarrollados. 
+ 
+2.2.3.20. Multilenguaje. Se requiere soporte multilingüe. Las versiones de textos deben estar disponibles tanto en español como en inglés.  
+2.2.3.21. Multicanal y multisensorial. Para conseguir poder llegar al mayor número de usuarios y acentuar el efecto inmersivo, el simulador debe 
+contemplar el acceso y distribución por varios canales, la interacción 
+mediante diferentes interfaces hombre-máquina y la utilización de 
+todos los sentidos y técnicas posibles con el fin de mejorar la 
+experiencia de usuario. 
+ 
+2.2.3.22. Las licencias del software del producto o productos propuestos en la solución, debe ser perpetua, sin límite de uso para cliente y sin 
+necesidad de renovación. 
+ 
+2.2.3.23. El sistema de simulación suministrado deberá permitir a la Administración su mantenimiento y evolución de forma independiente 
+del adjudicatario. 
+ 
+2.2.3.24. A la entrega del sistema, el adjudicatario proporcionará: 
+ Código fuente completo del gestor de simulación suministrado.  
+ Código fuente de los desarrollos específicos realizados durante 
+el contrato. 
+ Código fuente de scripts, herramientas auxiliares y 
+componentes desarrollados específicamente para el proyecto. 
+ Documentación de arquitectura y diseño. 
+ 
+
+--- página 20 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+20 
+ 
+USO PUBLICO 
+ 
+ Documentación de APIs e interfaces. 
+ Modelos y estructuras de datos necesarios. 
+ Procedimientos y herramientas de compilación, instalación, 
+configuración y despliegue. 
+ Inventario de componentes de terceros y sus correspondientes 
+licencias. 
+El conjunto entregado deberá permitir a personal técnico de la 
+Administración o a un tercero contratado por esta analizar, compilar, 
+modificar, mantener y evolucionar el sistema sin intervención 
+obligatoria del adjudicatario. 
+2.2.3.25. Componentes de terceros 
+El adjudicatario deberá garantizar la compatibilidad entre las licencias 
+de los componentes de terceros y las facultades de mantenimiento y 
+evolución exigidas en este pliego. 
+No se admitirán dependencias ocultas o no declaradas que condicionen 
+la continuidad o evolución del sistema. 
+ 
+2.2.3.26. Personalización y Configuración: 
+ Ajustes del Sistema: 
+o Configuraciones generales. 
+o Personalización de la interfaz y experiencia de usuario. 
+ Soporte Multilingüe: 
+o Disponibilidad en múltiples idiomas. 
+ Branding: 
+o Personalización visual para alinearse con la imagen de 
+la UME. 
+ 
+2.2.3.27. Notificaciones y Alertas: 
+ Alertas del Sistema: 
+o Notificaciones sobre eventos críticos (fallos, 
+desconexiones). 
+o Recordatorios de mantenimiento. 
+ 
+ 
+2.2.3.28. Control de Calidad: 
+ Pruebas de Aplicaciones: 
+o Entornos de prueba para nuevas aplicaciones. 
+ 
+
+--- página 21 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+21 
+ 
+USO PUBLICO 
+ 
+o Validación de compatibilidad y rendimiento. 
+ Feedback de Usuarios:  
+o Posibilidad de encuestas integradas en la propia solución o 
+producto. 
+ 
+A nivel de gestión de usuarios 
+2.2.3.29.  Autenticación y Autorización: 
+o Registro y autenticación segura de usuarios. 
+o Capacidad de integración con servicios de identidad 
+externos. 
+o Autorización basada en roles y permisos. 
+ Perfiles de Usuario: 
+o Información personal y preferencias. 
+o Historial de actividad y uso de aplicaciones. 
+o Configuraciones personalizadas. 
+ Roles y Permisos: 
+o Definición de roles (administrador, instructor, usuario 
+final). 
+o Asignación de permisos específicos por rol. 
+o Control de acceso a aplicaciones y funcionalidades. 
+ Avatares 3D Personalizados: 
+o Generador de avatar personalizado para cada usuario, 
+incluyendo todo tipo de características faciales. 
+o Precarga de uniformes. 
+ INTRO/ Tutorial  
+o Autoformación a nivel de usuario de la interacción básica 
+con la solución o producto. 
+o Recomendaciones y medidas de seguridad. 
+ 
+A nivel de gestión de “aplicaciones”. Entendiendo “aplicación” como cada escenario o 
+recreación de Equipos y Sistemas Complejos sobre el que se realiza la simulación. 
+2.2.3.30.  Catálogo de Aplicaciones: 
+o Listado completo de aplicaciones disponibles. 
+ 
+
+--- página 22 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+22 
+ 
+USO PUBLICO 
+ 
+o Clasificación por categorías y etiquetas. 
+o Búsqueda y filtrado avanzado. 
+ Despliegue y Actualización: 
+o Instalación remota de aplicaciones/escenarios en las 
+estaciones de trabajo y en otras salas remotas. 
+o Actualizaciones de las aplicaciones automáticas y 
+manuales. 
+o Gestión de versiones. 
+ Licenciamiento: 
+o Gestión de licencias de software, si las hubiese. 
+o Seguimiento de expiraciones y renovaciones. 
+ 
+A nivel de gestión de dispositivos 
+2.2.3.31.  Inventario de Hardware: 
+o Registro de todos los dispositivos VR y periféricos de los 
+puestos de simulación de sala. 
+o Información técnica y estado operativo. 
+o Control automático de presencia del hardware en cada 
+puesto de simulación de sala al inicio y finalización de las 
+sesiones. 
+ Monitorización en Tiempo Real: 
+o Estado de conexión y rendimiento. 
+o Alertas sobre fallos o desconexiones. 
+ Configuración y Mantenimiento: 
+o Ajustes de parámetros de hardware. 
+o Gestión de mantenimientos preventivos a todos los 
+dispositivos. 
+o Actualización de firmware. 
+ 
+ 
+A nivel de gestión de las sesiones formativas 
+2.2.3.32.  Programación de Sesiones: 
+o Calendario para reservar los simuladores o salas VR. 
+ 
+
+--- página 23 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+23 
+ 
+USO PUBLICO 
+ 
+o Asignación de aplicaciones y contenidos por sesión. 
+ Control de Sesiones: 
+o Encendido remoto (WOL) y apagado de las estaciones. 
+o Inicio y finalización de sesiones. 
+o Monitoreo de actividad durante la sesión. 
+ Historial: 
+o Registro de sesiones pasadas y resumen de resultados. 
+ 
+A nivel de seguimiento del sistema 
+2.2.3.33. Logs, Analíticas y Reportes: 
+ Trazabilidad: 
+o Registro de log para la completa trazabilidad de uso. 
+ Estadísticas de Uso: 
+o Métricas sobre el tiempo de uso de aplicaciones. 
+o Número de usuarios y frecuencia de uso. 
+ Rendimiento del Sistema: 
+o Reportes sobre el rendimiento de hardware y software. 
+o Detección de cuellos de botella. 
+ Personalización de Reportes: 
+o Generación de informes según necesidades específicas. 
+o Exportación en múltiples formatos (PDF, Excel, etc.). 
+ 
+ 
+A nivel de seguridad y cumplimentación de estándares 
+2.2.3.34. Seguridad y Cumplimiento: 
+ Cumplimiento normativas vigentes, durante todo el ciclo de 
+vida del producto, en materia de seguridad de la información. 
+ 
+ 
+2.2.3.35. El código y la documentación deberán permitir el cumplimiento de los requisitos del Esquema Nacional de Seguridad y de las políticas de 
+ciberseguridad del Ministerio de Defensa. 
+ 
+A nivel de integraciones e interoperabilidad 
+
+--- página 24 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+24 
+ 
+USO PUBLICO 
+ 
+2.2.3.36. Integraciones: 
+ Integración con Sistemas Externos: 
+o Capacidad de conexión con LMS, CRM u otros sistemas 
+corporativos. 
+o Sincronización de datos y usuarios. 
+ SDK: 
+o Dispondrá de las herramientas necesarias y la 
+documentación pertinente, para la integración de 
+escenarios/aplicaciones de terceros a través de un SDK.  
+Este será el canal de interconexión único para la 
+integración con los escenarios o recreaciones de Equipos y 
+Sistemas Complejos desarrollados. 
+ 
+Interoperabilidad: 
+ Infraestructura (RTI) de Pitch. 
+ Infraestructura de simulación que implementa el estándar 
+internacional abierto HLA 4 IEEE 1516-2025. Facilita el 
+intercambio de datos y la sincronización de eventos entre 
+simuladores, optimizado tanto para despliegues locales en 
+redes LAN como para entornos en la nube y virtualizados. 
+Ofrece capacidades de monitoreo y control accesibles desde 
+escritorios, navegadores web, tabletas o smartphones. 
+ Compatibilidad con versiones anteriores de HLA. 
+ Adopción del protocolo abierto de comunicación MCP para 
+estandarizar el uso de modelos de lenguaje (LLM). 
+ 
+ 
+A nivel de comunicaciones en las sesiones de simulación 
+2.2.3.37. Sistema de Comunicaciones: 
+La solución propuesta contará con un sistema integral de 
+comunicaciones para entrenamientos y simulaciones, que permita la 
+simulación de comunicaciones por radio, intercomunicador, chat y 
+audio administrativo, ofreciendo una herramienta centralizada para 
+planificar y desplegar planes de comunicación de manera eficiente.  
+Ha de poder utilizarse de forma independiente, integrarse en 
+simuladores o soluciones existentes, conectarse a radios en vivo e 
+interoperar con radios virtuales.  
+ 
+
+--- página 25 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+25 
+ 
+USO PUBLICO 
+ 
+ Características principales: 
+o Incluirá el software de servidor de administración. 
+o Proporcionará un SDK para el desarrollo de clientes 
+personalizados, por ejemplo, Tetrapol. 
+o Permitirá grabar, analizar y reproducir sesiones de 
+entrenamiento. 
+o Facilitará la conexión de radios en vivo con radios virtuales 
+en un ejercicio. 
+o Permitirá la configuración personalizada por usuario, 
+pudiendo variar el volumen de escucha y emisión por radio 
+de cada participante. 
+o El sistema permitirá introducir incidencias de comunicación 
+por radio, como puedan ser interferencias externas, ruido 
+de fondo u otros elementos que dificulten el 
+funcionamiento habitual y que decida el instructor en 
+tiempo real. 
+o El sistema tendrá en cuenta la proximidad de los 
+participantes para la calidad de la comunicación, cuando no 
+se haga uso de la radio. 
+A nivel de análisis de las sesiones formativas 
+2.2.3.38. La solución contará con un sistema DEBRIEF 
+La solución propuesta de incluir un sistema completo de “debrief” que 
+ha de facilitar revisiones durante y después de sesiones de 
+entrenamiento (During Action Review y After Action Review). Permitirá 
+capturar y analizar información proveniente de pantallas, cámaras y 
+datos de simulación, proporcionando una solución integral para evaluar 
+el rendimiento en entrenamientos. 
+ Características principales: 
+o Incluirá un interfaz web para gestionar grabaciones, 
+reproducciones, marcadores y sesiones almacenadas. 
+o Permitirá grabar, analizar y reproducir sesiones de 
+entrenamiento con alta escalabilidad y rendimiento. 
+o Facilitará la gestión de flujos de video, dirigiendo 
+transmisiones entre diferentes fuentes, el sistema grabador 
+y diversos destinos. 
+ 
+A nivel de uso de Inteligencia Artificial 
+
+--- página 26 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+26 
+ 
+USO PUBLICO 
+ 
+2.2.3.39. Uso de Inteligencia Artificial 
+ El sistema permitirá la integración de agentes de IA en el 
+software de gestión de la simulación, aportando opciones a las 
+programaciones de sesiones y al desarrollo de los ejercicios de 
+simulación, mejorando las tareas relacionadas con el instructor 
+en la composición de los ejercicios formativos.  
+ Dispondrá el uso de agentes de IA para la transcripción de las 
+comunicaciones y su análisis posterior. 
+ Será de obligado cumplimiento el uso del Protocolo de 
+Contexto del Modelo (MCP) como estándar abierto para la 
+comunicación de modelos de IA utilizados. (aplicable al 
+software de gestión y a los escenarios/aplicaciones que corran 
+en la plataforma de simulación). 
+ 
+A nivel de mando y control  
+ Sistema de Mando y Control (C2IS) 
+ Debe incorporar un sistema de mando y control integrado, que 
+permita consolidar la información operativa y situacional del 
+entorno de operaciones de la simulación. 
+ Podrá mostrarse dentro de la propia sesión de simulación. 
+ Podrá mostrarse a nivel del instructor y observadores. 
+ 
+ 
+Tabla 9. Requisitos Software de la plataforma 
+  
+
+--- página 27 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+27 
+ 
+USO PUBLICO 
+ 
+2.2.4. Requisitos del Puesto de Simulación de Sala 
+La solución propuesta deberá garantizar las características descritas a continuación para 
+cada puesto de simulación que se incluya en la sala para la simulación inmersiva en 3D:  
+ 
+Apartado Requisito mínimo A 
+2.2.4.1. Gafas de Realidad Virtual (VR) con características iguales o superiores a las siguientes: 
+ Dispositivo Realidad Virtual / Realidad Mixta (dual) 
+ Conexión Wifi 7 
+ Qualcomm Snapdragon XR2 (o superior) 
+ Resolución 2160 x 2160 pixels por ojo / Campo de visión 105º 
+ Tracking de ojos / Ajuste IPD automático 
+ Passthrough estéreo color con sensor de profundidad 
+ 128 GB Memoria interna mínimo 
+ 
+** En caso de no existir hardware que cumpla con el requisito de conexión 
+WiFi7 y de Tracking de ojos, se dará prioridad a la conexión WiFi7 
+ 
+2.2.4.2. Equipo Computacional con características iguales o superiores a las siguientes: 
+ Supermicro SuperChassis CSE-732D3-1K26B (o superior). 
+ Supermicro SuperMotherboard MBD-X14SAE-F (o superior). 
+ Tarjeta Gráfica GeForce RTX 5090 32GB (o superior). 
+ Intel Core Ultra 9 285; 15th Gen.; 2.5GHz / 5.6GHz; 40MB /36MB 
+L2 / SC cache; 8+16-core/24-threads; (o superior). 
+ 2x Memory 32GB DIMM DDR5-6400MHz. 
+ SSD 1TB M.2 NVMe PCIe 5.0 x4 with heatsink. 
+ IPMI LAN port. 
+ Tarjeta de Red 1 Puerto PoE de 2,5Gbps - Adaptador Ethernet LAN 
+RJ45. 
+ Nic PoE de 30W 802.3at. 
+ Microsoft Windows 11 Professional, x64; Español; OEM. 
+ 
+
+--- página 28 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+28 
+ 
+USO PUBLICO 
+ 
+2.2.4.3. Mueble “Totem” con características iguales o mejores a las siguientes: 
+ Madera Lacada. 
+ Base de enchufes / cargador USB. 
+ Iluminación LED. 
+ Soporte VESA. 
+ Lector RFID USB - 13,56MHz. 
+ Movilidad mediante ruedas integradas con posibilidad de bloqueo. 
+ Pantalla 32” – 2K. 
+o Resolución QHD (2560 x 1440). 
+o Adaptive Sync. 
+ Entradas 2 x HDMI, DisplayPort y mini DP. 
+ Medidas máximas en metros (Alto/Anch/Prof): 2.2 / 1 / 0.7. 
+ 
+2.2.4.4. Auricular conducción ósea  
+ Bluetooth 5.1. o superior 
+ Batería 8 horas con carga rápida. 
+ Resistente IP67. 
+ Conector USB-C. 
+ 
+2.2.4.5. Puntos de Acceso Wifi 7 Dual Radio, con características iguales o superiores a las siguientes: 
+ Standard: IEEE802.11 be/ax/ac/n/g/b/a . 
+ MU-MIMO. 
+ Máximo rendimiento teórico: 2.4GHz: 688Mbps / 5GHz: 8646Mbps 
+/ 6GHz: 11530Mbps. 
+ Ganancia Antenas: 2.4GHz: 1.49 dBi, 2X2:2SS / 5GHz: 2.78 dBi, 
+4X4:4SS / 6GHz: 3.17 dBi, 4X4:4SS. 
+ Ethernet: 2 x 1/2.5GbE LAN. 
+ Alimentacion: PoE (802.3at): power draw 21.5 W.  
+ Seguridad: WPA,WPA2,WPA3. 
+ 
+Tabla 10. Requisitos  del puesto de Simulación 
+ 
+ 
+
+--- página 29 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+29 
+ 
+USO PUBLICO 
+ 
+2.2.5. Requisitos del Puesto de Simulación de Dron 
+El sistema debe permitir la escalabilidad, añadiendo nuevos puestos de simulación. Cada 
+puesto extra de simulación de dron incluirá: 
+ Puesto de Piloto. 
+ Puesto de Operador. 
+ 
+Apartado Requisito mínimo A 
+2.2.5.1. Gafas de Realidad Virtual (VR) con características iguales o superiores a las siguientes: 
+ Dispositivo Realidad Virtual / Realidad Mixta (dual) 
+ Conexión Wifi 7 
+ Qualcomm Snapdragon XR2 (o superior) 
+ Resolución 2160 x 2160 pixels por ojo / Campo de visión 105º 
+ Tracking de ojos / Ajuste IPD automático 
+ Passthrough estéreo color con sensor de profundidad 
+ 128 GB Memoria interna mínimo 
+** En caso de no existir hardware que cumpla con el requisito de conexión 
+WiFi7 y de Tracking de ojos, se dará prioridad a la conexión WiFi7 
+ 
+2.2.5.2. Mando de control remoto de la aeronave a simular 
+ Control Remoto OEM específico del modelo de dron de la UME a 
+simular.  
+ 
+2.2.5.3. Puesto de control del Operador 
+ Joystick control de dispositivos embarcados. 
+ Botoneras para control de dispositivos embarcados. 
+ 
+2.2.5.4. Sistema de Computación. Se requieren 2 PC (piloto, operador) con características iguales o superiores a las siguientes, cada uno de ellos: 
+• Intel Core Ultra 9 285; 15th Gen.; 2.5GHz / 5.6GHz; 40MB /36MB 
+L2 / SC cache; 8+16-core/24-threads; (o superior). 
+• Mínimo RAM 64 GB.  
+• Disco Duro 2 TB – SSD. 
+• Tarjeta Gráfica GeForce RTX 5090 32GB (o superior). 
+• Windows 11 Pro. 
+ 
+
+--- página 30 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+30 
+ 
+USO PUBLICO 
+ 
+2.2.5.5. Visualización. Se requieren un mínimo de 2 monitores con características iguales o superiores a las siguientes: 
+• Mínimo 32” – Full HD. 
+• Multitáctil. 
+ 
+2.2.5.6. Punto de Acceso 
+• Punto de acceso WiFi7 Dual-Radio – Zyxel NWA210BE o superior. 
+ 
+Tabla 11. Requisitos del puesto de simulador de dron    
+2.2.6. Requisitos para la Simulación de Equipos y Sistemas Complejos 
+Se entiende como un Equipo o Sistema Complejo, un elemento, normalmente 
+maquinaria, que, por su volumen o complejidad de montaje o manipulación, no resulta 
+sencillo el proceso de instrucción y adiestramiento. Por este motivo, se pretende 
+recrear, mediante un “gemelo digital”, dicho elemento de forma que se puedan realizar 
+los ejercicios de formación necesarios para su manejo y/o montaje, explorando todo su 
+funcionamiento y exponiéndolos a los límites máximos de operación. 
+Al igual que los escenarios, en este caso dispondremos de un elemento recreado y de 
+unas capacidades que muestran sus características y comportamiento a las distintas 
+situaciones. 
+Se pretenden desarrollar un mínimo de 6 máquinas complejas para la instrucción 
+individual y el adiestramiento táctico. Inicialmente se han identificado las siguientes: 
+• Motobombas 
+o EMBAL (Equipo Medio de Bombeo de Aguas y Lodos): con capacidad de 
+extracción de hasta 7.000 litros/minuto, requieren transporte mediante 
+camión o remolque, así como una instalación compleja en la zona de 
+operaciones.  
+o XYLEM: bombas de gran rendimiento (12.000 litros/minuto), que 
+comparten las mismas limitaciones logísticas que el sistema EMBAL. 
+o SIGEFLU (Sistema de Gestión de Fluidos): el sistema de mayor capacidad 
+de la UME (20.000 litros/minuto). Su tamaño y complejidad operativa 
+hacen especialmente difícil su traslado, instalación y uso. Se considera 
+necesario instruir tanto su funcionamiento en plataforma fija como su 
+utilización sobre remolque. 
+o Bombas integradas en vehículos Autobomba (ATB): como las de los 
+modelos GODIVA, IVECO, ROSENBAUER, BOMBA ITURRI, y otros de 
+reciente adquisición.  
+• Estaciones de descontaminación NRBQ (personal, vehículos). 
+
+--- página 31 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+31 
+ 
+USO PUBLICO 
+ 
+• Cualquier Equipo o Sistema Complejo que pueda ser objeto de instrucción y que 
+se considere apropiada para su instrucción mediante simulación. 
+ 
+Para la recreación de las máquinas complejas se tendrá en cuenta: 
+Apartado Requisito mínimo A 
+2.2.6.1. Se realizarán “gemelos digitales” del Equipo o Sistema, sobre el que se pretende realizar la instrucción.  
+2.2.6.2. La recreación del “gemelo digital”, debe ser mediante técnicas lo más ágiles y eficientes posibles, optimizando los tiempos de desarrollo y maximizando 
+la calidad de la imagen a ser posible fotorrealistas.  
+ 
+2.2.6.3. Se dotará al “gemelo digital” con las capacidades necesarias para recrear el comportamiento del elemento real.  
+2.2.6.4. Se precisa desacoplar la recreación de los elementos físicos de las capacidades de los mismos para la simulación.   
+2.2.6.5. La simulación podrá ser individual o grupal.  
+2.2.6.6. La simulación podrá componer varios elementos recreados en un mismo escenario, para aprovechar las capacidades de trabajo conjunto del Equipo 
+o Sistema simulado. Así por ejemplo, podrían simularse configuraciones en 
+serie o paralelo de una o varias autobombas. 
+ 
+2.2.6.7. La simulación permitirá la consulta de manuales o asistentes virtuales, en tiempo de ejecución de los ejercicios, para facilitar el aprendizaje.  
+2.2.6.8. La simulación contará con las capacidades necesarias para ofrecer un entorno altamente dinámico y colaborativo.  
+2.2.6.9. La simulación dispondrá de capacidades con físicas avanzadas y con dinámica realista.  
+2.2.6.10. El simulador reproducirá la secuencia real de puesta en servicio, operación, parada, aseguramiento y recuperación de cada equipo o sistema complejo, 
+incluyendo enclavamientos, seguridades y dependencias entre 
+subsistemas. 
+ 
+2.2.6.11. La disposición, lógica, señalización, estados, alarmas, indicadores y respuesta de mandos virtuales o físicos se corresponderán con la versión 
+concreta del equipo UME que se pretenda instruir. 
+ 
+
+--- página 32 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+32 
+ 
+USO PUBLICO 
+ 
+2.2.6.12. Reproducirá capacidades y límites reales de trabajo, como pueden ser: caudales, presiones, cargas, alcances, pendientes, estabilidad, consumos, 
+temperaturas, tiempos de ciclo, rendimiento y demás parámetros 
+operativos aplicables. 
+ 
+2.2.6.13. El comportamiento del equipo dependerá de las condiciones del entorno y del material sobre el que actúa: terreno, barro, agua, escombros, 
+pendiente, resistencia, temperatura, contaminación u otros factores 
+pertinentes. 
+ 
+2.2.6.14. Permitirá inyectar averías, fallos parciales, degradaciones y errores de configuración, con síntomas y consecuencias equivalentes a los del equipo 
+real. 
+ 
+2.2.6.15. El sistema reproducirá las consecuencias de maniobras incorrectas, omisión de comprobaciones, empleo fuera de límites, mala configuración o 
+secuencias erróneas, evitando correcciones automáticas que oculten el 
+error al alumno. 
+ 
+2.2.6.16. Reproducirá, siempre que sea aplicable, zonas de peligro, vuelco, atrapamiento, colisión, sobrepresión, sobrecarga, contaminación, 
+exposición y demás riesgos propios del equipo, así como el efecto de 
+incumplir distancias o medidas de seguridad. 
+ 
+2.2.6.17. Permitirá instruir la operación del equipo dentro de un equipo de intervención, incluyendo señalistas, jefe de equipo, otros operadores y 
+personal de apoyo, y no exclusivamente como entrenamiento individual. 
+ 
+2.2.6.18. Incluirá las comunicaciones, órdenes, confirmaciones y coordinación necesarias para operar la maquinaria en condiciones realistas, con 
+posibilidad de introducir ruido, saturación o pérdida de comunicaciones. 
+ 
+2.2.6.19. Permitirá representar distintas configuraciones, accesorios, implementos, herramientas y modos de empleo de un mismo sistema cuando existan en 
+dotación UME. 
+ 
+2.2.6.20. Los ejercicios y asistentes deberán poder configurarse conforme a manuales, fichas, procedimientos y técnicas UME vigentes, sin imponer 
+flujos de trabajo ajenos a la doctrina de empleo del usuario. 
+ 
+2.2.6.21. Registrará cronológicamente acciones, parámetros, alarmas, errores, tiempos y decisiones del alumno para permitir un debriefing técnico y 
+operativo objetivo. 
+ 
+2.2.6.22. Cada gemelo de maquinaria/equipo deberá ser validado por operadores e instructores UME sobre el equipo real, incluyendo pruebas de equivalencia 
+funcional y de respuesta en condiciones normales y degradadas. 
+ 
+
+--- página 33 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+33 
+ 
+USO PUBLICO 
+ 
+2.2.6.23. Todo desarrollo realizado específicamente para la Administración deberá entregarse en código fuente, debidamente documentado e integrado con 
+el gestor de simulación. 
+ 
+2.2.6.24. Los desarrollos específicos deberán seguir las mismas normas de calidad, documentación y estilo que el producto base, y que se integrarán de forma 
+modular para facilitar su evolución independiente. 
+ 
+2.2.6.25. La recepción del sistema quedará condicionada a la entrega y verificación de la documentación, código fuente y demás elementos técnicos exigidos 
+en este pliego. 
+La verificación incluirá, al menos: 
+ Compilación y despliegue exitoso a partir del código fuente 
+entregado. 
+ Comprobación de la existencia y validez de las licencias de terceros 
+declaradas. 
+ Revisión de la documentación. 
+ 
+ 
+2.2.6.26. Escala métrica 1:1  
+2.2.6.27. Características Generales: 
+ Realizados en Unity 6.3 LTS o superior.  
+ Pipeline de Renderizado URP/HDRP.  
+ Assets organizados bajo una estructura modular y escalable. 
+ Normas de optimización de Unity para rendimiento en tiempo real. 
+ 
+2.2.6.28. Modelado y texturizado: 
+ Modelos optimizados para tiempo real con presupuesto de 
+polígonos adecuado (50k tris). 
+ Uso de renderizado LOD (nivel de detalle) para mejora de 
+rendimiento. 
+ Texturas en formatos estandar: PNG/JPG (difusas), TGA/EXR 
+(mapas HDR). 
+ Resolución texturas 2k/4k. 
+ Materiales en Shader Graph (sombreado en tiempo real) o PBR 
+(Renderizado basado en la Física) estandar para recreación de 
+distintos materiales y condiciones ambientales (lluvia, nieve, 
+hielo...). 
+ 
+
+--- página 34 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+34 
+ 
+USO PUBLICO 
+ 
+ Optimización mediante Atlas de Texturas. 
+2.2.6.29. Iluminación y sombras: 
+ Iluminación volumétrica. 
+ Técnica de “Baked Light” (iluminación horneada) para elementos 
+estáticos. 
+ Técnicas de “Light Probes” y “Reflection Probes” para objetos 
+dinámicos. 
+ Sombra dinámica de vehículo de usuario y elementos clave. 
+ 
+2.2.6.30. Rendimiento y optimización: 
+ 90 FPS estable o superior.  
+ 4K por canal. 
+ Occlusion Culling.  
+ Antialiasing (suavizado) FXAA/TAA/SMAA. 
+ Sistema de carga dinámica de losetas de escenarios. 
+ 
+Tabla 12. Requisitos técnicos y operativos para la recreación de las máquinas complejas    
+Las especificaciones funcionales de las capacidades que deben cumplir los Equipos y 
+Sistemas Complejos serán recogidas en los correspondientes contratos basados. Si bien, 
+a continuación, se desarrolla algún ejemplo de las áreas de acción a las que se puede 
+enfocar este tipo de simulación. 
+Ejemplos propios de acciones a desarrollar en la recreación de motobombas: 
+• Conocimiento y manejo de bombas de achique de gran caudal, utilizadas para la 
+extracción masiva de agua y lodos en escenarios de inundación.  
+• Comprensión y diferenciación de los fenómenos de cavitación (formación de 
+burbujas y colapso de burbujas de vapor dentro de la bomba que puede provocar 
+daños en los componentes internos) y golpe de ariete (aumento brusco de 
+presión en una tubería causado por variación rápida en la velocidad del caudal) 
+en una bomba, aplicables a todos los modelos anteriores. 
+• Mejorar el Conocimiento, Uso y Mantenimiento de los Sistemas de Achique para 
+la obtención del punto de funcionamiento (para bombas de gran caudal) y 
+cálculos de pérdida de carga (todas las bombas).  
+• Instrucción en la instalación de bombas en serie y en paralelo. Aplicable a todas 
+las bombas. 
+Ejemplos propios de acciones a desarrollar en la recreación de las Estaciones de 
+Descontaminación NRBQ: 
+
+--- página 35 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+35 
+ 
+USO PUBLICO 
+ 
+• Acción destina a la descontaminación de vehículos y personas 
+• Conocimiento y manejo de los elementos de las estaciones de 
+descontaminación. 
+• Instrucción en el protocolo de montaje y protocolo de descontaminación 
+ 
+Las especificaciones concretas/particulares de las características y capacidades de cada 
+máquina, junto con los ciclos formativos a desarrollar serán contempladas en los 
+Contratos Basados. 
+2.2.7. Requisitos para la Simulación de Drones 
+La Unidad Militar de Emergencias (UME) pretende incorporar un Sistema de Simulación 
+de Drones con la capacidad de instrucción a pilotos y operadores de cargas de pago de, 
+tanto de forma individual como colectiva, de forma virtual inmersiva. El objetivo es que 
+los alumnos sean capaces de aprender mediante la técnica de “learning by doing”, 
+pudiendo realizar ejercicios de instrucción y adiestramiento táctico en diferentes 
+escenarios sin que ello suponga un riesgo de deterioro para los aparatos. Para ello se 
+requiere el suministro e instalación simuladores de drones, que entre otros requisitos 
+específicos permitirá:  
+ Recrear los drones de la UME con las físicas apropiadas. 
+ Utilización de los escenarios definidos en el ámbito del AM. 
+ Flexibilidad para la simulación de distintos drones, tanto a nivel de piloto como 
+de operador de cargas de pago. 
+ Aprendizaje en un entorno acotado y en el que se puedan seguir ejercicios de 
+formación predefinidos. 
+ Aprendizaje en un entorno abierto con libertad de acción, sobre terrenos que 
+presenten múltiples alternativas de acción. 
+ 
+Debe existir la posibilidad de desarrollar nuevas capacidades para contemplar aeronaves 
+específicas, recreaciones de las existentes en la UME, de forma que presenten el aspecto 
+físico y las físicas de comportamiento y aeronavegabilidad adecuadas a las reales.  
+De igual modo, se podrán adquirir sensores o complementos con el comportamiento 
+específico de los existentes en la UME, de forma que mejoren el aprendizaje en el uso 
+de estos por los operadores de los sistemas de manejo remoto de las aeronaves. 
+ 
+
+--- página 36 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+36 
+ 
+USO PUBLICO 
+ 
+Para cubrir la simulación de drones se debe cumplir los siguientes requisitos y 
+capacidades: 
+Apartado Requisito mínimo A 
+2.2.7.1. Personalización Física de los modelos.   
+2.2.7.2. Sensorización 
+Debe recrear, en los escenarios predefinidos, el comportamiento de los 
+sensores más habituales en un UAV, entre otros: 
+ Cámara óptica 
+ Sensor de Temperatura y Humedad ambiental 
+ Cámara Térmica Radiométrica 
+ LIDAR 
+ Telémetro láser (LRF) 
+ IMSI Catcher 
+ Sensor radiológico 
+ Cámara hiperespectral 
+ Detector de gases 
+ Cámara multiespectral 
+ 
+2.2.7.3. Simulación de datos de telemetría en tiempo real  
+La simulación del dron proporcionará datos de telemetría precisos y 
+actualizados al instante, incluyendo altitud, velocidad, orientación, estado 
+de la batería, etc, permitiendo un monitoreo exhaustivo durante el vuelo.  
+ 
+2.2.7.4. Simulación de condiciones meteorológicas.  
+Capacidades de adaptación a un motor meteorológico que recrea 
+condiciones como viento variable, rachas, precipitaciones y niebla, 
+afectando de manera realista el comportamiento del dron. De igual forma, 
+el dron, tendrá que responder a las condiciones generadas por elementos 
+específicos del escenario, como podrían ser las columnas de humo en 
+incendios forestales, volcanes, etc 
+ 
+2.2.7.5. Simulación de condiciones de iluminación  
+Se adaptará a escenarios con diferentes condiciones de luz, desde 
+amaneceres y atardeceres hasta vuelos nocturnos, para adaptarse a 
+diversas situaciones y horarios de operación. 
+ 
+
+--- página 37 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+37 
+ 
+USO PUBLICO 
+ 
+2.2.7.6. Simulación de la física del vuelo  
+Motor físico que reproduzca las dinámicas de vuelo de la aeronave, 
+incluyendo efectos aerodinámicos y respuesta a cambios ambientales, que 
+asegura una experiencia lo más cercana a la realidad posible. 
+ 
+2.2.7.7. Modos de vuelo  
+Soporte de simulación de distintos tipos de vuelo: 
+ Manual: Permite al operador tener control total del UAV, esencial 
+para maniobras precisas en entornos complejos o cuando los 
+sistemas automáticos no están disponibles. 
+ Asistido: Combina el control manual con sistemas de estabilización 
+y capacidad de asistencia mediante la introducción de diversos 
+parámetros como, rumbo, velocidad, altitud, etc, facilitando el 
+pilotaje en condiciones adversas y reduciendo la carga de trabajo 
+del operador. 
+ Autónomo por waypoints (puntos de ruta): La aeronave sigue una 
+ruta predefinida mediante puntos de referencia geográficos, lo que 
+facilita cubrir áreas extensas de manera sistemática. 
+ Seguimiento: El drone sigue automáticamente a un objetivo en 
+movimiento, como equipos de rescate o vehículos, proporcionando 
+vigilancia continua y apoyo en tiempo real. 
+ Return to Home (RTH): Función que permite al UAV regresar 
+automáticamente a un punto de origen predeterminado, crucial 
+para garantizar la recuperación segura del equipo en caso de 
+pérdida de señal o batería baja. 
+ 
+2.2.7.8. Colisiones con objetos y terrenos  
+Capacidades de detección y respuesta a colisiones, que permitirá a la 
+aeronave a interactuar de manera realista con el entorno y fomentar la 
+conciencia espacial. 
+ 
+2.2.7.9. Simulaciones de incidencias  
+Debe ser capaz de tener en cuenta incidencias como la perdida de señal, 
+problemas de baterías, etc. 
+ 
+2.2.7.10. Inteligencia Artificial, simulación de obstáculos y otros actores de forma dinámica  
+Capacidad para reaccionar a elementos móviles como vehículos, animales 
+u otros drones con comportamiento simulado mediante IA, que aumente 
+el nivel de desafío y simulando situaciones reales de tráfico aéreo o 
+terrestre. 
+ 
+
+--- página 38 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+38 
+ 
+USO PUBLICO 
+ 
+2.2.7.11. Ajustes de la sensibilidad y respuesta de los controles físicos 
+Opciones de calibración para adaptar la sensibilidad y respuesta de los 
+controles a las preferencias del usuario, asegurando comodidad y precisión 
+en el manejo. 
+ 
+2.2.7.12. Modos de vista configurables  
+Permitirá múltiples perspectivas de cámara, incluyendo vista en primera 
+persona, tercera persona y ángulos personalizados, adaptándose a las 
+necesidades de cada misión o preferencia del puesto de piloto/operador. 
+ 
+2.2.7.13. Compatibilidad con mando físico real. 
+El simulador será compatible con mandos físicos reales (OEM o 
+compatibles) utilizados en operaciones de drones, asegurando que todas 
+las maniobras realizadas correspondan directamente a acciones que el 
+operador ejecutaría en un vuelo real. 
+ 
+2.2.7.14. Compatibilidad con GCS  
+Compatibilidad con las Estaciones de Control Terrestre para la operación 
+de los drones. 
+ 
+2.2.7.15. El simulador reproducirá, para cada RPAS de dotación UME, las prestaciones, envolvente de vuelo, masas, inercias, autonomía, consumo, 
+limitaciones, modos de vuelo, automatismos y degradaciones relevantes de 
+la aeronave real, incluidas las variaciones debidas a la carga de pago 
+instalada. 
+ 
+2.2.7.16. Permitirá instruir con viento medio, rachas, turbulencia orográfica, cizalladura, térmicas, precipitación, temperatura, densidad del aire, humo, 
+polvo y reducción de visibilidad, reflejando sus efectos sobre control, 
+estabilidad, autonomía, sensores y seguridad de vuelo. 
+ 
+2.2.7.17. Reproducirá degradación, pérdida, error o denegación de GNSS, brújula, altimetría, posicionamiento y otros sistemas de navegación, así como los 
+procedimientos operativos de recuperación o continuación segura. 
+ 
+2.2.7.18. Simulará degradación, latencia, pérdida e interferencias del enlace de mando y control y del enlace de datos de carga útil, incluyendo alcance 
+condicionado por relieve, obstáculos, distancia y entorno 
+electromagnético. 
+ 
+2.2.7.19. Permitirá inyectar averías y emergencias de vuelo configurables por el instructor: pérdida de motor/propulsor, batería, enlace, sensor, 
+navegación, control, retorno automático, aterrizaje de emergencia y otras 
+contingencias propias de cada sistema. 
+ 
+2.2.7.20. Cada carga de pago se comportará conforme a sus prestaciones reales: resolución, campo de visión, zoom, alcance, precisión, refresco, latencia,  
+
+--- página 39 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+39 
+ 
+USO PUBLICO 
+ 
+limitaciones, modos de operación y degradación por condiciones 
+ambientales. 
+2.2.7.21. La simulación EO/IR reproducirá efectos relevantes para la interpretación operativa: contraste térmico, emisividad, calentamiento solar, humo, 
+vegetación, agua, superficies, hora del día, meteorología y limitaciones de 
+detección/identificación. 
+ 
+2.2.7.22. Cuando proceda, LiDAR y radar generarán productos y retornos coherentes con geometría, material, vegetación, obstáculos, distancia, ángulo de 
+incidencia y condiciones ambientales, con prestaciones equivalentes a las 
+cargas reales. 
+ 
+2.2.7.23. Permitirá generar y explotar durante la misión productos equivalentes a los reales: vídeo, imágenes, coordenadas, ortomosaicos, nubes de puntos, 
+modelos, detecciones, tracks, perímetros y demás productos propios de las 
+cargas UME. 
+ 
+2.2.7.24. Permitirá adiestrar planificación, lanzamiento, recuperación, búsqueda, reconocimiento, vigilancia, adquisición de información, seguimiento, 
+sectorización y coordinación de varios RPAS conforme a procedimientos 
+UME. 
+ 
+2.2.7.25. Permitirá ejercicios simultáneos con varios pilotos, operadores de carga y equipos, incluyendo coordinación de espacio aéreo, separación, 
+prioridades, transferencia de información y conflictos operativos. 
+ 
+2.2.7.26. La información obtenida por el RPAS podrá ser recibida y utilizada por otros intervinientes y puestos de mando dentro del mismo ejercicio, de forma 
+que el dron no se adiestre como una capacidad aislada. 
+ 
+2.2.7.27. El instructor podrá modificar durante el ejercicio meteorología, fallos, disponibilidad de sensores, enlaces, objetivos, amenazas y eventos sin 
+reiniciar la sesión. 
+ 
+2.2.7.28. La aceptación de cada modelo RPAS/carga de pago exigirá comparación con vuelos, telemetrías y productos reales de UME, incluyendo pruebas con 
+operadores experimentados y criterios objetivos de desviación admisible. 
+ 
+Tabla 13. Requisitos y capacidades en la simulación de drones 
+2.2.8. Requisitos para los Escenarios de Simulación 
+Entendemos como escenarios de simulación, un entorno virtual estructurado que 
+integra un terreno digital con un conjunto dinámico de capacidades para recrear 
+situaciones operativas del mundo real.  
+
+--- página 40 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+40 
+ 
+USO PUBLICO 
+ 
+El terreno proporciona el marco físico sobre el que se despliegan las capacidades 
+representadas por sistemas, entidades, tácticas o reglas de interacción que operan en 
+dicho espacio. 
+ 
+Figura 1. Descripción gráfica de un escenario de simulación 
+ 
+Requisitos de carácter General. Para la creación de los escenarios de simulación se 
+tendrá en cuenta: 
+Apartado Requisito mínimo A 
+2.2.8.1. Los escenarios podrán ser compartidos por diferentes sistemas de simulación, ya sean salas de simulación inmersiva o drones, incluidos en 
+este Acuerdo Marco. 
+ 
+2.2.8.2. Las técnicas para el levantamiento de los terrenos de los escenarios serán lo más ágiles y eficientes posibles, optimizando los tiempos de desarrollo y 
+maximizando la calidad de la imagen, a ser posible fotorrealistas.  
+ 
+2.2.8.3. Se deben definir Modelos de Objetos de la Federación (FOM) previamente a cualquier desarrollo, de cara a que todos los federados estén utilizando 
+el mismo diccionario de objetos en las sesiones de simulación. De igual 
+forma deben definirse todos aquellas acciones y eventos que impliquen una 
+interacción entre federados, permitiendo que cualquier acción o evento 
+realizada por un interviniente sea visualizada por el resto de federados que 
+intervienen en la sesión. 
+ 
+2.2.8.4. Se deberá desacoplar la creación de terrenos de las capacidades de simulación.  
+
+
+--- página 41 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+41 
+ 
+USO PUBLICO 
+ 
+2.2.8.5. Los escenarios estarán dotados de las capacidades necesarias para ofrecer un entorno altamente dinámico y colaborativo.  
+2.2.8.6. Se deben desarrollar capacidades con físicas avanzadas y con dinámica realista.  
+2.2.8.7. Desarrollo de capacidades dotadas de inteligencia artificial para conseguir que sean autónomas, con adaptación a las condiciones del entorno.  
+2.2.8.8. Todo desarrollo realizado específicamente para la Administración deberá entregarse en código fuente, debidamente documentado e integrado con 
+el gestor de simulación. 
+ 
+2.2.8.9. Los desarrollos específicos deberán seguir las mismas normas de calidad, documentación y estilo que el producto base, y que se integrarán de forma 
+modular para facilitar su evolución independiente. 
+ 
+2.2.8.10. La recepción del sistema quedará condicionada a la entrega y verificación de la documentación, código fuente y demás elementos técnicos exigidos 
+en este pliego. 
+La verificación incluirá, al menos: 
+ Compilación y despliegue exitoso a partir del código fuente 
+entregado. 
+ Comprobación de la existencia y validez de las licencias de terceros 
+declaradas. 
+ Revisión de la documentación. 
+ 
+ 
+Requisitos técnicos de cumplimiento mínimo para el desarrollo de escenarios 3D  
+2.2.8.11. Escala métrica 1:1  
+2.2.8.12. Características Generales: 
+ Realizados en Unity 6.3 LTS o posterior.  
+ Pipeline de Renderizado URP/HDRP.  
+ Assets organizados bajo una estructura modular y escalable. 
+ Normas de optimización de Unity para rendimiento en tiempo real. 
+ 
+2.2.8.13. Modelado y texturizado: 
+ Modelos optimizados para tiempo real con presupuesto de 
+polígonos adecuado (50k tris). 
+ 
+
+--- página 42 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+42 
+ 
+USO PUBLICO 
+ 
+ Uso de renderizado LOD (nivel de detalle) para mejora de 
+rendimiento. 
+ Texturas en formatos estandar: PNG/JPG (difusas), TGA/EXR 
+(mapas HDR). 
+ Resolución texturas 2k/4k. 
+ Materiales en Shader Graph (sombreado en tiempo real) o PBR 
+(Renderizado basado en la Física) estandar para recreación de 
+distintos materiales y condiciones ambientales (lluvia, nieve, 
+hielo...). 
+ Optimización mediante Atlas de Texturas. 
+2.2.8.14. Iluminación y sombras: 
+ Iluminación volumétrica. 
+ Técnica de “Baked Light” (iluminación horneada) para elementos 
+estáticos. 
+ Técnicas de “Light Probes” y “Reflection Probes” para objetos 
+dinámicos. 
+ Sombra dinámica de vehículo de usuario y elementos clave. 
+ 
+2.2.8.15. Rendimiento y optimización: 
+ 90 FPS estable o superior.  
+ 4K por canal. 
+ Técnica de optimización Occlusion Culling (eliminación de 
+renderizado de objetos ocultos por otros).  
+ Antialiasing (suavizado) FXAA/TAA/SMAA. 
+ Sistema de carga dinámica de losetas de escenarios. 
+ 
+2.2.8.16. Los equipos de computación estarán dotados de las capacidades necesarias para ofrecer un entrono altamente dinámico y colaborativo.  
+2.2.8.17. Desarrollo de capacidades con físicas avanzadas y con dinámica realista.  
+2.2.8.18. Desarrollo de capacidades dotadas de inteligencia artificial para conseguir que sean autónomas, con adaptación a las condiciones del entorno.  
+Tabla 14. Requisitos técnicos para el desarrollo de Escenarios 
+ 
+
+--- página 43 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+43 
+ 
+USO PUBLICO 
+ 
+En el ámbito de este Acuerdo Marco se desarrollarán un mínimo de dos escenarios de 
+simulación complejos, que estarán centrados en la instrucción y el adiestramiento 
+táctico de los intervinientes en distintas emergencias, bien de forma individual o de 
+forma grupal (pelotones o secciones). A priori se identifican los siguientes escenarios: 
+• Lucha contra Incendios Forestales (LCIF) 
+• Riesgos Nucleares, Radiológicos, Biológicos o Químicos (NRBQ) 
+ 
+Requisitos para el desarrollo de los escenarios UME 
+Apartado  A 
+2.2.8.19. El terreno podrá ser compartido por más de un escenario de simulación.  
+2.2.8.20. El terreno incluirá orografía que debe tenerse en cuenta en la afectación a los diferentes riesgos  
+2.2.8.21. El terreno incluirá al menos las siguientes zonas: 
+ Zona urbana (Calles estrechas) 
+o Vías de difícil acceso para vehículos. 
+o Edificios parcialmente dañados. 
+o Espacios confinados. 
+ Zonas industriales 
+o Con Industria SEVESO. 
+o Con Central Nuclear. 
+ Parque abierto 
+ Zona boscosa  
+o Diferentes especies de vegetación 
+o Árboles de diferentes especies y alturas 
+o Diferentes suelos (con combustible muerto y verde) 
+o Grados de humedad de las plantas 
+o Diferentes terrenos (arcillosos, calizos, pizarras, 
+pedregosos, …) 
+ Zona húmeda 
+o Existencia de un cauce de agua o embalsamiento. 
+ Zona campo abierto 
+ 
+
+--- página 44 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+44 
+ 
+USO PUBLICO 
+ 
+o Matorral y/o siembra. 
+2.2.8.22. El terreno podrá conformarse a partir de zonas reales y/o zonas sintéticas, pero en cualquier caso todas ellas estarán integradas.  
+2.2.8.23. Los escenarios desarrollados y recepcionados contarán con una licencia perpetua hacía la UME, con un uso ilimitado sin restricción del número de 
+usuarios ni de instalaciones. 
+ 
+2.2.8.24. La señalética de todos los escenarios debe ser la de la legislación española.  
+2.2.8.25. Inclusión de meteorología dinámica (lluvia, nieve, viento, ..) con impacto en otros factores del terreno. A modo de ejemplo: 
+• Temperatura (tanto ambiental como de rocío).  
+• Viento (Intensidad, dirección, ráfagas) a distintas alturas 
+• Vientos topográficos, locales y de la ZE. 
+• Contravientos, vientos bajo arbolado e interacción del viento 
+general con la topografía y el combustible, vientos mesoescala. 
+• Variación meteorológica e incidencia en el fuego y vegetación 
+(grado de humedad). 
+• Humedad Relativa en el ambiente. 
+ 
+ 
+2.2.8.26. Inclusión de capacidades de elementos complejos, como puede ser fuego, humo, nubes de cenizas, nubes tóxicas, cursos de agua, etc.  Caracterísiticas 
+y capacidades a modo de ejemplo para el fuego: 
+• Acople de las columnas con la atmósfera. 
+• Fenología y estrés hídrico. Humedad y disponibilidad combustible 
+(FFMC, DMC y DC). 
+• Incidencia de la Orografía. 
+• Tipología de propagación por tipo de combustible y su interacción 
+con las variables meteorológicas. 
+• Interpretación de columnas de humo. 
+• Altura, longitud e intensidad de llama. 
+• Comportamientos del fuego: velocidad de propagación. 
+• Comportamiento explosivo, incendios convectivos. 
+• Reposicionamiento de flanco, paveseo, potencial de retorno, 
+elementos rodantes, humo, desplome de columna y reventones. 
+• Progresión y velocidad de los frentes de llama por los distintos tipos 
+de combustible. 
+• Efecto del fuego/radiación de calor. Efecto sobre la vegetación. 
+• Efectos de las acciones de intervinientes sobre el incendio forestal 
+y la vegetación. 
+ 
+
+--- página 45 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+45 
+ 
+USO PUBLICO 
+ 
+2.2.8.27. Grandes dimensiones para la simulación, terrenos de un máximo de 100 km x 100 Km.  
+2.2.8.28. Uso de capacidades con físicas avanzadas y con dinámica realista.  
+2.2.8.29. Uso de capacidades dotadas de inteligencia artificial para conseguir comportamientos autónomos, con adaptación a las condiciones del 
+entorno. 
+ 
+2.2.8.30. Inclusión de vehículos con dinámicas realistas y telemetría.  
+2.2.8.31. Desarrollo de capacidades con posibilidad de recreación de destrucción o deformación de los objetos.  
+2.2.8.32. Desarrollo de capacidades para la simulación de sensores aplicados al escenario, como pueden ser las cargas de pago de los drones (LiDAR, 
+cámara térmica, radar, iluminación, infrarrojo, visión nocturna, …) 
+ 
+2.2.8.33. Los escenarios desarrollados deben garantizar su evolución y mejora a lo largo de todo el ciclo de vida del producto.   
+2.2.8.34. Desarrollo de capacidades para el comportamiento del fuego acorde a la realidad, en función de los diferentes factores que afectan a su evolución, 
+como pueden ser la orografía, el tipo de combustible, disponibilidad 
+combustible, meteorología, acciones de intervinientes, etc 
+ 
+Tabla 15. Requisitos para el desarrollo de Escenarios UME 
+ Requisitos operativos en escenarios LCIF 
+Apartado  A 
+2.2.8.35. El comportamiento del incendio no se limitará a una representación visual: deberá evolucionar mediante un modelo que relacione tipo y disponibilidad 
+del combustible, topografía, meteorología y estado del incendio con su 
+propagación e intensidad. 
+ 
+2.2.8.36. Permitirá representar modelos/tipos de combustible, continuidad horizontal y vertical, carga, estructura, altura, compactación, combustible 
+vivo/muerto, humedad y disponibilidad, con variación espacial suficiente 
+para condicionar tácticamente el incendio. 
+ 
+
+--- página 46 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+46 
+ 
+USO PUBLICO 
+ 
+2.2.8.37. La meteorología podrá variar espacial y temporalmente durante el ejercicio e incluir viento, rachas, humedad, temperatura, estabilidad, inversiones y 
+otros parámetros capaces de producir cambios reales de comportamiento. 
+ 
+2.2.8.38. Deberá representar, cuando la escala e intensidad lo exijan, retroalimentación fuego-atmósfera, convección, columnas, indraft, 
+downdraft, cambios locales de viento y fenómenos asociados que alteren 
+la seguridad y la táctica. 
+ 
+2.2.8.39. Pendiente, orientación, barrancos, collados, vaguadas, crestas y demás accidentes del terreno influirán en la propagación y comportamiento del 
+fuego con magnitudes compatibles con la realidad. 
+ 
+2.2.8.40. Representará transiciones entre fuego de superficie, antorcheo y fuego de copas, así como cambios de régimen, aceleraciones y comportamientos 
+extremos cuando las condiciones los hagan plausibles. 
+ 
+2.2.8.41. El paveseo generará focos secundarios con probabilidad, distancia, dirección y tiempos coherentes con viento, columna, combustible y 
+topografía, pudiendo comprometer líneas y rutas de escape. 
+ 
+2.2.8.42. Permitirá propagación e interacción del incendio con edificaciones, infraestructuras, jardines, depósitos, vehículos y otros elementos de 
+interfaz, incluyendo exposición por llama, radiación y pavesas. 
+ 
+2.2.8.43. El humo tendrá efectos operativos sobre visibilidad, orientación, conducción, observación aérea y percepción de amenazas, evolucionando 
+de manera coherente con el incendio y la meteorología. 
+ 
+2.2.8.44. Las acciones de agua, retardante, espuma, herramientas manuales, líneas de defensa, quemas, contrafuegos, maquinaria y medios aéreos producirán 
+efectos cuantitativamente coherentes con intensidad, longitud de llama, 
+combustible, tiempo de aplicación y condiciones ambientales. 
+ 
+2.2.8.45. Permitirá reproducciones realistas de puntos calientes, reproducciones, saltos de línea, reigniciones y pérdida de eficacia de líneas de control por 
+cambios meteorológicos o incremento de intensidad. 
+ 
+2.2.8.46. Agua, retardante, combustible de vehículos, autonomía, tiempos de recarga, desplazamiento, tendidos y rendimientos de las unidades 
+condicionarán la capacidad real de intervención. 
+ 
+2.2.8.47. El escenario permitirá evaluar LACES/OCEL u otros procedimientos UME aplicables, rutas de escape, zonas de seguridad, atrapamientos, cambios de 
+comportamiento y ventanas temporales de seguridad. 
+ 
+
+--- página 47 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+47 
+ 
+USO PUBLICO 
+ 
+2.2.8.48. El escenario deberá permitir que decisiones correctas o incorrectas de un jefe de pelotón/sección modifiquen de forma causal el resultado del 
+ejercicio, sin guionizar artificialmente la evolución para conducir a un 
+desenlace prefijado. 
+ 
+2.2.8.49. El instructor podrá introducir incertidumbre sobre previsiones, posición exacta del frente, focos secundarios o evolución meteorológica, 
+diferenciando la realidad simulada de la información disponible para el 
+mando. 
+ 
+2.2.8.50. El modelo de incendio y sus actualizaciones deberán validarse mediante especialistas en comportamiento del fuego propuestos por la UME, 
+definiendo métricas de error y dominios de validez. 
+ 
+2.2.8.51. No se aceptará para adiestramiento táctico un modelo cuya fidelidad visual sea elevada pero cuya respuesta a decisiones de extinción no haya 
+demostrado correspondencia suficiente con el comportamiento esperado 
+en un incendio real. 
+ 
+Tabla 16. Requisitos operativos para Escenarios LCIF 
+Requisitos operativos en escenarios de riesgos Nucleares 
+Apartado  A 
+2.2.8.52. Permitirá modelar fuentes, inventarios, términos fuente y liberaciones radiológicas con evolución temporal coherente con el accidente planteado, 
+diferenciando liberación, transporte, deposición y exposición. 
+ 
+2.2.8.53. La nube radiactiva evolucionará según meteorología, topografía y características de la liberación, incluyendo cambios de viento, estabilidad, 
+precipitación y deposición seca/húmeda cuando proceda. 
+ 
+2.2.8.54. Las tasas de dosis y contaminación superficial/ambiental variarán espacial y temporalmente y responderán a blindaje, distancia, tiempo, geometría y 
+evolución de la fuente. 
+ 
+2.2.8.55. Cada interviniente podrá acumular dosis de acuerdo con su recorrido, tiempo de permanencia, protección y campo radiológico, con alarmas y 
+límites configurables conforme a los procedimientos de instrucción. 
+ 
+2.2.8.56. Los detectores, dosímetros y equipos de medida simulados reproducirán tiempos de respuesta, rangos, saturación, alarmas, incertidumbres, errores 
+de uso y limitaciones equivalentes a los equipos UME. 
+ 
+
+--- página 48 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+48 
+ 
+USO PUBLICO 
+ 
+2.2.8.57. El empleo de EPI, protección respiratoria, blindajes y refugio modificará la exposición conforme a factores de protección realistas y a las limitaciones 
+operativas del equipo. 
+ 
+2.2.8.58. Permitirá establecer, modificar y comprobar zonas calientes/templada/fría u otras zonificaciones operativas a partir de medidas, previsiones y 
+evolución del accidente. 
+ 
+2.2.8.59. La descontaminación de personal, equipos y vehículos producirá reducciones de contaminación coherentes con el procedimiento, agente, 
+tiempo, eficacia y contaminación inicial. 
+ 
+2.2.8.60. El escenario reproducirá accesos, barreras, edificios, sistemas y condicionantes operativos relevantes de una central nuclear, incluyendo 
+áreas de difícil acceso y pérdida/degradación de servicios cuando el 
+ejercicio lo requiera. 
+ 
+2.2.8.61. El mando recibirá información progresiva y potencialmente incompleta o contradictoria de planta, medidas de campo y otros actores, obligando a 
+valorar incertidumbre y solicitar información adicional. 
+ 
+2.2.8.62. Permitirá representar actores y flujos de coordinación con titular de la instalación, autoridades competentes, apoyo técnico y otros servicios de 
+emergencia, en la medida necesaria para el adiestramiento UME. 
+ 
+2.2.8.63. Los modelos radiológicos y de dispersión deberán ser realistas y validados por expertos competentes propuestos por la UME, declarando supuestos, 
+incertidumbres y límites de aplicación. 
+ 
+Tabla 17. Requisitos operativos para Escenarios de riesgos nucleares 
+Requisitos operativos en escenarios de riesgos en industrias SEVESO 
+Apartado  A 
+2.2.8.64. Permitirá configurar sustancias con propiedades fisicoquímicas y toxicológicas suficientes para determinar de forma realista su liberación, 
+evaporación, dispersión, inflamación, reactividad y efectos. 
+ 
+2.2.8.65. Reproducirá fugas de gas o líquido, derrames, incendios de charco, jet fire, flash fire, explosiones de nube de vapor, BLEVE y otros fenómenos 
+accidentales pertinentes al escenario. 
+ 
+
+--- página 49 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+49 
+ 
+USO PUBLICO 
+ 
+2.2.8.66. Las nubes tóxicas evolucionarán según caudal de fuga, densidad, meteorología, relieve, obstáculos y estabilidad atmosférica, con 
+concentraciones variables en espacio y tiempo. 
+ 
+2.2.8.67. Radiación térmica y sobrepresión tendrán efectos graduados y espacialmente coherentes sobre personas, estructuras, equipos y 
+accesibilidad, condicionando la táctica de intervención. 
+ 
+2.2.8.68. El escenario podrá generar escalada y efectos dominó entre depósitos, tuberías, unidades de proceso o instalaciones próximas cuando las 
+condiciones físicas lo justifiquen. 
+ 
+2.2.8.69. Los detectores UME de gases y agentes reproducirán selectividad, rango, tiempo de respuesta, alarmas, interferencias, saturación y limitaciones 
+propias del equipo real. 
+ 
+2.2.8.70. La selección y uso de protección química/respiratoria tendrá efectos realistas sobre protección, autonomía, movilidad, fatiga, visibilidad y 
+capacidad de trabajo. 
+ 
+2.2.8.71. Taponamiento, trasvase, diques, absorción, refrigeración, abatimiento de vapores, espuma y otras técnicas producirán efectos coherentes con el 
+producto, fuga y condiciones del accidente. 
+ 
+2.2.8.72. La evolución de concentraciones, radiación y sobrepresión condicionará zonas de intervención, rutas de aproximación, puntos de control, áreas de 
+descontaminación y posiciones seguras. 
+ 
+2.2.8.73. Cambios de viento o estabilidad podrán modificar súbitamente la dirección y extensión de la nube, obligando a revisar zonificación y decisiones 
+tácticas. 
+ 
+2.2.8.74. Permitirá incorporar planos, fichas de seguridad, inventarios, señalización, tuberías, válvulas, cubetos y datos de proceso relevantes para que el 
+alumno deba interpretar información técnica durante la intervención. 
+ 
+2.2.8.75. Permitirá interacción con responsables de planta, equipos internos, autoridades y otros servicios, incluyendo transmisión de información 
+técnica y establecimiento de objetivos comunes. 
+ 
+2.2.8.76. Los modelos de consecuencias químicas deberán ser realistas y estar validados por expertos competentes propuestos por la UME en los 
+fenómenos representados.  
+ 
+Tabla 18. Requisitos operativos para Escenarios de riesgos en Industrias SEVESO 
+
+--- página 50 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+50 
+ 
+USO PUBLICO 
+ 
+Otros requisitos operativos aplicables a los escenarios de riesgos 
+Apartado  A 
+2.2.8.77. Permitirá combinar de forma causal dos o más amenazas —por ejemplo, incendio forestal + instalación industrial, inundación + liberación química, …, sin tratarlas 
+como animaciones independientes. 
+ 
+2.2.8.78. Los daños producidos por un fenómeno podrán desencadenar nuevos fallos y amenazas, generando secuencias de efectos en cascada y obligando a revaluar 
+prioridades. 
+ 
+2.2.8.79. El instructor podrá escalar el ejercicio desde incidente local hasta emergencia de gran extensión, incrementando simultáneamente área, número de intervinientes, 
+víctimas, recursos, actores y carga de mando. 
+ 
+2.2.8.80. Permitirá pérdida o degradación de comunicaciones, energía, accesos, abastecimiento, GNSS, información, sensores y otros servicios críticos que afecten 
+a la capacidad operativa. 
+ 
+2.2.8.81. La población virtual tendrá comportamientos configurables y plausibles: evacuación, confinamiento, bloqueo de vías, pánico, incumplimiento de 
+instrucciones, personas vulnerables y concentración espontánea. 
+ 
+2.2.8.82. Podrá generar víctimas con localización, movilidad y evolución compatibles con el fenómeno, permitiendo que decisiones de prioridad, acceso y rescate tengan 
+consecuencias. 
+ 
+2.2.8.83. Carreteras, caminos, puentes y accesos podrán degradarse, congestionarse o quedar inutilizados, afectando tiempos de llegada, evacuación, logística y 
+maniobra. 
+ 
+2.2.8.84. El ejercicio podrá imponer consumo, reposición, mantenimiento, relevo y agotamiento de recursos, de modo que la sostenibilidad de la operación forme 
+parte de la decisión táctica. 
+ 
+2.2.8.85. El paso del tiempo y la duración de la intervención podrán influir en disponibilidad de personal, rendimiento y necesidad de relevos, sin pretender modelar fisiología 
+individual salvo que se contrate específicamente. 
+ 
+2.2.8.86. Permitirá representar simultáneamente pelotones, secciones, mandos, puestos de mando y apoyos, con órdenes, informes, peticiones, cambios de misión y 
+actualización de la situación. 
+ 
+2.2.8.87. Cada usuario dispondrá únicamente de la información que razonablemente haya observado o recibido; el sistema evitará proporcionar al alumno conocimiento 
+omnisciente del estado real del escenario. 
+ 
+
+--- página 51 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+51 
+ 
+USO PUBLICO 
+ 
+2.2.8.88. La evolución deberá poder responder a la física, a las acciones de los participantes y a reglas de comportamiento, evitando que todos los hitos dependan de scripts 
+predeterminados. 
+ 
+2.2.8.89. El instructor podrá crear, pausar, acelerar, degradar, introducir eventos, modificar condiciones y asumir entidades durante el ejercicio, conservando trazabilidad 
+completa de las intervenciones realizadas. 
+ 
+2.2.8.90. El sistema registrará posición, comunicaciones, órdenes, acciones, empleo de medios, evolución de amenazas y eventos para reconstrucción temporal y espacial 
+completa en el análisis posterior. 
+ 
+2.2.8.91. La evaluación podrá basarse en seguridad, oportunidad, cumplimiento de misión, empleo de recursos, exposición, coordinación, tiempos y consecuencias, evitando 
+limitar la calificación a acciones mecánicas o checklists. 
+ 
+2.2.8.92. Un escenario podrá repetirse con idénticas condiciones para comparar decisiones, o introducir variabilidad controlada para evitar aprendizaje memorístico.  
+2.2.8.93. La UME podrá actualizar cartografía, procedimientos, medios, datos científicos y parámetros de riesgo sin reconstruir íntegramente el escenario ni depender de un 
+desarrollo cerrado del fabricante. 
+ 
+2.2.8.94. Todo escenario complejo dispondrá de una ficha de modelo que identifique fuentes de datos, versión, hipótesis, parámetros, limitaciones, incertidumbres, 
+validaciones y cambios realizados durante su ciclo de vida. 
+ 
+2.2.8.95. La recepción incluirá ejercicios de aceptación diseñados por la UME y ejecutados por usuarios expertos, en los que se comprobará no solo funcionamiento técnico 
+sino correspondencia entre decisiones, evolución del fenómeno y consecuencias. 
+ 
+2.2.8.96. Cuando se detecte una divergencia significativa entre una simulación y un caso real o conocimiento técnico actualizado, deberá existir un procedimiento de análisis, 
+corrección, revalidación y control de versión antes de continuar su uso formativo. 
+ 
+Tabla 19. Otros Requisitos operativos aplicables a la generación de escenarios de riesgos. 
+Especificaciones funcionales 
+Las especificaciones funcionales de las capacidades ligadas a los escenarios se detallarán 
+en los Contratos Basados. A continuación, se describe brevemente, a modo de ejemplo, 
+algunas de las funcionalidades que tendrán que ser cubiertas en los escenarios.  
+En la lucha contra incendios forestales (LCIF), se realizará entrenamiento en distintas 
+operaciones y con diferentes medios, atendiendo a las características específicas del 
+fuego. A destacar: 
+
+--- página 52 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+52 
+ 
+USO PUBLICO 
+ 
+• Ataque directo: ataque directo con apoyo de tractor de cadenas en ascendente, 
+descendente, zonas llanas, con línea de agua, con herramienta manual y 
+Mecánica, con apoyo de maquinaria de ingenieros, con apoyo de aeronaves. 
+Ataque directo en tándem. Ataque directo con apoyo de autobomba y personal 
+a pie. 
+• Ataque directo con apoyo de “helibalde” (recipiente flexible que se suspende 
+bajo un helicóptero mediante un cable). 
+• Ataque indirecto (línea de defensa y ataque paralelo): creación de cortafuegos y 
+áreas cortafuegos. Creación de anclaje dinámico para uso técnico del fuego 
+(definición de perímetro, quema de ensanche, contrafuego), uso de autobomba 
+(ATB), retardantes. 
+• Interfaz urbano forestal: defensa de punto sensible, infraestructuras críticas, 
+preparación pre-impacto. 
+• Defensa de puntos sensibles: autobomba (ATB), máquinas de ingenieros, 
+retardantes, material de defensa. 
+• Aguadas y norias de abastecimiento ATB: Procedimiento Nodriza, norias, cálculo 
+necesidades de agua. 
+• Línea defensa sin apoyo MAA (ataque a focos secundarios): herramienta manual 
+(tipo BRIF). 
+• Apoyo a maniobras con fuego desde línea de control: herramienta manual tipo 
+BRIF (Brigadas de Refuerzo en Incendios Forestales), como pueden ser el pulaski 
+(hacha-azada), McLeod (rastrillo con hoja plana), Restrillo, Azadillas, Hacha 
+forestal, Motosierra, etc. 
+• Enganche y desenganche helibalde: HELO (helicópteros). 
+• Coordinación al ataque aéreo (ala fija): Aviones Grupo 43. 
+• Liquidación del fuego: perimetración y consolidación de perímetro. 
+• Atrapamientos 
+ 
+En el escenario de Riesgos Tecnológicos (NRBQ) se plantean distintas situaciones en las 
+que se debe mejorar el adiestramiento y que presenta una imposibilidad patente a la 
+hora de reproducción de la emergencia. Podemos destacar las siguientes operaciones y 
+actividades:  
+• Actuación frente a fuegos industriales en el exterior de las Centrales Nucleares 
+(CCNN). 
+• Búsqueda fuentes radioactivas en emergencias sobre CCNN. 
+• Trabajo con robot terrestre y dron aéreo de interior en cometidos de 
+reconocimiento y búsqueda de fuentes radioactivas en el interior de CCNN 
+(Cofrentes + Trillo + ANAV). Presenta una dificultad extrema de adiestramiento 
+in situ.  
+
+--- página 53 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+53 
+ 
+USO PUBLICO 
+ 
+• Intervención en industrias petroquímicas (Puertollano y Escombreras). Para la 
+detección de escapes y nubes químicas. Presenta una dificultad extrema de 
+adiestramiento in situ. 
+• Ejercicios de simulación de riesgos nucleares en base a simuladores existentes. 
+Por ejemplo, JEM, reconocimiento, detección, toma de muestras e 
+identificación. 
+• Ejercicios de simulación en riesgos químicos a partir de información real de 
+industrias (caso SEVESO). 
+• Búsqueda de fuentes radiactivas en distintas configuraciones. 
+Existen otros elementos objeto de adiestramiento en estos escenarios de riesgo, que 
+habría que tener en cuenta, como pueden ser: 
+• Comunicaciones internas y con otros organismos (Director de Extinción, Jefes de 
+Sector, Técnicos, operativos sobre el terreno, etc.). 
+• Incidencias sobre el personal interviniente (heridos, fallecidos, sintomatología de 
+lesiones por el fuego y el humo, deshidrataciones graves, etc.). 
+• Contemplar el desgate físico y emocional del personal en un periodo de tiempo 
+establecido. 
+• Marcadores que midan el trabajo con herramientas manuales, si estas llegan a 
+suelo mineral.  
+• Incidencias Operativas (incidencias sobre las norias de abastecimiento de 
+aguadas, atrapamiento por el fuego, avería de vehículos, sin acceso por peso o 
+anchura de vehículos, pendientes o curvas inaccesibles). 
+• Poder valorar ventanas de oportunidad, para tomar decisiones como el acceso a 
+la defensa de un punto sensible, acceso a determinadas zonas desde HELO. 
+• Visión de toda la zona desde un helicóptero. 
+• Poder definir punto de despliegue desde HELO, zona de ataque, rutas de escape, 
+tiempo disponible para ejecutar la maniobra (ventana de oportunidad). 
+• Control del tiempo entre descargas de HELO. 
+• Seguridad del personal en cada descarga de HELO/FOCA y durante la maniobra. 
+• Poder llevar un control del material. 
+• Evaluación del trabajo ejecutado desde el aire. 
+• Evacuación inmediata con HELO.  
+• Medición de exposición a índices de radiación y acumulación de dosis personal 
+(dosimetría). 
+  
+
+--- página 54 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+54 
+ 
+USO PUBLICO 
+ 
+2.2.9. Requisitos de Mantenimiento  
+El mantenimiento para el aseguramiento de la continuidad del servicio de los sistemas 
+en entornos productivos cubrirá el conjunto de los sistemas de información, el entorno 
+tecnológico y el hardware suministrado.  
+Dentro de las tareas a realizar se diferenciarán según el origen de la 
+incidencia/necesidad que debe abordarse para dar continuidad al servicio. Así, se 
+realizarán dos tipos de tareas de mantenimiento: 
+ Mantenimiento correctivo: cuando se detecten errores en el funcionamiento de 
+la solución o producto, de la aplicación y/o sistema de información.   
+ 
+ Mantenimiento adaptativo/evolutivo/perfectivo: cuando surjan nuevas 
+necesidades para que las aplicaciones y/o sistemas continúen proporcionando el 
+servicio que de ellas se espera. El origen de estos mantenimientos adaptativos 
+puede ser: 
+ 
+o Adaptaciones derivadas de modificaciones en las integraciones con 
+sistemas externos. 
+o Actualización de las versiones de las plataformas, arquitecturas de 
+desarrollo y del entorno tecnológico (Software Base, Bases de Datos, 
+elementos de Seguridad, etc.). 
+o Adaptaciones a cambios del entorno, derivadas de cambios en el 
+hardware, sistemas operativos o cualquier tecnología subyacente. 
+o Adaptaciones derivadas del ajuste a nuevas reglas de negocio, 
+regulaciones o requerimientos de los usuarios que no estaban presentes 
+en el diseño inicial. 
+o Adaptaciones del software para el uso de nuevas versiones de librerías, 
+frameworks, APIs, o cualquier otro elemento de terceros, que son 
+necesarios para disponer del software actualizado y en correcto 
+funcionamiento. 
+o Evolución debida a nuevos requisitos o especificaciones funcionales 
+surgidas a lo largo de la ejecución del proyecto, sobre el Software 
+desarrollado. 
+o Cambios destinados a mejorar las capacidades o la eficiencia del software 
+inicial, perfeccionando el sistema original 
+ 
+La solución propuesta deberá garantizar las características descritas a continuación:  
+Apartado Requisitos mínimos A 
+
+--- página 55 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+55 
+ 
+USO PUBLICO 
+ 
+2.2.9.1. El contratista asegurará que los productos comerciales, si los hubiese, en los que ha basado su solución serán mantenidos y actualizados durante el 
+periodo de vigencia del contrato más el periodo de garantía, con objeto de 
+poder solucionar las incidencias que se detecten en dichos productos. 
+ 
+2.2.9.2. El sistema será mantenido 12x5 por el contratista según la tabla de criticidad incluida. 
+ 
+Categoría Descripción 
+Leve No interrumpen el funcionamiento del sistema. Los 
+usuarios finales pueden realizar el trabajo, aunque éste 
+se ve dificultado o ralentizado.  
+El Tiempo de respuesta transcurrido desde la 
+comunicación hasta la entrega o instalación de la 
+solución no debe superar las 168 horas. 
+Grave Interrupción parcial significativa en la operatividad del 
+sistema de información. Algunas funciones no están 
+disponibles, pero otras sí. Algunas funciones provocan 
+errores en los datos o los flujos de trabajo, pero son 
+subsanables con un esfuerzo razonable. Interrumpe 
+parcialmente el trabajo.  
+El Tiempo de respuesta transcurrido desde la 
+comunicación hasta la entrega o instalación de la 
+solución no debe superar las 120 horas. 
+Crítica Interrupción completa de la operatividad del sistema; 
+corrupción de datos importantes para los usuarios; 
+errores en el funcionamiento o los datos difíciles o 
+imposibles de subsanar; es imposible hacer el trabajo, o 
+los errores son de tal naturaleza que es preferible 
+detener la aplicación. 
+El Tiempo de respuesta transcurrido desde la 
+comunicación hasta la entrega o instalación de la 
+solución no debe superar las 72 horas. 
+ 
+ 
+2.2.9.3. Durante el ciclo de vida del sistema será necesario mantener actualizados todos sistemas operativos que operen en los dispositivos sobre los que 
+funciona la plataforma; de la misma manera aquellos servicios en los que 
+se apoye la plataforma a nivel servidor deberán ser actualizados antes de 
+su pérdida de soporte por los respectivos fabricantes. Todo ello implica que 
+se deben establecer mecanismos para que si las citadas actualizaciones 
+ 
+
+--- página 56 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+56 
+ 
+USO PUBLICO 
+ 
+afectan a la compatibilidad con la plataforma se hagan cuantas acciones 
+sean necesarias para su compatibilidad. 
+2.2.9.4. El contratista será el responsable durante toda la duración del contrato del mantenimiento técnico correctivo, no achacable al mal uso, de todos los 
+elementos hardware o software que haya suministrado. 
+ 
+2.2.9.5. El Contratista efectuará en sus instalaciones o en las instalaciones de la UME y con sus propios medios, las acciones de mantenimiento. 
+En caso de que las tareas de mantenimiento se realicen fuera de las 
+instalaciones del contratista, este se desplazará con su equipo móvil y con 
+el personal y los medios necesarios, no estando en ningún caso la Unidad 
+obligada a apoyarlo, ni con su personal, ni con sus medios. 
+ 
+2.2.9.6. La relación de equipos y accesorios sujetos al mantenimiento es la siguiente: 
+• Los componentes hardware suministrados en los posteriores 
+contratos basados.  
+• Los componentes software suministrados en los posteriores 
+contratos basados. 
+ 
+2.2.9.7. El concepto de mantenimiento y servicio debe incluir los siguientes servicios: 
+• Respuesta a fallos 12x5 en caso de fallos críticos (teléfono). 
+• Aceptación de fallo por parte de un servicio de asistencia 
+cualificado. 
+• Aceptación de fallos durante el horario comercial a través del canal 
+definido por la UME. 
+• Teléfono para fallos críticos. 
+• Correo electrónico. 
+• Gestión de problemas y mantenimiento de software y hardware: 
+Entrega de parches, actualizaciones y actualizaciones para el 
+software y hardware estándar entregado. 
+ 
+2.2.9.8. El contratista estará obligado a mantener un registro detallado de las incidencias y de los trabajos efectuados para su resolución y proporcionará 
+todas las estadísticas de la resolución, así como los criterios para su 
+interpretación, prevención y resolución. 
+ 
+2.2.9.9. Los lugares de prestación de los servicios y/o recepción de los bienes comprenderán: 
+• CG UME, BTUME, RAIEM y BIEM I en la Base Aérea de Torrejón de 
+Ardoz (Madrid). B.A.T. Ctra. Barcelona (A-2) Km 22,5 - 28850  
+ 
+
+--- página 57 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+57 
+ 
+USO PUBLICO 
+ 
+• BIEM II en la Base Aérea de Morón (Sevilla). B.A.M. Ctra. Morón-
+Sevilla Km 14-41600 Morón de la Frontera – 
+• BIEM III en Base "Jaime I" Ctra. Betera-Portacoeli-46071 Betera - 
+Valencia 
+• BIEM IV en la Base Aérea de Zaragoza (Zaragoza). B.A.Z. Ctra. De 
+Garrapinillos 5/N - 50190 Zaragoza  
+• BIEM V en el Acuartelamiento Conde de Gazola (León). El Ferral de 
+Bernesga - 24260 San Andrés de Rabanedo -León. 
+Tabla 20. Requisitos de Mantenimiento  
+ 
+ Modelo de Gestión y Definición de unidades de Trabajo 
+Se estima que la definición de unidades de trabajo se corresponde con las descritas en 
+la siguiente tabla: 
+Detalle del Mantenimiento 
+por componente  
+Unidad de trabajo temporal 
+(meses) 
+Valoración económica 
+máxima (%) 
+Por cada elemento Hardware 
+o Software 
+12 meses 5% sobre el importe de 
+adquisición 
+Tabla 21. Modelo de gestión y definición de unidades de trabajo 
+ 
+El alcance del mantenimiento será especificado en los Contratos Basados. Para ello se 
+aplicará el porcentaje reflejado en el cuadro del Modelo de Gestión y Definición de 
+unidades de trabajo, a los componentes adquiridos en el ámbito del AM, con base a los 
+precios ofertados por el contratista, y teniendo en cuenta los requisitos del 
+mantenimiento, recogidos anteriormente.  
+Como ejemplo de la aplicación de la contratación de un Mantenimiento para un único 
+Simulador de Drone, en función de los porcentajes máximos establecidos, se calcularía 
+como: 
+  
+   
+Importe Mantenimiento = 5% sobre Importe de adquisición de los componentes adquiridos. 
+   
+Figura 2. Ejemplo de Cálculo de un Mantenimiento 
+Además de los descrito, el modelo de gestión del servicio de mantenimiento debe 
+atender a: 
+
+--- página 58 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+58 
+ 
+USO PUBLICO 
+ 
+ El servicio de mantenimiento será unitario, pero llevará asociado las 
+intervenciones necesarias (replicación, instalación, despliegue, pruebas, …) 
+sobre todas las instalaciones e instancias de futuros elementos de simulación, si 
+fuese necesario. 
+ 
+  
+
+--- página 59 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+59 
+ 
+USO PUBLICO 
+ 
+3. SECCIÓN 3: DEFINICIÓN DE ACTIVIDADES DEL CONTRATISTA 
+3.1. Marcado 
+Apartado Requisito mínimo relativos al MARCADO A 
+3.1.1.  Todos los aparatos destinados a la simulación deben ir marcados con la siguiente inscripción: 
+<<UNIDAD MILITAR DE EMERGENCIAS – UME>> 
+El texto es orientativo, podrá ser modificado por la UME durante la 
+ejecución del contrato 
+ 
+Tabla 22. Requisitos de MARCADO 
+3.2. Manuales de Operación y Mantenimiento 
+Apartado Requisito mínimo  A 
+3.2.1.  Se debe suministrar en formato digital pdf. y una copia en papel de los siguientes documentos: 
+• Un (1) Manual de Operación para cada uno de los sistemas 
+suministrados. 
+• Un (1) Manual de Operación de cada software instalado. 
+• Un (1) Manual de Mantenimiento. 
+• Un (1) Plan de Mantenimiento de cada uno de los sistemas. 
+• Un (1) Listado de Repuestos y fungibles de cada uno de los 
+sistemas. 
+• Documentación correspondiente a los módulos formativos. 
+• Declaración de conformidad y Certificaciones de los equipos y 
+conjuntos. 
+• La UME podrá solicitar documentación adicional, las 
+especificaciones particulares serán definidas en el posterior 
+Contrato Basado. 
+ 
+ 
+3.2.2.  La Propiedad intelectual de los Manuales será del Ministerio de Defensa. 
+ 
+ 
+3.2.3.  Todos los documentos tendrán como mínimo las siguientes características: 
+• El manual estará redactado íntegramente en castellano. 
+ 
+
+--- página 60 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+60 
+ 
+USO PUBLICO 
+ 
+• Las descripciones y explicaciones serán claras y precisas, con las 
+imágenes y dibujos necesarios. 
+• Se establecerá el nivel de texto teniendo en cuenta la formación 
+normal del usuario y su grado de instrucción para asegurar que se 
+comprenden las informaciones y procedimientos que se indican. El 
+aspecto técnico se simplificará tanto como sea posible, por 
+consiguiente, se tratará de sustituir expresiones excesivamente 
+complejas o de difícil comprensión por otras que sean más 
+intuitivas para el lector. Se recurrirá con profusión a las 
+ilustraciones. 
+3.2.4.  El Manual de Operación, adicionalmente a lo indicado en el punto anterior: 
+• Debe describir las operaciones y pasos a seguir para el correcto 
+montaje y puesta en marcha. 
+• Debe contener las instrucciones para el funcionamiento en 
+condiciones atípicas o degradadas con las limitaciones que impidan 
+el uso. 
+• Se debe explicar todas las precauciones que deben tenerse en 
+cuenta durante su almacenaje, transporte, manipulación, uso, etc., 
+y los posibles riesgos y peligros como consecuencia de un mal 
+almacenaje, transporte, manipulación, uso, etc. 
+• Debe contener las instrucciones para recoger, almacenar y 
+entregar los materiales de desecho. 
+ 
+3.2.5.  El Manual de Mantenimiento tendrá un alcance mínimo que permita realizar el mantenimiento preventivo.  
+3.2.6.  Cada manual, a entregar, será previamente propuesto a la aprobación de UME antes de la entrega definitiva. El Contratista asumirá las correcciones 
+propuestas y se comprometerá a realizarlas antes de la entrega definitiva. 
+En caso de detectarse error u omisión en los manuales durante el periodo 
+de garantía, el contratista asumirá, durante el periodo de garantía, las 
+correcciones o ampliaciones correspondientes. 
+ 
+3.2.7.  Los Manuales deberán entregarse en: 
+• Formato .pdf o equivalente. 
+• Formato para procesador de texto tipo Word o equivalente. 
+ 
+Tabla 23. Requisitos para Manuales de Operación y Mantenimiento 
+
+--- página 61 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+61 
+ 
+USO PUBLICO 
+ 
+3.3. Formación y transferencia tecnológica  
+Apartado Requisito mínimo  A 
+3.3.1.  La ubicación de las formaciones será fijada por la UME, pero en cualquier caso quedará restringida a las ubicaciones de: 
+• CG UME, BTUME, RAIEM y BIEM I en la Base Aérea de Torrejón de 
+Ardoz (Madrid). B.A.T. Ctra. Barcelona (A-2) Km 22,5 - 28850 
+Torrejón de Ardoz  
+• BIEM II en la Base Aérea de Morón (Sevilla). B.A.M. Ctra. Morón-
+Sevilla Km 14-41600 Morón de la Frontera  
+• BIEM III en Base "Jaime I" Ctra. Betera-Portacoeli-46071 Betera - 
+Valencia 
+• BIEM IV en la Base Aérea de Zaragoza (Zaragoza). B.A.Z. Ctra. De 
+Garrapinillos 5/N - 50190 Zaragoza  
+• BIEM V en el Acuartelamiento Conde de Gazola (León). El Ferral 
+de Bernesga - 24260 San Andrés de Rabanedo -León 
+ 
+3.3.2.  El Contratista deberá entregar el contenido y duración de las jornadas de formación para su revisión y aceptación, por la UME.  
+3.3.3.  Se establece un mínimo de 5 jornadas de formación para cada uno de los perfiles definidos en los correspondientes contratos basados.   
+3.3.4.  El contratista estará obligado a presentar un Plan de Formación que será aprobado por el Centro Directivo, previamente a su ejecución.  
+3.3.5.  Durante la ejecución de los trabajos objeto del contrato el adjudicatario se compromete, en todo momento, a facilitar a las personas designadas por 
+la UME, la información y documentación que éstas soliciten para disponer 
+de un pleno conocimiento de las circunstancias en que se desarrollan los 
+trabajos, así como de los eventuales problemas que puedan plantearse y 
+de las tecnologías, métodos, y herramientas utilizadas para su resolución. 
+ 
+Tabla 24. Requisitos de Formación 
+3.4. Requisitos para el seguimiento y control del contrato 
+Apartado Requisitos mínimos A 
+3.4.1.  Antes de quince días después de la firma de contrato, el contratista debe mantener una reunión con el responsable del contrato de la UME con el 
+objeto de puntualizar aspectos relativos al diseño en detalle. De manera 
+ 
+
+--- página 62 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+62 
+ 
+USO PUBLICO 
+ 
+previa al inicio de la fabricación, se debe presentar el estudio de viabilidad 
+actualizado con, en su caso, los cambios de diseño en detalle introducidos. 
+3.4.2.  El contratista y los posibles subcontratistas facilitarán el acceso a sus instalaciones al personal del Órgano de Contratación (OC) y el Responsable 
+del Contrato (RC) en régimen de “visita”, estando en todo caso sujeto a lo 
+determinado en las normas de seguridad industrial. 
+ 
+Tabla 25. Requisitos para el seguimiento y control del contrato 
+3.5. Requisitos para el aseguramiento de la calidad del contrato 
+Apartado Requisitos mínimos A 
+3.5.1.  Para el desarrollo del presente contrato será de aplicación la normativa de calidad que se recoge en la Publicación Española de Calidad PECAL 2110, 
+Ed. 4. 
+ 
+3.5.2.  El material objeto del presente contrato no podrá ser recepcionado hasta que se otorgue al contratista un certificado de conformidad de calidad por 
+la Dirección General de Armamento y Material o por la autoridad u 
+organismo en quien el Director General de Armamento y Material haya 
+designado las funciones de inspección y calidad. 
+ 
+Tabla 26. Requisitos para aseguramiento de la Calidad 
+3.6. Requisitos para la catalogación del contrato 
+Apartado Requisitos mínimos A 
+3.6.1.  El adjudicatario queda obligado a realizar todas las actuaciones necesarias para la catalogación en el Sistema OTAN de Codificación (NOC) de todos 
+aquellos artículos de abastecimiento, conjuntos, subconjuntos, piezas de 
+repuesto, utillajes y equipos de soporte que se suministren o desarrollen 
+en ejecución del presente contrato, y que el Órgano de Contratación o la 
+Dirección Técnica determinen como necesarios para la sostenibilidad 
+logística del sistema, sin que la falta de determinación inicial del número 
+exacto de componentes exima al Adjudicatario de esta obligación. 
+ 
+3.6.2.  Además de los procedimientos establecidos en el PCAP, que se rigen por el Real Decreto 166/2010 por el que se aprueba el Reglamento de 
+Catalogación de la Defensa, la empresa adjudicataria debe entregar al 
+responsable del contrato un listado, en formato informático de hoja de 
+cálculo (Excel), con todos los artículos que deben disponer de número 
+OTAN de catálogo (NOC) o que ya disponen, a modo de propuesta de lista 
+básica recomendada de artículos de abastecimiento (LBRAA). 
+ 
+
+--- página 63 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+63 
+ 
+USO PUBLICO 
+ 
+3.6.3.  El responsable del contrato examinará la lista aportada, hará las modificaciones oportunas de forma que se obtenga la lista aprobada de 
+artículos de abastecimiento (LAAA) de los artículos que deben estar 
+catalogados, de forma previa a la recepción.  
+Esta LAAA debe estar firmada, sellada y fechada por ambas partes; circulará 
+entre los intervinientes como LAAA seguida del número de expediente, en 
+archivo acrobat.pdf. 
+ 
+3.6.4.  El listado tendrá el siguiente formato: 
+Número Expediente SIDAE: 
+Asunto Expediente: 
+Logo empresa 
+adjudicataria 
+Nombre 
+comercial 
+del 
+artículo  
+Nombre 
+Fabricante 
+Referencia 
+Fabricante 
+Precio 
+con IVA 
+(en su 
+caso el 
+ofertado) 
+NOC Observaciones 
+      
+ 
+ 
+ 
+3.6.5.  En el caso de que alguno de los materiales no esté catalogado, a través de una empresa de catalogación reconocida conforme a los requisitos del 
+Reglamento de Catalogación de la Defensa (Capítulo III, Artículo 17), el 
+adjudicatario contratará servicios para presentar propuestas de 
+catalogación a la sección de catalogación de la UME (SECAT-UM / 
+UME_SECAT) aportándoles la documentación técnica correspondiente. 
+Previo a la contratación de servicios de catalogación SECAT-UM puede 
+comprobar si los materiales a suministrar están catalogados o no. Para ello 
+el contratista debe aportar la documentación técnica del fabricante original 
+y la referencia con que se identifica el/los materiales; de forma posterior 
+solicitará catalogación de aquellos que no hayan sido identificados. 
+ 
+3.6.6.  Recibida de conformidad la documentación anterior y/o propuestas de catalogación SECAT-UM podrá emitir el certificado de catalogación que 
+acredita el cumplimiento de la Cláusula contractual de Catalogación y 
+permite la liquidación del contrato. 
+En relación con la Cláusula Contractual de Catalogación el jefe del segundo 
+escalón de catalogación de la UME es el único órgano competente para 
+establecer si procede o no la inclusión de la misma en los PCAP, que en este 
+último caso se justificará documentalmente en el expediente mediante 
+oficio de exención. 
+ 
+
+--- página 64 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+64 
+ 
+USO PUBLICO 
+ 
+3.6.7.  El órgano técnico de catalogación es la sección de catalogación de la UME (SECATUM / UME-SECAT), perteneciente al Cuartel General - J4, 
+responsable, además, de expedir el certificado de catalogación o escrito de 
+exención, conforme al Capítulo II, Artículo 14, párrafo 3, sección j, del RD 
+166/2010.  
+Datos de contacto: 
+CUARTEL GENERAL-J4, CENTRO DE CONTROL LOGÍSTICO (CCL) 
+BASE AÉREA DE TORREJÓN DE ARDOZ, CTRA. NACIONAL A-2 KM 22 
+28850 MADRID. 
+Teléfonos 91-748-7287 / 91-748-7025. 
+ 
+Tabla 27. Requisitos de Catalogación 
+3.7. Requisitos de entregables de gestión a entregar por el contratista 
+El Contratista debe entregar los siguientes documentos de gestión en soporte digital: 
+Referencia Documentación A 
+3.7.1.  Certificado Oficial de Conformidad emitido por el RAC.  
+3.7.2.  Certificado de Garantía, incluyendo las condiciones del presente PPT.  
+3.7.3.  Certificado de Catalogación expedido por SECAT UME.  
+3.7.4.  Documentos para la operación y mantenimiento  
+3.7.5.  La UME podrá solicitar documentación adicional, las especificaciones particulares serán definidas en el posterior Contrato Basado.  
+Tabla 28. Entregables en el acto de recepción 
+3.8. Requisitos sobre garantía y asistencia técnica 
+3.8.1. Garantía   
+Apartado Requisitos mínimos A 
+
+--- página 65 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+65 
+ 
+USO PUBLICO 
+ 
+3.8.1.1. Una vez realizada la entrega, con la puesta en operación del sistema se iniciará el periodo de garantía correspondiente, aplicando los niveles de 
+servicio especificados en este pliego. 
+Dicho periodo de garantía tendrá una duración de 3 (tres) años. 
+ 
+3.8.1.2. Durante el periodo de garantía el contratista prestará el mantenimiento correctivo, no achacable al mal uso del sistema, así como las 
+actualizaciones del software de base dentro del alcance definido en este 
+PPT. El coste de dicho mantenimiento y de las actualizaciones del producto 
+de base, tanto de los productos comerciales suministrados, si los hubiese, 
+como de cualquier desarrollo específico acometidos para el cumplimiento 
+del pliego, estará incluido en el precio total de la oferta. 
+ 
+3.8.1.3. Toda resolución de una incidencia detectada en el Sistema durante el periodo de garantía, que implique un cambio en el software o el hardware 
+será verificada previamente a ponerla en el entorno operativo. Los cambios 
+originados como consecuencia de la subsanación de fallos del sistema 
+durante el periodo de garantía implicarán un periodo de garantía adicional 
+de tres meses a contar a partir de la puesta en producción de la solución a 
+dichos fallos. 
+ 
+3.8.1.4. La solución ofertada deberá proporcionar licenciamiento perpetuo de los productos suministrados, sin estar basada en ningún modelo de 
+suscripción, con objeto de reducir dichos costes. 
+ 
+3.8.1.5. La UME podrá, si lo considerara conveniente, hacerse cargo de todo o parte del mantenimiento del sistema con sus propios medios a partir de la 
+finalización del periodo de garantía. Para ello se requiere el acceso al código 
+fuente correspondiente a los desarrollos realizados para el cumplimiento 
+del pliego, así como de las librerías, documentación o cualquier otro medio 
+necesario para el uso del API de los productos comerciales utilizados, si los 
+hubiese. Esta obligación no incluye la entrega del código fuente de los 
+productos comerciales. 
+ 
+Tabla 29. Requisitos de Garantía 
+3.8.2. Asistencia Técnica 
+Apartado Requisitos mínimos A 
+3.8.2.1. Durante el periodo de garantía, la empresa adjudicataria se compromete a proporcionar una asistencia técnica 10x5, para dar respuesta a dudas que 
+puedan surgir en el uso y configuración de los productos adquiridos. 
+ 
+3.8.2.2. La jornada será con carácter general de lunes a viernes, y se prestará en horario flexible entre las 8 y las 18 horas. No obstante, en circunstancias 
+excepcionales, y cuando la realización efectiva de los trabajos no se ajuste 
+ 
+
+--- página 66 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+66 
+ 
+USO PUBLICO 
+ 
+a la planificación acordada, el contratista deberá comprometerse a una 
+plena disponibilidad, sin que la realización de la asistencia fuera del horario 
+habitual tenga efectos en cuanto a facturación. 
+3.8.2.3. El contratista proporcionará un buzón de correo electrónico y un teléfono de contacto, para la comunicación de incidencias e información adicional 
+asociada a estas. 
+ 
+3.8.2.4. El contratista estará obligado a mantener un registro detallado de las incidencias y de los trabajos efectuados para su resolución y proporcionará 
+todas las estadísticas de la resolución, así como los criterios para su 
+interpretación, prevención y resolución. 
+ 
+Tabla 30. Requisitos de Soporte  
+3.9. Requisitos para la seguridad 
+Apartado Requisitos mínimos A 
+3.9.1.  El contratista cumplirá con el Esquema Nacional de Seguridad, nivel Medio (RD 311/2022). Los licitadores deben cumplir con el ENS, deben estar 
+registrados y homologados por una entidad certificadora competente que 
+así lo demuestre fehacientemente de acuerdo con la D.A. 5ª LCSPDS.  
+ 
+3.9.2.  Todos los trabajos objeto de este contrato que incluyan tratamientos de datos de carácter personal velarán por el cumplimiento del Reglamento 
+General de Protección de Datos Reglamento (UE) 2016/679 del Parlamento 
+Europeo y del Consejo, de 27 de abril de 2016. Así mismo cumplirá con la 
+Ley 3/2018, de 5 de diciembre, de Protección de Datos Personales y 
+Derechos Digitales, y normativa complementaria. De igual modo, la Ley 
+Orgánica 15/1999, de 13 de diciembre, de Protección de Datos Personales 
+en aquellos aspectos aún en vigor. 
+Para este fin, el contratista tendrá en cuenta el derecho a la protección de 
+datos cuando en los productos, servicios y aplicaciones objeto de este 
+pliego, asegurándose con la debida atención al estado de la técnica, de que 
+los responsables y los encargados del tratamiento están en condiciones de 
+cumplir sus obligaciones en materia de protección de datos. El responsable 
+por parte de la empresa adjudicataria deberá levantar un acta durante la 
+fase de inicio del proyecto, en dónde se recojan estos extremos (en 
+concreto, la definición de los tratamientos y de los tipos de datos 
+personales utilizados, así como los resultados del análisis de riesgos y 
+evaluación de impacto realizados). En cualquier caso, no se ha previsto en 
+este contrato que el contratista deba realizar ningún tratamiento de datos 
+de carácter personal por cuenta del responsable del tratamiento. 
+ 
+Tabla 31. Requisitos de Seguridad 
+
+--- página 67 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+67 
+ 
+USO PUBLICO 
+ 
+ 
+4. SECCIÓN 4: ACEPTACIÓN DEL OBJETO DEL CONTRATO 
+El objeto de esta sección es establecer los reconocimientos y pruebas a que habrá de 
+someterse cada suministro y elementos auxiliares, durante su presentación para 
+recepción, así como las bases de criterio para decidir su aceptación o rechazo según los 
+resultados obtenidos. 
+ 
+4.1. Condiciones previas 
+Apartado Requisitos mínimos A 
+4.1.1.  La aplicación del presente documento presupone que la ejecución de los trabajos o suministros se haya realizado de acuerdo con las 
+correspondientes especificaciones aplicables. 
+ 
+4.1.2.  Tras la entrega por parte del contratista del conjunto de artículos presentados a recepción (lote de entrega) en el lugar que se especifique en 
+el Contrato Basado, el responsable del contrato podrá inspeccionar los 
+artículos presentados conforme a lo especificado en este Acuerdo Marco. 
+ 
+4.1.3.  Para la realización de todas las inspecciones, pruebas y ensayos se tomarán las medidas de seguridad oportunas con el fin de garantizar la seguridad 
+del personal y equipos que en ellas intervengan. 
+ 
+4.1.4.  La comisión receptora podrá verificar en el acto de recepción que cada elemento presentado cumple las especificaciones.  
+4.1.5.  El contratista proporcionará los medios técnicos (instrumentos, útiles, herramientas especiales, etc.) y humanos necesarios para el desarrollo de 
+las verificaciones y pruebas finales. 
+ 
+Tabla 32. Requisitos de aceptación: Condiciones previas 
+4.2. Requisitos de presentación a recepción 
+Apartado Requisitos mínimos A 
+4.2.1.  Se entenderá por lote de recepción, el conjunto de elementos completos que se presentan a recepción a la vez en virtud de un mismo contrato, 
+fabricados con arreglo a un mismo proceso de fabricación partiendo de 
+componentes y materiales de un único suministro. 
+ 
+
+--- página 68 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+68 
+ 
+USO PUBLICO 
+ 
+4.2.2.  Las unidades constitutivas de un lote de recepción deben presentarse a la recepción de una sola vez totalmente terminadas y en las mismas 
+condiciones, de forma que una toma de muestras pueda realizarse sin 
+discriminación. 
+ 
+4.2.3.  Los suministros y trabajos objeto del presente contrato no podrán ser recepcionados hasta que el contratista presente el Certificado de 
+Aceptación Técnica firmado por el Director Técnico (DT). Estos certificados 
+serán otorgados cuando se cumpla, lo exigido en el PPT y en las 
+correspondientes especificaciones, que ha superado satisfactoriamente las 
+pruebas exigidas y que ha sido verificado y validado de conformidad. 
+ 
+4.2.4.  Toda la documentación que se genere se entregará en castellano y correctamente encuadernada. Asimismo, será entregada en soporte 
+electrónico compatible, para su tratamiento electrónico, con herramientas 
+ofimáticas que utilice la UME. 
+ 
+4.2.5.  El Director Técnico podrá realizar, previamente a la recepción, las comprobaciones que considere oportunas de los bienes entregados y 
+servicios realizados. 
+ 
+4.2.6.  Si el Director Técnico, detectase cualquier desviación en la ejecución de las actividades previstas en los documentos entregados al principio del 
+contrato, lo pondrá en conocimiento del responsable técnico de la 
+empresa, el cual estará obligado a realizar las acciones necesarias para 
+reconducir la situación, en vías al cumplimiento de todos los requisitos del 
+presente PPT.  
+ 
+4.2.7.  En caso de apreciarse alguna discrepancia será responsabilidad del contratista subsanar, en el plazo más breve posible, las anomalías 
+detectadas. Si fuera el caso de encontrarse en la recepción algún suministro 
+defectuoso, éste será rechazado, debiendo el contratista subsanar las 
+deficiencias. 
+ 
+4.2.8.  Todos los gastos derivados de la realización de las pruebas de aceptación y de las resoluciones de las discrepancias encontradas, serán por cuenta del 
+contratista. 
+ 
+Tabla 33. Requisitos de aceptación: Presentación a recepción 
+4.3. Pruebas de verificación final 
+Apartado Requisitos mínimos A 
+4.3.1.  Sobre cada equipo se realizarán pruebas de funcionamiento hardware y software verificando el cumplimento de lo descrito en el presente PPT y en 
+los correspondientes Contratos Basados, si se diese el caso. 
+ 
+
+--- página 69 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+69 
+ 
+USO PUBLICO 
+ 
+4.3.2.  Se comprobará que el contratista presenta en cada entrega un informe técnico detallado de las pruebas de verificación y validación realizadas, así 
+como de los resultados de las pruebas de que demuestren que los 
+suministros cumplen con las especificaciones técnicas marcadas en el PPT 
+y en los correspondientes Contratos Basados, si se diese el caso. 
+ 
+4.3.3.  Se comprobará que el contratista presenta los documentos requeridos en el PPT y en los correspondientes Contratos Basados, si se diese el caso.  
+4.3.4.  El sistema entregado, deberá cumplir con los requisitos especificados en el presente PPT, y los requisitos especificados en los Contratos Basados, si se 
+diese el caso. 
+ 
+Tabla 34. Requisitos de aceptación: Pruebas de verificación 
+4.4. Criterios de aceptación  
+Apartado Requisitos mínimos A 
+4.4.1.  Se entregará el Certificado de Catalogación, si hubiese sido necesaria la catalogación de algún elemento del sistema, o el Certificado de 
+Cumplimiento de la Cláusula Particular Contractual de Catalogación, si los 
+artículos están identificados a la espera de asignación de NOC. 
+ 
+4.4.2.  Se entregará el Certificado de Pruebas de Verificación y Validación refrendado por el Director Técnico del Contrato designado para ejercer las 
+funciones de dirección técnica del contrato. Este refrendo será otorgado 
+cuando se cumpla, lo exigido en el PPT y en las correspondientes 
+especificaciones, que ha superado satisfactoriamente las pruebas exigidas 
+y que ha sido verificado y validado de conformidad.  
+ 
+4.4.3.  Se entregará el Certificado de Aceptación Técnica refrendado por el Director facultativo técnico que el Órgano de Contratación haya designado 
+para ejercer las funciones de dirección técnica del contrato. Este refrendo 
+será otorgado cuando se cumpla, lo exigido en el PPT y en las 
+correspondientes especificaciones, que ha superado satisfactoriamente las 
+pruebas exigidas y que ha sido verificado y validado de conformidad. 
+ 
+4.4.4.  Certificado de conformidad de Calidad refrendado por el Responsable del Aseguramiento de Calidad (RAC) nombrado por la Dirección General de 
+Armamento y Material o por la autoridad u organismo en quien el Director 
+General de Armamento y Material haya designado las funciones de 
+inspección y calidad. 
+ 
+Tabla 35. Requisitos de aceptación: Criterios Aceptación o rechazo 
+ 
+
+--- página 70 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+70 
+ 
+USO PUBLICO 
+ 
+Torrejón de Ardoz, a 13 de octubre de 2026 
+El Comandante Jefe del Área de Simulación de Atlantis 
+Director Técnico del Expediente 
+
+--- página 71 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+71 
+ 
+USO PUBLICO 
+ 
+ANEXO I. GLOSARIO DE TERMINOS 
+ACRÓNIMO Descripción 
+“Baked Light”  Técnica avanzada de iluminación 
+“Learning by 
+doing” Aprendizaje activo, basado en la experiencia y la práctica 
+“Light Probes”  Técnica avanzada de iluminación 
+“Reflection 
+Probes” Técnica avanzada de iluminación  
+AM Acuerdo Marco 
+Asset Activos o elementos 
+ATB Autobomba 
+BIEM Batallón de Intervención en Emergencias 
+BRIF Brigadas de Refuerzo de Incendios Forestales 
+C2IS Sistema de Información de Mando y Control (Command and Control Information System) 
+CCNN  Centrales Nucleares 
+CRM Gestión de Relaciones con Cliente (Customer Relationship Managment) 
+DEBREAF Análisis posterior a una experiencia vivida en el ámbito de la simulación. 
+DOF Degrees of Freedom (Grados de Libertad) 
+ENS Esquema Nacional de Seguridad 
+FFMC, DMC, DC 
+Códigos de humedad del combustible (Combustible fino de 
+superficie, de profundidad moderada y de capas profundas) 
+ (Fine Fuel Moisture Code), (Duff Moisture Code), (Drought Code) 
+FOCA Aviones anfibios 
+FOM Federation Object Model (Modelo de Objetos Federados) 
+FW Cortafuegos 
+GCS Estaciones de Control Terrestre (Ground Control System) 
+HELO Helicóptero 
+HLA High Level Architecture ( Arquitectura de Alto Nivel) 
+
+--- página 72 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+72 
+ 
+USO PUBLICO 
+ 
+IEEE Instituto de Ingenieros Eléctricos y Electrónicos (Institute of Electrical and Electronics Engineers). Desicado a crear normativa 
+LAN Red de Área Local 
+LCIF Lucha Contra Incendios Forestales 
+LED Diodo de Emisión de luz (Light Emitting Diode). 
+LMS Sistema de Gestión de Aprendizaje (Learning Managment System) 
+LOD Level Of Details (Nivel de Detalle) 
+LOPD Ley Orgánica de Protección de Datos 
+MCP Protocolo de Contexto de Modelo (Model Context Protocol) para uso de la IA 
+NRBQ Riesgos Nucleares, Radiológicos, Bioquímicos y Químicos 
+OEM Producto original del fabricante (Original Equipment Manufacter) 
+PBR Physically Based Rendering (Renderizado basado en la física) 
+PCAP Pliego de Cláusulas Administrativas Particulares 
+PPT Pliego de Prescripciones Técnicas  
+RAC Representante del Aseguramiento de Calidad 
+RPAS Remotely Piloted Aircraft System (Sistema de Aeronaves tripuladas por control remoto) 
+RTI Run-Time Infraestructure (Infraestructura en Tiempo de ejecución) 
+SDK  
+SENSÓRICA Disciplina que estudia el uso de sensores 
+SEVESO Se hace referencia la industria que sigue las Reglas de la UE para prevenir accidentes graves 
+UAS Unmanned Aerial System (Sistema de Aeronave No Tripulada)  
+UAV Unmanned Aerial Vehicle (Vehículo aéreo no tripulado) 
+UME Unidad Militar de Emergencias 
+UTM Gestión Unificada de Amenazas (Unified Therer Managment). 
+VPN Red Privada Virtual 
+WOL Activación mediante red local (Wake on LAN) 
+
+--- página 73 ---
+ 
+MINISTERIO 
+DE DEFENSA  
+UNIDAD MILITAR DE 
+EMERGENCIAS 
+SEM-J6 
+PROGRAMA ATLANTIS 
+ 
+ 
+ 
+AM Simulación 2026  13 de octubre de 2026 
+ 
+73 
+ 
+USO PUBLICO 
+ 
+ANEXO II. ELEMENTOS DE CONFIGURACIÓN DE LOS SISTEMAS  
+Descripción sistemas 
+Componentes específicos de la Plataforma de Gestión de Simulación 
+Componentes específicos del Puesto de Simulación de Sala 
+Componentes específicos del Puesto de simulación de Dron 
+ 
+ 

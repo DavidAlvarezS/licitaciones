@@ -12,3 +12,4 @@
 
 - [Legal] PCA.pdf: 01_Legal_PCA.pdf (1329 KB)
 - [Technical] PPT.pdf: 02_Technical_PPT.pdf (676 KB)
+- [Additional] CARACTERISTICAS TECNICAS ARTEMEDIA SERIE-F.pdf: 03_Additional_CARACTERISTICAS_TECNICAS_ARTEMEDIA_SERIE-F.pdf (1383 KB)

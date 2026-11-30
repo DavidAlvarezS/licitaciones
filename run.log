@@ -1,53 +1,61 @@
-== Prueba de conexión 2026-11-29T15:37:45Z ==
+== Prueba de conexión 2026-11-30T19:21:08Z ==
+curl: (28) Operation timed out after 30000 milliseconds with 5061823 bytes received
 HTTP/1.1 200 OK
-Cache-Control: no-store, must-revalidate, no-cache
-Pragma: no-cache
-Connection: close
-Content-Type: text/html
-Content-Length: 244
-X-Frame-Options: SAMEORIGIN
-X-XSS-Protection: 1; mode=block
-X-Content-Type-Options: nosniff
+Connection: Keep-Alive
+Date: Mon, 30 Nov 2026 19:21:09 GMT
+Last-Modified: Mon, 30 Nov 2026 19:15:41 GMT
+ETag: "505bfc-661833c584273"
+Vary: Accept-Encoding
+Content-Type: application/atom+xml
+Set-Cookie: TS0177f194=01448a881bc41eb62328f5e1f9d777a69d03c5177b0100f27453a515111a195978eeed3aa102b5ea37499693f47b3ac54130937c3c; Path=/; Domain=.contrataciondelestado.es
+Transfer-Encoding: chunked
 
-Historial previo: 2278 licitaciones. Modo incremental: se recorre el feed hasta 2026-11-26 20:11.
+Historial previo: 2279 licitaciones. Modo incremental: se recorre el feed hasta 2026-11-27 20:01.
 Descargando página 1 ...
-  página 1: 2253 KB en 2.1s, 80 entradas, fecha más antigua 2026-11-27 19:18
+  página 1: 5142 KB en 29.6s, 183 entradas, fecha más antigua 2026-11-30 15:58
 Descargando página 2 ...
-  página 2: 17505 KB en 12.3s, 578 entradas, fecha más antigua 2026-11-27 13:58
+  página 2: 16692 KB en 101.5s, 680 entradas, fecha más antigua 2026-11-30 13:50
 Descargando página 3 ...
-  página 3: 14256 KB en 10.0s, 1075 entradas, fecha más antigua 2026-11-27 12:54
+  página 3: 14131 KB en 71.5s, 1179 entradas, fecha más antigua 2026-11-30 12:41
 Descargando página 4 ...
-  página 4: 14470 KB en 9.8s, 1574 entradas, fecha más antigua 2026-11-27 11:32
+  página 4: 13736 KB en 96.1s, 1678 entradas, fecha más antigua 2026-11-30 11:05
 Descargando página 5 ...
-  página 5: 13848 KB en 9.5s, 2073 entradas, fecha más antigua 2026-11-27 10:13
+  página 5: 14307 KB en 79.7s, 2178 entradas, fecha más antigua 2026-11-30 09:46
 Descargando página 6 ...
-  página 6: 16587 KB en 11.5s, 2571 entradas, fecha más antigua 2026-11-27 09:00
+  página 6: 16348 KB en 100.2s, 2677 entradas, fecha más antigua 2026-11-30 08:24
 Descargando página 7 ...
-  página 7: 15032 KB en 12.6s, 3060 entradas, fecha más antigua 2026-11-26 16:05
+  página 7: 14977 KB en 102.4s, 3006 entradas, fecha más antigua 2026-11-27 19:18
 Se alcanzó la fecha objetivo.
-Historial guardado: 2279 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
-Entradas leídas: 3060
+Historial guardado: 2327 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
+Entradas leídas: 3006
 --- Diagnóstico ---
-Fechas 'updated': de 2026-11-26T16:05:48.677+01:00 a 2026-11-28T20:01:17.551+01:00
-Por estado: {'PRE': 16, 'PUB': 701, 'RES': 936, 'ADJ': 545, 'EV': 859, 'ANUL': 3}
-Sin CPV: 17 | Sin NUTS: 1 | Sin importe: 0 | Sin fin de plazo: 160
-CPV ['72']: 156 | NUTS []: 0 | ambos: 0
-Ejemplos de NUTS: [('ES300', 615), ('ES523', 192), ('ES521', 135), ('ES', 131), ('ES618', 120), ('ES617', 119), ('ES120', 101), ('ES70', 89)]
-Entradas con documentos: 2836 de 3060; ejemplo: [{'tipo': 'Legal', 'nombre': 'PCAP_Seguro_Vehiculos_Mpales_2027-2028_97496_134089_2.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmRi6AK4rh/zEvwxtoMB/MVLuXZxABw2GGlmVlzu6qldlV0gP4CVGLwROAXZdxu7ABDlU2nt8FG7Gb3YNhM3klLfdyQgZAdTm3EfcUAC7CJ6'}, {'tipo': 'Technical', 'nombre': 'PPT_Seguro_Vehiculos_Municipales_2027-2028_93193_134089_1.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NpZYHmSGcvL8oFJu10p/jgOafvbx7%2BGyG%2BAwpTHZWC4R/fLz04fmf/XKDxh48dDn2oBLgzkBpadrTwSblMceoN0NNX/tvBTmI2ffXFa5hGoZyAJWGsSt0OzTSTyw9JAs'}]
-Ejemplos de fin_plazo: ['', '2026-12-15 23:59:00', '2026-11-30 23:59:00', '2026-09-07 14:00:00']
-Ejemplo de entrada: {'expediente': '2026_043', 'estado': 'PRE', 'cpv': '39293400,43323000,45212220', 'lugar_nuts': 'ES521', 'importe_sin_iva': '247933.88', 'fin_plazo': ''}
+Fechas 'updated': de 2026-11-27T19:18:57.007+01:00 a 2026-11-30T20:07:41.554+01:00
+Por estado: {'RES': 1108, 'EV': 732, 'ADJ': 548, 'PUB': 601, 'PRE': 12, 'ANUL': 5}
+Sin CPV: 10 | Sin NUTS: 1 | Sin importe: 0 | Sin fin de plazo: 239
+CPV ['72']: 140 | NUTS []: 0 | ambos: 0
+Ejemplos de NUTS: [('ES300', 530), ('ES523', 185), ('ES70', 129), ('ES617', 123), ('ES618', 118), ('ES521', 116), ('ES', 112), ('ES612', 111)]
+Entradas con documentos: 2685 de 3006; ejemplo: [{'tipo': 'Legal', 'nombre': 'PCAP SC 71 2026.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DDbQ9KJRqT/PtT6jOkQOZ/OKlMwJB8Hd1pkxozP254YdGB36%2BC7jeqOGf/UMh8z/QScSCnDtZlqHvGbUbxlWr9t8iOAZ2FH7bbwhI/rbJuuHAj0WEJrB5sP7amrh2jBD'}, {'tipo': 'Technical', 'nombre': 'PPT SC 71-26.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MIyu3Jz7BS1gDdMTOLpeAfnuDa38yvWoSskxIYLovllWb4OAgLxF12WdGmOHUtUsVWyzHemKwsghWTWwAE%2BGEueJR%2BEitpW8lbbRUmpzQkP6CYyL7SIrUOBFfNf52ZqA'}]
+Ejemplos de fin_plazo: ['', '2026-10-26 23:59:00', '2026-11-20 23:59:00', '2026-11-12 23:59:00']
+Ejemplo de entrada: {'expediente': '3038056Y', 'estado': 'RES', 'cpv': '71300000', 'lugar_nuts': 'ES523', 'importe_sin_iva': '10029.15', 'fin_plazo': ''}
 Muestra guardada en muestra_entradas.csv
-Licitaciones que cumplen los filtros: 100 -> licitaciones_filtradas.csv
-[menores] primera página: 114 entradas
-[menores] fin: 1 páginas, 114 entradas, 5 TIC nuevas/actualizadas, enlazado=True
+Licitaciones que cumplen los filtros: 97 -> licitaciones_filtradas.csv
+[menores] primera página: 183 entradas
+[menores] fin: 1 páginas, 183 entradas, 5 TIC nuevas/actualizadas, enlazado=True
 [cpm] primera página: 501 entradas
 [cpm] fin: 1 páginas, 501 entradas, 62 TIC nuevas/actualizadas, enlazado=True
-[agregadas] primera página: 85 entradas
-[agregadas] fin: 1 páginas, 85 entradas, 5 TIC nuevas/actualizadas, enlazado=True
+[agregadas] primera página: 124 entradas
+[agregadas] fin: 1 páginas, 124 entradas, 7 TIC nuevas/actualizadas, enlazado=True
   contratos_menores_software.csv: 2084 filas
   ranking_menores_galicia.csv: 22 filas
   consultas_preliminares_tic.csv: 62 filas
-  licitaciones_autonomicas.csv: 69 filas
-Licitaciones a procesar: 100
+  licitaciones_autonomicas.csv: 66 filas
+Licitaciones a procesar: 97
 Sesión iniciada, cookies: ['JSESSIONID', 'TS0177f194']
-Documentos descargados: 0 | con error: 0 | licitaciones sin documentos en el feed: 0
+  OK  2026/SP03038000/00003276E 01_Legal_41_PCAP_AM_ATLANTIS_N2.pdf (1994 KB)
+  OK  2026/SP03038000/00003276E 02_Technical_12_PPT_AM_Simulacion_2026_UME.pdf (833 KB)
+  OK  1674568P                  01_Legal_20261123PCAP.pdf (577 KB)
+  OK  1674568P                  02_Technical_20261120_PPTP.pdf (3090 KB)
+  OK  97/2026                   03_Additional_CARACTERISTICAS_TECNICAS_ARTEMEDIA_SERIE-F.pdf (1383 KB)
+  OK  31/26                     01_Legal_CCP_-_Firmado.pdf (434 KB)
+  OK  31/26                     02_Technical_PT_-_Firmado.pdf (93 KB)
+Documentos descargados: 7 | con error: 0 | licitaciones sin documentos en el feed: 0
