@@ -1,29 +1,29 @@
-== Prueba de conexión 2026-12-02T02:43:28Z ==
+== Prueba de conexión 2026-12-03T07:32:31Z ==
 HTTP/1.1 200 OK
 Connection: Keep-Alive
-Date: Wed, 02 Dec 2026 02:43:29 GMT
+Date: Thu, 03 Dec 2026 07:32:32 GMT
 Last-Modified: Mon, 30 Nov 2026 19:15:41 GMT
 ETag: "505bfc-661833c584273"
 Vary: Accept-Encoding
 Content-Type: application/atom+xml
-Set-Cookie: TS0177f194=015c41afc0df87bfb72f1e6f112c095930a932912d93da814400b4e05a98f06d93323954a4ebbeff68f7542fe5439d14f8a5326e01; Path=/; Domain=.contrataciondelestado.es
+Set-Cookie: TS0177f194=015c41afc0a47aa31c0cf721a8ca56ea3aeab998a357ca3910f72878242bddc5552eb03532b2385a195403d224a6bcf85a8a96f01f; Path=/; Domain=.contrataciondelestado.es
 Transfer-Encoding: chunked
 
 Historial previo: 2327 licitaciones. Modo incremental: se recorre el feed hasta 2026-11-29 20:07.
 Descargando página 1 ...
-  página 1: 5142 KB en 4.5s, 183 entradas, fecha más antigua 2026-11-30 15:58
+  página 1: 5142 KB en 25.9s, 183 entradas, fecha más antigua 2026-11-30 15:58
 Descargando página 2 ...
-  página 2: 16692 KB en 12.3s, 680 entradas, fecha más antigua 2026-11-30 13:50
+  página 2: 16692 KB en 71.6s, 680 entradas, fecha más antigua 2026-11-30 13:50
 Descargando página 3 ...
-  página 3: 14131 KB en 13.5s, 1179 entradas, fecha más antigua 2026-11-30 12:41
+  página 3: 14131 KB en 62.4s, 1179 entradas, fecha más antigua 2026-11-30 12:41
 Descargando página 4 ...
-  página 4: 13736 KB en 10.2s, 1678 entradas, fecha más antigua 2026-11-30 11:05
+  página 4: 13736 KB en 69.4s, 1678 entradas, fecha más antigua 2026-11-30 11:05
 Descargando página 5 ...
-  página 5: 14307 KB en 10.5s, 2178 entradas, fecha más antigua 2026-11-30 09:46
+  página 5: 14307 KB en 66.9s, 2178 entradas, fecha más antigua 2026-11-30 09:46
 Descargando página 6 ...
-  página 6: 16348 KB en 13.9s, 2677 entradas, fecha más antigua 2026-11-30 08:24
+  página 6: 16348 KB en 82.9s, 2677 entradas, fecha más antigua 2026-11-30 08:24
 Descargando página 7 ...
-  página 7: 14977 KB en 10.7s, 3006 entradas, fecha más antigua 2026-11-27 19:18
+  página 7: 14977 KB en 60.4s, 3006 entradas, fecha más antigua 2026-11-27 19:18
 Se alcanzó la fecha objetivo.
 Historial guardado: 2327 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
 Entradas leídas: 3006
@@ -37,18 +37,17 @@ Entradas con documentos: 2685 de 3006; ejemplo: [{'tipo': 'Legal', 'nombre': 'PC
 Ejemplos de fin_plazo: ['', '2026-10-26 23:59:00', '2026-11-20 23:59:00', '2026-11-12 23:59:00']
 Ejemplo de entrada: {'expediente': '3038056Y', 'estado': 'RES', 'cpv': '71300000', 'lugar_nuts': 'ES523', 'importe_sin_iva': '10029.15', 'fin_plazo': ''}
 Muestra guardada en muestra_entradas.csv
-Licitaciones que cumplen los filtros: 85 -> licitaciones_filtradas.csv
-[menores] primera página: 184 entradas
-[menores] 10 páginas, 4672 entradas, 69 TIC, llegando a 2026-11-30 12:09:09.793000+01:00
-[menores] fin: 12 páginas, 5671 entradas, 84 TIC nuevas/actualizadas, enlazado=True
-[cpm] primera página: 503 entradas
-[cpm] fin: 1 páginas, 503 entradas, 62 TIC nuevas/actualizadas, enlazado=True
-[agregadas] primera página: 161 entradas
-[agregadas] fin: 6 páginas, 2411 entradas, 193 TIC nuevas/actualizadas, enlazado=True
-  contratos_menores_software.csv: 2161 filas
+Licitaciones que cumplen los filtros: 78 -> licitaciones_filtradas.csv
+[menores] primera página: 227 entradas
+[menores] fin: 5 páginas, 2222 entradas, 43 TIC nuevas/actualizadas, enlazado=True
+[cpm] primera página: 504 entradas
+[cpm] fin: 1 páginas, 504 entradas, 62 TIC nuevas/actualizadas, enlazado=True
+[agregadas] primera página: 9 entradas
+[agregadas] fin: 4 páginas, 1343 entradas, 130 TIC nuevas/actualizadas, enlazado=True
+  contratos_menores_software.csv: 2201 filas
   ranking_menores_galicia.csv: 22 filas
   consultas_preliminares_tic.csv: 62 filas
-  licitaciones_autonomicas.csv: 65 filas
-Licitaciones a procesar: 85
+  licitaciones_autonomicas.csv: 58 filas
+Licitaciones a procesar: 78
 Sesión iniciada, cookies: ['JSESSIONID', 'TS0177f194']
 Documentos descargados: 0 | con error: 0 | licitaciones sin documentos en el feed: 0
