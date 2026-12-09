@@ -1,0 +1,1256 @@
+
+
+--- página 1 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 1/25 
+DP010008.P2.101.01.2
+Este documento ha sido firmado electrónicamente por:
+PLIEGO DE PRESCRIPCIONES TÉCNICAS
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN POR EL 
+AYUNTAMIENTO DE GIJÓN/XIXÓN DEL ALQUILER DE UNA APLICACIÓN WEB PARA LA 
+GESTIÓN DE LALA  AGENCIAAGENCIA  DEDE  COLOCACIÓNCOLOCACIÓN
+1. OBJETO Y ALCANCE DEL CONTRATO.........................................................................................................3
+1.1. OBJETO DEL CONTRATO.................................................................................................................................................3
+1.2. ALCANCE DEL CONTRATO ..............................................................................................................................................4
+2. DESCRIPCIÓN Y REQUISITOS DEL SERVICIO A PRESTAR ............................................................................4
+2.1. REQUISITOS GENERALES ................................................................................................................................................4
+2.2. REQUISITOS TECNOLÓGICOS .........................................................................................................................................4
+2.3. IMPORTACIÓN DE LOS DATOS .......................................................................................................................................5
+2.4. EXPORTACIÓN DE DATOS...............................................................................................................................................5
+2.5. REQUISITOS FUNCIONALES DEL SOFTWARE ..................................................................................................................6
+2.6. REQUISITOS DE INTEGRACIÓN CON OTROS SISTEMAS................................................................................................10
+
+--- página 2 ---
+2.7. REQUISITOS GENERALES DE SEGURIDAD.....................................................................................................................10
+2.8. REQUISITOS GENERALES DE COMUNICACIONES .........................................................................................................11
+3. IMPLANTACIÓN, MANTENIMIENTO Y SOPORTE TÉCNICO.......................................................................12
+3.1. IMPLANTACIÓN............................................................................................................................................................12
+3.2. GESTIÓN DE INCIDENCIAS ............................................................................................................................................13
+3.3. EQUIPO DE TRABAJO....................................................................................................................................................14
+3.4. INSTALACIÓN Y MANTENIMIENTO DEL SISTEMA.........................................................................................................14
+3.5. ACUERDOS DE NIVEL DE SERVICIO...............................................................................................................................14
+3.6. SOPORTE TÉCNICO .......................................................................................................................................................15
+4. FORMACIÓN Y APOYO CONTINUO .........................................................................................................15
+5. DOCUMENTACIÓN.................................................................................................................................16
+6. SEGURIDAD Y COFIDENCIALIDAD ...........................................................................................................16
+6.1. CERTIFICACIÓN/DECLARACIÓN DE CONFORMIDAD CON EL ESQUEMA NACIONAL DE SEGURIDAD (ENS) .................16
+6.2. ADQUISICIÓN DE PRODUCTOS DE SEGURIDAD............................................................................................................16
+6.3. INCIDENTES DE SEGURIDAD.........................................................................................................................................17
+6.4. CONFIDENCIALIDAD .....................................................................................................................................................17
+6.5. TRATAMIENTO DE DATOS DE CARÁCTER PERSONAL...................................................................................................17
+6.6. DEBER DE INFORMACIÓN (ART. 5º LOPD) ...................................................................................................................18
+7. FINALIZACIÓN DEL CONTRATO...............................................................................................................18
+Anexo I    ……………………………………………………………………………………………………………19
+1. OBJETO Y ALCANCE DEL CONTRATO
+1.1. Objeto del contrato
+Para dar respuesta a las necesidades de gestión en el ámbito de la Intermediación Laboral se 
+hace necesario contar con una aplicación específica para agencias de colocación en la modalidad de 
+servicio de software en la nube, para la Agencia de Colocación del Ayuntamiento de Gijón/Xixón, que 
+permita la gestión de las personas usuarias a lo largo de todo el proceso de orientación, y habilite la 
+utilización de diferentes aplicaciones y funcionalidades destinadas a facilitar la labor diaria del equipo 
+profesional de la orientación y la prospección (p. ej. módulos de gestión de citas y agenda, módulo 
+de estadísticas o módulo de gestión de informes), así como, permita la comunicación de información 
+
+--- página 3 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 3/25 
+DP010008.P2.101.01.2
+clave de interés hacia las personas usuarias, entre otras posibilidades. También permitirá la 
+interacción de las personas usuarias y el equipo de profesionales de la Agencia, así como de las 
+empresas.
+La aplicación se suministrará en la modalidad SaaS (Software as a Service) y estará accesible 
+a través de Internet y, mediante acceso privado a través de usuario y contraseña, se podrá utilizar 
+en cualquier equipo conectado a la Red para facilitar el trabajo del equipo de profesionales de la 
+orientación y la prospección, u otros perfiles profesionales de la Agencia, así como de las propias 
+personas usuarias de la Agencia de Colocación, ya sean personas en búsqueda de empleo, o bien, 
+empresas con ofertas de empleo que ofrecer.
+La aplicación deberá cargar inicialmente toda la información que en este momento ya se 
+gestiona en la Agencia de Colocación, a través de la herramienta de gestión Gestionándote 
+(https://gestionandote.com/agencia/GIJON). Se requiere, por tanto, la migración de todos los datos 
+e información de las personas usuarias y las empresas ya contenidas en la aplicación actual que 
+serán facilitadas en formato csv y con toda la información necesaria para su comprensión.
+A su vez será necesario dar formación inicial a todo el equipo de profesionales involucrados 
+en la utilización de esta herramienta, así como prestar soporte técnico a lo largo de toda la 
+prestación del servicio, realizando las actualizaciones que sean necesarias según vayan apareciendo 
+requerimientos nuevos en la ejecución de los procesos que están involucrados en la intermediación 
+laboral que realiza la Agencia.
+La aplicación deberá permitir su configuración y modificación, al objeto de que se puedan ir 
+incorporando nuevos programas y acciones que se vayan desarrollando, así como permitir la 
+generación de documentos, plantillas, informes, estadísticas y envíos de email, que permitan la 
+gestión integral y coordinada de toda la actividad desarrollada por la Agencia Local de Promoción 
+Económica y Empleo del  Ayuntamiento de Gijón/Xixón.
+Por último, la aplicación tendrá, además de su parte interna para la gestión, una parte 
+externa de difusión orientada a empresas y personas usuarias de la Agencia de Colocación y donde 
+se de información de los servicios y de las ofertas de empleo activas en cada momento, así como del 
+resto de acciones a las que pueden tener acceso, ambos perfiles (personas en búsqueda de empleo 
+y empresas), ofertadas por la Agencia Local de Promoción Económica y Empleo.
+1.2. Alcance del contrato
+El presente contrato abarcará las siguientes actuaciones:
+1) Análisis de los requisitos necesarios de prestación del servicio
+2) Desarrollo de todo el trabajo de adaptación necesaria del software propuesto en estrecha 
+colaboración con el Servicio de Informática y el Departamento de Orientación Laboral de 
+la Agencia Local de Promoción Económica y Empleo del Ayuntamiento de Gijón/Xixón
+3) Migración de datos a fecha de firma del contrato a la nueva aplicación
+4) Puesta en marcha del servicio en óptimas condiciones
+
+--- página 4 ---
+5) Formación al equipo técnico de la Agencia usuario de la aplicación (20 licencias)
+6) Asistencia telefónica una vez a las semana (día y hora de apoyo concertado entre las 
+partes) para la resolución de dudas y problemas de operatividad de la herramienta
+7) Mantenimiento necesario de la aplicación a lo largo de toda la prestación del servicio. 
+Estará incluido dentro del mantenimiento de la aplicación la instalación de todos los 
+parches o mejoras del producto que puedan surgir durante la vigencia del contrato.
+2. DESCRIPCIÓN Y REQUISITOS DEL SERVICIO A PRESTAR
+2.1. Requisitos generales 
+Los requisitos generales que deberá cumplir la solución tecnológica y el servicio objeto del 
+contrato serán los siguientes:
+Tecnología Web: La solución informática que se proponga deberá estar basada en una 
+aplicación de gestión web accesible vía Internet en la modalidad SaaS (Software as a 
+Service), compatible con las tres últimas versiones de los principales navegadores del 
+mercado.
+Flexibilidad: Se requiere que la solución permita la adopción de una arquitectura flexible en 
+función de las necesidades de la Agencia de Colocación. La empresa adjudicataria incluirá en 
+su oferta una bolsa de hasta [X] horas anuales de desarrollo/configuración, sin coste 
+adicional, para atender las modificaciones y mejoras que solicite el Ayuntamiento tras la 
+implantación inicial; dichas solicitudes se remitirán por escrito, La empresa adjudicataria 
+deberá valorarlas en un plazo máximo de [X] días hábiles indicando horas y plazo de 
+ejecución, y no se implementarán sin la conformidad previa del Ayuntamiento, quedando 
+fuera de esta bolsa las correcciones de errores o defectos de la aplicación respecto a lo 
+especificado en el pliego, que La empresa adjudicataria deberá subsanar sin coste ni consumo 
+de horas.
+Seguridad: Es necesario que la solución propuesta tenga la máxima seguridad física y lógica 
+posible, evitando agujeros de seguridad. Igualmente debe estar adaptada al Reglamento de 
+Medidas de Seguridad de los Ficheros Automatizados que contengan Datos de Carácter 
+Personal o legislación homóloga en vigor en cada momento.
+Escalabilidad: La aplicación deberá estar dimensionada para hacer frente a los usuarios 
+internos de la misma y para dar soporte al público objetivo de la misma. Todos los costes 
+derivados del servicio (procesamiento, licencias, tráfico de datos, etc.) estarán incluidos en la 
+propuesta del licitador y el Ayuntamiento de Gijón/Xixón no abonará ningún coste adicional 
+por el uso de la plataforma.
+2.2. Requisitos tecnológicos
+Software de gestión proporcionado vía Internet, adaptado a la gestión de una agencia de 
+colocación y a los proceso de inserción sociolaboral, configurable y adaptable al caso concreto de la 
+Agencia de Colocación del Ayuntamiento de Gijón/Xixón, que permita el acceso al mismo de todos 
+los profesionales de la Agencia de Colocación (20 licencias), así como de las personas y empresas 
+usuarias.
+La prestación deberá realizarse en modalidad Software como Servicio SaaS, (Software as a 
+Service), desde las instalaciones que determine el proveedor del servicio, debiendo estar estas 
+ubicadas en Españala Unión Europea.
+Al servicio se accederá y se interactuará para obtener las funcionalidades previstas mediante 
+un navegador web. La aplicación web deberá respetar los estándares actuales en cuanto a 
+accesibilidad, usabilidad, formato del lenguaje de marcado y de interoperabilidad. deberán cumplir 
+los criterios de accesibilidad WCAG 2.1 AA con lenguaje inclusivo en todos los textos e iconografía 
+coherente. 
+No se deberán emplear tecnologías de facto obsoletas que requieran el uso de un navegador 
+concreto con software específico. Debe asegurarse la compatibilidad con los navegadores web y 
+
+--- página 5 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 5/25 
+DP010008.P2.101.01.2
+versiones que mantengan vigente el soporte por parte de su fabricante. La parte pública de la 
+aplicación web deberá estar convenientemente adaptada para su uso sin dificultad, en dispositivos 
+móviles como smartphones y tabletas.
+La aplicación deberá disponer de una conexión con Internet suficiente para garantizar la 
+utilización del mismo por al menos 90 personas simultáneamente. El servicio prestado deberá 
+garantizar una disponibilidad del 99,5%.
+2.3. Importación de los datos
+El proveedor deberá importar los registros actuales de la actual base de datos al nuevo 
+sistema implementado. La información que se importará es del tipo:
+￿ datos personas usuarias (personales, contacto, formación, experiencia, historial de 
+actuaciones realizadas,…), 
+￿ ofertas de empleo e intermediación laboral, empresas y personal de contacto,
+￿ cursos de formación y alumnado asistente, 
+￿ proyectos ejecutados, personas participantes y resultados
+￿ comunicaciones de email enviadas 
+￿ cualquier otra información de similar naturaleza que tenga que ver con el desarrollo de los 
+proyectos ejecutados por la Agencia Local de Promoción Económica y Empleo del  
+Ayuntamiento de Gijón/Xixón
+Se incluye como anexo I a este pliego la estructura de los CSV.
+2.4. Exportación de datos
+La herramienta suministrada deberá generar a la carta, la exportación de tablas (.CSV) para 
+posterior tratamiento de la información con otras herramientas informáticas de la información 
+gestionadas por la aplicación (personas usuarias, empresas, ofertas, actuaciones, asistentes, ...). 
+
+--- página 6 ---
+Resumen Aspectos Técnicos no funcionales exigidos
+Custodia y responsabilidad del fichero (bases de datos) Podría ser delegada
+Titularidad del fichero (LOPD) Propia
+Copias de seguridad Podría ser delegada
+Ubicación del sistema Nube pública
+Respeto de estándares de accesibilidad y usabilidad 
+HTML
+Alto
+Compatibilidad Tablet y Móvil de la parte pública Compatible
+Exportación de datos Generación a la carta de tablas (.CSV)
+Compatibilidad navegadores web Todos los navegadores modernos
+2.5. Requisitos funcionales del software
+La aplicación debe contener las siguientes funcionalidades:
+Módulo del Departamento de Orientación Laboral
+La aplicación tendrá un apartado destinado a los datos básicos necesarios de la persona usuaria, que 
+será identificada de manera inequívoca. El registro de la persona usuaria podrá realizarse a través 
+de un profesional de la orientación, o bien, directamente por la persona usuaria. En este último 
+caso, la información deberá ser validada por el profesional antes de ser incorporada de forma 
+definitiva a la base de gestión. Se identificará la fecha de alta de la persona en la base.
+Inicialmente, los datos a registrar para la persona usuaria en búsqueda de empleo en la Agencia de 
+Colocación serán los siguientes:
+￿ Datos Personales: Nombre y apellidos, DNI, dirección completa, datos de contacto 
+(teléfono móvil, correo electrónico), datos de identificación (fecha de nacimiento, sexo, 
+nacionalidad, país de nacimiento, permiso de residencia y trabajo, fecha de llegada a 
+España, discapacidad, certificado, tipo de discapacidad y grado, trabajos no permitidos, 
+oficina del SEPEPA en el que está dado de alta, fecha de inscripción en el SEPEPA y 
+antigüedad, prestaciones, vehículo propio, carnet, fecha de caducidad y observaciones)
+￿ Datos relativos a su formación: académica y complementaria. Nivel de estudios. Nivel de 
+idiomas y nivel de competencia digital. Colegiación. Otras competencias. La formación 
+debe poder codificarse. Incluir un catálogo de formación académica con desplegables para 
+poder seleccionar ciclos formativos, grados universitarios, certificados de profesionalidad, 
+etc. Cursos realizados, fecha inicio y fin, número de horas, título del curso, centro, 
+titulacióny tipo de formación.
+￿ Datos relativos a su experiencia profesional y situación laboral: Situación laboral, 
+empleado, empresa, periodo, categoría profesional, puesto, CNO, competencias.
+￿ Intervenciones. Actuaciones que configuran el itinerario seguido. Duración de las mismas. 
+Observaciones (será un apartado dentro de las intervenciones para la cumplimentación 
+libre del profesional de la orientación, con objeto de realizar las anotaciones que le sean 
+de utilidad en relación a la persona usuaria - valoración).
+￿ Generación de autorización para inclusión en una Base de Datos. La aplicación 
+inicialmente generará de forma automática el modelo de autorización para inclusión en la 
+base de datos de la aplicación, de forma que se cumpla estrictamente con lo estipulado en 
+la Ley de Protección de Datos Personales. En los formularios de la aplicación aparecerá 
+claramente si ya se cuenta o no con esta autorización.
+
+--- página 7 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 7/25 
+DP010008.P2.101.01.2
+￿ Etiquetado de intereses. De cara a dotar de interactividad a la aplicación, se hace 
+necesaria la carga de un etiquetado de intereses por cada persona atendida en la tutoría 
+individual del programa. Este etiquetado estará en relación a los siguientes campos:
+o Formación: Tipología de formación para el empleo demandada.
+o Empleo: Tipología de ocupaciones demandadas (CNO). Disponibilidad. 
+o Acciones de Orientación: Tipología de acciones a las que le interesaría asistir 
+cuando haya oferta o periodo de inscripción abierto.
+o Intervenciones y/o Proyectos de interés.
+o Otras necesidades.
+El etiquetado de intereses facilita la generación de alertas.
+Para cada persona en itinerario se podrá añadir la imagen del perfil, descargar plantillas con la 
+información que haya sido seleccionada, vincular documentos externos (un escaneo de un 
+certificado de profesionalidad, por ejemplo), entre otras que puedan ser factibles con la solución de 
+la aplicación propuesta.
+La aplicación deberá facilitar las siguientes tareas:
+- Calendario de citas, gestión de citas on-line, tanto las ofrecidas por el equipo técnico, 
+como las solicitadas por las personas usuarias. Configuración agenda con las citas para 
+cada profesional de los equipos técnicos que manejen citas. Registro de la cita, inicio, fin, 
+y operador que la realiza. Tipo y estado de la cita. Asunto cita y observaciones. Envío de 
+alertas avisando de las citas por correo electrónico. Registro de los emails enviados.
+- Gestión del Itinerario de actividad de las personas usuarias y su seguimiento. Registro de 
+actuaciones realizadas y la generación del correspondiente informe de actividad.
+- Gestión de derivaciones a otras entidades. Registro.
+- Deberá poder generar el “Curriculum Vitae”, la persona usuaria deberá poder crear y 
+enviar su CV de forma automática que, tras supervisión del equipo técnico, se importará. 
+También debe permitir la inscripción a las ofertas de empleo y cursos de formación que se 
+publiquen.
+- En relación al CV deberá contemplar un repositorio de todos los CVs de las personas 
+usuarias de la Agencia de Colocación.
+Módulo del Departamento de Intermediación Laboral
+Desde este módulo deberán poderse realizar las siguientes gestiones:
+- Registro y auto-registro de empresas/entidades colaboradoras. Datos básicos. El auto-
+registro quedará pendiente de validación por el personal técnico de la Agencia antes de su 
+activación. 
+- Registro y auto-registro de nuevas ofertas de empleo. El auto-registro quedará pendiente 
+de validación por el personal técnico de la Agencia antes de su activación. 
+- Registro y auto-registro de nueva práctica no laboral (independiente del registro de 
+ofertas de empleo). El auto-registro quedará pendiente de validación por el personal 
+técnico de la Agencia antes de su activación. 
+- La ficha de registro y auto-registro de la empresa deberá llevar como mínimo los datos 
+básicos de la empresa: razón social, nombre comercial, CIF, tamaño, sector y actividad, 
+empresa exportadora, dirección completa, teléfonos, emails, web, personas de contacto, 
+
+--- página 8 ---
+puesto, email y teléfono directos. El auto-registro quedará pendiente de validación por el 
+personal técnico de la Agencia antes de su activación. 
+- La ficha de registro y auto-registro de nueva oferta de empleo deberá llevar los datos 
+básicos de la misma como configuración básica del puesto de trabajo ofertado (tipo de 
+contrato, jornada, convenio, retribución y funciones), experiencia laboral requerida, nivel 
+de estudios, especialidad formativa, etc. El auto-registro quedará pendiente de validación 
+por el personal técnico de la Agencia antes de su activación. 
+- La ficha de registro y auto-registro de la práctica no laboral deberá llevar los datos 
+básicos de la práctica: puesto, departamento al que pertenece, centro de trabajo, 
+propuesta de horario, funciones, indicar si existe potencialidad de contratación posterior, 
+formación requerida mínima y deseable, habilidades/competencias técnicas necesarias y 
+deseables y competencias genéricas (adaptabilidad, atención al cliente, comunicación…). 
+El auto-registro quedará pendiente de validación por el personal técnico de la Agencia 
+antes de su activación.
+- Gestión con las empresas colaboradoras. Deberá incluir un registro de contactos por fecha 
+que incorpore modo, motivo de la gestión, servicios ofrecidos, programas en los que 
+participa y observaciones.
+- Gestión de ofertas de empleo. Fechas de las candidaturas y fechas de las inserciones, en 
+su caso.
+- Gestión de prácticas. A través de la cual se pueden obtener datos sobre puestos, 
+candidaturas, inicio-fin-renuncia de prácticas, número de horas, contrataciones, gestiones 
+internas de convenios (juntas de gobierno, firmas de convenios…), situación de la 
+evaluación de las prácticas.
+- Publicación de ofertas de empleo en la parte pública de la herramienta, para la difusión y 
+detección de auto-candidaturas.
+- Búsquedas, aplicación de filtros, sondeos y detección automática de personas usuarias 
+con los perfiles más idóneos para las ofertas de empleo. Cruces ofertas de empleo y 
+perfiles de personas demandantes.
+- Remisión a través de la herramienta de las personas candidatas idóneas a la oferta de la 
+empresa. Posibilidad de remitir los CVs tal y como los diseñan las personas candidatas.
+- Resultados de la intermediación. Registro de las contrataciones. Seguimiento de las 
+contrataciones de forma periódica. Automatización del proceso.
+Módulo del Departamento de Formación
+Desde este módulo deberán poderse realizar las siguientes gestiones:
+- Auto-registro de empresas formadoras y control de asistencia descentralizada, en su 
+caso. 
+- Creación de cursos, talleres o jornadas.
+- Publicación y difusión de cursos en la parte interna y en la parte pública de la herramienta 
+(contenido del curso, ficha de inscripción, enlace a la entidad formadora y al sitio web 
+donde se encuentra toda la información).
+- Etiquetación de los cursos y envío de alertas a las personas inscritas en la herramienta 
+con intereses alienados (la etiquetación debe estar realizada por familia profesional, en el 
+caso de certificados de profesionalidad, y por palabras clave definidas para el resto de 
+cursos, como “Competencias Digitales, Idiomas, Competencias Transversales, 
+Medioambiente, Igualdad, Comunicación y Marketing, etc.”).
+- Derivación de personas a los cursos (desde Orientación u otros departamentos).
+- Gestión de inscripciones a los cursos, en su caso.
+- Gestión de cursos (Las empresas formadoras podrán acceder a la herramienta para 
+suministrar la siguiente información: datos básicos de los participantes en los cursos; 
+incorporación en PDF de la autorización del alumnado para la inscripción en la base de 
+datos –LOPDP-; asistencia de cada persona por horas y mes –partes mensuales de horas 
+de asistencia-; altas y bajas; resultado final de si resulta apto o no, si acredita o no; 
+grado de satisfacción). Desde el Plan Local de Formación se cargará, así mismo, 
+información complementaria, como el pago de la beca y la cuantía, entre otras.
+- Producción automática de diplomas: las empresas formadoras configurarán los diplomas 
+incluyendo los logos correspondientes, los contenidos de cada curso y el desglose de 
+horas de cada módulo. Al generarse los diplomas cada uno llevará un número de registro.
+- Informes configurables por persona usuaria donde poder obtener su información: datos 
+personales, cursos realizados del plan local de formación, becas abonadas, entre otros.
+- Informes configurables por curso con datos desagregados por sexo, grupo de edad y nivel 
+formativo.
+
+--- página 9 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 9/25 
+DP010008.P2.101.01.2
+- Informes configurables por entidad formativa que contenga el número de cursos 
+impartidos, las fechas de inicio y fin, la duración, etc.
+- Informes configurables sobre las becas concedidas por sexo y tipología de beca 
+(asistencia formativa o práctica).
+- Informes configurables semestrales específicos para formación: explotación de la 
+información por sexo, por edad; clasificación por nivel de estudios/formación; clasificación 
+por tiempo en desempleo; clasificación por ocupación. Nº de horas de formación 
+impartidas por curso, Nº de personas que obtienen diploma, certificado de 
+profesionalidad, etc.
+Módulo general
+- Gestión de personas usuarias, empresas usuarias, ofertas de empleo, prácticas no 
+laborales y gestión de actuaciones/proyectos. Todas deberán poder identificarse de forma 
+inequívoca. Altas y bajas. Registro manual u on-line.
+- Cuentas de usuario. Supervisión del equipo técnico para la importación de los datos de las 
+nuevas personas o empresas inscritas. Sistemas de alerta al equipo técnico cuando tenga 
+inscripciones nuevas pendientes de importar.
+- Roles de acceso y configuración de los operadores de los equipos técnicos de la Agencia 
+que acceden al sistema. Gestión de los correspondientes permisos.
+- Generación de ficheros XML, para su envío al SEPE, tal y como está establecido 
+obligatoriamente para las Agencias de Colocación.
+- Generación de memoria PDF para su envío al SEPE.
+- Envíos de mails para empresas y personas usuarias. Comunicación bidireccional.
+- Envíos masivos de emails sobre ofertas de empleo, cursos de formación u otra 
+información de interés gracias al etiquetado de intereses.
+- Editor de plantillas para crear documentos predefinidos que se puedan usar en diferentes 
+ocasiones (partes de firmas, diplomas, certificados, registros, etc.) así como plantillas 
+base diseñadas para remisión por mail.
+- Editor de consultas y listados, con selección de datos y filtros a mostrar. Explotación de 
+toda la información registrada con diferentes formatos configurables.
+- Gestión de proyectos y actuaciones, presentes y futuros. A día de hoy al menos los 
+existentes: agencia de colocación, agencia de activación juvenil por edición, autoempleo, 
+escuelas taller y talleres de empleo, espacio TIC, plan local de formación, orientación 
+laboral, joven ocúpate, plan de empleo, primera experiencia profesional, prospección y 
+búsqueda activa de empleo. Registro de la intervención con las personas usuarias en 
+estos proyectos, así como su seguimiento y el resultado final. Editor de nuevos campos 
+para los formularios para registrar información adicional de los proyectos. Los formularios 
+deben asociarse a cada persona, de forma independiente a los proyectos en los que haya 
+participado, de manera que se pueda consultar el histórico por persona sin pérdida de 
+información.
+- Explotación de la información registrada a través de informes predeterminados
+- Editor de informes estadísticos generales, por áreas, por equipos técnicos o personal 
+técnico concreto (orientación, intermediación, formación, etc.). Generación en base a toda 
+la información contenida en la herramienta, de los datos necesarios para dar información 
+semestral para el seguimiento de los objetivos asignados al proyecto según el cuadro de 
+mando específico del Programa Agencia de Colocación. La información contenida en la 
+aplicación debe ser explotable, en general, y por cada recurso, de manera que se conozca 
+el nº de personas usuarias y sus características en cada recurso, cuántas personas han 
+mejorado su empleabilidad, etc. El sistema también mostrará estadísticas del proceso, 
+
+--- página 10 ---
+según diferentes métricas a definir (total de mensajes enviados, mensajes por personas 
+usuarias, por intereses, etc.).
+- Configuración de cuestionarios de satisfacción y su remisión y cumplimentación por las 
+personas usuarias para su explotación posterior. Integración completa del proceso en la 
+herramienta.
+La solución facilitada deberá contar con dos partes diferenciadas en cuanto al bloque de 
+funcionalidad:
+1. Una parte pública: con la información accesible al público general y acceso para 
+demandantes de empleo, publicación de ofertas de empleo y cursos de formación; noticias y 
+novedades; con la posibilidad de adaptar la imagen de la parte pública al estilo visual 
+corporativo, que incluya herramientas de posicionamiento web, analíticas de visitas, etc.
+La propuesta deberá incluir el diseño y maquetación de esta parte pública siguiendo la 
+imagen corporativa de la Agencia Local de Promoción Económica y Empleo del Ayuntamiento 
+de Gijón/Xixón.
+Desde la parte pública accederán a la herramienta las personas demandantes de empleo y 
+las empresas que ofrezcan puestos de trabajo. Podrán incorporar la información básica de 
+sus perfiles que será posteriormente supervisada por el correspondiente equipo técnico antes 
+de incorporarse definitivamente a la base de gestión.
+2. Una parte privada: de toda la gestión descrita. Deberán establecerse los diferentes roles 
+que caracterizarán a los diferentes operadores que accedan a la herramienta (equipo técnico 
+de orientación, equipo técnico de formación, equipo técnico de prospección, 
+administradores/as de la herramienta para su configuración, personas usuarias de la Agencia 
+de Colocación, empresas usuarias de la Agencia de Colocación, entidades de formación, etc.).
+2.6. Requisitos de integración con otros sistemas
+La aplicación deberá proporcionar mecanismos de integración con otros sistemas, en el caso 
+de que sea necesario, para poder cumplir con lo que se establece en los requisitos funcionales del 
+apartado anterior. En concreto, la herramienta debe permitir la realización de envíos usando el 
+servidor de correo electrónico del Ayuntamiento de Gijón/Xixón de manera que se puedan enviar 
+correos electrónicos de forma masiva desde la cuenta de correo electrónico asignada al presente 
+proyecto (SMTP). 
+2.7. Requisitos generales de seguridad
+Las soluciones tecnológicas desarrolladas deberán de cumplir los siguientes requisitos 
+generales de seguridad:
+￿ Restricción de utilización del sistema y de acceso a los datos e informaciones a las personas 
+autorizadas mediante mecanismos que permitan la identificación, la autenticación, la gestión 
+de derechos de acceso y, en su caso, la gestión de privilegios. El responsable del sistema 
+podrá configurar y administrar en cualquier momento los citados mecanismos. En concreto 
+deberá poder accederse al sistema a través de un sistema de claves de usuario y contraseñas 
+configurables o la utilización de certificado electrónico.
+￿ Implantación de perfiles de usuario, es decir, el conjunto y niveles de permisos de uso de los 
+recursos, datos y aplicaciones del sistema para cada persona usuaria, y una herramienta 
+amigable para su configuración.
+￿ Garantías de disponibilidad, garantías de la recuperación y disponibilidad del servicio y de la 
+información, las copias de salvaguarda y la trazabilidad de las transacciones realizadas. 
+Dispondrán de un fichero de trazas en el que quedará constancia permanente de los accesos 
+al sistema y de las acciones de la persona usuaria, tales como la eliminación de ficheros o el 
+borrado de grandes cantidades de información. En los casos que sean necesarios por una 
+especial garantía de conservación y protección de datos, se deberá de poder activar también 
+auditorias de consulta y acceso a la información. En todos los casos, en el fichero de auditoría 
+o trazabilidad de las transacciones se deberá de registrar, al menos, quien ha realizado el 
+proceso de consulta, borrado o modificación y la fecha y hora del proceso. Esta información 
+deberá guardarse, al menos, durante tres meses.
+￿ Protección del sistema frente a manipulaciones no autorizadas. En este aspecto, se tendrá 
+especial cuidado el garantizar que no se podrá acceder a páginas Web que requieren 
+identificación previa.
+
+--- página 11 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 11/25 
+DP010008.P2.101.01.2
+￿ Minimizar los errores de mal uso de la aplicación mediante programación defensiva, pantallas 
+amigables para la persona usuaria, etc.
+￿ Mecanismos que garanticen la prevención de la pérdida de datos e informaciones, es decir, 
+garantía de integridad.
+2.8. Requisitos generales de comunicaciones
+El Ayuntamiento de Gijón/Xixón, en el ámbito de las actuaciones que está llevando a cabo 
+para el desarrollo de la Administración electrónica, se rige entre otros, por los principios de 
+simplificación administrativa y transparencia. Simplificación administrativa para mejorar el servicio a 
+la ciudadanía, aprovechando la eficiencia que comporta la utilización de técnicas de administración 
+electrónica y aprovechando al máximo las posibilidades derivadas de las tecnologías de la 
+información y la comunicación. Y transparencia, para facilitar la máxima difusión y publicidad de la 
+información que conste en sus archivos y de las actuaciones administrativas, de conformidad con el 
+resto del ordenamiento jurídico incluido lo establecido en la Ordenanza reguladora de la 
+Administración electrónica.
+En este sentido, se tiene como objetivo el uso masivo del correo electrónico para comunicar 
+avisos y noticias de interés a las personas usuarias, relacionados con las solicitudes de trámite 
+realizadas, o con las noticias, avisos o agenda del Ayuntamiento publicadas en el Portal Web, previa 
+suscripción, ya sea en el momento de realizar una solicitud, durante su tramitación o a través de los 
+mecanismos habilitados en el portal Web.
+Para ello las aplicaciones objeto del presente pliego, deberán incorporar un módulo de 
+alertas, en el que pueda definirse las alertas disponibles para las personas usuarias y las empresas, 
+indicando si permiten la recepción del aviso por correo electrónico. Cada alerta deberá llevar 
+asociada la definición del evento que dispara el envío de los mensajes a las personas que se hayan 
+suscrito. Ese evento debe de poder definirse mediante una consulta que compruebe si se han 
+producido cambios en los objetos de la Base de datos relacionados con la alerta, por ejemplo, una 
+nueva oferta de empleo o un cambio de estado en una información. El evento deberá llevar asociado 
+la periodicidad con la que debe lanzarse, para comprobar si se han producido cambios y deberá 
+recordar la fecha de la última comprobación realizada, para detectar solo los cambios producidos con 
+posterioridad a esa fecha. 
+Cada alerta se caracterizará por su fecha de creación, su fecha de realización, la fecha del 
+hecho al que se refiere, el email, el estado, el operador que la realiza, el asunto de la alerta y el 
+texto asociado.
+Asociado a cada alerta en el correo electrónico se deberá poder indicar el texto a enviar en el 
+mensaje, así como la información que debe de aparecer como asunto y remitente del aviso, con el 
+objetivo de personalizar el mensaje que recibirá el suscriptor. En todos ellos se deberá poder indicar 
+mediante el uso de metavariables, información específica de cada uno de los eventos producidos y 
+que disparan la alerta, como pueden ser: datos personales de la persona interesada, número de 
+solicitud, fechas, estados, etc. En general, se podrán utilizar como metavariables cualquiera de los 
+datos que se haya recuperado en la consulta asociada a la alerta.
+
+--- página 12 ---
+3. IMPLANTACIÓN, MANTENIMIENTO Y SOPORTE TÉCNICO
+3.1. Implantación
+Previo al inicio de la implantación, deberá realizarse un análisis global de la aplicación que se 
+utiliza en la actualidad, así como de las acciones, convocatorias, procedimientos, necesidades y 
+documentación que utiliza la Agencia:
+1. Operadores/as
+2. Grupos de trabajo (departamentos o servicios)
+3. Flujos de información de todos los servicios de la entidad (proyectos, acciones, etc.)
+4. Actuaciones e indicadores de procesos (orientación, intermediación, formación, etc.)
+5. Objetivos o necesidades que se abordan desde los diferentes departamentos
+6. Formularios, fichas de registro, o campos específicos de los proyectos que se gestionan
+7. Plantillas o modelos de registros o documentación que se utilizan (diplomas, certificados, 
+ofertas, cursos, autorizaciones LOPD,...)
+8. Modelos de email, boletines o newsletters para crear las plantillas de email, de cara a 
+automatizar los envíos de información
+9. Modelos de listados y estadísticas que se utilizan
+10.Analizar comunicaciones
+11.Definición del posicionamiento web del sitio web público
+Tras el análisis de la situación de partida, se deberá realizar una propuesta inicial de la 
+solución para la implantación de la herramienta de gestión.
+Se realizarán pruebas de introducción de datos reales una vez haya terminado la 
+configuración, para comprobar el funcionamiento e introducir las mejoras necesarias antes de iniciar 
+el periodo de formación.
+Terminada la configuración, se deberá realizar la migración de los datos existentes en la 
+herramienta que actualmente se está utilizando.  En esa migración  incluye no solo los datos de 
+cada usuario, sino los seguimientos y actuaciones realizadas con cada usuario y entidad. 
+La implantación de la herramienta deberá realizarse en el plazo máximo de 3 meses desde la 
+fecha de formalización del contrato, conforme a las siguientes fases y plazos límite parciales:
+1. Análisis previo: estudio de necesidades y planificación del proyecto. Plazo máximo: 10 días a 
+contar desde la formalización.
+2. Presentación de propuesta: propuesta técnica de configuración e implantación. Plazo 
+máximo: 20 días a contar desde la formalización.
+3. Configuración: configuración de la herramienta según lo acordado. Plazo máximo: 40 días a 
+contar desde la formalización.
+4. Pruebas con datos reales: introducción de datos reales y verificación del funcionamiento. 
+Plazo máximo: 50 días a contar desde la formalización.
+5. Migración de datos: migración de los datos existentes (usuarios/as, empresas, seguimientos 
+y actuaciones) desde la herramienta actual. Plazo máximo: 65 días a contar desde la 
+formalización.
+6. Prueba piloto: validación funcional en entorno real previa a la puesta en marcha. Plazo 
+máximo: 80 días a contar desde la formalización.
+7. Formación: formación inicial al personal técnico. Plazo máximo: 3 meses a contar desde la 
+formalización.
+La finalización de cada fase requerirá la conformidad expresa y por escrito del Ayuntamiento de 
+Gijón/Xixón antes de dar inicio a la fase siguiente. En caso de no otorgarse dicha conformidad por 
+incumplimiento de lo especificado en este pliego, el adjudicatario deberá subsanar las deficiencias 
+detectadas sin que ello exima del cumplimiento del plazo total 3 meses, salvo causa justificada no 
+imputable al adjudicatario. El incumplimiento de los plazos parciales o del plazo total dará lugar a la 
+aplicación del régimen de penalidades previsto en el presente pliego. El proveedor facilitará, tras la 
+instalación, un Manual de uso que será actualizado cada tres meses, en caso de ser necesario.
+
+--- página 13 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 13/25 
+DP010008.P2.101.01.2
+3.2. Gestión de incidencias
+El Ayuntamiento de Gijón/Xixón pondrá a disposición del adjudicatario una herramienta para 
+la gestión de todas las incidencias que se produzcan durante la vigencia del contrato, que se 
+convertirá en el único mecanismo válido para comprobar el cumplimiento de los acuerdos de nivel 
+de servicio. La aplicación dispone de una interfaz web y es una aplicación utilizada por los 
+empleados y empleadas municipales para gestionar las incidencias cuando detectan algún problema 
+de funcionamiento con las herramientas que utilizan a diario. Se trata por tanto de una 
+herramienta a nivel corporativo donde las incidencias son atendidas en un primer nivel por los 
+técnicos del Servicio de Sistemas de Información, que las derivarán a los correspondientes servicios 
+técnicos para su resolución si así lo estiman oportuno. En ningún momento esto supondrá la 
+introducción de una nueva incidencia en ninguna otra aplicación ni la utilización de herramientas 
+alternativas como el correo electrónico o el teléfono. Se facilitará a la empresa adjudicataria un 
+acceso a dicha herramienta a través de Internet y a tantos usuarios como precise para la resolución 
+de las incidencias. Los usuarios pueden disponer de varios perfiles si es necesario y toda la operativa 
+necesaria para la resolución de la incidencia y notificación del estado de la misma se llevará a cabo a 
+través de esta herramienta.La gestión de incidencias también podrá ser gestionada a través de una 
+herramienta homóloga a la descrita que ponga a disposición de este contrato el adjudicatario del 
+contrato. El Ayuntamiento de Gijón/Xixón trasladará a la empresa adjudicataria las incidencias que 
+se produzcan durante la vigencia del contrato a través de la herramienta informática para la gestión 
+de las personas usuarias de la Agencia Local de Promoción Económica y Empleo del Ayuntamiento 
+de Gijón, que se convertirá en el mecanismo válido para comprobar el cumplimiento de los acuerdos 
+de nivel de servicio. Esta aplicación dispone de una interfaz web y es la herramienta utilizada por el 
+personal municipal de la Agencia Local para el registro y seguimiento de las incidencias relacionadas 
+con la gestión de las personas usuarias.
+Se trata por tanto de una herramienta a nivel de servicio, a través de la cual el Ayuntamiento 
+notificará a la empresa adjudicataria las incidencias detectadas, quedando constancia de las mismas 
+para su posterior seguimiento y resolución.
+Por su parte, las incidencias detectadas por la propia empresa adjudicataria en el desarrollo de su 
+actividad se comunicarán al Ayuntamiento de Gijón/Xixón a través del correo  
+electrónico agencialocal@gijon.es, que se convertirá en el canal válido para dejar constancia de 
+dichas incidencias y para realizar su seguimiento hasta su resolución.
+Si bien las incidencias se deberán comunicar a través de los canales descritos según su origen, se 
+deberá habilitar un número y persona de contacto para aquellas incidencias altas o críticas con el 
+objeto de agilizar su resolución.
+3.3. Equipo de trabajo
+La empresa adjudicataria deberá designar a la persona coordinadora del contrato que será la 
+encargada de dirigir y coordinar a un equipo de trabajo formado por personal técnico cualificado en 
+el manejo de la aplicación. Tanto la persona coordinadora del contrato como el equipo de trabajo, 
+deberán ser comunicados al Ayuntamiento de Gijón/Xixón. El Ayuntamiento podrá comunicar a la 
+empresa adjudicataria cualquier incidencia detectada en el desempeño del equipo, correspondiendo 
+a la empresa adoptar las medidas oportunas para subsanarla.
+
+--- página 14 ---
+3.4. Instalación y mantenimiento del sistema
+El acceso a la aplicación deberá ser a través de Internet, en formato servicio SaaS. Por tanto, 
+el proveedor deberá asumir la instalación y la dotación de toda la infraestructura de sistemas 
+necesaria dentro de sus instalaciones para las funciones solicitadas.
+El proveedor deberá asumir la administración de sistemas, mantenimiento, configuración y 
+resolución de todas las incidencias que puedan surgir con el paso del tiempo.
+El precio deberá incluir todas las mejoras evolutivas del producto en razón del avance de la 
+tecnología, así como las modificaciones producidas por los cambios legislativos así como las 
+correcciones por errores en el sistema.
+Las actualizaciones se realizarán de forma automatizada, sin paradas de servicio, de tal 
+manera que la actividad no se vea interrumpida En el caso de que no sea posible, las actualizaciones 
+se llevarán a cabo fuera del horario de trabajo (horario de tarde, de 16:00 a 20:00 horas). 
+Durante el período de contrato, se tendrá una comunicación permanente para explicar e 
+integrar  los nuevos desarrollos, novedades, módulos o mejoras que se vayan realizando en la 
+aplicación.
+La empresa adjudicataria deberá disponer de un entorno alternativo al entorno productivo 
+donde se podrán probar las mejoras que surjan durante la vida del contrato, así como las 
+modificaciones del funcional que puedan llevarse a cabo. Este entorno de pruebas también podrá 
+utilizarse para la realización de la formación.
+3.5. Acuerdos de nivel de servicio
+A continuación se indican los acuerdos de nivel de servicio que La empresa adjudicataria del 
+contrato deberá cumplir durante la vigencia del mismo:
+￿ Proporcionar un número de teléfono gratuito y una dirección de correo electrónico para 
+la gestión de las incidencias que se produzcan.
+￿ La herramienta principal para la gestión de incidencias y el seguimiento de los acuerdos 
+de nivel de servicio será proporcionada por el Ayuntamiento de Gijón/Xixón, sin 
+perjuicio de que La empresa adjudicataria utilice otra herramienta para su gestión 
+interna.
+￿ El horario normal de atención para la resolución de incidencias será de lunes a viernes 
+de 9:00 a 18:00 horas para los días laborables.
+￿ Fuera del horario normal, en el que se atenderán todo tipo de incidencias 
+independientemente de su criticidad, se facilitará un teléfono de guardia para atender 
+incidencias tipificadas como altas o críticas que estará operativo todos los días de la 
+semana a partir de las 18:00 horas.
+￿ En la siguiente tabla se establece el tiempo máximo para la resolución de una incidencia 
+en función de su criticidad:
+
+--- página 15 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 15/25 
+DP010008.P2.101.01.2
+NIVE
+L
+TIEMPO 
+MÁXIMO
+Baja 48 horas
+Media 24 horas
+Alta 6 horas
+Crítica 4 horas
+3.6. Soporte Técnico
+El proveedor deberá facilitar un soporte telemático para resolución de dudas o incidencias, 
+que incluya los siguientes ítems:
+a) Asistencia telefónica y vía mail al equipo técnico usuario del sistema para resolución de 
+dudas, en horario de 9 a 14 horas y de 16 a 18 horas.
+b) Asistencia telefónica de urgencia para casos de urgencia técnica.
+c)) Implantación de una herramienta que permita el control remoto de la pantalla, teclado y 
+ratón, para la resolución de incidencias.
+4. FORMACIÓN Y APOYO CONTINUO
+Se deberá diseñar un Plan formativo inicial teórico-práctica telemático, a excepción de una 
+sesión presencial de al menos 5 horas en las instalaciones de la Agencia Local de Promoción 
+Económica y Empelo del Ayuntamiento de Gijón/Xixón, dado que las personas que utilizarán esta 
+herramienta no constan de un perfil profesional de carácter informático y por ello se requiere de un 
+acompañamiento directo en el manejo de la herramienta para garantizar la correcta adopción de la 
+nueva aplicación en su trabajo diario, que garantice el conocimiento y uso del personal técnico de la 
+aplicación.
+La empresa adjudicataria deberá realizar formación específica a los administradores, a los 
+supervisores y a los técnicos con la dedicación necesaria (mínimo 10 horas) para que cada perfil 
+adquiera el conocimiento suficiente para poder utilizar con el mayor rendimiento todas las 
+funcionalidades de la aplicación. En este sentido, para garantizar este conocimiento se hará una 
+evaluación a cada asistente al curso correspondiente.
+El curso se acompañará del material necesario para que el equipo técnico usuario puedan 
+seguir el curso correctamente y permitir su estudio posterior.
+La formación presencial será impartida por la empresa antes de la puesta en marcha de la 
+herramienta. Además la empresa ofrecerá asesoramiento técnico una vez por semana a través del 
+medio acordado entre las partes (presencial, telefónico o videoconferencia) que permita resolver 
+problemas de ejecución que se produzcan en los primeros meses de prueba (8 meses). Esta 
+
+--- página 16 ---
+asistencia técnica permitirá también detectar aquellas mejoras susceptibles de ajustar más la 
+aplicación a la Agencia de Colocación del Ayuntamiento de Gijón/Xixón.
+Cada anualidad se realizará una formación de reciclaje, que podrá tener hasta 6 horas de 
+duración presencial.
+A lo largo de todo el período de vigencia del presente contrato, el personal técnico podrá consultar al 
+proveedor, cuantas dudas se le planteen, de forma telefónica y on line.
+5. DOCUMENTACIÓN
+La empresa adjudicataria entregará a la finalización de la instalación y configuración de la 
+plataforma, con carácter previo a la entrada en servicio de la aplicación, la siguiente documentación:
+￿ Manual de administración: con los procedimientos de administración, los accesos, los 
+permisos y los parámetros configurables, incluyendo los procedimientos de parada y 
+arranque controlado de los sistemas.
+￿ Manual de usuario: con la información relativa al uso de las aplicaciones para cada uno de 
+los perfiles. 
+￿ Manual de usuario de informes y reporting: con los procedimientos y posibilidades de 
+configuración de informes y con la explicación de los indicadores y de los cálculos utilizados 
+para la obtención de los indicadores
+La documentación generada durante la ejecución del contrato de propiedad exclusiva del 
+Ayuntamiento de Gijón/Xixón sin que la empresa adjudicatariala empresa adjudicataria pueda 
+conservarla, ni obtener copia de la misma o facilitarla a terceros sin la expresa autorización de este, 
+que la daría en su caso previa petición formal de la empresa adjudicataria con expresión del fin.
+La empresa adjudicataria se compromete a entregar toda la documentación en soporte 
+electrónico en formato PDF.
+6. SEGURIDAD Y CONFIDENCIALIDAD
+6.1. Certificación/declaración de conformidad con el Esquema Nacional de Seguridad 
+(ENS)
+De conformidad con el artículo 29 “Instrucciones técnicas de seguridad y guías de seguridad” 
+del Real Decreto 3/2010, respecto a la obligatoriedad de cumplimiento de lo dispuesto en las 
+mismas y tomando en consideración la Resolución  de 13 de octubre de 2016, de la Secretaría de 
+Estado de Administraciones Públicas, por la que se aprueba la Instrucción Técnica de Seguridad de 
+conformidad con el Esquema Nacional de Seguridad, donde se establece para el licitador el obligado 
+cumplimiento el Esquema Nacional de Seguridad, el prestador de servicios o soluciones deberá estar 
+en condiciones de exhibir la correspondiente declaración de conformidad con el Real Decreto 
+3/2010, de categoría BÁSICA, de los servicios objeto de la licitación, asumiendo por ello la 
+presente, condición de notificación a los operadores privados que decidan concurrir, su obligación de 
+conformidad. 
+La Empresa Licitadora asume su obligación de cumplir plenamente con el Esquema Nacional 
+de Seguridad, y con  la necesidad  de que sus prestadores y proveedores, dispongan de la  
+correspondiente conformidad con el Real Decreto 3/2010. Considerando la Disposición Transitoria 
+Única de Adecuación de Sistemas, del Real Decreto 951/2015. 
+6.2. Adquisición de productos de seguridad
+De conformidad con lo dispuesto en el artículo 122 de la Ley 9/2017, de 8 de noviembre, en 
+conciliación con el artículo 18 del Real Decreto 3/2010, de 8 de enero, por el que se regula el 
+Esquema Nacional de Seguridad en el ámbito de la Administración Electrónica, junto con el artículo 
+15 del citado, la Empresa Licitadora/Proveedora incluirá referencia precisa, documentada y 
+acreditativa de que los productos de seguridad, servicios, equipos, sistemas, aplicaciones o sus 
+componentes, para que cumplan lo indicado en la medida op.pl.5 sobre componentes certificados, 
+recogida en el apartado 4.1.5 del anexo II del citado Real Decreto 3/2010, de 8 de enero.
+
+--- página 17 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 17/25 
+DP010008.P2.101.01.2
+6.3. Incidentes de seguridad
+La empresa adjudicataria notificará con carácter urgente al Responsable del Contrato la 
+existencia de cualquier incidencia que pudiera afectar a la seguridad de la información, que 
+conociera en el desarrollo de las tareas objeto del presente contrato y que pudieran afectar a la 
+seguridad de los Sistemas de Información del Ayuntamiento de Gijón/Xixón. 
+6.4. Confidencialidad
+En el caso de que los licitadores presenten información o documentación que éstos designen 
+como confidencial (en particular, secretos técnicos o comerciales y aspectos confidenciales de las 
+ofertas) el Ayuntamiento de Gijón/Xixón tratará dicha documentación/información bajo criterios de 
+confidencialidad.
+Así mismo, toda la documentación o información facilitada por el Ayuntamiento de 
+Gijón/Xixón a los licitadores tiene carácter confidencial, debiendo ser tratada por éstos como tal.
+Una vez adjudicado el contrato objeto de la licitación, si el Ayuntamiento de Gijón/Xixón 
+facilitara al adjudicatario información adicional necesaria para la realización de los trabajos, esta 
+deberá ser considerada como confidencial, por lo que tanto él como cualquiera de sus trabajadores, 
+estén o no relacionados con la ejecución del contrato, deberán tratarla como tal, debiendo 
+devolverla al Ayuntamiento de Gijón/Xixón en el momento de finalización del contrato. La empresa 
+adjudicataria no podrá utilizar la información confidencial relacionada con el Ayuntamiento de 
+Gijón/Xixón con otros fines distintos a los indicados, excepto si previamente hubiera obtenido la 
+correspondiente autorización expresa y por escrito del Ayuntamiento de Gijón/Xixón.
+6.5. Tratamiento de datos de carácter personal
+El proveedor deberá velar por la seguridad en el tratamiento de la información, cumpliendo 
+con la normativa vigente contenida en el  Reglamento(UE) 2016/679, de 27 de abril de 2016, 
+relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales 
+y a la libre circulación de estos datos y  la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad 
+de la Información y de comercio electrónico. El Proveedor será el encargado de mantener copias de 
+seguridad y restauración, y garantizar la protección frente a ataques informáticos.
+En particular el proveedor velará por el cumplimiento de la protección de datos personales en 
+los términos recogidos en el apartado 25 “Obligaciones dla empresa adjudicataria en materias de 
+protección de datos” del Cuadro de Características Particulares (CCP) de este contrato.
+Se prohíbe expresamente, a la empresa adjudicataria, salvo autorización expresa del 
+Ayuntamiento de Gijón/Xixón, tratar los datos personales que sean facilitados o generados durante 
+la prestación del servicio en equipos o sistemas que se encuentre ubicados fuera del Espacio 
+Económico Europeo (EEE), lo que constituye una transferencia internacional de datos.
+
+--- página 18 ---
+6.6. Deber de información 
+En cumplimiento de lo establecido en el artículo 13 del Reglamento UE 2016/679, por el que 
+se aprueba el Reglamento General de Protección de Datos,  se informa que los datos de carácter 
+personal facilitados por los interesados en participar en el proceso de contratación objeto de este 
+Pliego o, en su caso, por los que resulten adjudicatarios serán incluidos en los ficheros 
+responsabilidad y titularidad del Ayuntamiento de Gijón/Xixón, cuya finalidad es la gestión del 
+procedimiento de contratación y la gestión económica, fiscal y administrativa. 
+Tales datos podrán ser comunicados a organismos públicos o entidades privadas en los 
+términos y bajo las condiciones previstas en la normativa vigente sobre Protección de Datos.
+Las personas titulares de estos datos podrán ejercitar los derechos de acceso, rectificación, 
+cancelación u oposición en los términos establecidos en la citada Ley mediante comunicación dirigida 
+al Ayuntamiento de Gijón/Xixón.
+7. FINALIZACIÓN DEL CONTRATO
+A la finalización del contrato, el proveedor deberá dejar de prestar el servicio de aplicación web 
+como herramienta de gestión, y pondrá a disposición de la Agencia Local de Promoción Económica y 
+Empleo del Ayuntamiento de Gijón/Xixón, toda la información que se haya generado durante la vida 
+del contrato, la cual es de propiedad municipal. Esta información se devolverá en formato y soporte 
+previamente acordados (normalmente .CSV), y con la documentación suficiente para, en su caso, 
+poder replicar el sistema en otra infraestructura informática.
+Así mismo, a solicitud de la Agencia Local de Promoción Económica y Empleo del Ayuntamiento 
+de Gijón/Xixón, el proveedor informático deberá borrar y acreditar documentalmente, toda la 
+información que hubiera podido almacenar como consecuencia de la ejecución del presente contrato. 
+En cualquier caso, el borrado se deberá hacer dentro de los tres meses desde la finalización del 
+mismo debiendo ser comunicado fehacientemente por parte del proveedor.
+
+--- página 19 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 19/25 
+DP010008.P2.101.01.2
+Anexo I. 
+Csv que tiene la plataforma configurados para su explotación: 
+￿ Usuarios
+Datos personales
+Id usuario N.º Expediente Ext
+Nombre usuario Usuario web
+Email usuario web Cargo usuario
+Apellidos Nombre
+Apellido1 Apellido2
+CP Teléfono usuario
+Whatsapp usuario 1º teléfono comunicaciones
+Email usuario 1º email comunicaciones
+N.º familiares N.º familiares origen
+Estado civil Usuarios creados por operador
+País de nacimiento Nacionalidad
+Género Permiso residencia
+Está colegiado Tarjeta sanitaria
+Tipo documento identificativo DNI/NIE
+Caducidad DNI/NIE Organización
+Situaciones especiales
+Mujeres víctimas de violencia de género Víctimas de terrorismo
+Víctimas de acoso laboral Víctimas de acoso escolar
+Con garantía juvenil Exclusión social
+Certificado de delitos sexuales Solicitantes de protección internacional
+Víctima de trata Víctima de delitos de odio
+Niño, niña o adolescente migrante no acompañado Jóvenes procedentes del sistema de protección de 
+menores
+Sedes
+Sede del usuario
+Entidades, empleados, formadores, emprendedores
+Tipos de usuarios Persona de contacto en la entidad
+CIF de la entidad del contacto Población del empleado
+Derivados desde la entidad Derivados inicial desde la entidad
+
+--- página 20 ---
+Derivados hacia la entidad ¿cómo ha llegado a la entidad?
+Vehículos y carnets
+Tiene vehículo Tipo de vehículo
+Carnet Tiene carnet
+Fechas
+Fecha de expediente o demanda Fecha de expediente
+Fecha de demanda Fecha modelo demanda
+Fecha de caducidad demanda Fecha de respuesta cuestionario demanda
+Fecha envío cuestionario demanda Fecha de demanda formativa
+Fecha de caducidad demanda formativa Fecha de caducidad discapacidad temporal
+Fecha de llegada a España
+Edad
+Edad Edad y género
+Nacionalidad y género Fecha de nacimiento
+Localidad
+Dirección Provincia
+Municipio Población
+Isla Disponibilidad geográfica
+Salario Mínimo
+Unidad familiar
+Observaciones unidad familiar
+Firma RGPD online y presencial
+Fecha firma Web/presencial Fecha firma presencial
+Fecha envío formulario online RGPD Permiso imagen
+Permiso grabación Permiso publicidad
+Documentos
+N.º Documentos gestor N.º visto documentos gestor
+N.º modificación doc gestor Peso doc gestor
+Discapacidad
+Origen de la discapacidad Año de la discapacidad
+Fecha caducidad (temporal) Cumplimentada la información de discapacidad
+Grado de discapacidad Tiene discapacidad nivel usuario
+Tipo de discapacidad Discapacidades
+Observaciones discapacidad Principales condiciones de salud valoradas
+% deficiencia global (BDGP) % limitación en la actividad (BLA)
+% restricciones en la participación (BRP) Trabajos no permitidos por IPT
+Observaciones en demanda Discapacidad permanente
+Movilidad
+Destreza mano dominante Movilidad mano dominante
+Destreza mano no dominante Movilidad mano no dominante
+Comentario mano dominante Movilidad de la mano dominante
+Comentario mano no dominante Movilidad de la mano no dominante
+
+--- página 21 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 21/25 
+DP010008.P2.101.01.2
+Movilidad en general Acceso transporte
+Movilidad en brazos Tiene manos libres
+Movilidad reducida Necesita de tercera persona
+Comentario movilidad Deambulación
+Comentario deambulación
+Autonomía personal
+Posición Manejo del dinero
+Autonomía personal mínima Orientación espacial
+Realizar esfuerzos Habilidades sociales
+Socialización Esfuerzo en KG
+Comentario autonomía personal
+Capacidades físicas
+Capacidad visión Capacidad auditiva
+Capacidad comprensión verbal Capacidad expresión oral
+Capacidad técnica instrumental base Comentario capacidades físicas
+￿ SEPE, prestaciones
+SEPE
+Apuntado al SEPE Tiempo desempleo
+Fecha alta SEPE
+Prestaciones
+Prestaciones activas Prestaciones todas
+Cumplimentada información de prestaciones Cobra prestaciones en la actualidad
+Fin prestación
+￿ Laboral usuarios
+General demanda laboral
+Solicita inscribirse en cualquier oferta
+Puestos
+Puestos de trabajo demanda Puestos no demandados
+Puestos de trabajo experiencia Puestos experiencia (meses)
+Demanda laboral
+Proyecto asignado a demanda laboral Proyecto asignado a demanda laboral referencia externa
+Situación laboral Tipo de jornada
+
+--- página 22 ---
+Disponibilidad horaria ¿sigues buscando empleo?
+¿has encontrado trabajo por otras vías? Observaciones cuestionario situación laboral
+Población demanda Estado demanda laboral
+Experiencia laboral
+Con experiencia Años experiencia laboral
+￿ Formación usuarios
+Cursos
+Cumplimentado el nivel de estudios Algún título sin homologar
+Nivel de estudios Estudios
+Estudios oficiales Estudios complementarios
+Informática
+Tiene conocimientos informáticos
+Idiomas
+Idiomas Tiene idiomas
+Demanda formación
+Solicita inscribirse en cualquier curso Cursos demandados
+Observaciones en demanda formativa Tiene demanda formativa
+￿ Actuaciones e intervenciones
+Actuaciones e intervenciones
+Intervenciones sin actuaciones Población de la intervención
+Usuarios en proyectos
+Usuarios en proyectos Usuarios en proyectos ref externa
+Usuario asignado al proyecto por operador Grupo de catalogación
+Subgrupo de catalogación Población del proyecto
+￿ Ofertas de empleo
+Datos de ofertas de empleo
+N.º ofertas como candidato N.º ofertas como inscrito
+Días trabajados (últimos dos años)
+￿ Cursos
+Datos de cursos
+Prácticas en la entidad N.º convocatorias como candidato
+N.º convocatorias como inscrito
+￿ Citas
+Usuario citas creadas por operador Usuarios con citas asignadas a
+Sede de las citas
+￿ Activación juvenil – Itinerario de activación juvenil
+Puntuación del formulario Grupo de adscripción en activación juvenil
+Año/ edición del programa Estado de participación en la Agencia de Activación
+Tutor/a del usuario/a Motivo de baja/finalización del itinerario
+
+--- página 23 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 23/25 
+DP010008.P2.101.01.2
+Entra a formar para de algún programa propio Fecha de la baja/finalización del itinerario
+Realización de movilidad Inicio de la movilidad
+Observaciones movilidad Finalización del itinerario de la AAJ
+Observaciones
+￿ Autorizaciones y datos complementarios
+Puntuación del formulario Fecha fin de la autorización
+Autorizaciones de la agencia de activación juvenil Fecha fin de la autorización
+Nombre y apellidos del representante legal DNI representante legal
+￿ Empleabilidad
+Puntuación del formulario Indica nivel de empleabilidad
+￿ Gestión administrativa de citas pendientes
+Puntuación del formulario Tutoría solicitada
+Fecha de solicitud observaciones
+￿ Activación Juvenil - Acogida
+Puntuación del formulario Persona citada para información y/o acogida del programa
+Estado de la solicitud Grupo de adscripción
+Año/edición del programa Declara empadronamiento en Gijón
+Declara no estar realizando proceso formativo alguno Interés en movilidad
+Disponibilidad trabajar Formación académica
+Especialidad Curso
+Entidad n.º horas
+Año Curso
+Puesto Empresa
+Año Puesto
+Sector Manifiesta interés en diferentes puntos
+Periodo de desempleo Periodo de inactividad: acciones de formación
+Periodo inactividad: BAE o formación Desarrollo perfil profesional
+Disponibilidad para participar en el proyecto expectativas/motivación en el desarrollo proyecto
+Valoración técnica de participación Observaciones
+￿ Diagnóstico digital
+Indica el diagnóstico digital
+￿ Otros programas
+Erasmus 20-25 (INCREDS) Amelia- Programa mujeres
+
+--- página 24 ---
+Proyecto ALMA UTE Arco Atlántico
+￿ Activación Juvenil – derivaciones próxima edición
+Derivaciones AAJ próxima edición Año/edición del programa
+￿ Amelia- Acogida
+Citada para información y/o acogida Año del programa
+Estado de la solicitud No interesada. Motivo
+Observaciones
+￿ Activación Juvenil – derivaciones próxima edición
+Derivaciones AAJ próxima edición Año/edición del programa
+Información que haría falta para una migración de datos completa:
+Demanda laboral
+Fecha de alta
+Disponibilidad geográfica Jornada laboral disponible
+Tipo de jornada Interesado en teletrabajo solamente
+Poblaciones en las que quiere trabajar Puestos de trabajo deseados
+Interesado en cualquier puesto
+Autoempleo y proyectos asociados
+El usuario acepta trabajos de autoempleo
+Puestos de trabajo que no puede desempeñar debido a alguna incapacidad
+Modifica o añade los puestos
+Demanda formativa
+Disponibilidad geográfica Disponibilidad horaria
+Está interesado en cualquier tipo de formación
+Detalles y habilidades a desarrollar en la formación
+Descripción Modifica o añade la temática de cursos
+Ofertas
+Título de la oferta N.º puestos
+Fecha creación Fecha incorporación
+Fecha máxima inscripción Fecha máxima publicación
+Fecha máxima envío candidaturas Jornada laboral
+% jornada parcial Horario laboral
+Tipo de contrato Cláusulas del contrato
+Contrato con vistas a indefinido Duración de contrato
+Duración periodo prueba Modalidad contrato
+Modalidad selección oferta Empleado de contacto para oferta
+Computable en XML Experiencia mínima
+Meses Rango salaria anual
+Detalle salario Convenio
+Sector Disponibilidad geográfica
+Disponibilidad horaria
+Puestos de trabajo a desempeñar
+
+--- página 25 ---
+Código Seguro de Verificación: 16337427571321060714
+Puede verificar el documento en https://sedeelectronica.gijon.es/csv
+ 
+Datos del expediente: Asunto:
+Nº Exp:48048Q/2026
+Contrato: 01.CDEETIAYTO2026000299
+P2 - Preparación, gestión y adjudicación del contrato 
+AYTO
+Datos del documento:  
+ Emisor: 01006287
+ Fecha Emisor: 22/10/2026
+Contratación de una herramienta informática para la 
+gestión de las personas usuarias de la Agencia Local de 
+Promoción Económica y Empleo del Ayuntamiento de 
+Gijón, por procedimiento simplificado abreviado, con 
+varios criterios de adjudicación (P2: 48048Q/2026)
+Ayuntamiento de Gijón/Xixón
+985 18 11 05 – www.gijon.es
+Pág. 25/25 
+DP010008.P2.101.01.2
+Puestos de trabajo a desempeñar Conocimientos necesarios
+Conocimientos valorables
+Lugar de trabajo
+Selecciona la sede en la que se lleva a cabo la oferta Poblaciones de la oferta
+Criterios personales de búsqueda
+Edad Mínima Edad Máxima
+Género Algún tipo de discapacidad
+Oferta vinculada a personas en riesgo de exclusión Oferta vinculada a víctimas de violencia de género
+Criterios formativos
+Nivel de estudios Cursos realizados
+Cursos informáticos realizados Nivel de Idiomas
+Idiomas Certificados de profesionalidad
+Carnets de conducir
+Necesidad de vehículo propio, para el desarrollo del puesto
+Necesidad de vehículo propio, para acudir al puesto.

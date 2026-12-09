@@ -1,0 +1,1706 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 1 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+SERVICIO DE ASESORÍA EN ESQUEMA NACIONAL DE 
+SEGURIDAD, 
+ANÁLISIS DE VULNERABILIDADES, TEST DE INTRUSIÓN 
+Y AUDITORÍA INTERNA ENS 
+ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 1 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 1 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 2 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 2 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 
+Contenido 
+1. Objeto y alcance del contrato ............................................................................................. 4 
+2. Contexto y justificación ..................................................................................................... 5 
+3. Prescripciones técnicas. Asesoría ENS ................................................................................. 6 
+3.1 Alcance y Dedicación ...................................................................................................... 6 
+3.2 Actividades Incluidas ....................................................................................................... 6 
+3.2.1 Soporte al sistema de gestión ENS ............................................................................. 6 
+3.2.2 Seguimiento normativo y apoyo a la certificación ......................................................... 6 
+3.2.3 Orientación técnica ante incidentes o cambios ............................................................ 6 
+3.3 Entregables — Servicio 1 ................................................................................................. 7 
+4. Prescripciones técnicas — Análisis de vulnerabilidades y test de intrusión ............................... 8 
+4.1 Alcance ......................................................................................................................... 8 
+4.2 Metodología ................................................................................................................... 8 
+4.3 Fases del Servicio ............................................................................................................ 8 
+4.3.1 Planificación del proyecto .......................................................................................... 8 
+4.3.2 Reconocimiento (Information Gathering) .................................................................... 9 
+4.3.3 Reconocimiento de la red (Network Mapping) ............................................................ 9 
+4.3.4 Identificación automática de vulnerabilidades ............................................................... 9 
+4.3.5 Identificación y verificación manual de vulnerabilidades ................................................. 9 
+4.3.6 Pruebas de intrusión (Pentesting) ............................................................................... 9 
+4.4 Herramientas ............................................................................................................... 10 
+4.5 Entregables — Servicio 2 ............................................................................................... 10 
+5. Prescripciones técnicas — Auditoría interna ENS ............................................................... 11 
+5.1 Objeto de la Auditoría .................................................................................................. 11 
+5.2 Fases de la Auditoría ..................................................................................................... 11 
+5.2.1 Preparación de los trabajos ...................................................................................... 11 
+5.2.2 Recopilación de información y documentación ........................................................... 11 
+5.2.3 Planificación de la auditoría ...................................................................................... 11 
+5.2.4 Auditoría documental ............................................................................................. 12 
+5.2.5 Auditoría de verificación y evidencias ........................................................................ 12 
+5.2.6 Plan de acciones correctivas .................................................................................... 12 
+5.3 Informe y Dictamen de Auditoría ................................................................................... 12 
+5.4 Entregables — Servicio 3 ............................................................................................... 13 
+6. Requisitos del equipo de trabajo ....................................................................................... 14 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 2 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 2 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 3 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 3 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 7. Planificación y plazos ........................................................................................................ 15 
+8. Condiciones generales de la prestación .............................................................................. 16 
+8.1 Confidencialidad ........................................................................................................... 16 
+8.2 Propiedad intelectual ..................................................................................................... 16 
+8.4 Coordinación y comunicación ........................................................................................ 16 
+8.5 Subcontratación ........................................................................................................... 16 
+9. Protección de datos ..................................................................................................... 17 
+ 
+ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 3 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 3 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 4 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 4 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 1. Objeto y alcance del contrato 
+El presente Pliego de Prescripciones Técnicas (en adelante, PPT) tiene por objeto definir las 
+condiciones técnicas que deberán cumplir los servicios a contratar por la UNIVERSIDAD DE 
+GRANADA (en adelante, la Universidad) en materia de seguridad de la información, conforme 
+a los requisitos del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema 
+Nacional de Seguridad (ENS). 
+El contrato se adjudicará a una única empresa que deberá prestar de forma integral los tres 
+servicios descritos en el presente PPT, sin posibilidad de subcontratar la totalidad de ninguno 
+de ellos: 
+ 
+Servicio Denominación Descripción resumida 
+Servicio 1 Asesoría ENS Apoyo técnico para el 
+mantenimiento del sistema 
+de gestión de seguridad 
+conforme al ENS. 
+Servicio 2 Análisis de vulnerabilidades 
+y pentesting 
+Análisis externo de 
+vulnerabilidades sobre 5 
+direcciones IP públicas y 
+pruebas de intrusión 
+controladas. 
+Servicio 3 Auditoría interna ENS Auditoría interna de 
+cumplimiento con el R.D. 
+311/2022, con carácter 
+anual, conforme a la guía 
+CCN-CERT IC-01/19. 
+ 
+Los trabajos se realizarán sobre los sistemas de información de la Universidad de Granada 
+incluidos en el alcance de certificación ENS, de acuerdo con su nivel de categorización. La 
+empresa adjudicataria deberá acreditar capacidad técnica suficiente para la prestación 
+conjunta de los tres servicios. 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 4 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 4 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 5 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 5 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+2. Contexto y justificación 
+La Universidad de Granada, como Administración Pública, está obligada a adecuar sus sistemas 
+de información al Esquema Nacional de Seguridad, regulado por el Real Decreto 311/2022, 
+de 3 de mayo. Dicha norma establece la política de seguridad en la utilización de medios 
+electrónicos en el ámbito de la Administración, garantizando la confidencialidad, integridad, 
+disponibilidad, autenticidad y trazabilidad de la información. 
+En el marco del proceso de certificación ENS y de mejora continua del sistema de gestión de 
+seguridad, la Universidad precisa contratar los siguientes servicios especializados de forma 
+conjunta con un único proveedor: 
+• Un servicio de asesoría técnica de apoyo que asesore a los responsables de seguridad 
+en el mantenimiento y actualización del sistema conforme a los requisitos del ENS. 
+• Un servicio de análisis de vulnerabilidades técnicas y pruebas de intrusión sobre las 5 
+direcciones IP públicas de la Universidad, que permita identificar y remediar 
+debilidades antes de que puedan ser explotadas. 
+• Una auditoría interna anual de cumplimiento del ENS, conforme a lo exigido por la 
+guía CCN-CERT IC-01/19, que verifique el grado de implantación de las medidas de 
+seguridad del Anexo II del R.D. 311/2022. 
+La contratación de estos tres servicios con una única empresa especializada garantiza la 
+coherencia técnica de los trabajos, la visión integral del estado de seguridad de la organización 
+y la adecuada coordinación entre las fases de asesoramiento, análisis técnico y auditoría. No 
+obstante, el adjudicatario deberá garantizar la independencia funcional entre el equipo que 
+preste la asesoría y el equipo auditor, de modo que los resultados de la auditoría interna sean 
+objetivos e imparciales. 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 5 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 5 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 6 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 6 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+3. Prescripciones técnicas. Asesoría ENS 
+3.1 Alcance y Dedicación 
+El servicio de asesoría ENS tiene como finalidad proporcionar a la Universidad de Granada un 
+apoyo técnico especializado de carácter puntual para el mantenimiento y actualización del 
+sistema de gestión de seguridad de la información conforme al Esquema Nacional de 
+Seguridad, de acuerdo con el Real Decreto 311/2022. 
+Las sesiones de asesoría se realizarán preferentemente por videoconferencia o de forma 
+presencial en las instalaciones de la Universidad, según se acuerde en cada caso. El 
+adjudicatario designará un técnico de referencia para la atención de las consultas y la 
+coordinación de las sesiones. 
+3.2 Actividades Incluidas 
+La asesoría se destinará, a criterio de la Universidad, a las necesidades que surjan en cada 
+momento en materia de seguridad de la información. Con carácter orientativo, podrán incluir 
+las siguientes actividades: 
+3.2.1 Soporte al sistema de gestión ENS 
+• Consultas técnicas sobre la interpretación y aplicación de los requisitos del R.D. 
+311/2022 y las guías CCN-STIC asociadas. 
+• Revisión puntual de documentos de seguridad: Política de Seguridad, Declaración de 
+Aplicabilidad, normas o procedimientos específicos. 
+• Orientación en la actualización del Análisis y Gestión de Riesgos conforme a MAGERIT 
+o metodología equivalente aceptada por el CCN. 
+• Asesoramiento en la elaboración o revisión del Plan de Tratamiento de Riesgos. 
+3.2.2 Seguimiento normativo y apoyo a la certificación 
+• Información sobre cambios normativos que afecten al ENS y orientación sobre su 
+impacto en el sistema de gestión de la Universidad. 
+• Apoyo en la preparación de documentación para la renovación o mantenimiento del 
+certificado ENS. 
+• Asistencia en la comunicación con el CCN-CERT o entidad certificadora cuando sea 
+necesario. 
+3.2.3 Orientación técnica ante incidentes o cambios 
+• Asesoramiento ante incidentes de seguridad que requieran interpretación normativa 
+o ajuste de controles ENS. 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 6 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 6 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 7 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 7 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ • Orientación técnica ante cambios en la infraestructura o servicios que puedan afectar 
+al alcance ENS. 
+3.3 Entregables — Servicio 1 
+El adjudicatario proporcionará, al término de cada sesión de asesoría, un breve acta o informe 
+de la consulta atendida, con las conclusiones y recomendaciones derivadas.  
+ 
+Entregable Descripción Periodicidad 
+Acta/informe de sesión Resumen de la consulta, 
+conclusiones y 
+recomendaciones 
+Tras cada sesión 
+Informe anual de asesoría Consultas anuales, materias 
+tratadas y recomendaciones 
+pendientes 
+Anual 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 7 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 7 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 8 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 8 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+4. Prescripciones técnicas — Análisis de vulnerabilidades y test de 
+intrusión 
+4.1 Alcance 
+Este servicio tiene por objeto la realización de un análisis de vulnerabilidades externo y 
+pruebas de intrusión (pentesting) sobre cinco (5) direcciones IP públicas pertenecientes a la 
+Universidad de Granada, que serán facilitadas al adjudicatario al inicio del proyecto. 
+Las pruebas se ejecutarán desde el exterior de la red corporativa, adoptando el punto de vista 
+de un atacante externo sin conocimiento previo de la infraestructura (metodología de Caja 
+Negra), salvo las direcciones IP indicadas. El objetivo es identificar vulnerabilidades técnicas, 
+evaluar la capacidad de detección y respuesta ante ataques simulados, y proponer las medidas 
+correctivas necesarias. 
+El Esquema Nacional de Seguridad establece el análisis de vulnerabilidades como medida de 
+seguridad obligatoria, que debe realizarse antes de la puesta en servicio de los sistemas y de 
+forma periódica en lo sucesivo. 
+4.2 Metodología 
+Los trabajos se basarán en las siguientes metodologías de referencia del sector: 
+• OSSTMM (Open Source Security Testing Methodology Manual): metodología de 
+referencia para pruebas de seguridad de sistemas, redes y comunicaciones. 
+• OWASP (Open Web Application Security Project): guías y metodologías para la 
+evaluación de seguridad en aplicaciones web. 
+El adjudicatario podrá complementar estas metodologías con otras reconocidas 
+internacionalmente (PTES, NIST SP 800-115, etc.), justificándolo en la oferta técnica. 
+4.3 Fases del Servicio 
+4.3.1 Planificación del proyecto 
+El adjudicatario elaborará un Plan de Proyecto previo al inicio de las pruebas, que incluirá las 
+fases y fechas previstas, las autorizaciones necesarias y los interlocutores designados. El plan 
+deberá ser revisado y aprobado por la Universidad antes de iniciar los trabajos. Se firmará un 
+documento de autorización expresa para la realización de las pruebas. 
+ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 8 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 8 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 9 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 9 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 4.3.2 Reconocimiento (Information Gathering) 
+Recopilación de información públicamente disponible sobre la organización, relevante desde 
+el punto de vista de un atacante, mediante medios no técnicos (buscadores, redes sociales) y 
+técnicos (DNS, WHOIS, DIG). Incluirá como mínimo: 
+• Localización de la organización en la Web y en repositorios públicos. 
+• Análisis del Sistema de Nombres de Dominio (DNS) y transferencias de zona. 
+• Búsqueda de información del registrador y bloque de IPs. 
+• Comprobación de presencia en listas negras de spam y reputación de IPs. 
+• Búsqueda de históricos de los sistemas en servicios de archivo. 
+• Búsqueda en motores de indexación especializados (Shodan, Censys, etc.). 
+• Enumeración de cuentas de correo electrónico corporativas. 
+4.3.3 Reconocimiento de la red (Network Mapping) 
+Análisis de las cinco máquinas objetivo mediante barrido de red con Nmap u herramienta 
+equivalente, identificando puertos abiertos, servicios y versiones ofrecidos, y tipo y versión 
+del sistema operativo en cada IP auditada. 
+4.3.4 Identificación automática de vulnerabilidades 
+A partir de la información obtenida se configurará una herramienta de análisis automatizado 
+de vulnerabilidades (GVM/Greenbone Vulnerability Manager u equivalente de reconocido 
+prestigio) para detectar fallos de configuración, versiones desactualizadas de software y 
+vulnerabilidades conocidas, mediante análisis sobre los puertos TCP/IP y los servicios 
+identificados. 
+4.3.5 Identificación y verificación manual de vulnerabilidades 
+Complementariamente al análisis automatizado, el equipo realizará una verificación manual 
+con dos objetivos: identificar vulnerabilidades no detectadas por medios automáticos, y 
+confirmar que las detectadas automáticamente no son falsos positivos. Si durante la ejecución 
+se identificase una vulnerabilidad de especial gravedad, se comunicará de forma inmediata al 
+responsable designado por la Universidad. 
+4.3.6 Pruebas de intrusión (Pentesting) 
+Explotación controlada y coordinada de las vulnerabilidades identificadas, incluyendo: 
+comprobación de exploits sobre los servicios detectados; análisis de vulnerabilidades web 
+(XSS, inyección SQL, etc.); identificación de contraseñas débiles o credenciales por defecto; 
+e intentos de acceso no autorizado a sistemas mediante las vulnerabilidades localizadas. Todas 
+las pruebas se realizarán de forma coordinada y con aprobación previa de los responsables de 
+la Universidad. Se prevé una dedicación máxima de una jornada para esta fase. 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 9 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 9 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 10 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 10 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+4.4 Herramientas 
+El adjudicatario utilizará como mínimo las siguientes herramientas: 
+ 
+Herramienta Finalidad 
+Nmap Descubrimiento de red, escaneo de 
+puertos e identificación de servicios y 
+sistemas operativos. 
+Greenbone Vulnerability Manager (GVM) Escáner de vulnerabilidades automatizado 
+con soporte de pruebas autenticadas y no 
+autenticadas y actualizaciones diarias. 
+OWASP ZAP (Zed Attack Proxy) Identificación de vulnerabilidades en 
+aplicaciones web, de forma automática y 
+manual. 
+Metasploit Framework Plataforma para pruebas de penetración, 
+búsqueda y ejecución de exploits. 
+Podrán utilizarse herramientas adicionales justificadas en la oferta técnica. 
+4.5 Entregables — Servicio 2 
+ 
+Entregable Descripción 
+Plan de Proyecto aprobado Documento de planificación con fases, 
+fechas y autorizaciones firmadas. 
+Modelo de autorización Documento de autorización expresa para la 
+realización de las pruebas, firmado por 
+ambas partes. 
+Informe de análisis de vulnerabilidades y 
+pruebas de intrusión 
+Resultados del análisis, descripción técnica 
+de cada vulnerabilidad con nivel de 
+criticidad, evidencias y acciones correctivas 
+propuestas con priorización. 
+Resumen ejecutivo Síntesis orientada a la dirección con 
+valoración global del nivel de seguridad y 
+recomendaciones principales. 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 10 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 10 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 11 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 11 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 5. Prescripciones técnicas — Auditoría interna ENS 
+5.1 Objeto de la Auditoría 
+El objeto de este servicio es la realización de una auditoría interna de cumplimiento del 
+Esquema Nacional de Seguridad, conforme a los criterios establecidos en el Real Decreto 
+311/2022 y en la guía CCN-CERT IC-01/19, que regula los criterios generales de auditoría y 
+certificación del ENS. 
+La auditoría tiene por finalidad determinar el grado de cumplimiento de los requisitos del R.D. 
+311/2022 aplicables a los sistemas de información de la Universidad en base a su 
+categorización, con especial atención a los requisitos nuevos o modificados, de manera que 
+pueda establecerse un plan de acción previo a la renovación del certificado. La auditoría 
+interna deberá realizarse con periodicidad mínima anual. 
+El adjudicatario garantizará la independencia funcional del equipo auditor asignado a este 
+servicio respecto del personal que preste la asesoría ENS (Servicio 1), de modo que los 
+resultados sean objetivos e imparciales. 
+5.2 Fases de la Auditoría 
+5.2.1 Preparación de los trabajos 
+Al inicio se celebrará una reunión de lanzamiento (presencial o por videoconferencia) para 
+presentar el equipo auditor, definir el objetivo y alcance, aprobar la planificación y establecer 
+responsabilidades y comunicaciones. En esta reunión se fijarán las fechas de las sesiones de 
+trabajo necesarias para la toma de información y verificación. 
+5.2.2 Recopilación de información y documentación 
+El equipo auditor recopilará la documentación existente en materia de seguridad de la 
+información, incluyendo como mínimo: 
+• Organigrama de la organización y roles de seguridad. 
+• Catálogo y descripción de los servicios en el alcance de la auditoría. 
+• Infraestructura que da soporte a la gestión de la información. 
+• Legislación aplicable en materia de seguridad de la información. 
+• Normas y procedimientos de seguridad de la información vigentes. 
+• Documento de Seguridad en materia de Protección de Datos de Carácter Personal. 
+Asimismo, se recabará información sobre los activos de información (ficheros, bases de datos, 
+documentos, procedimientos), activos físicos (hardware, edificios, periféricos) y activos 
+software (sistemas operativos, aplicaciones, software de terceros). 
+5.2.3 Planificación de la auditoría 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 11 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 11 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 12 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 12 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ El equipo auditor elaborará el Plan de Auditoría con anterioridad a la ejecución. Incluirá: 
+objeto y alcance; actividades, áreas y departamentos auditados; cronograma orientado al ciclo 
+PDCA; y fechas, lugar y duración prevista de cada actividad. El plan se enfocará primero en 
+verificar la conformidad documental con las normas de referencia y, a continuación, en 
+comprobar la efectiva aplicación de los procedimientos en la organización. 
+ 
+5.2.4 Auditoría documental 
+El equipo auditor revisará la totalidad de los documentos de soporte al cumplimiento del ENS, 
+verificando su adecuación al R.D. 311/2022. La revisión abarcará como mínimo: 
+• Política de Seguridad de la Información. 
+• Inventario de Activos. 
+• Análisis y Gestión de Riesgos. 
+• Declaración de Aplicabilidad. 
+• Plan de Tratamiento de Riesgos. 
+• Conjunto de normas, procedimientos e instrucciones técnicas de seguridad de la 
+información. 
+5.2.5 Auditoría de verificación y evidencias 
+Verificación de la correcta implantación de los procedimientos de seguridad, desarrollada en 
+los siguientes pasos: 
+• Reunión de apertura: exposición de objetivos y organización de la auditoría. 
+• Recopilación y verificación de evidencias: comprobación de la aplicación de 
+procedimientos solicitando evidencias a los interlocutores designados. 
+• Generación de hallazgos: identificación de desviaciones y comunicación progresiva de 
+deficiencias al personal interesado. 
+• Preparación de conclusiones: elaboración de resumen de aspectos revisados y 
+hallazgos principales para la reunión de cierre. 
+• Reunión de cierre: presentación de conclusiones y resolución de dudas sobre el 
+proceso de auditoría. 
+5.2.6 Plan de acciones correctivas 
+Una vez finalizada la auditoría, el adjudicatario propondrá un plan de acciones correctivas en 
+respuesta a las no conformidades detectadas, con análisis de causas, acciones necesarias, 
+responsables propuestos y plazos de resolución. 
+5.3 Informe y Dictamen de Auditoría 
+El informe de auditoría reflejará el resultado de todos los controles auditados —conformes y 
+no conformes— con referencia a los elementos y evidencias analizados, garantizando la 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 12 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 12 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 13 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 13 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ trazabilidad entre resultado, procedimientos y registros. Incluirá como mínimo: áreas y 
+departamentos auditados; fecha de realización; hallazgos encontrados (no conformidades 
+mayores, menores y observaciones); oportunidades de mejora; documentación y evidencias 
+utilizadas; y recomendaciones para la subsanación de desviaciones. 
+El dictamen final será uno de los tres siguientes: 
+ 
+Dictamen Condición 
+FAVORABLE Cuando no se evidencie ninguna No 
+Conformidad Mayor ni No Conformidad 
+Menor. 
+FAVORABLE CON NO 
+CONFORMIDADES 
+Cuando se evidencien No Conformidades 
+Menores y/o No Conformidades Mayores 
+subsanables mediante Plan de Acciones 
+Correctivas. 
+DESFAVORABLE Cuando exista un número significativo de 
+No Conformidades Mayores cuya solución 
+no pueda evidenciarse mediante Plan de 
+Acciones Correctivas, requiriéndose 
+auditoría extraordinaria in situ. 
+ 
+El proceso concluirá con una sesión online de presentación de resultados a los responsables 
+de la Universidad encargados de aplicar las medidas correctivas. 
+5.4 Entregables — Servicio 3 
+ 
+Entregable Descripción 
+Plan de Auditoría Documento de planificación previo a la 
+ejecución, con alcance, cronograma y 
+metodología. 
+Informe de Auditoría Interna ENS Informe completo con hallazgos, evidencias, 
+dictamen y recomendaciones. 
+Plan de Acciones Correctivas Acciones propuestas para la resolución de 
+las no conformidades, con responsables y 
+plazos. 
+Presentación ejecutiva de resultados Sesión online de presentación de 
+resultados a la dirección de la Universidad. 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 13 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 13 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 14 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 14 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+6. Requisitos del equipo de trabajo 
+La empresa adjudicataria deberá disponer de los perfiles técnicos necesarios para la prestación 
+integral de los tres servicios. Se exige la siguiente acreditación mínima para los profesionales 
+asignados: 
+ 
+Requisito Asesoría ENS 
+(Servicio 1) 
+Pentesting 
+(Servicio 2) 
+Auditoría Interna 
+(Servicio 3) 
+Titulación Grado / Ingeniería 
+en TIC 
+Grado / Ingeniería 
+en TIC 
+Grado / Ingeniería 
+en TIC 
+Certificación Auditor Interno ISO 
+27001. Se valorará 
+Lead Implementer 
+ISO 27001. 
+Auditor Interno ISO 
+27001. Se valorará 
+CEH, OSCP u 
+equivalente. 
+Auditor Interno ISO 
+27001. Se valorará 
+Lead Auditor ISO 
+27001. 
+Experiencia mínima 5 años en SGSI / 
+ENS 
+2 años en análisis de 
+vulnerabilidades y 
+pentesting 
+5 años en SGSI / 
+ENS 
+Conocimientos 
+RGPD 
+Sí (RGPD – 
+LOPDD) 
+Sí (RGPD – 
+LOPDD) 
+Sí (RGPD – 
+LOPDD) 
+Independencia — Independiente del 
+equipo auditor 
+Independiente del 
+equipo de asesoría 
+ 
+El adjudicatario deberá acreditar el cumplimiento de los requisitos anteriores mediante 
+titulaciones, certificados y referencias de proyectos similares, tanto a nivel de empresa como 
+de los profesionales concretos asignados al contrato. La empresa deberá garantizar en todo 
+momento la disponibilidad de los perfiles comprometidos durante la vigencia del contrato. 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 14 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 14 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 15 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 15 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+7. Planificación y plazos  
+El plazo de ejecución del contrato será el establecido en el Pliego de Cláusulas Administrativas 
+Particulares (PCAP). A efectos orientativos, se indican los plazos máximos para la ejecución 
+de cada servicio: 
+ 
+Servicio Hito Plazo máximo desde 
+orden de inicio 
+Servicio 1 Designación de técnico de 
+referencia 
+5 días hábiles 
+Servicio 1 Disponibilidad para primera 
+sesión de asesoría 
+10 días hábiles 
+Servicio 1 Informe anual de asesoría Dentro del mes siguiente al 
+cierre de cada anualidad 
+Servicio 2 Plan de Proyecto aprobado 15 días hábiles 
+Servicio 2 Ejecución de pruebas 30 días hábiles desde 
+aprobación del Plan 
+Servicio 2 Informe preliminar de 
+resultados 
+10 días hábiles tras 
+finalización de pruebas 
+Servicio 2 Informe definitivo 5 días hábiles tras 
+resolución de alegaciones 
+Servicio 3 Plan de Auditoría aprobado 15 días hábiles 
+Servicio 3 Ejecución de la auditoría Según planificación acordada 
+Servicio 3 Informe borrador de 
+auditoría 
+15 días hábiles tras 
+finalización de la auditoría 
+Servicio 3 Informe definitivo y 
+presentación 
+10 días hábiles tras 
+resolución de alegaciones 
+ 
+Los plazos anteriores podrán modificarse de mutuo acuerdo cuando concurran causas 
+justificadas debidamente documentadas y aceptadas por el órgano de contratación. 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 15 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 15 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 16 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 16 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  
+8. Condiciones generales de la prestación 
+8.1 Confidencialidad 
+Toda la información a la que el adjudicatario tenga acceso en el desarrollo de los trabajos 
+tendrá carácter estrictamente confidencial. El adjudicatario suscribirá un Acuerdo de 
+Confidencialidad (NDA) antes del inicio de los trabajos, cuya obligación se extenderá tras la 
+finalización del contrato por un período mínimo de cinco (5) años. La información obtenida 
+no podrá utilizarse para fines distintos a los del contrato ni cederse a terceros sin autorización 
+expresa de la Universidad. 
+8.2 Propiedad intelectual 
+Todos los informes, documentos, análisis y demás productos generados serán propiedad 
+exclusiva de la Universidad de Granada, quien dispondrá de plena libertad para su uso, 
+reproducción y distribución interna. 
+8.4 Coordinación y comunicación 
+El adjudicatario designará un Director de Proyecto como interlocutor único con la 
+Universidad. La Universidad designará un Responsable Técnico del contrato para el 
+seguimiento y supervisión de los trabajos. Se establecerán reuniones de seguimiento en los 
+hitos clave de cada servicio. 
+8.5 Subcontratación 
+No se admitirá la subcontratación de la totalidad de ninguno de los tres servicios. La 
+subcontratación parcial deberá ajustarse a lo establecido en la Ley 9/2017, de 8 de noviembre, 
+de Contratos del Sector Público. El adjudicatario principal mantendrá la responsabilidad 
+íntegra ante la Universidad por la correcta ejecución del contrato. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 16 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 16 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 17 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 17 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 9. Protección de datos 
+ 
+ACUERDO DE ENCARGADO DEL TRATAMIENTO DE DATOS PERSONALES 
+POR CUENTA DE LA UNIVERSIDAD DE GRANADA 
+ 
+El presente acuerdo de encargado del tratamiento de datos personales y las obligaciones 
+en el establecidas, así como su correspondiente Anexo de “Tratamiento de Datos Personales” 
+constituyen el contrato de encargo de tratamiento entre la Universidad de Granada y el 
+adjudicatario del contrato, a que hace referencia el artículo 28.3  del Reglamento (UE) 
+2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 relativo a la 
+protección de las personas físicas en lo que respecta al tratamiento de datos personales.  
+ 
+Normativa. 
+De conformidad con la Disposición adicional 25ª de la Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las 
+Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero 
+de 2014, los contratos que impliquen el tratamiento de datos de carácter personal deberán 
+respetar en su integridad el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo 
+de 27 de abril de 2016 relativo a la protección de las personas físicas en lo que respecta al 
+tratamiento de datos personales (RGPD), y la normativa complementaria (la Ley Orgánica 
+3/2018, de 5 de diciembre, de Protección de Datos de Carácter Personal y garantía de los 
+derechos digitales (LOPDGDD)). 
+ 
+Tratamiento de datos. 
+Para el cumplimiento del objeto de este contrato, el adjudicatario deberá tratar los datos 
+personales de los cuales la Universidad de Granada es Responsable del Tratamiento (en 
+adelante RESPONSABLE) de la manera que se especifica en el Anexo a este acuerdo, 
+denominado “Tratamiento de Datos Personales”.  
+Ello conlleva que el adjudicatario actúe en calidad de Encargado del Tratamiento (en 
+adelante ENCARGADO) y, por tanto, tiene el deber de cumplir con la normativa vigente en 
+cada momento, tratando y protegiendo debidamente los Datos Personales. 
+Por tanto, sobre la Universidad de Granada recaen las responsabilidades del Responsable 
+del Tratamiento y sobre el adjudicatario las de Encargado de Tratamiento. Si el adjudicatario 
+destinase los datos a otra finalidad, los comunicara o los utilizara incumpliendo las 
+estipulaciones del contrato y/o la normativa vigente, será considerado también como 
+responsable del Tratamiento, respondiendo de las infracciones en que hubiera incurrido 
+personalmente. 
+La Universidad de Granada es Responsable del tratamiento de datos personales objeto de 
+este contrato conforme lo dispuesto en el Reglamento (UE) 2016/679, de 27 de abril de 2016 
+(RGPD- Reglamento General de Protección de Datos europeo).  
+ 
+La duración de este contrato de protección de datos estará vinculada al tiempo 
+establecido en dicho contrato de servicios, no siendo las obligaciones y prestaciones 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 17 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 17 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 18 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 18 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ contenidas en este contrato retribuibles de forma distinta de lo previsto en el contrato de servicios.  
+Para el cumplimiento de dichos servicios, al ENCARGADO le resulta necesario el acceso 
+y tratamiento de los datos personales responsabilidad del RESPONSABLE. El acceso a esos 
+datos no se considerará comunicación de datos cuando se cumpla lo previsto en el artículo 
+28 del Reglamento (UE) 2016/679, de 27 de abril de 2016 (Reglamento General de Protección 
+de Datos europeo, en adelante, RGPD).  
+Que en cumplimiento de lo dispuesto en el artículo 28 del RGPD, el ENCARGADO 
+ofrece suficientes garantías para implementar políticas técnicas y organizativas apropiadas para 
+aplicar las medidas de seguridad que establece la normativa vigente y proteger los derechos 
+de los interesados, por lo cual ambas partes RESPONSBLE Y ENCARGADO convienen las 
+siguientes  
+ 
+INSTRUCCIONES PARA EL TRATAMIENTO DE DATOS 
+ 
+1. Objeto, naturaleza y finalidad del encargo  
+ 
+El tratamiento de datos será el descrito en el apartado 1 del anexo “Tratamiento de Datos 
+Personales”.  
+Sin perjuicio de lo previsto en las siguientes estipulaciones, el Anexo “Tratamiento de 
+Datos Personales” describe en detalle los datos personales a proteger, así como el 
+tratamiento a realizar y las medidas a implementar por el ENCARGADO. 
+Las operaciones de tratamiento autorizadas serán las estrictamente necesarias para 
+alcanzar la finalidad del encargo.  
+ 
+2. Tipo de datos personales y categoría de interesados  
+ 
+Que la Universidad de Granada, en el marco del expediente de contratación denominado 
+“SERVICIO DE ASESORÍA EN ESQUEMA NACIONAL DE SEGURIDAD, ANÁLISIS DE 
+VULNERABILIDADES, TEST DE INTRUSIÓN Y AUDITORÍA INTERNA”, autoriza a el 
+tratamiento de los datos personales contenidos en la misma con el fin de prestar el servicio 
+objeto del presente contrato. 
+ 
+ 
+3. Obligaciones y derechos del RESPONSABLE 
+ 
+El RESPONSABLE garantiza que los datos facilitados al ENCARGADO se han obtenido 
+lícitamente y que son adecuados, pertinentes y limitados a los fines del tratamiento.  
+El RESPONSABLE pondrá a disposición del ENCARGADO cuanta información sea 
+necesaria para ejecutar las prestaciones objeto del encargo.  
+El RESPONSABLE advierte al ENCARGADO que, si determina por su cuenta los fines y 
+los medios del tratamiento, será considerado Responsable del tratamiento y estará sujeto a 
+cumplir las disposiciones de la normativa vigente aplicables como tal. 
+ 
+4. Obligaciones y derechos del ENCARGADO  
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 18 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 18 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 19 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 19 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ El ENCARGADO se obliga a respetar todas las obligaciones que pudieran corresponderle como encargado del tratamiento conforme lo dispuesto en la normativa vigente y cualquier 
+otra disposición o regulación que le fuera igualmente aplicable.  
+ 
+El ENCARGADO se obliga a tratar los datos personales de conformidad con los criterios 
+de seguridad y el contenido previsto en el artículo 32 del RGPD, así como observar y adoptar 
+las medidas técnicas y organizativas de seguridad necesarias o convenientes para asegurar la 
+confidencialidad, secreto e integridad de los datos Personales a los que tenga acceso.  
+ 
+El ENCARGADO no destinará, aplicará o utilizará los datos a los que tenga acceso para 
+un fin distinto al encargo o que suponga el incumplimiento de este contrato.  
+ 
+El ENCARGADO pondrá a disposición del RESPONSABLE la información necesaria para 
+demostrar el cumplimiento del contrato, permitiendo las inspecciones y auditorías necesarias 
+para evaluar el tratamiento.  
+ 
+5. Personal autorizado para realizar el tratamiento  
+ 
+El ENCARGADO se obliga a mantener la más absoluta confidencialidad sobre los datos 
+personales a los que tenga acceso para la ejecución del contrato así como sobre los que 
+resulten de su tratamiento, cualquiera que sea el soporte en el que se hubieren obtenido. 
+ 
+El ENCARGADO garantiza que el personal autorizado para realizar el tratamiento se ha 
+comprometido de forma expresa y por escrito a respetar la confidencialidad de los datos o 
+que está sujeto a una obligación legal de confidencialidad de naturaleza estatutaria. 
+ 
+El ENCARGADO tomará medidas para garantizar que cualquier persona que actúe bajo 
+su autoridad y tenga acceso a datos personales sólo pueda tratarlos siguiendo las instrucciones 
+del RESPONSABLE o esté obligada a ello en virtud de la legislación vigente.  
+ 
+El ENCARGADO garantiza que el personal autorizado para realizar el tratamiento ha 
+recibido la formación necesaria para asegurar que no se pondrá en riesgo la protección de 
+datos personales. La información recogida y manejada en la ejecución de este contrato está 
+sometida al secreto estadístico. 
+ 
+6. Delegado de Protección de Datos y representantes del ENCARGADO 
+ 
+El ENCARGADO se compromete a nombrar un Delegado de Protección de Datos, en 
+caso de que sea necesario según el RGPD, y comunicarlo a la Agencia Española de Protección 
+Datos, también cuando la designación sea voluntaria, así como la identidad y datos de contacto 
+de la(s) persona(s) física(s) designada(s) como sus representante(s) a efectos de protección 
+de los datos personales (representantes del Encargado de Tratamiento), responsable(s) del 
+cumplimiento de la regulación del tratamiento de Datos Personales, en las vertientes 
+legales/formales y en las de seguridad.  
+ 
+7. Medidas de seguridad  
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 19 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 19 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 20 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 20 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  El ENCARGADO manifiesta estar al corriente en lo que concierne a las obligaciones 
+derivadas de la normativa de protección de datos, especialmente en lo que se refiere a la 
+implantación de las medidas de seguridad para las diferentes categorías de datos y de 
+tratamiento establecidas en el artículo 32 del RGPD. 
+ 
+El ENCARGADO garantiza que se implementarán adecuadamente dichas medidas de 
+seguridad y cooperará con el RESPONSABLE para avalar su cumplimiento.  
+ 
+El RESPONSABLE realizará un análisis de los posibles riesgos derivados del tratamiento 
+para determinar las medidas de seguridad apropiadas para garantizar la seguridad de la 
+información tratada y los derechos de los interesados y, si determinara que existen riesgos, 
+trasladará al ENCARGADO un informe con la evaluación de impacto para que proceda a la 
+implementación de medidas adecuadas para evitarlos o mitigarlos. 
+ 
+El ENCARGADO, por su parte, deberá analizar los posibles riesgos y otras circunstancias 
+que puedan incidir en la seguridad que le sean atribuibles, debiendo informar, si los hubiere, 
+al RESPONSABLE para evaluar su impacto.  
+ 
+De todas formas, el ENCARGADO garantiza que, teniendo en cuenta el estado de la 
+técnica, los costes de aplicación y la naturaleza, el alcance, el contexto y los fines del 
+tratamiento, implementará medidas técnicas y organizativas apropiadas para garantizar un 
+nivel de seguridad adecuado al riesgo que entrañe el tratamiento, que en su caso incluya, entre 
+otros:  
+• Seudonimización y cifrado de datos personales. Garantizar la confidencialidad, integridad, 
+disponibilidad y resiliencia permanentes de los sistemas y servicios de tratamiento.  
+• Restaurar la disponibilidad y el acceso a datos de forma rápida en caso de incidente físico 
+o técnico.  
+• Procedimientos de verificación, evaluación y valoración regulares de la eficacia de las 
+medidas técnicas y organizativas para garantizar la seguridad del tratamiento.  
+ 
+8. Violación de la seguridad  
+ 
+De conformidad con el artículo 33 RGPD, las violaciones de seguridad de los datos a cargo 
+del ENCARGADO de las que tenga conocimiento deberán comunicarse al RESPONSABLE 
+de forma inmediata, y a más tardar en el plazo de 48 horas, juntamente con toda la información 
+relevante para la documentación y comunicación de la incidencia o cualquier fallo en su 
+sistema de tratamiento y gestión de la información que haya tenido o pueda tener que ponga 
+en peligro la seguridad de los Datos Personales, su integridad o su disponibilidad, así como 
+cualquier posible vulneración de la confidencialidad como consecuencia de la puesta en 
+conocimiento de terceros de los datos e informaciones obtenidos durante la ejecución del 
+contrato. No será necesaria la notificación cuando sea improbable que comporte un riesgo 
+para los derechos y las libertades de las personas físicas.  
+ 
+La notificación de una violación de seguridad deberá contener, como mínimo, la siguiente 
+información:  
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 20 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 20 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 21 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 21 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ • Categorías y el número aproximado de interesados afectados.  
+• Categorías y el número aproximado de registros de datos afectados. Posibles 
+consecuencias.  
+• Medidas adoptadas o propuestas para remediar o mitigar los efectos.  
+• Datos de contacto donde pueda obtenerse más información (DPD, responsable de 
+seguridad, etc.). 
+ 
+9. Comunicación de los datos a terceros  
+ 
+El ENCARGADO no podrá comunicar los datos a otros destinatarios, salvo que hubiera 
+obtenido una autorización previa y por escrito del RESPONSABLE; la cual, de existir, se 
+anexará al presente contrato.  
+ 
+La transmisión de datos a Autoridades en el ejercicio de sus funciones públicas no es 
+consideradas comunicaciones de datos, por lo que no se precisará de la autorización del 
+RESPONSABLE si dichas transmisiones son necesarias para alcanzar la finalidad del encargo. 
+ 
+10. Transferencias internacionales de datos  
+ 
+El ENCARGADO se compromete a tratar los datos personales dentro del Espacio 
+Económico Europeo u otro espacio considerado por la normativa aplicable como de seguridad 
+equivalente, no tratándolos fuera de este espacio ni directamente ni a través de cualesquiera 
+subcontratistas, salvo que esté obligado a ello en virtud del Derecho de la Unión o del Estado 
+miembro que le resulte de aplicación  o que hubiera obtenido una autorización previa y por 
+escrito del RESPONSABLE; la cual, de existir, se anexará al presente contrato.  
+ 
+En el caso de que, por causa de Derecho nacional o de la Unión Europea, el 
+ENCARGADO se vea obligado a llevar a cabo alguna transferencia internacional de datos, 
+informará por escrito al RESPONSABLE de esa exigencia legal, con antelación suficiente a 
+efectuar el tratamiento, y garantizará el cumplimiento de cualesquiera requisitos legales que 
+sean aplicables al RESPONSABLE, salvo que el Derecho aplicable lo prohíba por razones 
+importantes de interés público  
+ 
+ 
+ 
+11. Subcontratación del tratamiento de datos  
+ 
+El ENCARGADO no podrá subcontratar a un tercero la realización de ningún tratamiento 
+de datos que le hubiera encomendado el RESPONSABLE, salvo que hubiera obtenido de éste 
+una autorización previa y por escrito para ello; la cual, de existir, se anexará al presente 
+contrato.  
+ 
+En todo caso, para autorizar la subcontratación, es requisito imprescindible que se 
+cumplan las siguientes condiciones:  
+Que el tratamiento de datos personales por parte del subcontratista se ajuste a la legalidad 
+vigente, lo contemplado en este acuerdo y a las instrucciones del RESPONSABLE.  
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 21 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 21 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 22 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 22 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ Que el ENCARGADO y la empresa subcontratista formalicen un contrato de encargo de tratamiento de datos en términos no menos restrictivos a los previstos en el presente, el cual 
+será puesto a disposición del RESPONSABLE a su mera solicitud para verificar su existencia 
+y contenido.  
+ 
+En el marco de una subcontratación, siempre que la misma esté autorizada previamente 
+por el RESPONSABLE, si el subcontratista del ENCARGADO DEL TRATAMIENTO está 
+situado en un país fuera del ámbito de la UE/EEE y en un país que no tiene declarado el nivel 
+adecuado de protección de datos personales por la Comisión Europea será necesario que se 
+otorguen las autorizaciones pertinentes y/o firmar las cláusulas estándar aprobadas por la 
+Comisión Europea para estos casos. El ENCARGADO se abstendrá de realizar la 
+transferencia internacional de datos requerida hasta que no se hayan obtenido las garantías 
+adecuadas. 
+ 
+12. Resultados obtenidos  
+ 
+Todos los estudios y documentos elaborados en ejecución del presente contrato serán 
+de propiedad de la Universidad de Granada.  
+ 
+Todos los datos manejados en ejecución de este contrato, el resultado de las tareas 
+realizadas a su amparo y el soporte o soportes empleados para su ejecución serán propiedad 
+de la Universidad de Granada, sin que pueda conservar una copia o utilizarlos para fines 
+distintos a los que figuran en este contrato.  
+ 
+ 
+13. Derechos de los interesados  
+ 
+El ENCARGADO creará, siempre que sea posible y teniendo cuenta la naturaleza del 
+tratamiento, las condiciones técnicas y organizativas necesarias para asistir al RESPONSABLE 
+en su obligación de responder las solicitudes de los derechos del interesado.  
+ 
+En el caso que el ENCARGADO reciba una solicitud para el ejercicio de dichos derechos 
+(de acceso, rectificación, supresión y oposición, limitación del tratamiento, portabilidad de 
+datos y, si fuera el caso, a no ser objeto de decisiones individualizadas automatizadas, u otros 
+reconocidos por la normativa aplicable, éste debe comunicarlo al RESPONSABLE con la 
+mayor prontitud. La comunicación debe hacerse de forma inmediata mediante correo 
+electrónico a protecciondedatos@ugr.es y en ningún caso más allá de los 3 días laborables 
+siguientes al de la recepción del ejercicio de derecho, juntamente, en su caso, con la 
+documentación y otras informaciones que puedan ser relevantes para resolver la solicitud que 
+obre en su poder, e incluyendo la identificación fehaciente de quien ejerce el derecho. Asistirá 
+al RESPONSABLE, siempre que sea posible, para que ésta pueda cumplir y dar respuesta a los 
+ejercicios de derechos.  
+ 
+Cuando los datos sean tratados exclusivamente con los sistemas del ENCARGADO, 
+deberá resolver, por cuenta del RESPONSABLE, y dentro del plazo establecido, las solicitudes 
+recibidas para el ejercicio de los derechos del interesado en relación con los datos objeto del 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 22 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 22 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 23 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 23 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ encargo, sin menoscabo de comunicarlo al RESPONSABLE de acuerdo con lo establecido en el párrafo anterior.  
+ 
+14. Responsabilidad  
+ 
+El ENCARGADO se obliga a colaborar con el RESPONSABLE en el cumplimiento de sus 
+obligaciones en materia de (a) medidas de seguridad, (b) comunicación y/o notificación de 
+brechas (logradas e intentadas) de medidas de seguridad a las autoridades competentes o los 
+interesados, y (c) colaborar en la realización de evaluaciones de impacto relativas a la 
+protección de datos personales y consultas previas al respecto a las autoridades competentes; 
+teniendo en cuenta la naturaleza del tratamiento y la información de la que disponga. 
+Asimismo, pondrá a disposición de la AEPD, a requerimiento de esta, toda la información 
+necesaria para demostrar el cumplimiento de las obligaciones previstas en este contrato y 
+colaborará en la realización de auditoras e inspecciones llevadas a cabo, en su caso, por el 
+RESPONSABLE. 
+ 
+Conforme el artículo 82 del RGPD, el RESPONSABLE responderá de los daños y 
+perjuicios causados en cualquier operación de tratamiento en que participe y el 
+ENCARGADO únicamente responderá de los daños y perjuicios causados por el tratamiento 
+cuando no haya cumplido con las obligaciones del RGPD dirigidas específicamente al 
+ENCARGADO o haya actuado al margen o en contra de las instrucciones legales del 
+RESPONSABLE.  
+ 
+15. Fin de la prestación de servicio  
+ 
+Una vez finalice la prestación de servicios objeto de este contrato, si el ENCARGADO 
+hubiera almacenado datos personales, se compromete, según corresponda, a devolver o 
+destruir (a) los datos personales a los que haya tenido acceso; (b) los datos personales 
+generados por causa del tratamiento; y (c) los soportes y documentos en que cualquiera de 
+estos datos consten, sin conservar copia alguna; salvo que se permita o requiera por ley o por 
+norma de Derecho comunitario su conservación, en cuyo caso no procederá la destrucción. 
+El ENCARGADO podrá, no obstante, conservar los datos durante el tiempo que puedan 
+derivarse responsabilidades de su relación con el RESPONSABLE. En este último caso, los 
+datos personales se conservarán bloqueados y por el tiempo mínimo, destruyéndose de forma 
+segura y definitiva al final de dicho plazo.  
+ 
+El ENCARGADO mantendrá el deber de secreto y confidencialidad de los datos incluso 
+después de finalizar la relación objeto de este contrato.  
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 23 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 23 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 24 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 24 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ ANEXO “TRATAMIENTO DE DATOS PERSONALES” 
+ 
+ 
+1. Descripción general del tratamiento de datos personales a efectuar  
+ 
+ 
+El tratamiento consistirá en realizar la prestación del servicio objeto de este pliego 
+“SERVICIO DE ASESORÍA EN ESQUEMA NACIONAL DE SEGURIDAD, ANÁLISIS DE 
+VULNERABILIDADES, TEST DE INTRUSIÓN Y AUDITORÍA INTERNA”, abarcando datos 
+potenciales de la totalidad de la comunidad universitaria (estudiantado, PDI y PTGAS). 
+Objeto: La prestación por parte del adjudicatario del servicio. 
+Finalidad del tratamiento: Servicios ofrecidos a través del adjudicatario, incluidos aquellos 
+que impliquen acceso a datos alojados en dependencias de la Universidad de Granada. 
+ 
+2. Colectivos y Datos Tratados  
+ 
+Tratamientos y principales colectivos 
+Miembros de la 
+comunidad universitaria: 
+PTGAS, PDI y 
+Estudiantes. 
+ 
+Acceso a recursos informáticos asociados a personal perteneciente a 
+la comunidad universitaria 
+ 
+ 
+ 
+ 
+ 
+Datos personales a los que se puede acceder (Márquese lo que proceda) 
+ Categorías 
+especiales de 
+datos 
+ Datos personales que revelen el origen étnico o racial 
+ Opiniones políticas     Convicciones religiosas 
+ Afiliación sindical        Datos de salud 
+ Datos biométricos  Vida sexual 
+ Datos genéticos  Orientación sexual 
+ Otros: Haga clic aquí para escribir texto. 
+ Datos de 
+carácter 
+identificativo 
+ Nombre y apellidos   Firma 
+ Dirección  Número de la Seguridad Social 
+ Teléfono  DNI/NIF o documento equivalente 
+ Tarjeta Sanitaria  Otros: ip o email asociando personal UGR 
+ Datos de 
+características 
+personales 
+ Estado civil   Nacionalidad 
+ Fecha de nacimiento  Imagen 
+ Edad  Voz 
+ Sexo  Lengua materna 
+ Familia  Otros: Haga clic aquí para escribir texto. 
+ Datos de 
+circunstancias 
+sociales 
+ Licencias  Propiedades   
+ Permisos  Situación militar    
+ Autorizaciones  Vivienda   
+ Estilos de vida  Características alojamiento    
+ Aficiones  Pertenencia a clubes/asociaciones  
+ Posesiones  Otros: Haga clic aquí para escribir texto. 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 24 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 24 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 25 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 25 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+  Datos 
+académicos y 
+profesionales 
+ Formación  Historial del estudiante     
+ Titulaciones  Experiencia profesional 
+ Pertenencia a colegios profesionales   
+ Otros: Haga clic aquí para escribir texto. 
+ Datos de 
+detalle de empleo 
+ Cuerpo/escala  Historial del trabajador 
+ Categoría/grado   Datos no económicos de nómina 
+ Puesto de trabajo  Otros: Haga clic aquí para escribir texto. 
+ Datos 
+económicos, 
+financieros y de 
+seguros 
+ Ingresos  Avales   Seguros 
+ Rentas  Datos bancarios   Hipotecas  
+ Inversiones  Planes de pensiones  Subsidios 
+ Créditos  Jubilación   Beneficios  
+ Préstamos   Historial de créditos   Tarjetas de 
+crédito 
+ Bienes patrimoniales   Deducciones impositivas  
+ Datos económicos de nómina 
+ Otros: Haga clic aquí para escribir texto. 
+ 
+ Datos de 
+transacciones de 
+bienes y servicios 
+ 
+ Bienes y servicios suministrados/recibidos por el afectado 
+ Transacciones financieras 
+ Compensaciones / indemnizaciones  
+ Otros: Haga clic aquí para escribir texto. 
+ Datos de 
+información 
+comercial 
+ Actividades y negocios 
+ Suscripciones a publicaciones/ medios de comunicación 
+ Licencias comerciales 
+ Creaciones artísticas, literarias, científicas o técnicas 
+ Otros: Haga clic aquí para escribir texto. 
+ 
+ Datos 
+relativos a 
+comisión de 
+infracciones  
+ 
+ Datos relativos a infracciones penales 
+ Datos relativos a infracciones administrativas 
+ Otros: Haga clic aquí para escribir texto. 
+ 
+ 
+ 
+3. Elementos del tratamiento  
+ 
+El tratamiento de los datos personales comprenderá, márquese lo que proceda:  
+ Recogida (captura de 
+datos) 
+ Registro 
+(grabación) 
+ Estructuración  Modificación 
+ Conservación 
+ (almacenamiento) 
+ Extracción   Consulta  Cesión 
+ Difusión   Interconexión  
+(cruce) 
+ Cotejo   Limitación 
+ Supresión  Destrucción 
+(de copias temporales) 
+ Conservación en 
+sus 
+sistemas de seguridad 
+ Recuperación  
+ Duplicado  Copia  
+(copias temporales) 
+ Copia de seguridad  Otros:____ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 25 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 25 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 26 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 26 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ 4. Disposición de datos al terminar el servicio. 
+ 
+Una vez finalice el encargo, el adjudicatario debe:  
+a. Devolver al responsable del tratamiento los datos de carácter personal y, si 
+procede, los soportes donde consten, una vez cumplida la prestación. La 
+devolución debe comportar el borrado total de los datos existentes en los equipos 
+informáticos utilizados por el encargado. No obstante, el encargado puede 
+conservar una copia, con los datos debidamente bloqueados, mientras puedan 
+derivarse responsabilidades de la ejecución de la prestación. No obstante, el 
+Responsable del Tratamiento podrá requerir al encargado para que en vez de la 
+opción a), cumpla con la b) o con la c) siguientes: 
+ 
+b. Devolver al encargado que designe por escrito el responsable del tratamiento, los 
+datos de carácter personal y, si procede, los soportes donde consten, una vez 
+cumplida prestación. La devolución debe comportar el borrado total de los datos 
+existentes en los equipos informáticos utilizados por el encargado. No obstante, 
+el encargado puede conservar una copia, con los datos debidamente bloqueados, 
+mientras puedan derivarse responsabilidades de la ejecución de la prestación. 
+ 
+c. Destruir los datos, una vez cumplida la prestación. Una vez destruidos, el 
+encargado debe certificar su destrucción por escrito y debe entregar el certificado 
+al responsable del tratamiento. No obstante, el encargado puede conservar una 
+copia, con los datos debidamente boqueados, mientras puedan derivarse 
+responsabilidades de la ejecución de la prestación. 
+ 
+5. Medidas de seguridad  
+Los datos deben protegerse empleando las medidas necesarias para evitar que dichos 
+datos pierdan su razonable confidencialidad, integridad y disponibilidad.  
+De acuerdo con la evaluación de riesgos realizada, el ENCARGADO debe implantar, 
+al menos, las medidas de seguridad, técnicas y organizativas, siguientes:  
+ 
+ Nombramiento de un responsable en materia de protección de datos, quien 
+deberá asegurar el continuo cumplimiento de la normativa aplicable, que podrá tener 
+la consideración de Delegado de Protección de Datos (DPO) en caso de que sea 
+necesario. 
+ Establecimiento de funciones y responsabilidades del personal que trate datos de 
+carácter personal. 
+ Comunicación entre el personal de las funciones y responsabilidades definidas 
+asociadas al cumplimiento de la normativa en materia de protección de datos. 
+ Definición de roles y perfiles para los usuarios de las aplicaciones y sistemas donde 
+se traten dichos datos de acuerdo con las funciones y responsabilidades establecidas, 
+de forma que se evite el acceso a datos o recursos distintos de los autorizados. Este 
+sistema de control de acceso deberá garantizar adecuados mecanismos de 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 26 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 26 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba
+
+--- página 27 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 27 
+Vicerrectorado de Transformación Digital  
+Centro de Servicios Informáticos y Redes de Comunicación  
+ 
+ identificación y autenticación de los usuarios, como por ejemplo a través del uso de contraseñas que han de ser renovadas de forma periódica, uso de datos biométricos, 
+bloqueo automático de usuario ante intentos sucesivos fallidos de acceso, etc. 
+ Medidas automatizadas que limiten de acceso a información para usuarios no 
+autorizados o fuera del plazo de conservación determinado, como por ejemplo 
+mediante técnicas de borrado o de seudonimización de datos. 
+ Procedimientos que limiten el acceso físico a las instalaciones donde se 
+encuentren ubicados los sistemas de información o los soportes físicos. 
+ Registros de control y acceso sobre soportes que contengan datos de carácter 
+personal, que además deberán contar con mecanismos de acceso limitado (p.e. cintas 
+de backup, USBs, dossieres, CDs, etc.). 
+ Procedimientos de recuperación de datos de carácter personal ante su posible 
+destrucción, pérdida o alteración, bajo la supervisión y aprobación del responsable 
+en materia de protección de datos. 
+ Procedimientos de detección, evaluación y notificación, en caso de ser necesario, 
+de incidentes de seguridad que puedan afectar a los derechos y libertades de los 
+interesados. 
+ Ejecución de revisiones periódicas de cumplimiento y de definición y ejecución 
+de los planes de acción para la mitigación de los riesgos detectados. 
+ 
+El adjudicatario no podrá no implementar o suprimir dichas medidas mediante el 
+empleo de un análisis de riesgo o evaluación de impacto salvo aprobación expresa de 
+la Universidad de Granada.  A estos efectos, el personal del adjudicatario debe seguir 
+las medidas de seguridad establecidas por la Universidad de Granada, no pudiendo 
+efectuar tratamientos distintos de los definidos por la Universidad de Granada. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Firma (1): ANTONIO MUÑOZ ROPA
+En calidad de: Jefe/a de Servicio UGR
+Este documento firmado digitalmente puede verificarse en https://sede.ugr.es/verifirma/
+Código seguro de verificación (CSV): BFA2744DDD1FF05550447AFDCF8E58FB
+19/10/2026 - 13:23
+Pág. 27 de 27
+Firmado por: ANGELA SOTO
+Cargo: Jefe de Servicio
+Fecha: 10-11-2026 08:16:58
+Este documento es Copia Auténtica según el artículo 27 de la Ley 39/2015, de 2 de Octubre. Su autenticidad puede ser comprobada en la dirección
+http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do
+Página: 27 de 27
+Código de verificación  : ebdbd408c76e67baPara la verificación del siguiente código podrá conectarse a la siguiente dirección http://econtra.ugr.es/licitacion/verificadorCopiaAutentica.do?codigoVerificacion=ebdbd408c76e67ba

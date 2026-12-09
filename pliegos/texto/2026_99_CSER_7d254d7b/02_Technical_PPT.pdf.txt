@@ -1,0 +1,1195 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Plec de prescripcions 
+tècniques per a la contractació 
+de serveis de processament i 
+magatzem de dades al nigul, 
+2027 
+ANTICIPAT DE DESPESA 
+Expedient: 2026/99/CSER 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 1 de 19
+
+--- página 2 ---
+ 2 
+Índex de Continguts 
+1. INTRODUCCIÓ I OBJECTE DEL CONTRACTE ............................................................. 4 
+2. DESCRIPCIÓ TÈCNICA DE L’ARQUITECTURA SOL·LICITADA ...................................... 4 
+2.1. ARQUITECTURA DE LA XARXA ...................................................................................... 4 
+ARQUITECTURA DE LA XARXA DE SERVIDORS..................................................................................... 4 
+PUBLICACIÓ DE SERVEIS PER INTERNET ........................................................................................... 5 
+ACCÉS SEGUR A LA INFRAESTRUCTURA ........................................................................................... 5 
+COMPONENTS DE PROCESSAMENT I MAGATZEM A CONTRACTAR ........................................................... 6 
+2.2. SERVEIS ESPECÍFICS A PROVEIR .................................................................................. 7 
+CAPACITAT DE COMPUTACIÓ ........................................................................................................ 7 
+CAPACITAT DE MAGATZEM ........................................................................................................... 7 
+PRODUCTES ORACLE ................................................................................................................. 8 
+3. COMPONENTS DEL NIGUL A OFERIR ....................................................................... 8 
+CÒMPUT – SERVIDORS VIRTUALS ................................................................................................... 8 
+MAGATZEM DE BLOC .................................................................................................................. 9 
+MAGATZEM D’OBJECTES (OBJECT STORAGE) .................................................................................. 10 
+SERVEI DE BASE DE DADES ORACLE STANDARD EDITION V2 .............................................................. 10 
+WEB APPLICATION FIREWALL ..................................................................................................... 11 
+PLATAFORMA KUBERNETES ........................................................................................................ 11 
+LLICÈNCIES D’APLICACIONS I SISTEMES OPERATIUS ........................................................................ 12 
+BASTION HOST ....................................................................................................................... 12 
+4. DIMENSIONAMENT DELS SERVEIS DE CÒMPUT I MAGATZEM ................................... 12 
+5. SERVEIS DE CONSULTORIA I CONFIGURACIÓ INICIAL ............................................. 13 
+5.1. CONFIGURACIÓ INICIAL DE LA PLATAFORMA I CONTROL D’ACCÉS: ....................................... 13 
+5.2. SERVEI DE MONITORITZACIÓ I GESTIÓ BÀSICA DE LA PLATAFORMA ........................................ 14 
+5.3. BORSA D’HORES DE CONSULTORIA ............................................................................. 14 
+6. CONDICIONS GENERALS DEL CONTRACTE ............................................................. 15 
+6.1. CONDICIONS DE SEGURETAT I PROTECCIÓ DE DADES ....................................................... 15 
+6.2. FINALITZACIÓ DEL CONTRACTE .................................................................................. 16 
+6.3. FACTURACIÓ......................................................................................................... 16 
+6.4. DURADA DEL CONTRACTE ......................................................................................... 18 
+6.5. MODIFICACIÓ DEL CONTRACTE .................................................................................. 18 
+6.6. SUBCONTRACTACIÓ ............................................................................................... 18 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 2 de 19
+
+--- página 3 ---
+ 3 
+6.7. GARANTIA DEFINITIVA .............................................................................................. 18 
+6.8. REGISTRE OFICIAL DE LICITADORS I EMPRESES CLASSIFICADES DEL SECTOR PÚBLIC ............... 18 
+6.9. RECURSOS HUMANS ASSIGNATS PER L’ADJUDICATÀRIA .................................................... 18 
+6.10. RESPONSABLE DEL CONTRACTE ................................................................................ 19 
+ 
+ 
+ 
+ 
+  
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 3 de 19
+
+--- página 4 ---
+ 4 
+1. Introducció i objecte del contracte 
+L’objecte del present contracte és la prestació dels serveis necessaris per disposar d’una 
+infraestructura al núvol, allotjada en una plataforma certificada en l’Esquema Nacional de 
+Seguretat (ENS), que permeti desplegar determinades càrregues de producció, a més de garantir 
+la continuïtat operativa dels serveis essencials de l’IMAS en cas d’incidències greus, interrupcions 
+prolongades o indisponiblitat del CPD principal. 
+• Provisió de capacitat de processament i emmagatzematge escalable. 
+• Serveis de xarxa, balanceig, còpia. 
+• Serveis d’orquestració, monitoratge i administració. 
+• Integració amb la xarxa corporativa de l’IMAS, a través de canal segur (VPN site-to-site) 
+Aquest entorn ha de ser altament segur, segregat, no exposat per defecte i allotjat en un 
+proveïdor que acrediti el compliment del Esquema Nacional de Seguridad (ENS) per garantir que 
+s’adequa als requisits normatius i de protecció de la informació aplicables a les administracions 
+públiques. 
+S’ha d’esmentar que l’IMAS ja disposa actualment de capacitat de còmput i magatzem 
+contractada al nigul de Oracle Cloud Infraestructure, amb data de finalització 30 de novembre de 
+2026. 
+D’aquesta manera, l’objecte inclou el servei d’adaptació i configuració inicial de la infraestructura 
+d’acord amb el que s’indica en aquest plec (apartat 4), així com el servei de suport tècnic i 
+assistència necessaris durant tota la vigència del contracte per assegurar el correcte 
+funcionament i manteniment de l’entorn desplegat. 
+ 
+2. Descripció tècnica de l’arquitectura sol·licitada 
+2.1. Arquitectura de la xarxa 
+A continuació es fa una descripció a alt nivell de l’arquitectura al nigul a contractar haurà de 
+combinar components de xarxa, processament i emmagatzematge. 
+Arquitectura de la xarxa de servidors 
+Des del punt de vista de xarxa, l’arquitectura consistirà en un núvol privat virtual (VPC), 
+completament aïllada d’Internet (i de la resta del núvol del proveïdor) i estructurada en diferents 
+subxarxes segons la funció de cada component. L’accés entre aquestes subxarxes queda 
+estrictament controlat mitjançant regles de tallafoc internes, aplicant el principi de mínim privilegi.  
+Per altra banda, la comunicació amb el CPD de l’IMAS es realitza a través d’una VPN site‑to‑site 
+IPsec, que garanteixi un canal segur per a la gestió dels serveis des de les seus de l’IMAS. 
+La plataforma proporcionada haurà de ser flexible, de manera que es permeti redefinir aquesta 
+segmentació de xarxes durant la durada contracte per adaptar-se a les necessitats de l’IMAS. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 4 de 19
+
+--- página 5 ---
+ 5 
+L’arquitectura de xarxa del servei haurà de basar-se en una xarxa virtual privada (VPC, VNet o 
+equivalent segons el proveïdor), dins la qual es crearan i gestionaran totes les màquines virtuals 
+i serveis necessaris per a l’operació de la plataforma. Aquesta xarxa haurà d’oferir un entorn 
+completament aïllat, de comunicacions internes segures i sense exposició directa d’instàncies a 
+Internet, excepte els components que explícitament hagin de ser públics. 
+Amb l’objectiu de garantir la seguretat, l’ordre funcional i el control granular del trànsit, la xarxa 
+virtual s’haurà de poder d’estructurar en diverses subxarxes privades diferenciades per rols o 
+capes de servei, en funció de les necessitats i els requeriments de seguretat. D’aquesta manera, 
+s’ha d’oferir la possibilitat que cada subxarxa disposi de polítiques de trànsit específiques i de 
+llistes de control d’accés adequades. Per exemple, s’haurien de poder establir subxarxes de: 
+• Subxarxa d’identitat (per als serveis de directori i autenticació). 
+• Subxarxa d’aplicacions. 
+• Subxarxa de base de dades. 
+• Subxarxa de gestió i administració. 
+Per a l’aplicació de les polítiques de seguretat, s’haurà d’oferir mecanismes de control lògic 
+equivalents a Network Security Groups (NSG), grups de seguretat o llistes de control de trànsit, 
+que permetin definir regles específiques per a cada subxarxa, servidor o servei. Aquests 
+mecanismes hauran de permetre segmentar el trànsit amb granularitat suficient per garantir que 
+cada component només rep i emet el trànsit estrictament necessari per a la seva funció. 
+La segmentació per subxarxes definida en aquest document no implica, en cap cas, la necessitat 
+de crear una subxarxa independent per a cada màquina virtual. L’arquitectura haurà de basar-
+se en subxarxes per rols funcionals, prou àmplies per permetre l’escalabilitat i simplificar la gestió, 
+mantenint sempre un nivell de seguretat adequat mitjançant controls de trànsit i polítiques de 
+segmentació lògica. 
+El contractista haurà d’assegurar que la configuració de la xarxa virtual, les subxarxes i els 
+controls d’accés compleixen els principis de més mínim privilegi, aïllament per capes, reducció de 
+superfície d’exposició i capacitat d’escalabilitat, i que aquesta configuració es manté 
+documentada i supervisada durant tota la vigència del servei. 
+Publicació de serveis per internet 
+En el cas en què sigui necessari publicar determinats serveis accessibles de d’internet, 
+l’arquitectura haurà de proveir serveis de publicació segura, com ara Reverse Proxy, WAF i Load 
+Balancer públic, assegurant que cap servidor intern no s’exposi directament. 
+S’hauran de proveir un mínim de dues adreces IP públiques. 
+Accés segur a la infraestructura 
+El proveïdor haurà de facilitar la connexió a la plataforma a través de VPN corporativa o 
+mecanismes equivalents que assegurin el xifrat i la integritat de les comunicacions. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 5 de 19
+
+--- página 6 ---
+ 6 
+Per altra banda, l’accés administratiu a la infraestructura allotjada al núvol s’haurà de realitzar 
+mitjançant un únic punt d’entrada segur, proporcionat per un bastion host o servidor de salt, 
+ubicat en una subxarxa de gestió clarament separada de la resta de components. Aquest servidor 
+actuarà com a passarel·la exclusiva per a totes les operacions d’administració que s’hagin de 
+realitzar des de fora de la xarxa corporativa de l’IMAS, quedant prohibit l’accés directe a les 
+màquines virtuals o serveis interns des de l’exterior. 
+L’accés al bastion requerirà autenticació multifactor i s’haurà de limitar a adreces IP corporatives 
+o autoritzades, aplicant sempre el principi de mínim privilegi. Les sessions administratives hauran 
+de quedar registrades, incloent informació sobre l’usuari, l’origen i les operacions realitzades, de 
+manera que puguin ser auditades posteriorment. 
+Les connexions des del bastion cap a la resta de servidors es faran mitjançant protocols xifrats i 
+segurs (com SSH o RDP amb xifrat modern), i només s’autoritzaran els ports i serveis estrictament 
+necessaris. Les regles de trànsit es definiran mitjançant mecanismes de control de xarxa (com 
+ara grups de seguretat) que permetin restringir i filtrar l’accés entre la capa de gestió i les 
+subxarxes d’identitat, aplicacions i dades. 
+Quan sigui possible, la plataforma haurà de permetre l’ús de credencials efímeres o certificats 
+temporals per a l’accés administratiu, així com la rotació i custòdia de claus a través d’un servei 
+segur de gestió de secrets. El contractista haurà de garantir que el bastion i els sistemes associats 
+es mantenen actualitzats, disposen de mesures de reforç de seguretat (hardening) i són 
+monitorats de manera contínua per detectar intents d’accés indeguts o patrons anòmals. 
+Finalment, caldrà disposar d’un procediment de recuperació d’accés administratiu en cas 
+d’incidències, indicant els passos a seguir i els rols autoritzats, així com la realització periòdica de 
+proves que en verifiquin l’eficàcia. 
+Components de processament i magatzem a contractar 
+En quant a components de processament, l’arquitectura haurà de permetre proveir 
+d’infraestructura al núvol destinades a allotjar diversos tipus de serveis: 
+• Els sistemes d’identitat corporativa: rèpliques del DNS corporatiu, servei de directori, 
+controladors de domini Active Directory, gestor d’identitats IdP); 
+• Els servidors d’aplicació basats en linux necessaris per executar, quan es requereixi, les 
+aplicacions corporatives basades. Concretament es requereixen un entorn on hostatjar 
+aplicacions basades en estàndard oberts (php, laravel, java/jakartaEE, vue, angular), que 
+s’executen sobre servidors http i d’aplicacions (apache, ngnix, wildfly) 
+• Bases de dades Oracle (l’adjudicatària haurà de proveir el llicenciament) i MariaDB. 
+• Servidor de Oracle Forms i Reports. 
+• Servidors Windows. 
+• Un bastion host, ubicat en una subxarxa de gestió, que centralitza i securitza l’accés 
+administratiu a la resta de components de l’entorn. 
+Pel que fa a emmagatzematge, la solució haurà de proporcionar diferents tipus de serveis:  
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 6 de 19
+
+--- página 7 ---
+ 7 
+• Servei d’object storage (compatible amb S3) s’utilitza com a repositori central per a còpies 
+de seguretat, fitxers d’aplicacions i altres artefactes. 
+• Volums de block storage que s’adjunten a les màquines virtuals per dur a terme 
+processos de restauració de bases de dades MariaDB. 
+ 
+2.2. Serveis específics a proveir 
+Aquesta infraestructura haurà d’oferir un conjunt de capacitats tècniques mínimes, ben definides 
+i mesurables, que permetin garantir el correcte funcionament, disponibilitat i escalabilitat dels 
+serveis. 
+Capacitat de computació 
+En quan a capacitat de computació la plataforma oferta haurà de permetre: 
+• Creació i gestió d’instàncies de computació. 
+• Possibilitat de provisionar instàncies sobre demanda, sense necessitat de reserva prèvia 
+de capacitat ni vinculació a maquinari dedicat. 
+• Disponibilitat d’instàncies amb diferents configuracions de CPU i memòria, escalables 
+verticalment segons les necessitats dels sistemes d’informació. 
+• Suport per a sistemes operatius Linux de distribució empresarial i compatibilitat amb la 
+instal·lació de servidors d’aplicacions, contenidors i serveis web. 
+• Suport per a la instal·lació i execució de programari middleware Oracle (Oracle Forms & 
+Reports, WebLogic o equivalent), així com d’entorns d’execució web (PHP/Laravel, 
+JakartaEE, Node.js, etc). 
+• Possibilitat d’aplicar polítiques de seguretat basades en grups o regles de xarxa, i de 
+controlar l’accés a ports i protocols requerits pels diferents components. 
+Capacitat de magatzem 
+En quan a les capacitats de magatzem, la plataforma haurà de proveir la possibilitat de disposar 
+de dos tipus de magatzem: 
+• Emmagatzematge de blocs (block storage), per allotjar bases de dades estructurades 
+(Oracle, MariaDB, PostgreSQL), màquines virtuals i sistemes d’arxius amb requeriments 
+d’alt rendiment en quan a E/S. 
+o Possibilitat de seleccionar diferents nivells de rendiment del disc. 
+o Suport per a configuracions d’emmagatzematge emprades per sistemes Oracle, 
+incloent volums aptes per a la gestió d’ASM. 
+• Emmagatzematge d’objectes (object storage) 
+o Aquest tipus de magatzem ha de proporcionar la possibilitat d’allotjar fitxers d’ús 
+corporatiu, repositoris documentals, de manera que proporcioni un accés via web 
+i via API a fitxers per als sistemes d’informació desplegats a la plataforma. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 7 de 19
+
+--- página 8 ---
+ 8 
+o Ha de ser compatible amb la API S3 que permeti el desplegament dels sistemes 
+d’informació de l’IMAS que fan ús d’aquest sistema per accedir a fitxers, sense 
+necessitat de realitzar canvis en el seu codi font. 
+Productes Oracle 
+La plataforma proporcionada haurà de permetre el desplegament i funcionament de solucions 
+basades en tecnologia Oracle, incloent-hi, com a mínim, Servei de bases de dades Oracle Database 
+Standard Edition v2 i servidors d’aplicacions Oracle Middleware (específicament per allotjar 
+aplicacions Oracle Forms & Reports, versió 12 o superior). 
+Amb la finalitat d’assegurar la màxima flexibilitat i optimització de costos, la plataforma haurà de 
+permetre utilitzar tant llicències proporcionades per la mateixa plataforma, com l’ús de llicències 
+pròpies de l’IMAS en modalitat Bring Your Own License (BYOL). És a dir, s’ha de possibilitat l’ús de 
+les llicències de les que ja disposa l’IMAS a la plataforma (la seva totalitat o parcialment), en cas 
+que l’IMAS deixi d’emprar-les a les seves instal·lacions on-premise. 
+L’adjudicatari haurà de garantir que els entorns de computació i emmagatzematge oferts siguin 
+compatibles amb els requisits de llicenciament del fabricant, incloent les limitacions 
+arquitectòniques pròpies de cada edició (com ara restriccions de nombre de sockets, cores o 
+capacitat de processament en el cas d’Oracle Database Standard Edition 2). 
+Així mateix, els entorns proposats hauran de permetre la coexistència entre llicències pròpies i 
+llicències proporcionades per l’adjudicatari, mantenint en tot moment la traçabilitat, el control 
+d’ús, tant a efectes del compliment de les condicions de llicència de Oracle, com de facturació 
+dels serveis prestats dins del contracte. 
+3. Components del nigul a oferir 
+Còmput – Servidors virtuals 
+Els servidors virtuals es destinen a allotjar serveis d’aplicació, serveis d’identitat, entorns de gestió 
+i altres components necessaris de la plataforma. 
+Aquesta unitat s’utilitzarà com a base de dimensionament, de manera que la plataforma permeti 
+desplegar instàncies de bases de dades amb recursos superiors multiplicant tantes unitats base 
+de configuració com sigui necessari. S’haurà d’oferir en les següents modalitats: 
+• Modalitat no burstable: la totalitat dels recursos de processament contractats es 
+mantindran disponibles de manera continuada i garantida durant tota la vida de la 
+instància, independentment del nivell d'utilització. 
+• Modalitat burstable amb línia base de, com a mínim, el 50 %: la instància podrà disposar 
+temporalment d'una capacitat de processament superior a la seva capacitat base 
+garantida, mitjançant mecanismes de crèdits de CPU o tecnologies equivalents del 
+fabricant. Específicament la instància proporcionada haurà de disposar de manera 
+permanent i garantida una capacitat equivalent al 50 % dels recursos nominals. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 8 de 19
+
+--- página 9 ---
+ 9 
+Específicament, la plataforma haurà de proporcionar les següents configuracions de 
+processament base: 
+A. 4 vCPU – 16 GB, Capacitat a demanda, sense que es permeti el mode burstable. 
+B. 4 vCPU – 8 GB, Capacitat a demanda, sense que es permeti el mode burstable. 
+C. 4 vCPU – 16 GB, Capacitat a demanda, amb mode burstable amb línia base del 50 %. 
+D. 4 vCPU – 8 GB, Capacitat a demanda, amb mode burstable amb línia base del 50 %. 
+Les configuracions base definides constitueixen les unitats de contractació del servei. 
+L'adjudicatari haurà de permetre l'agregació de tantes unitats d’un mateix tipus com sigui 
+necessari per obtenir la capacitat de computació requerida, 
+A títol orientatiu, la plataforma haurà de permetre configurar, per exemple, instàncies equivalents 
+a: 
+• 8 vCPU i 32 GB, mode no burstable (Configuració base A x 2). 
+• 16 vCPU i 32 GB, mode burstable 50 % (Configuració base D x 4). 
+Qualsevol de les unitats de configuració indicades hauran de complir amb les següents 
+especificacions: 
+• El tipus de processador sobre el que s’executi haurà de ser equivalent o superior a l’AMD 
+EPYC 7J13 (Base frequency 2.55 GHz amb max boost frequency 3.5 GHz). 
+• Màquines virtuals orientades a serveis que requereixen capacitat de procés mitjana-alta, 
+com aplicacions web, microserveis o serveis operatius interns. 
+• Ha d’estar basada en un sistema operatiu Linux (amb possibilitat de contractar-ho amb 
+Windows a través de la contractació d’una llicència). 
+• Garantir la capacitat de càlcul en mode On‑Demand, assegurant que els recursos 
+assignats són estables i no sotmesos a reduccions dinàmiques (no burstable). 
+Magatzem de bloc 
+Es tracta dels volums de magatzem (disc), assignats als servidors virtuals, utilitzats per allotjar 
+dades, aplicacions o entorns persistents. S’hauran d’oferir dues modalitats, en funció de la seva 
+capacitat de rendiment: 
+• Block Volume – Rendiment Balancejat/mitjà (10 GB): Volum de disc amb paràmetres 
+balancejats d’IOPS i rendiment, adequat per a entorns generals, aplicacions web i 
+repositoris de dades no intensius. IOPS per GB: 60. 
+• Block Volume – Alt Rendiment (10 GB): Volum de disc optimitzat per a aplicacions amb 
+alta necessitat d’IOPS, com bases de dades, processament intensiu o restauracions 
+ràpides. IOPS per GB: 75. 
+En ambdós casos s’ha de permetre una mida mínima de configuració de 10 GB, de manera que 
+es podran contractar volums amb capacitat múltiple d’aquesta unitat base. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 9 de 19
+
+--- página 10 ---
+ 10 
+Magatzem d’objectes (Object Storage) 
+• Object Storage: Servei d’emmagatzematge d’objectes d’alta durabilitat, compatible amb 
+el model S3, utilitzat per a guardar fitxers, artefactes i contingut no estructurat. La 
+configuració d’aquest element es realitzarà en funció de dos paràmetres: 
+o Capacitat: en GB. 
+o Número de peticions d’accés mensuals. 
+• Magatzem per a elements amb accessos poc freqüents (Infrequent Access) 
+Emmagatzematge optimitzat per a dades que s’accedeixen poques vegades. Es tracta 
+d’oferir una durabilitat alta però amb un cost menor, a canvi d’un sobrecost per 
+recuperació. La configuració d’aquest element es realitzarà tenint en funció de dos 
+paràmetres: 
+o Capacitat: en GB. 
+o Quantitat de GB recuperats: quantitat de GB recuperats per mes. 
+• Archive: Emmagatzematge de llarg termini i molt baix cost, adequat per a backups 
+històrics i dades que és poc probable que s’hagin d’accedir, a canvi de requerir un temps 
+de restauració elevat (aproximadament una hora per començar a accedir a la informació 
+des que s’ha sol·licitat). La facturació d’aquest element es realitzarà en funció de la 
+capacitat contractada, amb una unitat mínima de contractació de  1 TB. 
+La plataforma ha de permetre configurar accions automàtiques que permetin la migració 
+objectes entre el nivell de object storage normal i d’accessos poc freqüents de manera 
+transparent a les aplicacions (sense necessitat de modificar les aplicacions consumidores). 
+ 
+Servei de Base de Dades Oracle Standard Edition v2 
+Possibilita la creació de servidors de BD Oracle Standard de, com a mínim 16 GB de RAM i 1700 
+GB de disc (de manera que hi hagi 1 TB usable per a dades). Aquesta unitat s’utilitzarà com a 
+base de dimensionament, de manera que la plataforma ha de permetre desplegar instàncies de 
+bases de dades amb recursos superiors multiplicant tantes unitats base de configuració com 
+sigui necessari. S’haurà d’oferir en dues modalitats: 
+• Servei de Base de dades Oracle amb llicència 
+• Servei de Base de dades Oracle sense llicència (modalitat Bring Your Own License) 
+Encara que previsiblement només es sol·licitarà un servidor amb la configuració mínima indicada, 
+la plataforma haurà de permetre l'escalabilitat vertical de les instàncies mitjançant la contractació 
+de múltiples unitats base o configuracions equivalents. 
+El servei haurà de permetre operacions habituals d’administració (còpies de seguretat, 
+restauracions, aplicació de pegats, monitoratge de rendiment i automatismes de manteniment), 
+així com la possibilitat d’ajustar les especificacions de la instància en el temps, sempre basant-se 
+en aquesta unitat de còmput i llicència com a mesura de facturació i escalabilitat. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 10 de 19
+
+--- página 11 ---
+ 11 
+A més, amb la configuració bàsica s’ha de permetre el desplegament d'arquitectures multitenant 
+basades en un únic contenidor (Container Database, CDB) que allotgi múltiples bases de dades 
+connectables (Pluggable Databases, PDB), de manera que cadascuna assumeixin diferents 
+funcions operatives, com: 
+• PDB destinats a entorns de producció i explotació en línia. 
+• PDB destinats a entorns de consulta, informes, proves o desenvolupament. 
+• PDB sincronitzats mitjançant la funcionalitat de Refreshable Pluggable Database (per 
+exemple sincronització del PDB en línia on-premise amb un dels PDB del núvol). 
+Web Application Firewall 
+Servei de protecció per a aplicacions web que filtra i analitza el trànsit HTTP/HTTPS entrant. La 
+instància requerida haurà de permetre aplicar regles de seguretat, protecció contra 
+vulnerabilitats (com ara injeccions SQL, XSS o bots maliciosos) i polítiques de control del trànsit. 
+La configuració mínima de la solució ha d’incloure: 
+• Dues instàncies WAF. 
+• La gestió de 10 milions de peticions mensuals (càrrega esperada de trànsit web que el 
+servei haurà de protegir). 
+Tot i això, la plataforma ha de permetre: 
+• La contractació d’instàncies addicionals, que s’utilitzarien en cas de gestionar aplicacions 
+de manera separada o requerir polítiques diferenciades. 
+• La gestió de peticions addicionals, més enllà dels 10 milions, en cas que fos necessari. En 
+aquest cas s’han de poder contractar per cada conjunt de 1.000.000 de peticions, 
+aplicable només quan se superi el llindar esmentat. 
+Plataforma kubernetes 
+Encara que no es sol·liciti a la configuració mínima inicial, la plataforma ha de permetre la 
+contractació de clúster Kubernetes gestionat, amb tipus de node managed nodes, sobre màquines 
+virtuals i amb modalitat de clúster millorat, que inclou funcionalitats avançades de seguretat i 
+administració de Kubernetes gestionat, concretament: 
+• suport per virtual nodes i virtual node pools, 
+• gestió d’add-ons integrats (essencials i opcionals), 
+• integració amb IAM mitjançant Workload Identity, 
+• possibilitat de disposar de més nodes per clúster que en la modalitat bàsica, 
+• node cycling automàtic durant actualitzacions de node pools, 
+• suport per afegir self‑managed nodes, 
+Aquest servei ha de permetre desplegar i operar aplicacions contenitzades, amb escalabilitat 
+automàtica, gestió de node pools, control plane gestionat i integració amb serveis de xarxa i 
+emmagatzematge. 
+El cost mensual que s’indica reflecteix el manteniment d’aquest entorn durant un mes. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 11 de 19
+
+--- página 12 ---
+ 12 
+Aquesta unitat de servei no inclourà els nodes que composaran el cluster necessari, que es 
+contractarien com a unitats de servidors virtuals (com a mínim 1), en funció de les necessitats 
+específiques. 
+Llicències d’aplicacions i Sistemes Operatius 
+• Llicència d’us d’Oracle Web Logic Enterprise Edition (s’han de poder contractar en unitats 
+de 2 vCPU-hora d’ús) 
+• Llicència de Sistema Operatiu Windows Server (s’han de poder contractar en unitats de 2 
+vCPU-hora d’ús) 
+Bastion Host 
+Servei de bastion host, o servidor de salt per a l’accés administratiu segur a la infraestructura 
+interna. S’utilitza com a únic punt d’entrada per SSH/RDP, amb restriccions d’IP i autenticació 
+reforçada. Aquest component s’haurà d’oferir sense cost. 
+4. Dimensionament dels serveis de còmput i magatzem 
+Tenint en compte les necessitats de l’IMAS, a continuació es detallen els serveis de processament 
+i magatzem al nigul amb els que requerirà comptar l’IMAS, sense perjudici que es puguin haver 
+d’incrementar els serveis de còmput i/o magatzem, en funció de les necessitats de l’IMAS. La 
+següent taula indica els serveis que l’adjudicatària haurà d’aprovisionar a la plataforma al nigul, i 
+posar a disposició de l’IMAS a l’inici del contracte (configuració inicial). 
+Servei Especificacions 
+Servidor LDAP 4 vCPU i 8GB RAM 
+(744 hores al mes) 50 GB (Balanced) 
+Servidor Keycloak 4 vCPU i 8GB RAM 
+(744 hores al mes) 50 GB Magatzem (Balanced) 
+Servidor BD Oracle 16GB RAM amb Llicència Oracle (equivalent a 8ECPU) 
+(220 hores al mes) 1736 GB Magatzem (High Perf) - 1.024 GB disponibles 
+Servidor Forms&Reports 4 vCPU i 8GB RAM 
+(220 hores al mes) 80 GB Magatzem (Balanced) 
+  2 Llicències (1 per cada 2vCPU) 
+Servidor BD MariaDB 4 vCPU i 8GB RAM 
+(744 hores al mes) 200 GB Magatzem (High Perf) 
+Servidors Aplicació B 4 vCPU i 16 GB RAM 
+(744 hores al mes) 1000 GB Magatzem (Balanced) 
+Magatzem objectes 500 GB amb 20 Milions de peticions al mes 
+Magatzem: infreqüent 1TB de capacitat - 1TB de recuperació al mes 
+Magatzem: arxivat 3TB 
+Servidor Windows 4 vCPU i 16GB RAM i 120 GB Magatzem (Balanced) 
+(220 hores al mes) 2 Llicències Windows Server (1 per cada 2vCPU) 
+Web Appl Firewall 2 instàncies de Web Application Firewall 
+  10 Milions de peticions mensuals entre els dos 
+Bastion Host   
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 12 de 19
+
+--- página 13 ---
+ 13 
+ NOTA: a la columna Servei, entre parèntesi s’indica el propòsit per al que l’emprarà l’IMAS, i el número d’hores de servei mensual 
+per als components de còmput. 
+Les configuracions indicades podrien ser canviades durant l’execució del contracte per altres 
+equivalents en quan a cost, en cas d’obsolescència de determinades configuracions. 
+Determinats servidors només estaran operatius determinades hores del dia (els que indiquen 
+una operativa d’hores mensuals inferior a 744), serà responsabilitat de l’adjudicatària la 
+configuració d’scripts d’aturada i reinici automàtic d’aquests, d’acord amb les especificacions que 
+indiqui l’IMAS. Els scripts es podran allotjar a alguna dels servidors operatius 24x7. 
+Durant la durada del contracte els serveis indicats no podran disminuir (per tant constitueixen el 
+volum mínim facturable mensual), però si podran augmentar, en aquest cas es facturarien els 
+corresponents augments en base als respectius preus unitaris oferts per l’adjudicatària. 
+5. Serveis de consultoria i configuració inicial 
+L’empresa adjudicatària haurà de realitzar totes les tasques d’instal·lació, configuració inicial, 
+validació i posada en funcionament de la infraestructura contractada al núvol, deixant l’entorn 
+operatiu d’acord amb els requisits tècnics especificats en aquest document. Les actuacions 
+inclouran, com a mínim, els serveis següents. 
+5.1. Configuració inicial de la plataforma i control d’accés: 
+L’adjudicatària disposarà, com a màxim, de 30 dies naturals per preparar l’aprovisionament i 
+dimensionament els elements descrits a l’apartat 4. Per això, específicament s’hauran de dur a 
+terme les següents tasques: 
+• Reunió inicial de kick-off. 
+• Configuració i/o revisió de l’arquitectura de xarxa virtual (VPC/VNet o equivalent) amb 
+totes les subxarxes sol·licitades per l’IMAS. 
+• Aplicar les polítiques de segmentació i seguretat corresponents mitjançant mecanismes 
+equivalents a network security groups, security lists o altres llistes de control de trànsit 
+proporcionades per la plataforma. 
+• Configuració i/o verificació de la VPN site‑to‑site amb la xarxa corporativa de l’IMAS, 
+incloent rutes internes i regles de tallafoc necessàries per garantir la connectivitat de tots 
+els serveis. 
+• Validar la correcta comunicació entre subxarxes i escenaris d’ús indicats (identitat → 
+aplicacions → dades). 
+• En quan al magatzem necessari per a la configuració indicada, l’empresa haurà de: 
+o Revisió i configuració dels buckets d’Object Storage. 
+o Revisió de les polítiques d’accés, classes d’emmagatzematge. 
+• Configurar l’aturada de serveis de còmput en funció de les hores mensuals indicades, per 
+tal d’assegurar que no es superi en cap moment la previsió realitzada i evitar incórrer en 
+augment de costos. Per això l’adjudicatària podrà realitzar la programació de crons 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 13 de 19
+
+--- página 14 ---
+ 14 
+d’aturada i reinici d’equips a partir d’algun dels servidors pels que es contracte un servei 
+continu (24x7: 744 hores mensuals). 
+5.2. Servei de monitorització i gestió bàsica de la plataforma 
+Durant tota la vigència del contracte, l'adjudicatària proporcionarà un servei de seguiment i gestió 
+de la plataforma amb la finalitat de supervisar l'estat dels recursos contractats, detectar 
+incidències, controlar el consum dels serveis i donar suport a l'IMAS en la gestió operativa de 
+l'entorn. 
+Aquest servei inclourà la revisió periòdica de l'estat dels serveis de computació, 
+emmagatzematge, bases de dades i connectivitat, així com la detecció de possibles desviacions 
+respecte al dimensionament previst o als nivells de servei requerits. 
+L'adjudicatària actuarà com a punt únic de contacte amb el fabricant o proveïdor de la plataforma 
+de núvol, assumint l'obertura, seguiment, escalat i tancament dels tiquets d'incidència que 
+resultin necessaris per a la resolució de qualsevol problema relacionat amb els serveis 
+contractats, mantenint informat l'IMAS de les actuacions realitzades i de l'estat dels casos oberts. 
+Igualment l’adjudicatària s’encarregarà de monitoritzar els consums de manera que no s’incorri 
+en augments desmesurats (fora del pressupost previst). En tal cas s’haurà d’avisar al responsable 
+del contracte per part de l’IMAS. 
+A mes vençut, l'adjudicatària elaborarà un informe resum mensual de seguiment que inclourà, 
+com a mínim, el detall dels recursos actius, el llistat dels serveis de còmput i magatzem 
+contractats i prestats, les incidències gestionades durant el període, els tiquets oberts davant el 
+fabricant i aquelles recomanacions que puguin contribuir a millorar el rendiment, la seguretat o 
+l'optimització econòmica de la plataforma. 
+A partir d'aquest informe, l'adjudicatària confeccionarà l'albarà mensual dels serveis efectivament 
+consumits, amb el detall de les unitats facturables, les quantitats consumides, els preus unitaris 
+aplicats i els imports resultants. Aquesta documentació s'haurà de lliurar a l'IMAS dins els primers 
+deu dies naturals del mes següent al període de referència. 
+5.3. Borsa d’hores de consultoria 
+L'adjudicatària haurà de posar a disposició de l'IMAS un servei de consultoria i assistència tècnica 
+especialitzada, destinat a donar suport a les necessitats d'evolució, optimització i administració 
+de la plataforma més enllà de les tasques incloses en la instal·lació inicial. 
+Aquest servei es contractarà sota la modalitat de borsa d'hores a consum, sense compromís 
+mínim d'hores per part de l'IMAS. 
+A través d’aquestes hores l’IMAS podrà sol·licitar a l’adjudicatària la realització de tasques com les 
+següents: 
+• Assessorament tècnic sobre l'ús, configuració i dimensionament dels serveis del núvol. 
+• Ampliació o modificació de les arquitectures desplegades. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 14 de 19
+
+--- página 15 ---
+ 15 
+• Creació, modificació o eliminació de recursos de computació, xarxa o magatzem. 
+• Configuració de balancejadors de càrrega, grups de seguretat, tallafocs i altres serveis de 
+xarxa. 
+• Configuració i optimització de sistemes d'emmagatzematge. 
+• Configuració i administració de serveis de bases de dades. 
+• Suport a la migració d'aplicacions i dades. 
+• Configuració de mecanismes de còpia de seguretat i recuperació davant desastres. 
+• Implantació o modificació de polítiques de seguretat i control d'accés. 
+• Suport a la integració amb serveis corporatius de l'IMAS. 
+• Anàlisi de rendiment i propostes d'optimització de costos. 
+• Elaboració d'informes tècnics relacionats amb la plataforma. 
+• Suport en la configuració de la Base de Dades Oracle i l’entorn de Forms i Reports. 
+• Resolució d'incidències tècniques que requereixin actuacions especialitzades no incloses 
+dins el servei de monitorització i gestió. 
+L’adjudicatària haurà de donar resposta les sol·licituds de consultoria amb personal especialitzat 
+en la plataforma, i en un termini màxim de 4 dies hàbils. 
+Les hores efectivament consumides hauran de quedar detallades en un informe o albarà, on 
+s'indiqui com a mínim: 
+• Data de la intervenció. 
+• Personal tècnic que l'ha realitzada. 
+• Descripció de les tasques executades (amb les passes detallades i captures de pantalla) 
+• Temps dedicat. 
+• Estat final de l'actuació. 
+Encara que no s’estableix un compromís mínim de contractació d’hores de consultoria, sí es 
+s’estableix una previsió màxima de 120 hores durant un any de contracte. 
+ 
+6. Condicions generals del contracte 
+6.1. Condicions de seguretat i protecció de dades 
+El proveïdor haurà de garantir, en tot moment, el ple compliment de la normativa vigent en 
+matèria de seguretat de la informació i protecció de dades personals. En concret, els serveis 
+objecte d’aquest contracte hauran d’estar prestats per una entitat certificada en l’Esquema 
+Nacional de Seguretat (ENS), com a mínim en el nivell mitjà, d’acord amb el Reial decret 311/2022. 
+Així mateix, el proveïdor haurà d’assegurar el compliment estricte del Reglament (UE) 2016/679 
+(RGPD) i de la LOPDGDD, adoptant totes les mesures tècniques i organitzatives necessàries per 
+garantir la confidencialitat, integritat, disponibilitat i traçabilitat de les dades personals i dels 
+sistemes d’informació de l’entitat contractant. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 15 de 19
+
+--- página 16 ---
+ 16 
+Els servidors, infraestructures físiques i lògiques, així com qualsevol component que allotgi, 
+processi o transmeti informació de l’organització, hauran d’estar situats íntegrament en territori 
+de la Unió Europea, i no podrà existir en cap cas transferència internacional de dades ni 
+possibilitat tècnica de realitzar-la, llevat que hi hagi un mandat explícit de l’entitat contractant i es 
+compleixin tots els requisits legals aplicables. El proveïdor haurà d’acreditar que la ubicació de 
+les dades és verificable i que no existeixen mecanismes de rèplica ni shadow copies fora del 
+territori comunitari. En aquest sentit la solució proposada s’ha d’ajustar als principis de núvol 
+sobirà, entenent-lo com un entorn de computació en núvol que garanteixi el control efectiu sobre 
+les dades i sobre els fluxos d’informació, amb independència del proveïdor, i que asseguri que 
+cap jurisdicció externa a la UE o normativa extracomunitària pot accedir a les dades, processos 
+o metadades dels sistemes contractats. 
+El proveïdor haurà d’aportar la documentació acreditativa corresponent a totes les certificacions, 
+declaracions de conformitat i mesures de protecció aplicades, així com mantenir-les vigents 
+durant tota la durada del contracte. 
+6.2. Finalització del contracte 
+En finalitzar el contracte, a petició de l’IMAS, l’adjudicatària ha de permetre el traspàs de les dades 
+que l’IMAS consideri necessàries, i garantir la confidencialitat i esborrat de la informació, si en fos 
+el cas, d’acord amb l’ENS i la normativa en matèria de protecció de dades. 
+6.3. Facturació 
+L'adjudicatària emetrà una factura mensual a mes vençut pels serveis efectivament prestats 
+durant el període corresponent. 
+Prèviament a l’emissió i al posterior enviament de la factura mitjançant FACe, l’adjudicatària haurà 
+de fer arribar al Servei d’Infraestructura Tecnològica una factura proforma, amb caràcter 
+equivalent a efectes de verificació, per tal de comprovar-ne els detalls i l’import total. Les factures 
+hauran d’estar degudament desglossades, amb indicació del preu corresponent a cadascun dels 
+elements/servidors facturats. Així mateix, la conformitat del responsable del contracte per part 
+de l’IMAS serà un requisit previ i indispensable per procedir al pagament de la factura. 
+Seran objecte de facturació els conceptes següents: 
+• Configuració inicial de la plataforma: s’emetrà una única factura, una vegada iniciat els 
+serveis i l’adjudicatària hagi emès un informe resum de la configuració i actuacions de 
+configuració inicials realitzades. Es facturarà per l'import ofert per l'adjudicatària per a 
+aquest concepte.  
+• Serveis inicials de còmput i emmagatzematge: es facturaran mensualment per l'import 
+fix ofert per l'adjudicatària, corresponent als serveis i capacitats mínimes descrits a 
+l'apartat 4 d'aquest plec. Es tracta de l’import fix mínim que es facturarà mensualment 
+per els serveis de còmput i magatzem dels que disposi l’IMAS. En cas d’haver de facturar 
+una fracció d’un mes, l’import serà el proporcional al número de dies. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 16 de 19
+
+--- página 17 ---
+ 17 
+• Serveis addicionals de còmput i emmagatzematge: en cas que l'IMAS sol·liciti recursos 
+addicionals als inclosos en la configuració inicial, aquests es facturaran d'acord amb els 
+preus unitaris adjudicats i les quantitats efectivament consumides durant el període. 
+o Els increments de còmput seran sol·licitats prèviament a l’adjudicatària per l’IMAS. 
+o Els increments d’ús de magatzem i accés a objectes, per sobre de les quantitats 
+previstes a la configuració inicial vendran donades per l’ús que en el mes en curs 
+es faci d’aquests recursos, en aquest sentit l’adjudicatària haurà de comprovar els 
+increments i proposar-los per a la facturació. 
+• Servei de monitorització i gestió de la plataforma: es facturarà mensualment per l'import 
+ofert per l'adjudicatària per a aquest concepte. 
+• Serveis de consultoria i assistència tècnica especialitzada (borsa d'hores): es facturaran 
+en funció del nombre d'hores efectivament consumides durant el període, aplicant el 
+preu unitari adjudicat. No s'estableix cap consum mínim obligatori durant la vigència del 
+contracte. Per a la seva facturació, l'adjudicatària haurà d'aportar el corresponent informe 
+de treballs realitzats, amb indicació de les actuacions efectuades i del temps dedicat a 
+cadascuna d'elles. 
+La següent taula mostra els preus de licitació de cadascun dels elements facturables, per als que 
+les empreses licitadores hauran de presentar oferta. 
+Tipus de Servei Còmput Preu màxim 
+Servei BD Oracle Std - BYOL - 8ECPU - 16GB Preu hora per 8 ECPU - 16GB RAM - 1741 GB disc 2,6143 € 
+Servei BD Oracle Std - Lic - 8ECPU - 16GB Preu hora per 8 ECPU - 16GB RAM - 1741 GB disc 2,6565 € 
+Servidor Virtual 4vCPU-8GB No Burstable Preu hora per 4 vCPU i 8GB RAM 0,0606 € 
+Servidor Virtual 4vCPU-8GB Burstable 50% Preu hora per 4vCPU i 8GB RAM 0,0361 € 
+Servidor Virtual 4vCPU-16G No Burstable Preu hora per 4 vCPU i 16GB RAM 0,0722 € 
+Servidor Virtual 4vCPU-16G Burstable 50% Preu hora per 4 vCPU i 16GB RAM 0,0479 € 
+Magatzem: bloc - mitjà (10 GB) Preu mensual per cada 10GB 0,4151 € 
+Magatzem: bloc - alt (10GB) Preu mensual per cada 10GB 0,5810 € 
+WA Firewall Preu mensual per instància 4,8825 € 
+WA Firewall Peticions (1 milió peticions) Preu per cada 1 milió de peticions 0,5859 € 
+Kubernetes Preu mensual de la plataforma (sense còmput) 72,6495 € 
+Magatzem: objectes capacitat (100GB) Preu mensual per cada 100GB guardats 2,4901 € 
+Magatzem: objectes peticions (1 milió) Preu per cada 1 milió de peticions 0,3320 € 
+Magatzem: accés infreqüent (100GB) Preu mensual per cada 100GB guardats 0,9765 € 
+Magatzem: accés infreq. Recuperació (100GB) Preu mensual per cada 100GB recuperats 0,9765 € 
+Magatzem: arxivat (1TB) Preu mensual per cada 1 TB guardats 2,5389 € 
+Llicències - Forms Preu per cada hora i 2 vCPU 0,2439 € 
+Llicències - Windows Preu per cada hora i 2 vCPU 0,0899 € 
+Serveis inicials de còmput i magatzem Preu mensual dels serveis al nigul sol·licitats 1.034,7000 € 
+Configuració inicial de la plataforma Preu del servei de configuració inicial i kick-off 730,0000 € 
+Hora consultoria (per a borsa d'hores) Preu d'una hora de consultoria especialitzada 73,0000 € 
+Servei de monitorització i gestió mensual Preu mensual del servei de monitorització  365,0000 € 
+ 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 17 de 19
+
+--- página 18 ---
+ 18 
+Els elements sobre el fons cel es corresponen amb els preus unitaris dels elements de còmput i 
+magatzem addicionals. 
+ 
+6.4. Durada del contracte 
+El contracte s’iniciarà el 1er de gener de 2027, o, en cas de ser posterior, des de la data de 
+formalització del contracte, i finalitzarà el 30 de novembre de 2027. 
+El contracte admet possibilitat de pròrrogues amb una durada màxima de fins a un any addicional 
+(del 1er de desembre de 2027, fins al 30 novembre de 2028). 
+6.5. Modificació del contracte 
+D’acord amb l’article 203 LCSP, no es preveuen modificacions per aquest contracte. 
+6.6. Subcontractació 
+De conformitat amb l’article 215 LCSP, l’empresa adjudicatària podrà dur a terme la 
+subcontractació d’altres empreses per a la correcta execució del contracte. 
+6.7. Garantia definitiva 
+De conformitat amb l’establert a l’article 159.6.f) de la LCSP, no es requerirà la constitució de 
+garantia definitiva. 
+6.8. Registre Oficial de Licitadors i Empreses Classificades del Sector Públic 
+Tots els licitadors que es presentin a licitacions realitzades a través d’aquest procediment 
+simplificat abreujat hauran d’estar inscrits en el Registre Oficial de Licitadors i Empreses 
+Classificades del Sector Públic, o quan procedeixi de conformitat amb l’establert a l’apartat 2 de 
+l’article 96 en el Registre Oficial de la corresponent Comunitat Autònoma, en la data final de 
+presentació d’ofertes sempre que no es vegi limitada la concurrència. A aquests efectes, també 
+es considerarà admissible la proposició del licitador que acrediti haver presentat la sol·licitud 
+d’inscripció en el corresponent Registre juntament amb la documentació preceptiva per això, 
+sempre que aquesta sol·licitud sigui de data anterior a la data final de presentació de les ofertes. 
+L’acreditació d’aquesta circumstància tindrà lloc mitjançant l’aportació del justificant de recepció 
+de la sol·licitud emesa pel corresponent Registre i d’una declaració responsable d’haver aportat 
+la documentació preceptiva i de no haver rebut requeriment d’esmenes. 
+6.9. Recursos humans assignats per l’adjudicatària 
+L'adjudicatària haurà de designar, abans de l'inici de l'execució del contracte, una persona que 
+actuarà com a director o responsable del projecte, que serà l'interlocutor principal davant l'IMAS 
+per a totes les qüestions relatives a la coordinació, seguiment i execució dels serveis objecte del 
+contracte. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 18 de 19
+
+--- página 19 ---
+ 19 
+El director del projecte serà responsable de coordinar les actuacions necessàries per al correcte 
+desenvolupament dels treballs, canalitzar les comunicacions amb l'IMAS, supervisar el 
+compliment dels nivells de servei establerts i coordinar els recursos humans i tècnics assignats 
+per l'adjudicatària. 
+Aquesta designació s'entén sense perjudici que l'adjudicatària hagi d’assignar al contracte els 
+tècnics especialitzats que consideri necessaris per a la realització de les diferents actuacions de 
+consultoria, administració, suport, operació o gestió de la plataforma. En qualsevol cas, l'IMAS 
+podrà relacionar-se directament amb aquests tècnics quan la naturalesa de les tasques (sempre 
+de caràcter tècnic) així ho requereixi, mantenint el director del projecte les funcions de 
+coordinació general. 
+Així mateix, l'adjudicatària haurà de posar a disposició de l'IMAS un canal únic de comunicació i 
+gestió de sol·licituds, accessible durant tota la vigència del contracte, que permeti registrar, 
+consultar i efectuar el seguiment de les peticions, incidències, consultes i actuacions relacionades 
+amb els serveis contractats. Aquest canal podrà consistir en una plataforma de gestió de tiquets, 
+una adreça de correu electrònic específica o qualsevol altre mecanisme equivalent que garanteixi 
+la traçabilitat de les comunicacions i de les actuacions realitzades. A petició de l'IMAS, 
+l'adjudicatària haurà de poder informar sobre l'estat de qualsevol sol·licitud o incidència 
+registrada a través d'aquest canal. 
+ 
+6.10. Responsable del contracte 
+El responsable del contracte serà el/la cap del Servei d’Infraestructura Tecnològica o el/la cap del 
+Departament d’Informàtica. 
+ 
+Palma, en la data de la signatura electrònica. 
+Servei d'Infraestructura Tecnològica
+Expedient 1588700D
+NIF: Q0700448D
+2 
+PPT 
+Serveis 
+còmput 
+i 
+magatzem 
+nigul 
+- 
+SEFYCU 
+4780873
+La comprovació de l'autenticitat d'aquest document i resta de la informació està disponible a https://imas.secimallorca.net/
+Codi Segur de Verificació: K9AA ERMW 9P24 C9L9 W3DE
+INSTITUT MALLORQUÍ D'AFERS SOCIALS
+SIGNAT PER
+El Responsable de Servei d'Infraestructura 
+Tecnològica
+CATALINA QUETGLAS BRUNO
+26/10/2026
+SIGNAT PER
+Cap del departament d'informàtica
+ANTONI SANCHEZ MAGRANER
+30/10/2026
+Pàg. 19 de 19

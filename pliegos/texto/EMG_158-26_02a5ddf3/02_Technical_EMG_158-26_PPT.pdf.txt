@@ -1,0 +1,252 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE CLÁUSULAS TÉCNICAS QUE HA DE REGIR LA LICITACIÓN POR PROCEDIMIENTO ABIERTO PARA LA 
+CONTRATACIÓN POR LA EMPRESA PARA LA GESTIÓN DE RESIDUOS INDUSTRIALES, S.A., S.M.E., M.P., DEL SERVICIO 
+DE ALMACENAMIENTO EXTERNO PARA COPIAS DE SEGURIDAD. 
+ 
+Ref. EMG 158-26 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+           
+
+--- página 2 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+ 
+ 
+INDICE 
+ 
+1. OBJETO............................................................................................................................................ 2 
+2. ALCANCE TÉCNICO Y DATOS DE PARTIDA ...................................................................................... 2 
+3. PRESTACIONES DEL SERVICIO ......................................................................................................... 3 
+4. SEGURIDAD DEL SERVICIO .............................................................................................................. 3 
+5. CAPACIDAD, SEGUIMIENTO Y ACTIVACIÓN DE CAPACIDAD ADICIONAL ....................................... 4 
+6. TRANSICIÓN DESDE EL SERVICIO ACTUAL ...................................................................................... 4 
+7. SOPORTE, TITULARIDAD Y SALIDA .................................................................................................. 4 
+8. DOCUMENTACIÓN Y ACEPTACIÓN ................................................................................................. 5 
+9. VARIANTES Y MODIFICACIONES ..................................................................................................... 6 
+
+--- página 3 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+PPT EMG 158-26                                                                                                                                                                        Página 2 de 6 
+ 
+ 
+1. OBJETO 
+El objeto del contrato es la prestación de un servicio de almacenamiento externo que actúe como 
+destino de las copias de seguridad «Todo el sistema» que EMPRESA PARA LA GESTIÓN DE RESIDUOS 
+INDUSTRIALES SA SME MP (en adelante EMGRISA) ejecuta con Hyper Backup en sus NAS Synology. La 
+capacidad inicial será de 20 TB utilizables, compartidos por las tareas de copia, con posibilidad de 
+activar hasta 5 TB adicionales por orden escrita de EMGRISA, sin superar 25 TB. La capacidad adicional 
+es eventual y no constituye consumo comprometido. 
+Actualmente se protegen dos NAS y podría incorporarse un tercero dentro de la capacidad contratada. 
+Es requisito esencial que el destino ofertado esté admitido por Hyper Backup para la modalidad «Todo 
+el sistema». No se admitirán destinos que solo permitan copias de carpetas, paquetes o archivos. La 
+mención de Synology identifica los equipos y el software existentes; cualquier alternativa deberá 
+acreditar documentalmente esta compatibilidad. 
+La contratación se ajustará a los pliegos del expediente, al Cuadro Resumen, al Pliego de Condiciones 
+Particulares, al presente Pliego de Prescripciones Técnicas y a las Instrucciones Internas de 
+Contratación de EMGRISA. La adjudicación se realizará atendiendo exclusivamente al precio, una vez 
+comprobado el cumplimiento íntegro de los requisitos técnicos mínimos y obligatorios establecidos en 
+este PPT. 
+Estas condiciones generales, así como las instrucciones internas en materia de contratación, estarán 
+publicadas para todos los interesados en participar en las licitaciones que la sociedad convoque en el 
+perfil del contratante dentro de la página web www.emgrisa.es. 
+2. ALCANCE TÉCNICO Y DATOS DE PARTIDA 
+El servicio dará cobertura a dos NAS Synology, con posible incorporación de un tercero, que ejecutan 
+copias «Todo el sistema» con Hyper Backup. La ocupación del repositorio externo actual es de 12,9 TB. 
+El licitador acreditará, con documentación oficial del fabricante o del prestador, que su destino está 
+admitido por Hyper Backup para esa modalidad; no se aceptará una declaración genérica de 
+compatibilidad. Los modelos de NAS, las versiones instaladas, los discos y los requisitos de restauración 
+son información interna de EMGRISA y no forman parte de la oferta. 
+La oferta incluirá la suscripción del servicio de almacenamiento, su activación o renovación, el soporte 
+de la suscripción y las condiciones de salida. Indicará expresamente límites de dispositivos, tareas, 
+versiones, capacidad, velocidades, tráfico, solicitudes, descarga y restauración. No se admitirán cargos 
+adicionales obligatorios distintos de los incluidos en la proposición económica. 
+La eventual incorporación de un tercer NAS no implicará por sí misma incremento de precio, siempre 
+que la capacidad total utilizada se mantenga dentro de la capacidad contratada. 
+ 
+ 
+ 
+
+--- página 4 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+ 
+PPT EMG 158-26                                                                                                                                                                        Página 3 de 6 
+ 
+ 
+3. PRESTACIONES DEL SERVICIO 
+• Ubicación externa: el almacenamiento estará en centros de datos de la Unión Europea, 
+físicamente separados de las sedes de EMGRISA. La oferta identificará la región y describirá las 
+medidas disponibles frente al borrado o la alteración de las copias. 
+• Compatibilidad: el servicio admitirá como destino las tareas «Todo el sistema» de Hyper 
+Backup que configure EMGRISA, incluida la conservación de múltiples versiones según la 
+retención que esta defina. La oferta declarará cualquier límite conocido del servicio en cuanto 
+a capacidad, número de tareas, versiones o versiones de DSM admitidas. 
+• Acceso y recuperación: el servicio permitirá a EMGRISA acceder a las copias almacenadas y 
+recuperarlas, de forma íntegra o selectiva cuando la modalidad lo admita, con las herramientas 
+del fabricante. La oferta aportará la documentación de uso aplicable al servicio ofertado. 
+• Integridad y seguimiento: el servicio permitirá la comprobación de integridad de las copias y 
+la consulta de la ocupación y del historial de las tareas. 
+La configuración de las tareas, la frecuencia, la retención, la custodia de las claves y las pruebas de 
+restauración corresponden a EMGRISA y se gestionarán en su SGSI. 
+Todos los requisitos establecidos en este apartado tienen carácter mínimo y obligatorio. No serán 
+objeto de valoración ni podrán sustituirse por prestaciones alternativas de inferior alcance. Su 
+cumplimiento deberá acreditarse mediante la documentación técnica presentada en el sobre 2. 
+4. SEGURIDAD DEL SERVICIO 
+Los requisitos de seguridad recogidos en este apartado son mínimos y obligatorios. La documentación 
+aportada para acreditarlos se incluirá en el sobre 2 y no será objeto de valoración ni puntuación. 
+El licitador identificará al prestador efectivo del servicio, las ubicaciones de almacenamiento y los 
+subcontratistas, y designará un punto de contacto de seguridad. 
+La oferta aportará la documentación de seguridad del servicio: prestador, región, certificaciones de las 
+que disponga con su alcance y validez, condiciones de tratamiento de datos y subencargados. Las 
+certificaciones se presentarán con su alcance real. EMGRISA podrá requerir aclaraciones sobre esta 
+documentación antes de la adjudicación. 
+Si se oferta un NAS Synology remoto alojado por el licitador, se aplicarán los mismos requisitos de 
+documentación y seguridad. 
+• Confidencialidad y acceso: el servicio ofrecerá cifrado en tránsito y en reposo, autenticación 
+multifactor de la cuenta y acceso a los datos restringido a la cuenta de EMGRISA, y admitirá el 
+cifrado del lado del cliente de Hyper Backup, que EMGRISA activará en todas las tareas. La 
+oferta indicará si el servicio dispone de registro de accesos y cómo puede consultarlo 
+EMGRISA. Las claves y credenciales permanecen bajo control exclusivo de EMGRISA; el 
+adjudicatario no tendrá acceso ordinario a las claves, credenciales o contenido de las copias. 
+Cualquier acceso excepcional necesario para soporte deberá ser previamente autorizado por 
+EMGRISA, limitado a lo estrictamente necesario, trazable y revocable. 
+
+--- página 5 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+ 
+PPT EMG 158-26                                                                                                                                                                        Página 4 de 6 
+ 
+ 
+• Datos personales: la oferta identificará al prestador que actúa como encargado del 
+tratamiento, la entidad con la que EMGRISA formalizará el encargo y las condiciones 
+aplicables, sus subencargados y los posibles accesos o transferencias a terceros países, con las 
+garantías previstas. El encargo se formalizará antes de tratar datos personales. 
+• Incidentes: la oferta indicará el compromiso de notificación de incidentes de seguridad del 
+prestador del servicio y el canal por el que se comunicarán a EMGRISA. El adjudicatario 
+trasladará a EMGRISA, sin dilación, cualquier aviso de incidente que reciba y que afecte o 
+pueda afectar a la confidencialidad, integridad o disponibilidad de las copias. 
+5. CAPACIDAD, SEGUIMIENTO Y ACTIVACIÓN DE CAPACIDAD ADICIONAL 
+El servicio comprenderá 20 TB iniciales obligatorios y hasta 5 TB de capacidad adicional eventual. La 
+capacidad adicional podrá activarse total o parcialmente, en unidades de 1 TB, mediante orden escrita 
+del responsable del contrato de EMGRISA, sin que la capacidad total pueda superar 25 TB. 
+No se producirá activación ni facturación automática como consecuencia de alcanzar un determinado 
+nivel de ocupación. 
+Cuando la capacidad adicional se active una vez iniciada la anualidad, su facturación será proporcional 
+al periodo efectivo comprendido entre la fecha de activación y la fecha de finalización del contrato. El 
+precio aplicable será el precio unitario anual por TB adicional ofertado por la adjudicataria. 
+La determinación y presentación de los precios se realizará conforme al apartado 17 del Cuadro 
+Resumen y al modelo de proposición económica del Anexo X. 
+La activación únicamente podrá solicitarla por escrito el responsable del contrato designado por 
+EMGRISA, dentro del máximo previsto de 5 TB adicionales.  
+6. TRANSICIÓN DESDE EL SERVICIO ACTUAL 
+La oferta indicará si el servicio ofertado permite reutilizar el repositorio y las versiones de las copias 
+«Todo el sistema» actualmente alojadas en Synology C2 OneStorage. Cuando no sea posible, EMGRISA 
+realizará una copia inicial nueva y mantendrá C2 hasta validar la nueva tarea y decidir la custodia del 
+histórico.  
+El servicio deberá encontrarse activado, configurado y plenamente disponible en la fecha que 
+determine EMGRISA en el documento de formalización, coordinada con la finalización del servicio 
+vigente. Este plazo será obligatorio y no podrá ser objeto de mejora, reducción o modificación por los 
+licitadores. Todos los costes de activación, configuración y transición estarán incluidos en los precios 
+ofertados. 
+7. SOPORTE, TITULARIDAD Y SALIDA 
+La cuenta, los datos, las claves, las credenciales y las facultades de administración serán de EMGRISA. 
+El adjudicatario no tendrá acceso ordinario a las claves, credenciales o contenido de las copias. 
+Cualquier acceso excepcional necesario para soporte deberá ser previamente autorizado por 
+EMGRISA, limitado a lo estrictamente necesario, trazable y revocable. 
+
+--- página 6 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+ 
+PPT EMG 158-26                                                                                                                                                                        Página 5 de 6 
+ 
+ 
+La oferta identificará canal y horario de soporte, escalado, tiempo de primera respuesta y 
+procedimiento para incidencias que impidan copiar o recuperar. 
+A la finalización, EMGRISA podrá exportar sus copias y metadatos necesarios en un formato utilizable 
+y verificar su restauración antes de la supresión. La oferta indicará plazo de disponibilidad tras el 
+vencimiento, velocidad y método de extracción, costes de salida y acreditación de borrado, sin 
+condicionar la recuperación a una renovación no prevista. 
+Los costes correspondientes a soporte, extracción, salida y supresión definitiva deberán estar incluidos 
+en el precio ofertado, sin que puedan facturarse separadamente costes adicionales no contemplados 
+expresamente en los documentos contractuales. 
+8. DOCUMENTACIÓN Y ACEPTACIÓN 
+La empresa licitadora deberá presentar en el sobre 2 un dossier técnico que incluya, al menos: 
+1. Identificación del servicio, del destino y de su arquitectura. 
+2. Identificación del prestador efectivo y, en su caso, de los subcontratistas o subencargados. 
+3. Documentación oficial del fabricante o prestador que acredite que el destino está admitido 
+por Hyper Backup para copias «Todo el sistema». 
+4. Límites de dispositivos, tareas, versiones, capacidad, velocidad, tráfico, descarga y 
+restauración. 
+5. Ubicación o región de los centros de datos y acreditación de su localización en la Unión 
+Europea. 
+6. Medidas de cifrado, autenticación, control de accesos y registro de accesos disponibles. 
+7. Certificaciones de seguridad disponibles, con indicación de su alcance y vigencia. 
+8. Identificación del encargado del tratamiento, subencargados y posibles transferencias 
+internacionales. 
+9. Compromiso y procedimiento de comunicación de incidentes de seguridad. 
+10. Condiciones de transición y posibilidad de reutilizar el repositorio y las versiones existentes. 
+11. Canal, horario, escalado y tiempo de primera respuesta del soporte. 
+12. Condiciones de exportación, recuperación, salida y borrado al finalizar el contrato. 
+La documentación técnica no será objeto de valoración ni puntuación. Su finalidad será exclusivamente 
+comprobar el cumplimiento íntegro de los requisitos mínimos y obligatorios del PPT. Las ofertas que 
+no acrediten dicho cumplimiento no serán objeto de valoración económica. 
+En la recepción se comprobará, como mínimo, la disponibilidad de los 20 TB iniciales, la cobertura de 
+doce meses, la ubicación del almacenamiento en la Unión Europea, el control de la cuenta por 
+EMGRISA, la compatibilidad efectiva con Hyper Backup para copias «Todo el sistema» y el acceso a las 
+copias existentes cuando el servicio permita reutilizar el repositorio actual. 
+Las pruebas ordinarias de restauración no formarán parte del acto formal de recepción, sin perjuicio 
+del derecho de EMGRISA a verificar durante la ejecución la posibilidad de recuperar las copias 
+almacenadas. 
+ 
+
+--- página 7 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS: CONTRATACIÓN DEL SERVICIO DE 
+ALMACENAMIENTO EXTERNO DE COPIAS DE SEGURIDAD  
+ 
+ 
+PPT EMG 158-26                                                                                                                                                                        Página 6 de 6 
+ 
+ 
+9. VARIANTES Y MODIFICACIONES 
+No se admitirán variantes, alternativas ni mejoras que alteren las condiciones técnicas, funcionales, de 
+seguridad, capacidad o ejecución establecidas en los documentos contractuales. 
+No se prevén modificaciones contractuales. La activación total o parcial de hasta 5 TB de capacidad 
+adicional eventual no tendrá la consideración de modificación contractual, al encontrarse prevista, 
+delimitada y valorada desde el inicio en el objeto, presupuesto y oferta económica. 
+La admisión de soluciones tecnológicas de distintos fabricantes o prestadores no tendrá la 
+consideración de variante, siempre que la solución ofertada cumpla íntegramente los requisitos 
+mínimos y obligatorios establecidos en este PPT. 
+ 

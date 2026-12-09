@@ -1,0 +1,492 @@
+
+
+--- página 1 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO                 Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46                 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SOFTWARE DE GESTIÓN POLICIAL, MANTENIMIENTO, 
+ FORMACIÓN Y SOPORTE PARA EL  
+AYUNTAMIENTO DE SAN SEBASTIÁN DE LA GOMERA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- 1/12 -
+
+--- página 2 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+ 
+Contenido 
+ 
+1. Justificación de la necesidad de la contratación ...................................................................... 3 
+2. Objeto del Contrato ................................................................................................................. 3 
+3. Alcance funcional ..................................................................................................................... 4 
+4. Demostración funcional ........................................................................................................... 5 
+5. Requisitos técnicos ................................................................................................................... 6 
+6. Propiedad de los datos ............................................................................................................ 7 
+7. Formación ................................................................................................................................ 7 
+8. Migración de datos .................................................................................................................. 7 
+9. Plan de reversión y exportación de datos ................................................................................ 8 
+10. Soporte y mantenimiento .................................................................................................... 9 
+11. Canales de contacto para soporte y mantenimiento .......................................................... 9 
+12. Valor estimado y duración del contrato ............................................................................ 10 
+13. Forma de Pago ................................................................................................................... 10 
+14. Prioridades de Incidencias ................................................................................................. 10 
+15. Incumplimientos ................................................................................................................ 11 
+16. Criterios de adjudicación ................................................................................................... 11 
+17. Cumplimiento del Pliego de Prescripciones Técnicas ........................................................ 12 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - 2/12 -
+
+--- página 3 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+1. Justificación de la necesidad de la contratación  
+El Ayuntamiento dispone actualmente de un sistema general de gestión de expedientes 
+administrativos, concebido para la tramitación administrativa común de las distintas áreas 
+municipales. No obstante, dicho sistema no está diseñado ni especializado para la operativa 
+policial, lo que genera importantes limitaciones funcionales y operativas para la Policía Local. 
+La actividad policial requiere herramientas específicas que permitan una gestión integral, ágil y en 
+tiempo real de actuaciones, incidencias, atestados, intervenciones, denuncias, órdenes de servicio, 
+consultas operativas y coordinación entre agentes. Estas funciones presentan características propias: 
+urgencia, movilidad, acceso inmediato a información crítica y tratamiento de datos sensibles, que no 
+pueden cubrirse de forma adecuada mediante un gestor administrativo genérico. 
+El actual sistema gestión de expedientes administrativos: 
+• No dispone de módulos específicos de gestión policial, tales como: 
+o Registro estructurado de intervenciones y actuaciones en vía pública. 
+o Gestión de atestados e informes policiales. 
+o Control de turnos, expedientes policiales, violencia de género y otros módulos 
+policiales.  
+o Gestión de denuncias y sanciones con flujos adaptados a la normativa de tráfico y 
+seguridad ciudadana. 
+• Carece de conectividad directa e integrada con bases de datos externas esenciales 
+para la labor policial  
+o Dirección General de Tráfico (DGT): datos de vehículos, titulares, permisos de 
+conducción, ITV, seguros, requisitorias, tramitación de multas, etc. 
+2. Objeto del Contrato  
+El objeto es la contratación de un SOFTWARE DE GESTIÓN POLICIAL, MANTENIMIENTO, 
+FORMACIÓN Y SOPORTE PARA EL AYUNTAMIENTO DE SAN SEBASTIÁN DE LA GOMERA con 
+las características y condiciones que se detallan en el presente pliego de prescripciones técnicas 
+particulares.  
+ - 3/12 -
+
+--- página 4 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+El presente Pliego de Prescripciones Técnicas tiene por objeto definir las condiciones técnicas que 
+regirán la contratación de un sistema integral de gestión policial en modalidad nube (SaaS) para la 
+Policía Local del Ayuntamiento, incluyendo: 
+• Licencias de uso de la plataforma. 
+• Soporte técnico y mantenimiento. 
+• Formación de usuarios. 
+• Adaptación de datos y migración. 
+• Integraciones e interoperabilidad con sistemas externos. 
+ 
+El licenciamiento del software ofertado no podrá ser por usuario.  El ayuntamiento podrá crear cuantos 
+usuarios necesite para la operativa diaria independientemente del tipo de rol (Agente, administrador, 
+administrativo, usuario de consulta, etc). 
+ 
+3. Alcance funcional 
+La solución ofertada deberá incluir de forma obligatoria, al menos: 
+• Módulos de gestión policial (Registro entrada/salida, tablón de anuncios y comunicados 
+internos, retirada de vehículos, objetos perdidos, citaciones judiciales, vehículos, inventario 
+de vehículos policiales, inventario de armas, denuncias, expedientes, plantillas, 
+intervenciones, informes, incidencias, cuadrantes de turnos, horas extras, permisos,  etc.) 
+• Herramientas de movilidad para agentes en servicio (aplicación Android / IOS) 
+• La empresa deberá disponer de un Punto de Presencia en la Red SARA, que garantice 
+la conectividad segura con las administraciones públicas y permita el acceso e integración 
+con los servicios y plataformas corporativas de la Administración General del Estado.  
+• Integración con bases de datos de la DGT y EUCARIS. El Licitador debe tener Integración 
+con PID (Plataforma de Intermediación de Datos) para consultar, acceder y consumir los 
+diferentes servicios. Y con la posibilidad de generar un excel con las consultas realizadas 
+para un posterior envío a la DGT. 
+• Integración con el padrón municipal para el intercambio de datos con el software ofertado. 
+La conexión deberá ser mediante un túnel IPsec entre los servidores del contratista y los 
+servidores del Padrón de Habitantes del Ayuntamiento. 
+• Integración con el software de recaudación municipal, que permita el intercambio de 
+información y el seguimiento completo de los expedientes sancionadores, garantizando la 
+actualización del estado de los mismos a lo largo de todo el proceso de tramitación. 
+• Integración a través de servicios web con la plataforma PSAN, que permitirá el envío 
+automático a la DGT de las denuncias que sean de su competencia. Cuando el agente formule - 4/12 -
+
+--- página 5 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+una denuncia correspondiente a estos preceptos, el sistema generará e imprimirá un boletín 
+específico, previamente consensuado con la Jefatura Provincial de Tráfico, debiendo el 
+licitador aportar las impresoras necesarias (2) para dicha impresión deben de estar incluidas 
+dentro de la solución propuesta con al menos 2 años de garantía. 
+• Integración Google Maps como componente para la geolocalización de incidencias, 
+denuncias y actuaciones. 
+• Generación de croquis de accidentes y escenas policiales vinculados a los expedientes, 
+con representación de vías, vehículos, peatones, señalización y trayectorias. 
+• Gestión documental asociada a actuaciones policiales. 
+• Gestión e inventario de vehículos policiales, armas, revisiones y munición. 
+• Gestión de diferentes tipos de actuaciones y expedientes: atestados, diligencias, 
+violencia de género, orden de alejamiento, generación de informe para remisión a juzgados, 
+gestión de los etilómetros, libro de registro de atestados, seguimiento de atestados, libro de 
+detenidos y libro de identificaciones. 
+• Registro y seguimiento de incidencias policiales. 
+• Registro de sanciones de tráfico para la creación y gestión digital de multas, con adjunto 
+de pruebas como fotografías y posibilidad de impresión en dispositivos portátiles. 
+• Gestión de incidencias internas y tablón interno de comunicaciones. 
+• Generación de informes, atestados y actas policiales para poder redactar documentos 
+oficiales desde una única interfaz, con editor integrado y con plantillas personalizadas según 
+el informe a redactar. 
+• Histórico de actuaciones y trazabilidad. 
+ 
+El precio ofertado se entenderá como precio cerrado, incluyendo absolutamente todo lo necesario 
+para la prestación del servicio, así como las integraciones con las bases de datos de terceros.  
+ 
+4. Demostración funcional  
+Con el fin de verificar el cumplimiento real de los requisitos funcionales y técnicos exigidos en el 
+presente pliego, el órgano de contratación podrá exigir a las empresas licitadoras que hayan 
+presentado oferta válida, la realización de una demostración práctica (demo) de la solución 
+ofertada mostrando, sobre todo, las integraciones y funcionalidades previamente indicadas para 
+constatar que se encuentran desarrolladas para otros clientes. 
+ 
+La demostración deberá ajustarse a las siguientes condiciones: - 5/12 -
+
+--- página 6 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+• La empresa licitadora deberá mostrar su software en funcionamiento real, no admitiéndose 
+presentaciones comerciales, vídeos pregrabados o simulaciones estáticas. 
+• La demo se realizará sobre una versión operativa del sistema, que permita comprobar: 
+o El cumplimiento de las funcionalidades mínimas exigidas en el pliego. 
+o La usabilidad del sistema. 
+o La coherencia entre lo ofertado y la solución real. 
+o La integración entre módulos y conexión con bases de datos de terceros. 
+o La generación de informes y gestión de datos. 
+o La elaboración de los diferentes tipos de expedientes. 
+• El órgano de contratación podrá plantear casos prácticos o escenarios de uso reales para 
+verificar el comportamiento del sistema. 
+• La no asistencia a la demostración o la imposibilidad de mostrar las funcionalidades exigidas 
+será considerada como incumplimiento de la oferta técnica, pudiendo suponer la exclusión 
+del procedimiento. 
+• La demostración no supondrá en ningún caso cesión de datos reales ni puesta en producción 
+de la herramienta, limitándose exclusivamente a fines de comprobación técnica. 
+ 
+5. Requisitos técnicos 
+La solución deberá cumplir los siguientes requisitos: 
+• Deberá ofertarse una solución en la nube, con centros de datos ubicados en la Unión Europea 
+y disponibilidad del servicio 24x7x365. Además, deberá dar cumplimiento del Esquema 
+Nacional de Seguridad (ENS) nivel ALTO y disponibilidad de API de interoperabilidad con 
+sistemas externos. 
+• Deberá ofrecerse 2 entornos de trabajo para el ayuntamiento siempre disponibles. Un 
+entorno de Preproducción que se usará para las pruebas de importación de datos del actual 
+sistema, formación con anonimizado de datos, pruebas de conexión con bases de datos de 
+terceros, etc y un entorno de Producción o explotación que será el entorno de trabajo real. 
+• El sistema deberá permitir la exportación completa de los datos en formatos abiertos, 
+estructurados e interoperables, sin coste adicional, y a parte de realizar sus copias de 
+seguridad garantizando la máxima seguridad exigida, se deberá facilitar al Ayuntamiento una 
+copia completa al mes.  
+• La empresa licitadora deberá ser titular en propiedad del software ofertado, incluyendo su 
+arquitectura, código fuente, módulos funcionales y derechos de explotación. La empresa 
+adjudicataria deberá acreditar que ostenta los derechos suficientes para comercializar, 
+modificar, mantener y evolucionar la solución. - 6/12 -
+
+--- página 7 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+• El adjudicatario firmará el correspondiente Contrato de Encargado de Tratamiento, 
+conforme al RGPD y la LOPDGDD. 
+• La ubicación de los datos y del proveedor cloud deberá cumplir la normativa aplicable a 
+Administraciones Públicas. 
+• El adjudicatario informará sobre el proveedor de la infraestructura y la localización de centros 
+de datos. Los datos de la aplicación deberán almacenarse y procesarse exclusivamente en 
+centros de datos ubicados en territorio de la Unión Europea, cumpliendo en todo momento 
+con la normativa de protección de datos vigente. 
+ 
+6. Propiedad de los datos 
+• Todos los datos introducidos, generados o almacenados en el sistema serán propiedad 
+exclusiva del Ayuntamiento. 
+• El adjudicatario actuará únicamente como encargado del tratamiento, sin adquirir ningún 
+derecho sobre la información. 
+ 
+7. Formación 
+El adjudicatario realizará diversas jornadas formativas específicas sobre la gestión y uso del sistema:  
+• El número de horas de formación total será, de al menos 20h, para la correcta comprensión 
+del funcionamiento de la aplicación. 
+• La formación será obligatoriamente presencial en las instalaciones del Ayuntamiento de 
+San Sebastián de la Gomera para todos los perfiles de usuarios del sistema. Se deberán 
+formar a todos los roles de usuarios del ayuntamiento (agentes, administrativos, 
+administradores, etc). Dicha formación será dividida en 2 jornadas de 1 ó 2 días con al menos 
+6 meses de separación entre ambas.  
+• La solución deberá incluir manuales y vídeos explicativos del funcionamiento de la solución. 
+• Se opta por la modalidad presencial al tratarse de una formación eminentemente práctica 
+dirigida a agentes de policía y personal administrativo. La formación presencial permite la 
+resolución inmediata de dudas, la realización de ejercicios prácticos adaptados a la operativa 
+real del Ayuntamiento y una mayor interacción con el formador y garantizando un aprendizaje 
+efectivo. La formación se desarrollará en una sala del Ayuntamiento equipada con 
+ordenadores, lo que permitirá trabajar directamente sobre el entorno de pruebas/formación. 
+ 
+8. Migración de datos 
+La migración / importación de la información existente será responsabilidad del adjudicatario, quien 
+deberá adaptar los datos procedentes de los sistemas actuales a la nueva solución mediante las - 7/12 -
+
+--- página 8 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+herramientas que estime oportunas, por ejemplo, herramientas de tipo ETL para la extracción, 
+transformación y carga de los datos en el sistema ofertado. 
+ 
+Los datos serán puestos a disposición del adjudicatario por el Ayuntamiento en formatos estándar y 
+abiertos habitualmente utilizados para el intercambio de información (por ejemplo, CSV, XML, 
+JSON, bases de datos exportadas o equivalentes). 
+ 
+La importación y validación de los datos se deberá realizar en un plazo máximo de 30 días naturales 
+desde la puesta a disposición de los mismos. El contratista deberá analizar, estudiar y adaptar los 
+datos y documentos entregados a su propio sistema, debido a que el Ayuntamiento no dispone de 
+personal técnico suficiente para preparar los datos ni acometer dichas tareas. 
+ 
+El adjudicatario será responsable de la correcta migración, integridad, consistencia y coherencia 
+de la información importada en el sistema ofertado. En el supuesto de que el adjudicatario detecte 
+imposibilidad técnica o limitaciones para la importación total o parcial de los datos, deberá 
+comunicarlo motivadamente al Ayuntamiento en un plazo máximo de 10 días desde la recepción de 
+los mismos, aportando informe técnico justificativo y proponiendo, en su caso, medidas alternativas 
+de migración o tratamiento de la información. 
+ 
+En cualquier caso, la imposibilidad de importación derivada de limitaciones propias del sistema 
+ofertado no podrá suponer un incremento del precio del contrato ni ampliación automática de 
+los plazos, debiendo el adjudicatario adoptar las soluciones técnicas necesarias para garantizar la 
+incorporación de la información en la mayor medida posible. 
+ 
+El incumplimiento o imposibilidad de migración en el plazo máximo de migración de datos por causa 
+imputable al adjudicatario podrá ser considerado incumplimiento esencial del contrato, pudiendo el 
+Ayuntamiento imponer penalidades o acordar la resolución contractual conforme a la normativa de 
+contratación del sector público. 
+ 
+9. Plan de reversión y exportación de datos 
+En el momento de presentación de ofertas, el adjudicatario deberá presentar: 
+• Un Plan de Reversión con el procedimiento técnico de exportación integral de los datos. 
+• La exportación incluirá bases de datos, documentos, expedientes, metadatos, registros 
+históricos y configuraciones relevantes. 
+• Los datos se entregarán en formatos estándar y reutilizables. - 8/12 -
+
+--- página 9 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+• Se prestará soporte técnico durante la transición al nuevo proveedor, evitando cualquier 
+bloqueo tecnológico. 
+• Tras la verificación de la entrega, el adjudicatario realizará el borrado seguro de la 
+información y emitirá certificación al respecto.  
+ 
+10.  Soporte y mantenimiento 
+El adjudicatario deberá prestar soporte técnico continuo, mantenimiento correctivo, evolutivo y 
+adaptativo del sistema, asegurando la operatividad permanente del servicio. 
+• Mantenimiento correctivo: Corrección de las incidencias y problemas que se presenten 
+imputables al software, incluyendo la recuperación de datos erróneos generados por el mal 
+funcionamiento de la aplicación. 
+• Mantenimiento perfectivo: Actualización e inclusión de las nuevas funcionalidades o 
+mejoras que el producto contemple durante su evolución. En este concepto se contempla la 
+implantación de nuevas versiones de la aplicación y documentación. 
+• Mantenimiento adaptativo: Adaptación del software a los cambios motivados por 
+modificaciones de la normativa legal o de procedimiento. 
+• Atención al usuario: Resolución de consultas sobre operatoria y explotación de las 
+aplicaciones, tanto por vía telefónica, vía telemática, tanto de aspectos de tipo conceptual 
+como de tipo informático. Resolución de incidencias del entorno de explotación directamente 
+relacionadas con el producto que deriven de su mal funcionamiento.  
+ 
+11.  Canales de contacto para soporte y mantenimiento 
+El adjudicatario deberá disponer de un servicio de atención a usuarios para incidencias, consultas 
+y solicitudes relacionadas con la aplicación, a través de al menos alguno de los siguientes medios: 
+• Correo electrónico 
+Dirección de soporte específica para la apertura y seguimiento de incidencias. Deberá 
+generar acuse de recibo y registro automático en el sistema de tickets. 
+• Soporte telefónico 
+Número de atención para incidencias urgentes o críticas, en horario laboral. Las llamadas 
+deberán quedar registradas como ticket. 
+• Plataforma web de soporte (sistema de tickets) 
+Acceso mediante usuario y contraseña para el alta de incidencias, solicitudes, seguimiento, 
+consulta del estado de los casos e historial de tickets. 
+ - 9/12 -
+
+--- página 10 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+12.  Valor estimado y duración del contrato 
+El presupuesto base de licitación del contrato asciende a SEIS MIL SETECIENTOS CUARENTA Y 
+UN EUROS (6.741,00 €), IGIC incluido, de los cuales SEIS MIL TRESCIENTOS EUROS (6.300,00€)  
+corresponden a la base imponible y CUATROCIENTOS CUARENTA Y UN EUROS (441,00 €) al IGIC, 
+al tipo impositivo del 7 %. 
+ 
+La duración inicial del contrato será de UN (1) AÑO, con posibilidad de prórroga anual hasta un 
+máximo de CUATRO (4) AÑOS de duración total, incluidas las prórrogas. 
+ 
+El valor estimado del contrato, teniendo en cuenta la duración inicial y las tres posibles prórrogas, 
+asciende a VEINTICINCO MIL DOSCIENTOS EUROS (25.200,00 €), IGIC excluido. 
+ 
+IMPUESTOS Año 1 Renovación 1 Renovación 2 Renovación 3 TOTAL 
+SIN IGIC 6.300€ 6.300€ 6.300€ 6.300€ 25.200€ 
+CON IGIC (7%) 6.741€ 6.741€ 6.741€ 6.741€ 26.964€ 
+La duración del contrato será de UN año, renovable anualmente hasta un máximo de 4 AÑOS en 
+total. 
+ 
+Conclusión justificativa 
+El 90 % del precio corresponde a costes efectivos de prestación del servicio tecnológico, mientras 
+que el margen empresarial del 10% se considera proporcionado en contratos de servicios TIC, 
+cubriendo riesgos operativos y garantizando la viabilidad y continuidad del servicio. 
+ 
+13. Forma de Pago 
+El pago se realizará según factura a trimestre, presentada por periodos trimestrales por importes de 
+igual cuantía, expedida de acuerdo con la normativa vigente y debidamente conformada por el 
+responsable del contrato. 
+ 
+14.  Prioridades de Incidencias 
+Se establecen los siguientes tipos de prioridades a los efectos de catalogar los distintos tipos de 
+incidencias a resolver a criterio del responsable del contrato:  
+ 
+Nivel Descripción del incidente 
+P1 - Crítico  Fallo total del sistema que impide completamente el acceso o uso del servicio. 
+P2 - Alto  Rendimiento degradado, pero el servicio sigue disponible. - 10/12 -
+
+--- página 11 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+P3 - Medio  Problemas menores que afectan parcialmente al funcionamiento. 
+P4 - Bajo  Solicitudes de información, soporte administrativo o mejora. 
+ 
+Los plazos máximos de subsanación de solicitudes, averías o incidencias serán los siguientes: 
+Nivel de Prioridad Tiempo máximo de respuesta inicial Tiempo objetivo de resolución 
+P1 - Crítico  ≤ 30 minutos ≤ 4 horas 
+P2 - Alto  ≤ 1 hora ≤ 8 horas 
+P3 - Medio  ≤ 4 horas ≤ 2 días hábiles 
+P4 - Bajo ≤ 8 horas ≤ 5 días hábiles 
+ 
+15.  Incumplimientos 
+Se considerará que el adjudicatario comete una falta, de un determinado tipo, en los casos 
+siguientes: 
+• Falta grave: exceder sin justificación el tiempo de resolución de una solicitud o incidencia de 
+nivel P1 / P2. Penalización de hasta el 2% del importe a facturar 
+• Falta moderada: exceder sin justificación el tiempo de resolución de una solicitud o incidencia 
+de nivel P3. Penalización de hasta el 3% del importe a facturar. 
+• Falta leve: exceder sin justificación el tiempo de resolución de una solicitud o incidencia de 
+Nivel P4. Penalización de hasta el 4% del importe a facturar 
+ 
+16.  Criterios de adjudicación  
+Para la adjudicación del contrato se tendrá en cuenta la valoración que resulte de aplicar a cada 
+propuesta la puntuación asignada por cada uno de los siguientes conceptos: 
+ 
+Criterio 1: Oferta económica (hasta 80 puntos) 
+ 
+Pcriterio1 = 80 x (Oferta más baja / Oferta presentada) 
+ 
+La puntuación de cada oferta se obtendrá mediante la aplicación de la siguiente fórmula, redondeando 
+el resultado al segundo decimal y los interesados formularán ofertas iguales o inferiores al 
+presupuesto base de licitación. 
+ 
+ 
+ 
+ - 11/12 -
+
+--- página 12 ---
+Firmado por: JONATAN DE LEÓN MARTÍN - TÉCNICO INFORMÁTICO Fecha: 09-11-2026 10:46:22
+Nº expediente administrativo: 2026-002578    Código Seguro de Verificación (CSV): 506A449A38D1C531115F44D443359B49
+Comprobación CSV:  https://eadmin.sansebastiangomera.org//publico/documento/506A449A38D1C531115F44D443359B49 .
+Fecha de sellado electrónico: 27-11-2026 13:32:46 Fecha de emisión de esta copia: 03-12-2026 07:43:45
+ 
+ 
+Criterio 2: Mejoras en horas de formación (hasta 20 puntos) 
+  Pcriterio2 =      
+Por cada Hora adicional Puntos Max 
+1 2 20 
+                          
+PUNTUACIÓN TOTAL:  Ptotal = Pcriterio1 + Pcriterio2 
+ 
+Ptotal es la puntuación total obtenida por cada licitador, resultante de la suma de la puntuación 
+correspondiente a los distintos criterios de adjudicación establecidos en el pliego.  
+ 
+17.  Cumplimiento del Pliego de Prescripciones Técnicas 
+Podrán concurrir a la presente licitación todas las personas físicas o jurídicas que tengan plena 
+capacidad de obrar y no se encuentren incursas en prohibición de contratar. 
+ 
+Los licitadores son libres de presentar las soluciones técnicas que estimen más adecuadas para la 
+correcta ejecución del contrato, siempre que las mismas cumplan, como mínimo, con las 
+exigencias y requisitos establecidos en el Pliego de Prescripciones Técnicas. 
+ 
+Las ofertas deberán ajustarse íntegramente a las condiciones establecidas en el presente Pliego de 
+Prescripciones Técnicas, no admitiéndose variantes, alternativas o soluciones que supongan un 
+incumplimiento de los requisitos mínimos exigidos, salvo que expresamente se autoricen en la 
+documentación contractual. 
+La presentación de una oferta supone la aceptación incondicionada de todas las cláusulas y 
+condiciones establecidas en el presente pliego. 
+ 
+Tanto las integraciones ya implementadas como los módulos solicitados en el presente pliego deben 
+entenderse como funcionalidades estándar y habituales en soluciones de gestión sancionadora 
+y administrativa actualmente implantadas en el mercado, dado que se trata de interoperabilidades 
+con plataformas, servicios y herramientas de uso común en el ámbito de la Administración Pública 
+española. El ayuntamiento carece de medios técnicos y humanos para coordinar implementaciones 
+con terceros y es el motivo por el que se solicita soluciones ya implementadas.  
+ 
+Los licitadores deberán entregar una memoria donde se hará constar expresamente todos y 
+cada uno de los requisitos técnicos, integraciones y funcionalidades exigidos en el presente 
+pliego. - 12/12 -

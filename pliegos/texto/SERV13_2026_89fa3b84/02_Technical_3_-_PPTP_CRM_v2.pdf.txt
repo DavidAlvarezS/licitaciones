@@ -1,0 +1,270 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARTICULARES 
+PARA LA CONTRATACIÓN DE LOS SERVICIOS DE 
+MANTENIMIENTO, SOPORTE Y EVOLUCIÓN DEL SISTEMA 
+CRM DEL CENTRO ATLÁNTICO DE ARTE MODERNO. 
+EXPEDIENTE: SERV13/2026. 
+ 
+ 
+ 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 6 
+
+--- página 2 ---
+                                                                
+  
+2 
+ 
+1.- OBJETO DEL CONTRATO  
+El presente Pliego de Prescripciones Técnicas tiene por objeto establecer las condiciones que regirán 
+la prestación de los servicios de mantenimiento, soporte, administración y evolución del sistema de 
+gestión de relaciones con usuarios y públicos (CRM) del Centro Atlántico de Arte Moderno. 
+La finalidad del contrato es garantizar el correcto funcionamiento, continuidad y evolución del 
+sistema CRM durante toda la vigencia contractual, permitiendo al CAAM gestionar de forma 
+centralizada la información y las relaciones con visitantes, usuarios, entidades, colaboradores, 
+proveedores, prensa y demás colectivos vinculados a su actividad. 
+Actualmente, el CAAM dispone de la plataforma WolfCRM. No obstante, la presente contratación no 
+queda vinculada necesariamente al mantenimiento de dicha plataforma. 
+Las personas licitadoras deberán indicar en su oferta la solución CRM sobre la que proponen prestar 
+el servicio, pudiendo mantener la actualmente implantada o proponer una solución alternativa que 
+cumpla las funcionalidades y requisitos establecidos en el presente pliego. 
+Cuando se proponga una solución alternativa, deberán quedar incluidas en la oferta todas las 
+actuaciones necesarias para su implantación, configuración, migración de datos e históricos, 
+integración con los sistemas del CAAM, formación de los usuarios y puesta en producción, sin que 
+dichas actuaciones puedan suponer un coste adicional al precio ofertado. 
+En todo caso, deberá garantizarse la continuidad del servicio, la integridad de la información 
+existente y el mantenimiento de las funcionalidades e integraciones exigidas, sin pérdida de datos ni 
+interrupciones injustificadas de la actividad ordinaria del CAAM. 
+1.1. Situación actual del sistema CRM 
+Actualmente, el CAAM utiliza la plataforma WolfCRM, alojada en la nube y accesible mediante 
+navegador web y dispositivos móviles. 
+A efectos de permitir a las personas licitadoras dimensionar adecuadamente la prestación, el entorno 
+actual presenta las siguientes características aproximadas: 
+• Cinco (5) usuarios nominales. 
+• Aproximadamente 25.000 contactos activos. 
+• Aproximadamente 10 GB de almacenamiento documental. 
+El precio ofertado deberá incluir las licencias necesarias para los cinco (5) usuarios indicados y 
+permitir, sin coste adicional para el CAAM, un crecimiento de la base de datos hasta 30.000 
+contactos y del almacenamiento documental hasta 15 GB. 
+El sistema se utiliza, entre otras finalidades, para la gestión de contactos y entidades, 
+comunicaciones, campañas, eventos, actividades, relaciones institucionales, consultas de usuarios, 
+documentos, informes y cuadros de mando. 
+Asimismo, el CRM se encuentra actualmente integrado con: 
+• el sitio web corporativo del CAAM; 
+• Google Workspace y las herramientas de comunicación y productividad utilizadas por el 
+CAAM. 
+La solución propuesta deberá garantizar durante toda la vigencia del contrato la operatividad de 
+estas funcionalidades e integraciones, ya sea mediante el mantenimiento de la plataforma 
+actualmente implantada o mediante una solución equivalente. 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 6 
+
+--- página 3 ---
+                                                                
+  
+3 
+ 
+2. REQUISITOS FUNCIONALES Y TÉCNICOS MÍNIMOS 
+La solución CRM sobre la que se preste el servicio deberá disponer de las funcionalidades necesarias 
+para atender las necesidades de gestión del CAAM y, como mínimo, permitir: 
+• La gestión centralizada de contactos, entidades e instituciones, incluyendo sus datos 
+identificativos, relaciones, documentos e histórico de interacciones. 
+• La gestión de visitantes, actividades, eventos, reservas y asistentes, permitiendo consultar el 
+histórico de participación asociado a cada contacto. 
+• La gestión de campañas, comunicaciones y boletines, incluyendo la segmentación de 
+públicos, envíos masivos, automatizaciones y seguimiento de resultados. 
+• La gestión de consultas, solicitudes y otras interacciones mantenidas con los diferentes 
+públicos del CAAM. 
+• La configuración de flujos de trabajo, avisos, tareas y automatizaciones. 
+• La elaboración y consulta de informes, indicadores y cuadros de mando. 
+• La gestión documental asociada a contactos, entidades, eventos y demás registros del CRM. 
+• La gestión diferenciada de usuarios, perfiles, roles y permisos de acceso. 
+• La importación y exportación de datos mediante formatos estándar e interoperables. 
+La solución deberá permitir asimismo la integración con el sitio web corporativo y Google 
+Workspace, manteniendo operativas durante toda la vigencia del contrato las integraciones 
+actualmente existentes. 
+Asimismo, deberá disponer de mecanismos de integración mediante API, servicios web, conectores u 
+otros sistemas equivalentes que permitan su conexión con otras herramientas que pueda requerir el 
+CAAM. 
+La implantación de nuevas integraciones que no se encuentren operativas al inicio del contrato se 
+realizará conforme a las condiciones establecidas en el apartado 3.3 del presente pliego. 
+Desde el punto de vista tecnológico, la solución deberá ser accesible mediante navegador web, 
+permitir su utilización en dispositivos móviles y disponer de mecanismos adecuados de seguridad, 
+control de accesos, trazabilidad, copias de seguridad y recuperación de la información. 
+La persona adjudicataria deberá garantizar el cumplimiento de la normativa vigente en materia de 
+protección de datos personales, así como la confidencialidad, integridad, disponibilidad y seguridad 
+de la información gestionada a través del sistema. 
+En todo caso, la solución deberá permitir al CAAM la exportación de la totalidad de sus datos e 
+información en formatos estándar e interoperables, evitando situaciones de dependencia 
+tecnológica que impidan o dificulten la continuidad futura del servicio. 
+ 
+3. ALCANCE Y CONDICIONES DE PRESTACIÓN DEL SERVICIO 
+La persona adjudicataria deberá prestar un servicio integral que garantice el correcto 
+funcionamiento, mantenimiento y evolución del sistema CRM durante toda la vigencia del contrato. 
+El servicio comprenderá, como mínimo, las siguientes actuaciones: 
+ 
+ 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 6 
+
+--- página 4 ---
+                                                                
+  
+4 
+ 
+3.1. Mantenimiento preventivo y correctivo 
+La persona adjudicataria realizará las actuaciones necesarias para prevenir incidencias, revisar el 
+correcto funcionamiento del sistema y resolver los errores o fallos que puedan producirse durante la 
+prestación. 
+Estas actuaciones incluirán, entre otras: 
+• revisión periódica del funcionamiento general del CRM; 
+• comprobación de integraciones, automatizaciones, formularios y procesos; 
+• revisión de usuarios, permisos y accesos; 
+• detección y corrección de registros duplicados o inconsistencias; 
+• resolución de errores de configuración, funcionamiento o integración; 
+• restauración de la conectividad con sistemas externos cuando se produzcan incidencias. 
+3.2. Soporte a usuarios y formación 
+La persona adjudicataria prestará soporte funcional a los usuarios del CAAM para la resolución de 
+dudas, incidencias y necesidades ordinarias relacionadas con el uso del CRM. 
+Asimismo, deberá realizar las acciones formativas necesarias cuando se incorporen nuevas 
+funcionalidades, se produzcan cambios relevantes en el sistema o resulte necesario facilitar la 
+correcta utilización de la plataforma por parte del personal del CAAM. 
+3.3. Mantenimiento evolutivo  
+La persona adjudicataria deberá realizar las actuaciones de adaptación y mejora necesarias para 
+mantener el sistema CRM adecuadamente ajustado a las necesidades ordinarias del CAAM durante la 
+vigencia del contrato. 
+Estas actuaciones podrán comprender, entre otras, la creación o modificación de formularios, 
+campos y vistas; elaboración de informes y cuadros de mando; configuración de automatizaciones y 
+flujos de trabajo; cargas y normalización de datos; adaptación de plantillas y comunicaciones; y 
+ajustes o mejoras de las integraciones existentes. 
+Las actuaciones de mantenimiento evolutivo que tengan carácter ordinario y puedan ser realizadas 
+mediante configuración o parametrización de la solución se entenderán incluidas en el precio del 
+contrato. 
+Las actuaciones que, por su alcance o complejidad, impliquen desarrollos específicos, implantación 
+de nuevas funcionalidades no previstas en el contrato o integraciones sustancialmente nuevas no se 
+entenderán incluidas en el precio, debiendo tramitarse, cuando proceda, conforme a la normativa de 
+contratación pública. 
+3.4. Tiempos de atención y resolución de incidencias 
+La persona adjudicataria deberá disponer de un sistema de soporte y gestión de incidencias que 
+permita su registro, seguimiento y resolución. 
+Con carácter general, el horario ordinario de prestación del servicio será de lunes a viernes, de 9:00 a 
+15:00 horas, hora oficial de Canarias, excluidos los días festivos. 
+Las incidencias se clasificarán en función de su gravedad, tomando como referencia los siguientes 
+tiempos máximos: 
+• Crítica: respuesta en un máximo de 30 minutos y resolución en un máximo de 4 horas. 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 6 
+
+--- página 5 ---
+                                                                
+  
+5 
+ 
+• Alta: respuesta en un máximo de 2 horas y resolución en un máximo de 1 día laborable. 
+• Normal: respuesta en un máximo de 8 horas y resolución en un máximo de 3 días laborables. 
+• Consulta o petición menor: respuesta en un máximo de 24 horas. 
+Los tiempos indicados se computarán dentro del horario ordinario de prestación del servicio, salvo 
+que por necesidades concretas del CAAM se haya requerido previamente cobertura específica fuera 
+de dicho horario. 
+Los incumplimientos de los niveles de servicio podrán dar lugar a la aplicación de las penalidades 
+previstas en el PCAP. 
+3.5. Sustitución de la solución actualmente implantada 
+Cuando la oferta adjudicataria contemple una solución CRM diferente de WolfCRM, la persona 
+adjudicataria deberá asumir todas las actuaciones necesarias para garantizar una transición completa 
+y ordenada al nuevo sistema. Estas actuaciones incluirán, como mínimo: 
+• implantación y configuración de la nueva solución; 
+• migración de los datos, documentos e históricos existentes; 
+• mantenimiento o restitución de las integraciones actuales; 
+• formación de los usuarios; 
+• realización de las pruebas necesarias; 
+• puesta en producción de la nueva solución. 
+La sustitución deberá realizarse garantizando la integridad de la información y evitando, en la medida 
+de lo posible, interrupciones en el funcionamiento ordinario del CAAM. 
+Todas las actuaciones necesarias para la implantación y puesta en funcionamiento de la solución 
+alternativa, incluida la migración, configuración, formación e integración con los sistemas 
+actualmente utilizados por el CAAM, se entenderán incluidas en el precio ofertado y no supondrán 
+coste adicional para el CAAM. 
+ 
+4. ORGANIZACIÓN, SEGUIMIENTO Y FINALIZACIÓN DEL SERVICIO 
+4.1. Equipo de trabajo 
+La persona adjudicataria deberá disponer durante toda la vigencia del contrato de los medios 
+personales y técnicos necesarios para garantizar la correcta prestación del servicio y el cumplimiento 
+de las condiciones establecidas en el presente pliego. 
+El equipo asignado deberá contar con conocimientos y experiencia adecuados en administración y 
+mantenimiento de sistemas CRM, soporte a usuarios, gestión de datos e integraciones con 
+aplicaciones de terceros. 
+La persona adjudicataria designará una persona responsable del servicio que actuará como 
+interlocutora con el CAAM y se encargará de coordinar las actuaciones, realizar el seguimiento de las 
+incidencias y supervisar la correcta ejecución de los trabajos. 
+Cualquier sustitución del personal asignado deberá realizarse garantizando una adecuada 
+transferencia de conocimiento y sin afectar a la continuidad del servicio. 
+ 
+ 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 6 
+
+--- página 6 ---
+                                                                
+  
+6 
+ 
+4.2. Gestión y seguimiento del servicio 
+Las incidencias y solicitudes deberán gestionarse mediante una herramienta que permita su registro, 
+seguimiento y trazabilidad, identificando, al menos, la fecha de solicitud, su estado, las actuaciones 
+realizadas y la fecha de resolución. 
+La persona adjudicataria mantendrá informado al CAAM sobre la evolución del servicio y facilitará 
+periódicamente información relativa a: 
+• incidencias registradas y estado de resolución; 
+• actuaciones de mantenimiento realizadas; 
+• actuaciones evolutivas en curso o previstas. 
+Asimismo, se celebrarán las reuniones de seguimiento que resulten necesarias para revisar la 
+ejecución del contrato, establecer prioridades y coordinar las actuaciones previstas. 
+4.3. Confidencialidad y protección de datos 
+La persona adjudicataria deberá guardar confidencialidad respecto de toda la información a la que 
+tenga acceso con motivo de la ejecución del contrato y adoptar las medidas necesarias para 
+garantizar su seguridad. 
+Cuando la prestación implique el acceso a datos personales por cuenta del CAAM, la persona 
+adjudicataria tendrá la consideración de encargada del tratamiento y deberá cumplir las obligaciones 
+establecidas en el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018, de Protección de 
+Datos Personales y garantía de los derechos digitales, y demás normativa aplicable. 
+A tal efecto, se formalizará el correspondiente acuerdo de encargo de tratamiento en los términos 
+que se establezcan en el PCAP y en la documentación contractual. 
+Los datos, documentos e información incorporados o generados como consecuencia de la utilización 
+del CRM permanecerán a disposición del CAAM y no podrán ser utilizados por la persona 
+adjudicataria para fines distintos de los relacionados con la ejecución del contrato. 
+4.4. Reversibilidad y finalización del servicio 
+A la finalización del contrato, cualquiera que sea su causa, la persona adjudicataria deberá garantizar 
+una transición ordenada que permita al CAAM continuar utilizando el servicio mediante otra 
+empresa o solución tecnológica. 
+A tal efecto, deberá facilitar al CAAM la totalidad de los datos, documentos, históricos y demás 
+información gestionada a través del CRM en formatos estándar e interoperables, junto con la 
+documentación necesaria para su correcta interpretación y utilización. 
+La persona adjudicataria deberá prestar la colaboración necesaria para facilitar la transferencia del 
+servicio al CAAM o a la nueva adjudicataria, evitando pérdidas de información o interrupciones 
+injustificadas. 
+Una vez finalizada la prestación y entregada la información al CAAM, los datos personales que 
+permanezcan en poder de la persona adjudicataria deberán ser devueltos o eliminados conforme a 
+las instrucciones del CAAM y a la normativa vigente en materia de protección de datos. 
+ 
+Cód. Validación: 3KCLH394LQM9GNY99XLNKJRNK 
+Verificación: https://caam.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 6 

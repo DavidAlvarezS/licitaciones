@@ -1,0 +1,468 @@
+
+
+--- página 1 ---
+ 
+Pág. 1 de 10 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+SERVICIO DE ACTUALIZACIÓN DEL SISTEMA DE GESTIÓN ODOO COMMUNITY DE 
+LA VERSIÓN 12 A LA VERSIÓN 19, ALOJAMIENTO DE SU INFRAESTRUCTURA Y 
+SOPORTE PARA LA FUNDACIÓN VALÈNCIA INNOVATION CAPITAL 
+Expediente núm. EXC26_000224 
+1. Objeto del contrato 
+El presente contrato tiene por objeto la actualización del sistema de gestión de la Fundación de la 
+Comunitat Valenciana para la Promoción Estratégica, el Desarrollo y la Innovación Urbana (en 
+adelante, LA FUNDACIÓN), basado en Odoo Community, desde la versión 12 a la versión 19, 
+junto con el alojamiento de la infraestructura de servidores en la que funcionará el sistema y la 
+asistencia técnica de soporte y mejoras durante los nueve meses siguientes a la garantía de la 
+validación. 
+Odoo 12 está fuera del ciclo de soporte del fabricante, al igual que parte de su entorno técnico. La 
+actualización a la versión 19 devuelve el sistema a la ventana de soporte oficial. 
+El contrato comprende tres prestaciones, que ejecutará un único adjudicatario y que se entienden 
+incluidas en el precio ofertado: 
+• Prestación A — Actualización de versión. Análisis, migración de datos, módulos nativos, 
+módulos de la comunidad (OCA) y desarrollos a medida, entornos, validación, puesta en 
+producción y garantía de la validación (cláusula 3). 
+• Prestación B — Infraestructura y alojamiento. Provisión, administración y mantenimiento 
+de los servidores de Odoo durante la actualización, la coexistencia y hasta el final del periodo 
+de soporte (cláusula 4). 
+• Prestación C — Soporte y mejoras. Asistencia técnica a demanda de soporte técnico y 
+funcional y de mejoras evolutivas durante los nueve meses siguientes a la garantía de la 
+validación, o el periodo mayor ofertado, abonada en mensualidades (cláusula 5). 
+El contrato no se divide en lotes. La actualización, la plataforma en la que se ejecuta y el soporte 
+posterior forman un único servicio: separarlos impediría atribuir la responsabilidad sobre el 
+funcionamiento del sistema. 
+2. Situación actual 
+LA FUNDACIÓN utiliza Odoo Community 12 como sistema de ERP. Su núcleo operativo es la 
+contratación pública y su contabilidad. Los proveedores presentan sus facturas a través del portal 
+del sistema. 
+• Módulos: 172 instalados: 81 estándar de Odoo, 76 de la comunidad (OCA) y 15 desarrollos 
+a medida. 
+• Usuarios: 70 internos (49 con acceso en los últimos 90 días) y 860 de portal (125 con 
+acceso en ese periodo). Una sola compañía. 
+• Volumen: base de datos de unos 2,6 GB y 19 GB de ficheros adjuntos. 
+
+--- página 2 ---
+ 
+Pág. 2 de 10 
+• Procesos principales: contabilidad general y analítica, presupuestos por actividades y de 
+proyectos europeos, expedientes de gasto y de contratación, adjudicaciones, compras, 
+facturación de proveedores a través del portal, tesorería, impuestos y cierre del ejercicio. 
+• Integraciones: conector con la Plataforma Integral de la Administración Electrónica 
+municipal (PIAE), con su histórico de datos, y descarga de facturas desde la plataforma 
+externa de facturación. 
+El inventario detallado figura en el Anexo 1. La información de esta cláusula y del Anexo 1 procede 
+de un análisis preliminar del sistema y tiene carácter orientativo. El adjudicatario deberá verificarla 
+mediante su propio análisis en la Fase 1 (15 días naturales desde la formalización), cuyo resultado 
+se recogerá en el plan de migración. Los licitadores formularán su oferta teniendo en cuenta el 
+carácter orientativo de estos datos: las diferencias que resulten del análisis no darán lugar a 
+variación del precio ni de los plazos. Si se detectan desviaciones relevantes, el adjudicatario 
+propondrá en el plan de migración la retirada, sustitución o simplificación de los elementos 
+afectados, y LA FUNDACIÓN decidirá. 
+3. Prestación A — Actualización de versión 
+3.1. Análisis, verificación y plan de migración 
+El adjudicatario analizará el sistema actual, verificará la información de la cláusula 2 y el Anexo 1 
+y elaborará un plan de migración que incluirá, como mínimo: 
+• Inventario de módulos en uso y propuesta de retirada de los instalados que no se utilicen 
+(por ejemplo, fabricación, proyectos y calendario, que tienen muy pocos registros), previa 
+confirmación de LA FUNDACIÓN. 
+• Decisión motivada, módulo a módulo, sobre los módulos OCA sin versión para Odoo 19 
+(adaptar, sustituir o retirar) y comprobación de que los módulos integrados en Odoo 19 
+cubren el uso actual. 
+• Plan de adaptación de los 15 desarrollos a medida, indicando cuáles pueden sustituirse por 
+funciones nativas de la versión 19. 
+• Dimensionamiento y diseño de la infraestructura de la Prestación B. 
+• Plan de pruebas por áreas, con los casos reales que aporte LA FUNDACIÓN y las personas 
+responsables de validar cada área. 
+• Análisis de riesgos, plan de vuelta atrás y calendario detallado. 
+El plan de migración desarrollará la metodología y el plan de trabajo de la memoria técnica 
+presentada con la oferta. 
+El plan requiere la aprobación del responsable del contrato antes de continuar. LA FUNDACIÓN 
+se pronunciará en un plazo máximo de cinco días hábiles; ese tiempo no computa en el plazo del 
+adjudicatario. 
+3.2. Migración de la base de datos y de los módulos nativos 
+Migración de la base de datos y de los módulos estándar desde la versión 12 a la 19, mediante 
+los siete saltos de versión sucesivos (13, 14, 15, 16, 17, 18 y 19) con OpenUpgrade u otra 
+metodología equivalente que el adjudicatario justifique en el plan. Todos los saltos se ejecutarán 
+sobre copias de los datos, sin afectar al sistema en uso hasta la puesta en producción. El 
+adjudicatario desplegará y mantendrá a su cargo los servidores intermedios de cada versión que 
+necesite el proceso. 
+
+--- página 3 ---
+ 
+Pág. 3 de 10 
+3.3. Módulos de la comunidad (OCA) 
+Migración de los módulos OCA en uso a su versión para Odoo 19 o, cuando no exista, adaptación 
+o sustitución por un equivalente, según lo aprobado en el plan de migración. 
+3.4. Desarrollos a medida e integración con la PIAE 
+Migración y refactorización de los desarrollos a medida en la medida necesaria para que funcionen 
+en la versión 19 con un resultado equivalente al actual. No se incluyen nuevas funcionalidades. 
+Los desarrollos cuya función ya cubra la versión 19 se sustituirán por la función nativa, con el 
+acuerdo del responsable del contrato. 
+El conector con la PIAE se migrará con todo su histórico de datos y deberá funcionar en la versión 
+19 con el mismo resultado que en la versión 12, comprobado contra el servicio real o contra el 
+entorno de pruebas facilitado por el organismo. 
+3.5. Puntos críticos 
+El adjudicatario prestará especial atención, y dedicará pruebas específicas, a estos aspectos: 
+• Facturación y contabilidad. A partir de la versión 13, facturas y asientos pasan a ser un 
+único documento. Afecta a las facturas existentes y a los desarrollos que dependen de ellas. 
+• Expedientes y presupuestos. Tienen lógica propia ligada a compras y contabilidad y son 
+lo más utilizado. Se probará el circuito completo con casos reales. 
+• Portal de proveedores. Lo utilizan usuarios externos. Se revisarán también los permisos y 
+la seguridad del acceso. 
+• Permisos de usuario. Uno de los desarrollos de terceros permite ocultar menús, campos y 
+botones a determinados usuarios. Deberá migrarse o sustituirse de forma que cada usuario 
+conserve los mismos permisos que tiene ahora. Si el módulo requiere licencia para la versión 
+19, su coste se incluirá en el precio. 
+• Tareas automáticas. Las 14 tareas programadas y las 24 automatizaciones activas deberán 
+funcionar en la versión 19. 
+3.6. Entornos 
+• Entornos intermedios de migración (versiones 13 a 18), a cargo del adjudicatario, durante 
+la Fase 2. 
+• Entorno de validación con la versión 19 y una copia reciente de los datos reales, desde el 
+fin de la Fase 2 hasta la puesta en producción. Después se mantendrá como entorno de 
+preproducción (cláusula 4.1). 
+• Entorno de producción con la versión 19, en la infraestructura de la Prestación B. 
+• Coexistencia con la versión 12. Los servidores de las versiones 12 y 19 funcionarán 
+simultáneamente desde la entrega del entorno de validación. Tras la puesta en producción, 
+la versión 12 quedará en modo consulta, sin posibilidad de registrar operaciones, durante al 
+menos dos meses. La versión 12 en modo consulta se alojará en la infraestructura de la 
+Prestación B. 
+3.7. Validación 
+El adjudicatario acompañará al personal de LA FUNDACIÓN en las pruebas, registrará las 
+incidencias y las resolverá. El periodo de validación será de 30 días naturales desde la entrega del 
+entorno de validación. Las incidencias bloqueantes o graves detectadas suspenderán el cómputo 
+hasta su resolución. 
+
+--- página 4 ---
+ 
+Pág. 4 de 10 
+3.8. Puesta en producción 
+Una vez firmada el acta de validación, el adjudicatario realizará una migración final con los datos 
+del momento y el cambio de servidor de la versión 12 a la versión 19, con copia de seguridad 
+completa previa y el plan de vuelta atrás probado. El cambio se hará en la ventana que acuerde 
+el responsable del contrato, preferentemente fuera del horario laboral, en un plazo máximo de 10 
+días naturales desde el acta de validación. Incluye la reconfiguración del dominio, los certificados, 
+el correo saliente y las integraciones. 
+3.9. Garantía de la validación 
+Durante los 30 días naturales siguientes a la puesta en producción, el adjudicatario prestará 
+soporte reforzado al arranque: seguimiento diario del sistema, atención prioritaria de incidencias 
+con los tiempos de la cláusula 8 y corrección sin coste de cualquier error atribuible a la migración. 
+Las horas de este periodo dedicadas a incidencias de la migración no se imputan a la Prestación 
+C. Al finalizar se firmará el acta de recepción de la actualización. 
+3.10. Formación y documentación 
+• Sesiones de formación sobre los cambios de la versión 19 para los usuarios clave de cada 
+área (mínimo 6 horas) y para el personal técnico de LA FUNDACIÓN (mínimo 3 horas), 
+antes de la puesta en producción. 
+• Guía breve de los cambios para usuarios finales y para proveedores del portal. 
+• Documentación técnica: arquitectura, inventario final de módulos, desarrollos adaptados, 
+procedimientos de despliegue, copia de seguridad y restauración. 
+4. Prestación B — Infraestructura y alojamiento 
+4.1. Alcance 
+El adjudicatario proporcionará, administrará y mantendrá la infraestructura en la que funcionará 
+Odoo 19, durante la actualización y hasta el final del periodo de soporte de la Prestación C. El 
+servicio es gestionado: incluye el sistema operativo, la base de datos, el servidor de aplicaciones, 
+la red, la seguridad, las copias de seguridad y la monitorización. Comprende: 
+• Servidor de producción de Odoo 19. 
+• Entorno de preproducción con una copia de los datos de producción, actualizable a 
+petición de LA FUNDACIÓN, para probar cambios y actualizaciones antes de aplicarlos en 
+producción. Podrá compartir servidor con otros entornos siempre que esté aislado de 
+producción. 
+• Los entornos de la Prestación A (intermedios, validación y coexistencia) mientras dure la 
+migración. 
+4.2. Requisitos mínimos 
+El adjudicatario dimensionará la infraestructura para el volumen de usuarios y datos del Anexo 1 
+y la justificará en el plan de migración. Como mínimo: 
+• Servidores y copias de seguridad ubicados en la Unión Europea. 
+• Acceso al sistema solo mediante conexión cifrada (HTTPS), en el dominio de LA 
+FUNDACIÓN. 
+• Software en versiones con soporte del fabricante durante todo el contrato, con las 
+actualizaciones de seguridad aplicadas. 
+
+--- página 5 ---
+ 
+Pág. 5 de 10 
+• Disponibilidad del 99,5 % mensual, sin contar las paradas programadas fuera del horario 
+laboral. 
+4.3. Copias de seguridad 
+• Copia diaria completa de la base de datos y de los ficheros adjuntos, cifrada, guardada 
+en dos ubicaciones distintas dentro de la Unión Europea. 
+• Al menos una de las dos ubicaciones será independiente de la infraestructura de 
+producción, con otro proveedor o en almacenamiento inmutable que no pueda borrarse ni 
+modificarse durante el periodo de retención. 
+• Retención mínima: 30 copias diarias y una copia mensual durante toda la duración del 
+contrato. 
+• Verificación automática de cada copia, con aviso inmediato al responsable del contrato si 
+falla. Las copias realizadas y verificadas constarán en el informe mensual. 
+• Copia adicional antes de aplicar cualquier actualización o cambio en producción. 
+• Pérdida máxima de datos admisible (RPO): 24 horas. Tiempo máximo de restauración 
+del servicio (RTO): 8 horas laborables. 
+• Prueba de restauración antes de la puesta en producción y, después, al menos cada tres 
+meses, con informe al responsable del contrato. 
+• LA FUNDACIÓN podrá descargar en cualquier momento una copia completa de su base 
+de datos y de sus ficheros. 
+4.4. Reversibilidad y fin del servicio 
+Dos meses antes de que termine el contrato, el adjudicatario entregará un plan de devolución del 
+servicio. Al finalizar, entregará a LA FUNDACIÓN, o al proveedor que esta designe, la copia 
+completa de la base de datos y de los ficheros, el código fuente de todos los módulos instalados 
+y la configuración del servidor, y colaborará en el traslado. Mantendrá los datos durante 30 días 
+naturales desde el fin del contrato y después los borrará de forma segura, con certificado. Ninguna 
+parte de la solución podrá depender de componentes propietarios del adjudicatario que impidan 
+ese traslado. 
+5. Prestación C — Asistencia técnica de soporte y mejoras 
+5.1. Alcance 
+Durante los nueve meses siguientes a la finalización de la garantía de la validación, o el periodo 
+mayor ofertado, el adjudicatario prestará asistencia técnica a demanda de soporte técnico y 
+funcional y de mejoras evolutivas de Odoo 19, abonada en mensualidades. Incluye, entre otros: 
+• Resolución de incidencias no atribuibles a la migración. Las atribuibles las cubre la garantía 
+de la cláusula 8 y no se imputan a esta prestación. 
+• Consultas funcionales y técnicas de los usuarios clave. 
+• Ajustes de configuración, informes, plantillas, permisos y automatizaciones. 
+• Mejoras evolutivas: pequeños desarrollos y adaptaciones de alcance limitado sobre los 
+módulos existentes. No incluyen nuevos módulos, nuevas integraciones con otros sistemas 
+ni proyectos de mayor alcance, que LA FUNDACIÓN contratará por separado si los necesita. 
+
+--- página 6 ---
+ 
+Pág. 6 de 10 
+• Aplicación de actualizaciones de seguridad y correcciones publicadas por Odoo y por la 
+OCA para la versión 19, probadas antes en preproducción. 
+• Apoyo en el cierre del ejercicio y en las obligaciones fiscales periódicas. 
+5.2. Mensualidades 
+• El servicio se abona en mensualidades de igual importe, a mes vencido, durante el periodo 
+de soporte. 
+• Las peticiones se atenderán por orden de prioridad y se planificarán de acuerdo con el 
+responsable del contrato. 
+• Los trabajos estimados en más de 4 horas requerirán una estimación previa aprobada por 
+el responsable del contrato. 
+• El soporte será remoto salvo que se acuerde lo contrario. Los desplazamientos están 
+incluidos en la mensualidad. 
+5.3. Canal, horario y tiempos de atención 
+Las peticiones se registrarán en una herramienta de gestión de incidencias del adjudicatario, 
+accesible para LA FUNDACIÓN, que dejará constancia de la fecha, la clasificación, el tiempo 
+dedicado y la resolución. El horario de atención será de lunes a viernes laborables en la ciudad de 
+València, de 8:00 a 18:00 horas. Los tiempos se cuentan dentro de ese horario: 
+Prioridad Tiempo de respuesta Tiempo objetivo de resolución 
+Crítica (sistema o proceso principal parado) 4 horas, o el tiempo menor 
+ofertado 
+1 día hábil 
+Alta (afecta a un proceso principal con 
+alternativa) 
+4 horas 3 días hábiles 
+Normal (incidencia leve o consulta) 1 día hábil 5 días hábiles 
+Petición de cambio o evolutivo 2 días hábiles (estimación) Según calendario acordado 
+ 
+Las incidencias críticas y altas se atenderán siempre en los tiempos indicados. El tiempo de 
+respuesta de las incidencias críticas será el ofertado, con un máximo de 4 horas. 
+5.4. Informe mensual 
+Con cada factura mensual, el adjudicatario entregará un informe con las peticiones atendidas y su 
+estado, el tiempo dedicado, las tareas planificadas para el mes siguiente, el cumplimiento de los 
+tiempos de atención y la disponibilidad, las copias y los parches de la Prestación B. La conformidad 
+del responsable del contrato con el informe es requisito para el pago de la mensualidad. 
+6. Fases, plazos y entregables 
+Los plazos son máximos y se cuentan en días naturales, salvo que se indique otra cosa: 
+Fase Plazo máximo Entregables 
+PRESTACIÓN A — ACTUALIZACIÓN DE VERSIÓN 
+1. Análisis, verificación y 
+plan de migración 
+15 días desde la formalización Informe de análisis con el inventario 
+verificado y plan de migración aprobado 
+2. Migración y adaptación 12 semanas desde la aprobación 
+del plan, o el plazo menor ofertado 
+Entorno de validación con los datos 
+migrados e informe de conciliación 
+
+--- página 7 ---
+ 
+Pág. 7 de 10 
+Fase Plazo máximo Entregables 
+3. Validación 30 días desde la entrega del 
+entorno de validación 
+Registro de incidencias resueltas y acta 
+de validación 
+4. Puesta en producción 10 días desde el acta de validación Acta de puesta en producción, 
+formación impartida y documentación 
+técnica 
+5. Garantía de la validación 30 días desde la puesta en 
+producción 
+Informe de cierre y acta de recepción de 
+la actualización 
+Coexistencia con la versión 
+12 
+Desde la entrega del entorno de 
+validación hasta 2 meses después 
+de la puesta en producción 
+Versión 12 en modo consulta; certificado 
+de borrado al final 
+PRESTACIONES B Y C — SERVICIO CONTINUADO 
+Infraestructura y alojamiento Desde el inicio de la Fase 2 hasta el 
+final del periodo de soporte 
+Informe mensual; pruebas de 
+restauración trimestrales; plan de 
+devolución dos meses antes del final 
+Soporte y mejoras 9 meses desde el final de la 
+garantía de la validación, o el 
+periodo mayor ofertado 
+Mensualidades con informe mensual 
+ 
+La duración prevista del contrato es de unos 15 meses: alrededor de cinco meses hasta la puesta 
+en producción, un mes de garantía de la validación y nueve meses de soporte, ampliables según 
+la oferta. El adjudicatario presentará un cronograma detallado en los 5 días naturales siguientes a 
+la formalización, coherente con la memoria técnica y con el plazo ofertado para la Fase 2. 
+Los retrasos causados por LA FUNDACIÓN o por terceros ajenos al adjudicatario (por ejemplo, la 
+falta de acceso al entorno de pruebas de la PIAE) no computarán en sus plazos, siempre que el 
+adjudicatario los haya comunicado por escrito en cuanto se produzcan. 
+7. Requisitos técnicos y criterios de aceptación 
+• Integridad de los datos. Informe de conciliación entre las versiones 12 y 19: saldos 
+contables por cuenta y ejercicio, número de asientos, terceros, facturas, expedientes, 
+adjudicaciones, presupuestos y movimientos analíticos. No se admitirán diferencias sin 
+justificar. 
+• Trazabilidad. Se conservará el histórico de operaciones, los documentos adjuntos y el 
+registro de usuario y fecha de cada movimiento. 
+• Funcionalidad. Los procesos de la cláusula 2 funcionarán en la versión 19 con un resultado 
+equivalente al actual. 
+• Rendimiento. Igual o mejor que el del sistema actual en las operaciones habituales. 
+• Idiomas. Castellano y valenciano. 
+El responsable del contrato aceptará cada fase cuando se cumplan estas condiciones: informe de 
+conciliación sin diferencias pendientes; pruebas funcionales superadas en contabilidad, cierre, 
+impuestos, presupuestos, expedientes, adjudicaciones, compras, portal de proveedores e 
+integración con la PIAE; y ninguna incidencia crítica o alta abierta. 
+
+--- página 8 ---
+ 
+Pág. 8 de 10 
+8. Garantía de la actualización 
+Durante el plazo de garantía, de tres meses desde la puesta en producción, el adjudicatario 
+corregirá sin coste, y sin cargo a la Prestación C, los errores atribuibles a la migración, con estos 
+tiempos en horario de atención: 
+Gravedad Tiempo de respuesta Tiempo de resolución 
+Crítica (impide operar) 4 horas, o el tiempo menor 
+ofertado 
+1 día hábil 
+Alta (afecta a un proceso principal) 4 horas 3 días hábiles 
+Leve 1 día hábil 10 días hábiles 
+ 
+Los primeros 30 días de este plazo coinciden con la garantía de la validación de la cláusula 3.9. 
+9. Seguridad de la información 
+El servicio cumplirá el Esquema Nacional de Seguridad (Real Decreto 311/2022) en categoría 
+MEDIA. La certificación de conformidad con el ENS, en categoría MEDIA o superior, se exige a la 
+infraestructura de nube o centro de datos en la que se aloje el sistema, y se acreditará antes de la 
+puesta en producción. El adjudicatario aplicará en la administración y el soporte del sistema, como 
+mínimo, las siguientes medidas: 
+• Acceso a los sistemas con autenticación individual, doble factor para los accesos 
+administrativos y registro de actividad. 
+• Transferencias de datos y copias de seguridad cifradas. 
+• Comunicación al responsable del contrato de cualquier incidente de seguridad en un máximo 
+de 24 horas desde su detección. 
+• Borrado seguro de todas las copias de datos de LA FUNDACIÓN al finalizar el contrato, 
+incluidos los entornos intermedios y de coexistencia, con certificado. 
+10. Protección de datos personales 
+El adjudicatario actuará como encargado del tratamiento, conforme al artículo 28 del Reglamento 
+(UE) 2016/679 y a la disposición adicional 25.ª de la LCSP, y firmará el acuerdo de encargo antes 
+del inicio de los trabajos. Declarará la ubicación de los servidores y desde dónde se prestarán los 
+servicios, y comunicará cualquier cambio (art. 122.2 LCSP). Cualquier subencargado, incluido el 
+proveedor de la infraestructura, requerirá autorización previa de LA FUNDACIÓN. 
+11. Propiedad intelectual 
+Los desarrollos, adaptaciones y documentación que resulten del contrato serán propiedad de LA 
+FUNDACIÓN, que podrá utilizarlos, modificarlos y encargar su mantenimiento a cualquier tercero 
+(art. 308 LCSP). El código fuente se mantendrá durante todo el contrato en el repositorio que 
+indique LA FUNDACIÓN, con licencias compatibles con la de Odoo Community. 
+12. Coordinación y comunicación 
+La comunicación con el adjudicatario se canalizará a través del responsable del contrato 
+designado por LA FUNDACIÓN. El jefe de proyecto de la cláusula 14 será el interlocutor técnico 
+único del adjudicatario, con capacidad de decisión. Durante la Prestación A se celebrará una 
+
+--- página 9 ---
+ 
+Pág. 9 de 10 
+reunión de seguimiento al menos cada dos semanas y, durante las Prestaciones B y C, una 
+reunión mensual de revisión del informe, con acta de acuerdos en ambos casos. 
+13. Confidencialidad y difusión 
+El adjudicatario guardará la debida confidencialidad sobre cualquier información a la que tenga 
+acceso durante la ejecución del contrato, en especial sobre la configuración y la seguridad del 
+sistema. Cualquier difusión relativa al proyecto requerirá la autorización previa y expresa de LA 
+FUNDACIÓN. 
+14. Equipo de trabajo 
+14.1. Perfiles mínimos 
+El adjudicatario adscribirá a la ejecución del contrato un equipo que cubra, como mínimo, los dos 
+perfiles siguientes: 
+Perfil Funciones principales Experiencia mínima 
+1. Jefe/a de proyecto Dirección de las tres prestaciones, plan 
+de migración, calendario, seguimiento e 
+informes. Interlocución con LA 
+FUNDACIÓN, análisis funcional, 
+pruebas, acompañamiento en la 
+validación y formación. 
+3 años en proyectos de implantación, 
+evolución o mantenimiento de Odoo, y 
+dirección de al menos 1 migración de 
+versión mayor de Odoo terminada en los 
+últimos 5 años. 
+2. Técnico/a Odoo 
+(desarrollo y 
+sistemas) 
+Migración de la base de datos, de los 
+módulos OCA y de los desarrollos a 
+medida; integración con la PIAE; 
+correcciones y mejoras de la Prestación 
+C. Despliegue y administración de los 
+servidores de la Prestación B. 
+2 años desarrollando módulos de Odoo 
+(Python, ORM de Odoo y PostgreSQL), 
+participación en al menos 1 migración de 
+módulos a medida entre versiones mayores 
+de Odoo terminada en los últimos 5 años, y 
+experiencia en el despliegue de Odoo 
+sobre Linux y PostgreSQL. 
+ 
+Los dos perfiles corresponderán a personas distintas. En las tareas de sistemas, el perfil 2 podrá 
+contar con el apoyo del personal del proveedor de alojamiento. Se entiende por migración de 
+versión mayor la actualización de una base de datos de Odoo en producción a una versión mayor 
+posterior, terminada con su puesta en producción. 
+Los perfiles no requieren dedicación exclusiva. El adjudicatario asignará en cada fase la dedicación 
+necesaria para cumplir los plazos y los tiempos de atención de este pliego. La experiencia adicional 
+ofertada conforme al criterio E del apartado J del Anexo I del PCAP tendrá carácter contractual. 
+14.2. Mantenimiento y sustitución del equipo 
+Las personas acreditadas se mantendrán durante todo el contrato. Solo podrán sustituirse por 
+causa justificada, con autorización previa del responsable del contrato, y por otra persona que 
+reúna los requisitos mínimos y la experiencia ofertada. El personal del equipo depende 
+exclusivamente del adjudicatario, sin relación laboral alguna con LA FUNDACIÓN. 
+Anexo 1. Inventario del sistema actual 
+Datos aproximados, obtenidos de las estadísticas de la propia base de datos en noviembre de 
+2026. 
+
+--- página 10 ---
+ 
+Pág. 10 de 10 
+Elemento Detalle 
+Versión Odoo Community 12. Una compañía. 
+Módulos estándar de Odoo 81. Los actualiza el proceso de migración de la base de datos. 
+Módulos de la comunidad 
+(OCA) 
+76: 55 ya tienen versión para Odoo 19, 12 se han integrado en Odoo o en otro 
+módulo y 9 están pendientes de resolver. 
+Desarrollos a medida 15: expedientes y contratación (3: solicitudes, adjudicaciones, informes y 
+conector con la PIAE); portal y facturas de proveedores (2: subida, revisión y 
+descarga desde la plataforma externa); presupuestos y proyectos europeos 
+(5: presupuestos analíticos, importación, supervisores e importes 
+comprometidos); informes y contabilidad (4: listados y adjuntos de factura, 
+cuentas bancarias e informes financieros); permisos de usuario (1, de un 
+tercero: oculta menús, campos y botones a determinados usuarios). 
+Usuarios 70 internos (49 activos en 90 días) y 860 de portal (125 activos en 90 días). 
+Volumen de datos Base de datos de 2.585 MB y 19 GB de ficheros adjuntos. 
+Registros principales + 10k facturas, +3k expedientes  
+Automatizaciones 14 tareas programadas activas y 24 automatizaciones. 
+Acceso al sistema actual Al inicio de la Fase 1, una vez firmado el acuerdo de encargo de tratamiento, 
+LA FUNDACIÓN facilitará al adjudicatario, por un medio cifrado, una copia 
+completa de la base de datos, incluidos los ficheros adjuntos, y el código 
+fuente de los desarrollos a medida. Durante la Fase 1, LA FUNDACIÓN 
+facilitará además sesiones de trabajo con los usuarios clave. 
+ 
+ 
+ 
+En València, a la fecha de la firma electrónica. 
+Fdo.: Mar Ferrer Sáez 
+Jefa de Infraestructuras técnicas, sistemas y comunicaciones y gobernanza de la IA 
+ 
+ 
+Fundación de la CV para la promoción estratégica, el desarrollo y la innovación urbana  

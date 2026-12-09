@@ -1,0 +1,1034 @@
+
+
+--- página 1 ---
+ 
+1 
+ 
+ANEXO I 
+ 
+CARÁCTERÍSTICAS PARTICULARES PARA LA ADJUDICACIÓN DE CONTRATOS DE SERVICIOS DE 
+ACTUALIZACIÓN DEL SISTEMA DE GESTIÓN ODOO COMMUNITY DE LA VERSIÓN 12 A LA VERSIÓN 19, 
+ALOJAMIENTO DE SU INFRAESTRUCTURA Y SOPORTE MEDIANTE EL PROCEDIMIENTO ABIERTO 
+SIMPLIFICADO SUMARIO O SUPERSIMPLIFICADO 
+ 
+El presente anexo forma parte del pliego-tipo de cláusulas administrativas particulares para la adjudicación de 
+contratos de servicios mediante el procedimiento abierto supersimplificado, y aprobado por el órgano de 
+contratación el 3 de diciembre de 2026. 
+ 
+APARTADO A. DATOS DEL CONTRATO 
+ 
+1. Nº DE EXPEDIENTE: 224/26. 
+ 
+2. NECESIDADES A SATISFACER CON LA CELEBRACIÓN DEL CONTRATO: 
+ 
+La Fundación de la CV para la Promoción Estratégica, el Desarrollo y la Innovación Urbana (en adelante, LA 
+FUNDACIÓN), forma parte del sector público local, en calidad de entidad dependiente del Ayuntamiento de 
+València, de conformidad con lo indicado en la disposición adicional duodécima de la Ley 7/85, de 2 de abril, 
+reguladora de las Bases de Régimen Local. 
+ 
+El presente gasto responde al Plan de Actuación de la Fundación València Innovation Capital. Tiene por objeto la 
+contratación del servicio de actualización del sistema de gestión Odoo Community de la versión 12 a la 
+versión 19, el alojamiento de su infraestructura y la asistencia técnica de soporte y mejoras durante los 
+nueve meses siguientes a la garantía de la validación. Con ello se mantiene dentro del ciclo de soporte del 
+fabricante el sistema en el que la Fundación lleva su contabilidad, su gestión presupuestaria y sus expedientes 
+de contratación, y se garantiza su continuidad y el cumplimiento del Esquema Nacional de Seguridad. 
+ 
+La actualización no puede aplazarse: cada versión que se deja pasar suma trabajo y coste a la migración futura, 
+y el sistema es la fuente de la información económica que la Fundación rinde al Patronato, al Ayuntamiento y a 
+los órganos de control. La Fundación no dispone de personal especializado en Odoo ni de infraestructura propia 
+para alojarlo. Por ello se contrata con una sola empresa la actualización, el alojamiento y el soporte posterior, de 
+modo que quien realiza la migración responde también del funcionamiento del sistema. 
+ 
+Los pliegos aseguran que, al finalizar el contrato, la Fundación recibe sus datos, el código y la configuración, y 
+puede cambiar de proveedor sin quedar vinculada a la empresa adjudicataria. 
+ 
+3. CONTEXTUALIZACION Y OBJETO DEL CONTRATO: 
+ 
+El OBJETO del contrato consiste en prestar el servicio de actualización del sistema de gestión de LA 
+FUNDACIÓN, basado en Odoo Community, de la versión 12 a la versión 19, el alojamiento de la 
+infraestructura en la que funcionará y la asistencia técnica de soporte y mejoras durante los nueve 
+meses siguientes a la garantía de la validación. Comprende tres prestaciones:  
+ 
+• Prestación A — Actualización de versión: análisis, migración de datos, módulos estándar, módulos de 
+la comunidad (OCA) y desarrollos a medida, incluida la integración con la PIAE y su histórico; entornos, 
+validación, puesta en producción, garantía de la validación, formación y documentación. 
+• Prestación B — Infraestructura y alojamiento: provisión, administración y mantenimiento de los 
+servidores de Odoo durante la actualización y hasta el final del periodo de soporte. 
+• Prestación C — Soporte y mejoras: asistencia técnica a demanda de soporte técnico y funcional y de 
+mejoras evolutivas durante los nueve meses siguientes a la garantía de la validación, o el periodo mayor 
+ofertado, sin horas mínimas de dedicación. 
+ 
+En relación con el ALCANCE del contrato habrá que estar a lo previsto expresamente en el PPT de la presente 
+licitación. Concretamente, tal y como seañala el citado documento, la Prestación A se ejecutará por fases y 
+entregables sujetos a aceptación; la Prestación B tendrá carácter continuado durante todo el periodo previsto en 
+el PPT, desde el inicio de la Fase 2 hasta la finalización del periodo de soporte; y la Prestación C consistirá en 
+soporte y mejoras de alcance limitado en los términos de la cláusula 5 del PPT.  
+ 
+La empresa adjudicataria organizará sus medios con plena autonomía empresarial, sin integración del personal 
+adscrito en la estructura de LA FUNDACIÓN. 
+ 
+4. CÓDIGO/S CPV: 
+ 
+
+--- página 2 ---
+ 
+2 
+ 
+• 72263000-6: Servicios de implementación de software (CPV principal). 
+• 72262000-9: Servicios de desarrollo de software (complementario). 
+• 72267000-4: Servicios de mantenimiento y reparación de software (complementario). 
+• 72261000-2: Servicios de apoyo de software (complementario). 
+• 72415000-2: Servicios de hospedaje para la explotación de sitios WWW (complementario). 
+ 
+El CPV principal responde a la prestación principal del contrato, la implantación y migración de una nueva 
+versión de un ERP existente; los códigos complementarios se vinculan a los desarrollos adaptativos, al soporte y 
+mantenimiento y al alojamiento gestionado del sistema. 
+ 
+5. COORDINACIÓN Y SEGUIMIENTO: 
+ 
+La entidad adjudicataria se coordinará de forma permanente con el responsable del contrato de la Fundación 
+VIC. A tal efecto, se celebrarán reuniones periódicas de seguimiento, en la modalidad establecida en los PPTT 
+de la presente licitación.  
+ 
+6. LA EJECUCIÓN DEL CONTRATO REQUIERE EL TRATAMIENTO DE DATOS PERSONALES: 
+ 
+□ NO 
+X SI. Finalidad para la cual se realiza el tratamiento: 
+ 
+La empresa adjudicataria tratará datos personales por cuenta de València Innovation Capital con la finalidad 
+exclusiva de actualizar, alojar, realizar copias de seguridad y prestar el soporte del sistema de gestión Odoo de 
+LA FUNDACIÓN. 
+ 
+El tratamiento comprenderá, cuando resulte necesario para la ejecución del contrato: 
+ 
+• la migración de la base de datos y de los ficheros adjuntos a la versión 19, sobre copias de los datos; 
+• el alojamiento del sistema y de sus copias de seguridad en la infraestructura de la Prestación B; 
+• las pruebas y la validación con datos reales; 
+• la atención de incidencias y consultas durante el soporte; 
+• la devolución de los datos y su borrado seguro al finalizar el contrato. 
+ 
+Los datos tratados podrán incluir datos identificativos y de contacto, datos económicos y bancarios y datos 
+profesionales del personal de LA FUNDACIÓN, de proveedores, licitadores, terceros y usuarios del portal. 
+ 
+No se prevé el tratamiento de categorías especiales de datos personales. Los servidores y las copias de 
+seguridad estarán ubicados en la Unión Europea. Son obligaciones esenciales (artículo 122.2 LCSP) la 
+declaración de la ubicación de los servidores y del lugar desde el que se prestarán los servicios, y la 
+comunicación de cualquier cambio. 
+ 
+València Innovation Capital tendrá la condición de responsable del tratamiento y la empresa adjudicataria actuará 
+como encargada del tratamiento, debiendo formalizarse el correspondiente encargo conforme al artículo 28 del 
+Reglamento (UE) 2016/679, a la Ley Orgánica 3/2018 y a la disposición adicional vigesimoquinta de la LCSP. 
+ 
+Las empresas licitadoras presentarán en su oferta las declaraciones exigidas por el artículo 122.2 LCSP, incluida 
+la relativa a la ubicación de los servidores y al lugar desde el cual se prestarán los servicios asociados. El 
+adjudicatario comunicará cualquier variación durante la ejecución y obtendrá las autorizaciones pertinentes para 
+la intervención de subencargados, incluido el proveedor de la infraestructura. El sometimiento a la normativa 
+nacional y de la Unión Europea en materia de protección de datos tiene carácter de obligación contractual 
+esencial. 
+ 
+APARTADO B. DIVISIÓN EN LOTES 
+ 
+1. EL CONTRATO SE DIVIDE EN LOTES: 
+ 
+X NO. De conformidad con lo dispuesto en el artículo 99.3.b) de la LCSP, no se divide el contrato en 
+lotes por la interdependencia técnica y funcional de las prestaciones de migración del ERP, puesta a 
+disposición de la infraestructura y soporte posterior. La migración de la base de datos, los módulos 
+estándar, los módulos OCA, los desarrollos a medida y la integración con la PIAE requiere configurar y 
+probar conjuntamente el entorno de ejecución, garantizar la coexistencia temporal entre versiones y 
+asegurar la trazabilidad y la integridad de la información. 
+ 
+
+--- página 3 ---
+ 
+3 
+ 
+La ejecución separada por diversos contratistas introduciría riesgos relevantes de incompatibilidad 
+técnica, retrasos en la validación, interrupciones de servicio y conflictos de coordinación en la 
+identificación y subsanación de incidencias. 
+ 
+La gestión integrada permite atribuir contractualmente a un responsable principal la continuidad 
+operativa, sin perjuicio de la subcontratación lícita de prestaciones especializadas, como el alojamiento, 
+bajo su responsabilidad. 
+ 
+2. LIMITACIONES RESPECTO A LOS LOTES: No aplica.  
+ 
+APARTADO C. ÓRGANO DE CONTRATACIÓN Y TRAMITACIÓN 
+ 
+1. ÓRGANO DE CONTRATACIÓN Y OTROS ÓRGANOS ADMINISTRATIVOS: 
+ 
+Entidad Contratante: Fundación CV para la Promoción Estratégica, el Desarrollo y la Innovación Urbana (LAS 
+NAVES) con domicilio social en Valencia (CP 46024), Calle Juan Verdeguer, 16. 
+Órgano de contratación: director gerente de La Fundación Valencia Innovation Capital. 
+2. TRAMITACIÓN: 
+ 
+X Ordinaria 
+□ Urgente 
+□ Anticipada. La adjudicación queda condicionada a la efectiva existencia de crédito adecuado y 
+suficiente una vez aprobado el presupuesto de LAS NAVES del ejercicio. 
+ 
+3. TRAMITACIÓN ESPECIALMENTE SUMARIA DEL PROCEDIMIENTO ABIERTO SIMPLIFICADO PARA 
+CONTRATOS DE SERVICIOS DE VALOR ESTIMADO INFERIOR A 60.000 EUROS (ARTÍCULO 159.6 DE LA 
+LCSP): 
+ 
+□ NO 
+X SI 
+ 
+4. PERFIL DE CONTRATANTE: Perfil alojado en alojado en la Plataforma de Contratación del Sector Público: 
+https://contrataciondelestado.es 
+ 
+APARTADO D. SOBRES Y CRITERIOS DE ADJUDICACIÓN 
+ 
+1. N.º DE SOBRES ELECTRÓNICOS A PRESENTAR POR LOS LICITADORES: 
+ 
+Los interesados en participar en esta licitación presentarán su propuesta de participación en un único sobre o 
+archivo electrónico, que contendrán en su interior debidamente identificados según se detalla y en 
+cumplimiento del art. 159.6 de la LCSP: 
+ 
+- ÚNICO ARCHIVO ELECTRÓNICO (Documentación administrativa y documentación a valorar 
+conforme a criterios automáticos). 
+ 
+o Certificado inscripción ROLECE o justificante de presentación conforme a lo indicado en el 
+punto 11.1 del PCAP. 
+o ANEXO III Declaración responsable y criterios automáticos. 
+o ANEXO IV (si es necesario). 
+o ANEXO V Declaración confidencialidad 
+o ANEXO VI Protección de Datos  
+o Declaración de Ausencia de Conflicto de Interés y Compromiso de Integridad (DACI), aportada 
+y suscrita por el representante de la empresa licitadora, incorporada como Anexo VII de la 
+documentación presentada junto con la oferta. 
+o Memoria técnica, de una extensión máxima de 10 páginas, conforme al apartado J como 
+Anexo VIII. No es objeto de valoración. 
+ 
+2. CRITERIOS DE ADJUDICACIÓN: 
+ 
+□ Único criterio: precio o coste, o cálculo del ciclo de la vida. 
+X Varios criterios 
+ 
+La adjudicación se realizará en base a los siguientes criterios:  
+
+--- página 4 ---
+ 
+4 
+ 
+- Criterios automáticos 100% 
+ 
+3. CARÁCTER VINCULANTE DE LAS RESPUESTAS A LAS SOLICITUDES DE ACLARACIÓN DEL PLIEGO: 
+ 
+□ NO 
+X SI 
+ 
+APARTADO E. PLAZO, PRESUPUESTO BASE DE LICITACION Y VALOR ESTIMADO 
+ 
+1. PRESPUESTO BASE DE LICITACIÓN. 
+ 
+El presupuesto base de licitación asciende a CINCUENTA Y NUEVE MIL SETECIENTOS EUROS (59.700,00€), 
+IVA excluido, más DOCE MIL QUINIENTOS TREINTA Y SIETE EUROS (12.537,00€) correspondientes al IVA lo 
+que supone un importe total de SETENTA Y DOS MIL DOSCIENTOS TREINTA Y SIETE EUROS (72.237,00 €), 
+IVA incluido. 
+ 
+De conformidad con el artículo 100 LCSP, el presupuesto base de licitación se ha determinado atendiendo al 
+coste estimado de las tres prestaciones del contrato, IVA excluido: la actualización de versión (40.500,00 €), el 
+alojamiento desde el inicio de la Fase 2 hasta el final del periodo de soporte, incluidos los entornos intermedios, 
+de validación, de coexistencia con la versión 12, de preproducción y de producción exigidos en las cláusulas 3.6 
+y 4.1 del PPT. 
+ 
+La mensualidad de la Prestación C se ha calculado sobre un volumen aproximado de 20 horas de trabajo al 
+mes, a efectos exclusivamente del cálculo del presupuesto; este volumen no constituye un mínimo ni un 
+máximo de dedicación ni una bolsa de horas. Las mejoras evolutivas se limitan a pequeños desarrollos y 
+adaptaciones de alcance limitado sobre los módulos existentes, con exclusión de nuevos módulos, nuevas 
+integraciones y proyectos de mayor alcance, y los trabajos estimados en más de 4 horas requerirán estimación 
+previa aprobada por el responsable del contrato (cláusula 5 del PPT). Cada uno de estos importes constituye un 
+límite máximo: se excluirán las ofertas que superen el presupuesto total o el de cualquiera de las prestaciones. 
+ 
+La distribución de los importes entre prestaciones constituye una limitación máxima de la oferta por cada una de 
+ellas y una referencia para los pagos, sin perjuicio de que el contratista deba asumir todos los costes de 
+ejecución durante el periodo íntegro exigido por el PPT. El modelo de oferta del Anexo III identificará el precio 
+global y el precio de cada una de las prestaciones A, B y C. 
+ 
+El presupuesto base de licitación se ha determinado a partir de los precios de mercado obtenidos mediante 
+consulta a empresas del sector especializadas en la actualización y el soporte de Odoo y en servicios de 
+alojamiento gestionado, para cada una de las prestaciones. Incluye los costes directos e indirectos, los gastos 
+generales y el beneficio industrial necesarios para la correcta ejecución del contrato. 
+ 
+Para la estimación de los costes salariales se han tomado como referencia las categorías profesionales y las 
+tablas salariales publicadas para el ejercicio 2027 del XIX Convenio colectivo estatal de empresas de consultoría, 
+tecnologías de la información y estudios de mercado y de la opinión pública, código de convenio 
+99001355011983, sin perjuicio del convenio colectivo que resulte efectivamente aplicable a la empresa 
+adjudicataria. Para 2028 se ha aplicado una hipótesis de actualización, dado que el convenio contiene reglas de 
+revisión condicionada para ese año cuya aplicación no puede cuantificarse todavía con certeza. Las cantidades 
+estimadas incorporan los costes de Seguridad Social y demás costes laborales asociados.  
+ 
+Las tablas salariales de referencia no establecen diferencias retributivas por razón de sexo. En consecuencia, el 
+coste salarial estimado para cada perfil es idéntico con independencia de que sea desempeñado por una mujer o 
+por un hombre, sin que pueda establecerse una desagregación económica diferenciada que no responde a la 
+estructura retributiva del convenio. 
+ 
+El presupuesto se ha calculado a tanto alzado para la totalidad de las prestaciones, sin que la distribución interna 
+de costes atribuya carácter de precio unitario a ninguno de sus componentes ni limite la obligación de ejecutar 
+íntegramente el contrato. 
+ 
+El presupuesto se desglosa de la siguiente forma: 
+ 
+Concepto Importe, sin IVA 
+1. Costes directos de personal 46.512,60 € 
+Actualización de versión (Prestación A) 34.033,61 € 
+Asistencia técnica de soporte y mejoras, 9 
+mensualidades (Prestación C) 
+12.478,99 € 
+2. Otros costes directos 3.655,46 € 
+
+--- página 5 ---
+ 
+5 
+ 
+Infraestructura y alojamiento, 15 mensualidades, 
+desde el inicio de la Fase 2 (Prestación B) 
+3.655,46 € 
+Total, costes directos 50.168,06 € 
+3. Costes indirectos y gastos generales 6.521,85 € 
+4. Beneficio empresarial 3.010,09 € 
+Presupuesto base de licitación, IVA excluido 59.700,00 € 
+IVA, 21 %                                                             12.537,00 € 
+Presupuesto base de licitación, IVA incluido 72.237,00 € 
+ 
+El desglose anterior tiene carácter estimativo y se incorpora exclusivamente a efectos de justificar la adecuación 
+del presupuesto base de licitación a los precios de mercado, sin que comporte la fijación de precios unitarios ni 
+condicione la organización interna de los medios de la empresa adjudicataria. 
+ 
+El precio ofertado comprenderá la totalidad de los costes directos e indirectos, gastos generales, costes 
+laborales, tecnológicos, organizativos y operativos, beneficio empresarial, tributos y cualesquiera otros gastos 
+necesarios para la completa ejecución del contrato, con la única excepción del IVA, que se consignará 
+separadamente. 
+ 
+Existen precios unitarios: NO 
+ 
+2. PRESUPUESTO MÁXIMO A COMPROMETER EN LOS SUPUESTOS DE SERVICIOS QUE SE EJECUTEN 
+DE FORMA SUCESIVA SEGÚN NECESIDADES DE LAS NAVES (EN ESTOS CASOS NO SERÁ NECESARIO 
+AGOTAR DICHA CANTIDAD): No procede.  
+ 
+3. DISTRIBUCIÓN POR ANUALIDADES: 
+ 
+Atendiendo a la duración prevista del contrato, con formalización estimada el 15 de enero de 2027, inicio de la 
+Fase 2 en febrero de 2027, puesta en producción en junio de 2027 e inicio del soporte en julio de 2027, al pago 
+por hitos de la Prestación A y al abono mensual a mes vencido de las prestaciones B y C, el presupuesto base de 
+licitación se distribuye entre las anualidades 2027 y 2028: 
+ 
+• Anualidad 2027: 51.650,00 euros, IVA excluido, más 10.846,50 euros en concepto de IVA, lo que 
+supone un total de 62.496,50 euros (Prestación A completa, diez mensualidades de alojamiento y cinco 
+de soporte y mejoras). 
+• Anualidad 2028: 8.050,00 euros, IVA excluido, más 1.690,50 euros en concepto de IVA, lo que supone 
+un total de 9.740,50 euros (cinco mensualidades de alojamiento y cuatro de soporte y mejoras). 
+ 
+La distribución por anualidades tiene carácter estimativo y se ajustará, en su caso, al precio de adjudicación y a 
+la fecha efectiva de inicio del contrato, sin que pueda superarse el presupuesto máximo aprobado. 
+ 
+4. DETERMINACIÓN DEL PRECIO: 
+ 
+X A tanto alzado 
+X A la totalidad de las prestaciones del contrato. 
+□ A parte de las prestaciones del contrato: Indicar las partes. 
+□ Precios unitarios 
+□ Referidos a los distintos componentes de la prestación 
+□ A las unidades de la prestación que se entreguen o ejecuten 
+□ Tarifa honorarios 
+□ Pago del precio parte en metálico y parte en otros bienes (solo casos previstos en el art. 302.4) 
+ 
+5. VALOR ESTIMADO: 
+ 
+De conformidad con el artículo 101 LCSP, el valor estimado del contrato se ha calculado tomando en 
+consideración el importe total estimado de las prestaciones durante toda la duración contractual, excluido el 
+Impuesto sobre el Valor Añadido. 
+ 
+Para su determinación se ha tenido en cuenta que el contrato: 
+ 
+• no contempla prórrogas; 
+• no prevé modificaciones contractuales al amparo del artículo 204 LCSP; 
+• no incluye opciones eventuales; 
+• no establece primas o pagos a favor de las entidades licitadoras; 
+• no contempla ninguna otra prestación adicional susceptible de incrementar su importe. 
+ 
+
+--- página 6 ---
+ 
+6 
+ 
+En consecuencia: 
+ 
+• Importe del contrato, IVA excluido: 59.700,00 euros. 
+ 
+VALOR ESTIMADO DEL CONTRATO: 59.700,00 EUROS, IVA EXCLUIDO. 
+ 
+APARTADO F. DESGLOSE LOTES 
+ 
+PRESPUESTO BASE DE LICITACIÓN POR LOTES: No aplica.  
+ 
+VALOR ESTIMADO DE CADA LOTE: No aplica.  
+ 
+APARTADO G. ALTERNATIVAS O VARIANTES 
+ 
+X No se prevén variantes. "Cada licitador no podrá presentar más de una proposición, dado que no se prevé la 
+admisión de variantes tal y como establece el art. 142 de la LCSP." 
+ 
+□ Si se prevén variantes. Indicar: Requisitos mínimos, modalidades, características, condiciones y requisitos de 
+presentación, su valoración y su vinculación al objeto del contrato y nº maximo de ofertas variantes a presentar 
+por el licitador. 
+ 
+APARTADO H. GARANTÍAS 
+ 
+1. GARANTÍA PROVISIONAL:  No se exige.  
+ 
+2. GARANTÍA DEFINITIVA:  
+ 
+□ Se exime al adjudicatario de la constitución de la garantía. Justificar:  
+ 
+□ Se exige una garantía definitiva de 5% del importe de adjudicación (IVA excluido), conforme al artículo 
+106 de la LCSP. 
+ 
+Forma y lugar de presentación de la garantía definitiva:  
+ 
+X No es exigible al tratarse de un contrato tramitado de forma especialmente sumaria prevista en 
+el artículo 159.6 de la LCSP. 
+ 
+APARTADO I. SOLVENCIA 
+ 
+1. SOLVENCIA ECONÓMICA Y FINANCIERA (SEGÚN ART. 87 LCSP): 
+ 
+No es exigible al tratarse de un contrato tramitado de forma especialmente sumaria prevista en el artículo 159.6 
+de la LCSP. 
+ 
+2. SOLVENCIA TÉCNICA O PROFESIONAL (SEGÚN ART. 90 LCSP): 
+ 
+No es exigible al tratarse de un contrato tramitado de forma especialmente sumaria prevista en el artículo 159.6 
+de la LCSP. 
+ 
+3. CRITERIOS PARA ACREDITAR LA SOLVENCIA TÉCNICA O PROFESIONAL DE LAS EMPRESAS DE 
+NUEVA CREACIÓN (SEGÚN ART. 90.4 LCSP): 
+ 
+No procede. 
+ 
+De conformidad con el artículo 159.6.b) LCSP, al tramitarse el contrato mediante el procedimiento abierto 
+simplificado abreviado, las entidades licitadoras están exentas de acreditar la solvencia económica y financiera y 
+la solvencia técnica o profesional. En consecuencia, no resulta necesario establecer medios específicos de 
+acreditación de la solvencia técnica o profesional para las empresas de nueva creación conforme al artículo 90.4 
+LCSP. 
+ 
+Esta exención se limita a la acreditación de la solvencia y no dispensa a las empresas de nueva creación del 
+cumplimiento de los requisitos técnicos mínimos y de las obligaciones de adscripción de medios establecidos 
+para la ejecución del contrato. 
+ 
+
+--- página 7 ---
+ 
+7 
+ 
+En particular, todas las entidades licitadoras, incluidas las empresas de nueva creación, deberán presentar la 
+memoria técnica exigida en el apartado J como requisito de la oferta. Constituyen obligaciones de ejecución, y no 
+requisitos de admisión, alojar el sistema en una infraestructura de nube o centro de datos con certificación de 
+conformidad con el Esquema Nacional de Seguridad en categoría MEDIA o superior, que se acreditará antes de 
+la puesta en producción; y asumir el cumplimiento íntegro de las restantes prescripciones técnicas y obligaciones 
+contractuales. 
+ 
+El incumplimiento de estas obligaciones de ejecución tendrá las consecuencias previstas en los apartados I.10, 
+Q y U, con independencia de la antigüedad de la entidad licitadora. 
+ 
+4. EL EMPRESARIO PODRÁ ACREDITAR SU SOLVENCIA APORTANDO EL CERTIFICADO QUE 
+ACREDITE LA SIGUIENTE CLASIFICACIÓN: 
+ 
+No es exigible al tratarse de un contrato tramitado de forma especialmente sumaria prevista en el artículo 159.6 
+de la LCSP. 
+ 
+7. HABILITACIÓN EMPRESARIAL EXIGIBLE PARA LA REALIZACIÓN DE LA ACTIVIDAD O PRESTACIÓN 
+QUE CONSTITUYA EL OBJETO DEL CONTRATO EN CASO DE QUE PROCEDA: 
+ 
+X NO 
+□ SI, CUÁL:  
+ 
+8. PARTES O TRABAJOS CONCRETOS QUE HAN DE SER EJECUTADAS DIRECTAMENTE POR EL 
+PROPIO LICITADOR O, EN EL CASO DE UNA OFERTA PRESENTADA POR UNA UNIÓN DE 
+EMPRESARIOS, POR UN PARTICIPANTE EN LA MISMA: 
+ 
+X NO 
+□ SI, CUÁL: 
+ 
+9. SE EXIGE A LAS PERSONAS JURÍDICAS QUE DETALLEN EN LA OFERTA LOS NOMBRES Y LA 
+CUALIFICACIÓN PROFESIONAL DEL PERSONAL RESPONSABLE DE EJECUTAR LA PRESTACIÓN: 
+ 
+X NO 
+□ SI 
+ 
+10. COMPROMISO DE ADSCRIPCIÓN DE MEDIOS: 
+ 
+□ NO 
+X SI. Descripción de los medios:  
+ 
+De conformidad con el artículo 76.2 de la LCSP, las entidades licitadoras deberán comprometerse a adscribir a la 
+ejecución del contrato un equipo integrado, como mínimo, por dos profesionales distintos, uno por cada uno de 
+los perfiles que se indican a continuación, con las funciones y experiencia mínima exigidas para cada uno de 
+ellos. 
+No se admitirá que una misma persona acumule ambos perfiles profesionales. 
+Perfil Funciones principales Experiencia mínima 
+1. jefe/a de proyecto Dirección de las tres prestaciones, plan 
+de migración, calendario, seguimiento e 
+informes. Interlocución con LA 
+FUNDACIÓN, análisis funcional, 
+pruebas, acompañamiento en la 
+validación y formación. 
+3 años en proyectos de implantación, 
+evolución o mantenimiento de Odoo, y 
+dirección de al menos 1 migración de 
+versión mayor de Odoo terminada en los 
+últimos 5 años. 
+2. Técnico/a Odoo 
+(desarrollo y 
+sistemas) 
+Migración de la base de datos, de los 
+módulos OCA y de los desarrollos a 
+medida; integración con la PIAE; 
+correcciones y mejoras de la Prestación 
+C. Despliegue y administración de los 
+servidores de la Prestación B. 
+2 años desarrollando módulos de Odoo 
+(Python, ORM de Odoo y PostgreSQL), 
+participación en al menos 1 migración de 
+módulos a medida entre versiones mayores 
+de Odoo terminada en los últimos 5 años, y 
+experiencia en el despliegue de Odoo 
+sobre Linux y PostgreSQL. 
+ 
+
+--- página 8 ---
+ 
+8 
+ 
+Las entidades licitadoras deberán asumir expresamente el compromiso de adscripción de los medios 
+personales anteriormente indicados mediante la cumplimentación del Anexo III, «Declaración 
+Responsable». 
+ 
+La entidad licitadora que haya presentado la mejor oferta deberá acreditar, con carácter previo a la adjudicación 
+del contrato y dentro del plazo establecido en el artículo 159.4.f) de la LCSP, la disponibilidad efectiva de dichos 
+medios personales y el cumplimiento de los requisitos de experiencia exigidos, mediante la aportación de los 
+correspondientes currículos profesionales, certificados u otra documentación acreditativa suficiente. 
+ 
+Los medios personales adscritos deberán mantenerse durante la ejecución de las prestaciones para las que 
+resulten necesarios. Su eventual sustitución deberá comunicarse previamente a LA FUNDACIÓN y únicamente 
+podrá realizarse por profesionales que reúnan, como mínimo, los requisitos exigidos para el perfil 
+correspondiente. 
+ 
+El compromiso de adscripción de medios personales se integrará en el contrato, de conformidad con el artículo 
+76.2 de la LCSP. Su incumplimiento dará lugar a la imposición de las penalidades previstas en el apartado Q del 
+presente Anexo. 
+ 
+APARTADO J. CRITERIOS DE ADJUDICACIÓN 
+ 
+1. CRITERIOS DE ADJUDICACIÓN CUANDO HAYA SOBRES Nº 1 Y Nº 2 (SE INDICARÁN CON SU 
+PONDERACIÓN, FORMA O FÓRMULA DE VALORACIÓN Y EL SOBRE EN EL QUE DEBE 
+INCORPORARSE). 
+ 
+No aplica.  
+ 
+Criterios de adjudicación cuando hay un único sobre o archivo electrónico: 
+ 
+La adjudicación se realizará en base a los siguientes criterios:  
+- CRITERIOS DE ADJUDICACIÓN CUANTIFICABLES AUTOMÁTICAMENTE: 
+ 
+A. Precio: hasta 55 puntos 
+Se valorará con el máximo de puntuación el menor precio total ofertado, IVA excluido. Para la puntuación de las 
+ofertas se empleará la siguiente fórmula: 
+ 
+POi = 55 x MOE / Oi 
+Siendo: 
+POi = Puntos por oferta económica de la oferta i 
+MOE = Mejor oferta económica (precio más bajo) 
+Oi = Oferta que se puntúa 
+ 
+La oferta no podrá superar el presupuesto base de licitación total ni el de ninguna de las prestaciones (apartado 
+E). El modelo de oferta del Anexo III recogerá el precio global y los precios de las prestaciones A, B y C. Las 
+ofertas cuyo precio total o el de alguna de las prestaciones sea de cero euros se someterán, en todo caso, al 
+procedimiento del artículo 149 LCSP. 
+ 
+B. Reducción del plazo de la Fase 2 (migración y adaptación): hasta 15 puntos 
+Se otorgarán 3,75 puntos por cada semana completa de reducción sobre el plazo máximo de 12 semanas de la 
+Fase 2 establecido en el PPT, hasta un máximo de 4 semanas (plazo mínimo ofertable: 8 semanas). 
+ 
+El plazo ofertado sustituirá al del PPT y tendrá carácter contractual; su incumplimiento dará lugar a las 
+penalidades por demora del apartado Q. El plan de trabajo de la memoria técnica deberá ser coherente con el 
+plazo ofertado. 
+ 
+C. Reducción del tiempo de respuesta en urgencias: hasta 15 puntos 
+Se otorgarán 5 puntos por cada hora de reducción sobre el tiempo máximo de respuesta de 4 horas laborables 
+ante incidencias críticas establecido en el PPT, hasta un tiempo mínimo de 1 hora (máximo de 3 horas de 
+reducción). 
+ 
+El tiempo ofertado se aplicará durante la garantía y el periodo de soporte, y su incumplimiento dará lugar a las 
+penalidades del apartado Q. 
+
+--- página 9 ---
+ 
+9 
+ 
+ 
+D. Ampliación del periodo de soporte técnico y alojamiento, sin coste adicional para LA FUNDACIÓN: 
+hasta 15 puntos. 
+De conformidad con el artículo 145.2.3.º de la LCSP, se valorará la ampliación del periodo de prestación de los 
+servicios de soporte técnico y funcional, mejoras evolutivas, infraestructura y alojamiento, por contribuir a 
+garantizar la continuidad operativa, la estabilidad y el correcto funcionamiento del sistema tras su actualización. 
+ 
+Se otorgarán 5 puntos por cada mes completo de ampliación sobre el periodo mínimo de nueve meses de 
+soporte establecido en el PPT, conforme al siguiente baremo: 
+ 
+• Sin ampliación: 0 puntos. 
+• Un mes adicional: 5 puntos. 
+• Dos meses adicionales: 10 puntos. 
+• Tres meses adicionales: 15 puntos. 
+ 
+La ampliación máxima admisible será de tres meses. 
+ 
+Durante el periodo adicional ofertado se mantendrán íntegramente las prestaciones de soporte y mejoras 
+(Prestación C) y de infraestructura y alojamiento (Prestación B), en las mismas condiciones técnicas, 
+funcionales y de seguridad establecidas en los pliegos, sin incremento del precio de adjudicación ni coste 
+adicional para LA FUNDACIÓN. 
+ 
+El periodo adicional ofertado se incorporará a la duración inicial del contrato, tendrá carácter vinculante para la 
+empresa adjudicataria y no constituirá una prórroga contractual. 
+ 
+Forma de acreditación 
+Los criterios B, C y D se ofertarán en números enteros en el modelo de oferta del Anexo III. Las puntuaciones se 
+calcularán con dos decimales. Los compromisos ofertados tendrán carácter de obligación contractual esencial. 
+ 
+2. UMBRAL NO INFERIOR AL 50 % DE LA PUNTUACIÓN EN EL CONJUNTO DE LOS CRITERIOS 
+CUALITATIVOS QUE CADA LICITADOR DEBERÁ ALCANZAR PARA QUE PUEDA CONTINUAR EN EL 
+PROCESO SELECTIVO. 
+ 
+X NO se establece umbral. 
+□ SI: (indicar umbral) 
+ 
+3. MEJORAS COMO CRITERIO DE ADJUDICACIÓN: 
+ 
+X NO 
+□ SI: requisitos, límites, modalidades y características. 
+ 
+4. CONSTITUCIÓN DE MESA DE CONTRATACIÓN EN PROCEDIMIENTOS ABIERTOS SIMPLIFICADOS 
+SUMARIOS DEL ARTÍCULO 159.6 DE LA LCSP: 
+ 
+X NO 
+□ SI. El órgano de contratación nombrará la Mesa de Contratación que se publicará en el Perfil del 
+Contratante. Cuando para la valoración de las proposiciones hayan de tenerse en cuenta criterios 
+distintos al precio, la Mesa podrá solicitar cuántos informes técnicos considere precisos. 
+ 
+APARTADO K. OFERTAS ANORMALMENTE BAJAS 
+ 
+Parámetros objetivos para identificar una oferta como anormal: 
+ 
+De conformidad con lo dispuesto en el artículo 149.2.b) de la LCSP, al establecerse una pluralidad de criterios de 
+adjudicación, los parámetros objetivos para identificar las ofertas incursas en presunción de anormalidad se 
+determinarán atendiendo a la oferta considerada en su conjunto. 
+ 
+Se presumirá que una oferta es anormalmente baja cuando concurra cualquiera de las siguientes circunstancias: 
+ 
+a) Que su precio total sea inferior en un 25 % o más al presupuesto base de licitación, IVA excluido. 
+ 
+b) Que, habiendo dos o más ofertas admitidas, su precio total sea inferior en más de un 15 % a la media 
+aritmética de los precios ofertados. 
+
+--- página 10 ---
+ 
+10 
+ 
+ 
+c) Que su precio total sea inferior en un 15 % o más al presupuesto base de licitación, IVA excluido, y obtenga al 
+menos 30 puntos acumulados en los criterios B, C y D del apartado J. 
+ 
+Estos parámetros tienen en consideración tanto la oferta económica como la incidencia que sobre los costes de 
+ejecución del contrato pueden tener los compromisos relativos a la reducción del plazo de migración, la 
+reducción del tiempo de respuesta ante incidencias críticas y la ampliación del periodo de soporte y alojamiento 
+sin coste adicional para LA FUNDACIÓN. 
+La concurrencia de cualquiera de estas circunstancias determinará la tramitación del procedimiento contradictorio 
+previsto en el artículo 149 de la LCSP, sin que comporte por sí misma la exclusión de la oferta. 
+ 
+Cuando hubieran presentado ofertas empresas pertenecientes a un mismo grupo, se estará a lo dispuesto en el 
+artículo 149.3 de la LCSP y en el artículo 86 del RGLCAP. 
+ 
+Identificada una oferta incursa en presunción de anormalidad, el órgano de contratación requerirá a la entidad 
+licitadora para que justifique razonada y detalladamente su viabilidad, otorgándole un plazo que no podrá superar 
+los cinco días hábiles desde el envío de la correspondiente comunicación, conforme al artículo 159.4.f) de la 
+LCSP. 
+ 
+El órgano de contratación, con el asesoramiento técnico del servicio correspondiente, evaluará la información y 
+documentación aportadas y resolverá motivadamente sobre la aceptación o el rechazo de la oferta, de 
+conformidad con el artículo 149 de la LCSP. 
+ 
+En caso de que la justificación aportada no explique satisfactoriamente la viabilidad de la oferta, el órgano de 
+contratación acordará su exclusión de la clasificación y procederá conforme al orden de clasificación de las 
+restantes ofertas. 
+ 
+Cuando resulte adjudicataria una empresa cuya oferta hubiera estado incursa en presunción de anormalidad, el 
+órgano de contratación establecerá mecanismos adecuados de seguimiento pormenorizado de la ejecución del 
+contrato, con objeto de garantizar su correcta ejecución, conforme al artículo 149.7 de la LCSP. 
+ 
+APARTADO L. CRITERIOS DE DESEMPATE 
+ 
+X Se aplican los criterios de desempate de la cláusula 23 del PCAP. 
+□ Se aplican los siguientes criterios de desempate: 
+ 
+APARTADO LL. CESIÓN DEL CONTRATO 
+ 
+□ NO 
+X SI. 
+ 
+Los derechos y obligaciones dimanantes del presente contrato podrán ser cedidos por el adjudicatario a un 
+tercero siempre que las cualidades técnicas o personales del cedente no hayan sido razón determinante de la 
+adjudicación del contrato, y de la cesión no resulte una restricción efectiva de la competencia en el mercado. Sin 
+perjuicio de lo previsto en el artículo 214.2 b), no podrá autorizarse la cesión a un tercero cuando esta suponga 
+una alteración sustancial de las características del contratista si estas constituyen un elemento esencial del 
+contrato.  
+ 
+Para que el contratista pueda ceder sus derechos y obligaciones a terceros, el órgano de contratación deberá 
+autorizar de forma previa y expresa la cesión, y el adjudicatario debe de tener ejecutado al menos un 20% del 
+importe del contrato, salvo que el contratista se encuentre en concurso, en los términos previstos en el artículo 
+214.2 b). El cesionario debe de tener capacidad para contratar con la Fundación y la solvencia que resulte 
+exigible para la fase de ejecución del contrato que se encuentre pendiente de ejecutar, debiendo estar 
+debidamente clasificado si tal requisito ha sido exigido al cedente, y no estar incurso en una causa de prohibición 
+de contratar.  
+ 
+La cesión se deberá formalizar entre el adjudicatario y el cesionario en escritura pública, quedando el cesionario 
+subrogado en todos los derechos y obligaciones que correspondería al cedente. 
+ 
+APARTADO M. MODIFICACIONES 
+ 
+X NO 
+□ SI. Cuales: 
+ 
+
+--- página 11 ---
+ 
+11 
+ 
+Una vez perfeccionado el contrato, únicamente podrán acordarse las modificaciones previstas en el artículo 205 
+de la LCSP cuando concurran las circunstancias excepcionales contempladas en dicho precepto, con sujeción a 
+los límites y al procedimiento establecidos en los artículos 190, 191, 205 y 207 de la citada Ley. 
+ 
+Las modificaciones deberán formalizarse y publicarse en los términos previstos en los artículos 153, 207 y 63 de 
+la LCSP. 
+ 
+APARTADO N. SUBCONTRATACIÓN 
+ 
+1. OBLIGACIÓN DE INDICAR EN LA OFERTA SI VA A HABER SUBCONTRATACIÓN: 
+ 
+□ NO 
+X SÍ. Cuáles: De conformidad con el artículo 215.2.a) de la LCSP, las entidades licitadoras deberán 
+indicar en su oferta la parte del contrato que tengan previsto subcontratar, señalando su importe y el nombre o el 
+perfil empresarial, definido por referencia a las condiciones de solvencia profesional o técnica, de los 
+subcontratistas a los que se vaya a encomendar su realización. 
+ 
+Asimismo, de conformidad con el artículo 122.2.e) de la LCSP, las entidades licitadoras deberán indicar 
+en su oferta si tienen previsto subcontratar los servidores o los servicios asociados a los mismos, así como el 
+nombre o el perfil empresarial de los subcontratistas correspondientes. 
+ 
+La subcontratación durante la ejecución del contrato se ajustará a los requisitos y condiciones 
+establecidos en el artículo 215 de la LCSP y en el PCAP, sin perjuicio de las obligaciones específicas en materia 
+de protección de datos personales y de autorización de los subencargados del tratamiento previstas en la 
+normativa aplicable y en el PPT. 
+ 
+2. TAREAS CRÍTRICAS QUE NO PODRÁN SER OBJETO DE SUBCONTRATACIÓN: 
+ 
+X NO 
+□ SÍ. Cuáles: 
+ 
+3. EN CASO DE SUBCONTRATACIÓN DE SERVIDORES O SERVICIOS ASOCIADOS A LOS MISMOS PARA 
+EL ALOJAMIENTO DE DATOS OBJETO DEL PRESENTE CONTRATO: 
+ 
+X Deberá cumplimentarse la información exigida en el apartado N.1, de conformidad con el artículo 
+122.2.e) de la LCSP. 
+ 
+Antes de la formalización del contrato, la empresa adjudicataria deberá presentar una declaración en la que 
+ponga de manifiesto dónde van a estar ubicados los servidores y desde dónde se van a prestar los servicios 
+asociados a los mismos, debiendo comunicar cualquier cambio que se produzca durante la ejecución del 
+contrato, conforme al artículo 122.2.c) y d) de la LCSP. 
+ 
+La infraestructura de alojamiento deberá cumplir los requisitos de ubicación, seguridad y certificación de 
+conformidad con el Esquema Nacional de Seguridad establecidos en el PPT. 
+ 
+4. LA INFRACCIÓN DE LAS CONDICIONES PARA PROCEDER A LA SUBCONTRATACIÓN, ASÍ COMO LA 
+FALTA DE ACREDITACIÓN DE LA APTITUD DEL SUBCONTRATISTA O DE LAS CONDICIONES DE 
+EMERGENCIA O URGENCIA: 
+ 
+X Tendrá como consecuencia la imposición al contratista de una penalidad de hasta un 50 % del importe 
+del subcontrato, graduada según la gravedad y el perjuicio causado. Solo será causa de resolución el 
+incumplimiento que tenga carácter esencial, en particular las vulneraciones graves de las obligaciones 
+de protección de datos y seguridad de la información. 
+□ Tiene el carácter de obligación esencial del contrato según el artículo 211.1.f) de la LCSP y será causa 
+de resolución del contrato. 
+ 
+APARTADO Ñ. DURACIÓN Y PRÓRROGAS 
+ 
+PLAZO DE EJECUCIÓN/DURACIÓN DEL CONTRATO: desde la formalización (previsto para el 15 de enero, 
+hasta la finalización del periodo de soporte, todo ello estimado en quince meses, ampliable hasta dieciocho 
+según la oferta propuesta por la adjudicataria). 
+ 
+PLAZOS PARCIALES (cláusula 6 del PPT): 
+ 
+• Fase 1. Análisis, verificación y plan de migración: 15 días naturales desde la formalización. 
+
+--- página 12 ---
+ 
+12 
+ 
+• Fase 2. Migración y adaptación: 12 semanas desde la aprobación del plan, o el plazo menor ofertado. 
+• Fase 3. Validación: 30 días naturales desde la entrega del entorno de validación. 
+• Fase 4. Puesta en producción: 10 días naturales desde el acta de validación. 
+• Fase 5. Garantía de la validación: 30 días naturales desde la puesta en producción. 
+• Prestación C: nueve meses desde la finalización de la garantía de la validación, o el periodo mayor 
+ofertado. 
+• Prestación B: desde el inicio de la Fase 2 hasta la finalización del periodo de soporte, incluidos los 
+entornos intermedios y de validación y la coexistencia con la versión 12 durante al menos dos meses 
+tras la puesta en producción (cláusulas 3.6, 4.1 y 6 del PPT). 
+ 
+PRÓRROGA: 
+ 
+X NO 
+□ SI. Plazo máximo de las prórrogas: 
+ 
+APARTADO O. SUBROGACIÓN 
+ 
+1. INFORMACIÓN SOBRE LAS CONDICIONES DE SUBROGACIÓN EN CONTRATOS DE TRABAJO, DE 
+ACUERDO CON EL ARTÍCULO 130 DE LA LCSP: 
+ 
+No procede. 
+ 
+2. PENALIDADES, DENTRO DE LOS LÍMITES DEL ARTÍCULO 192 DE LA LCSP, AL CONTRATISTA PARA 
+EL SUPUESTO DE INCUMPLIMIENTO POR EL MISMO DE LA OBLIGACIÓN DE SUBROGACIÓN PREVISTA 
+EN EL ARTÍCULO 130 DE LA LCSP Y EN LA CLÁUSULA 9.4 DEL PCAP: 
+ 
+No procede. 
+ 
+APARTADO P. RESPONSABLE DEL CONTRATO 
+ 
+1. UNIDAD ENCARGADA DEL SEGUIMIENTO Y EJECUCIÓN DEL CONTRATO: Infraestructuras, TIC y 
+Gobernanza de IA. 
+ 
+2. RESPONSABLE DEL CONTRATO: Mar Ferrer Sáez, jefa de Infraestructuras, TIC y Gobernanza de IA. 
+ 
+APARTADO Q. PENALIDADES 
+ 
+La empresa contratista queda obligada al cumplimiento del plazo total de ejecución del contrato, de los plazos 
+parciales establecidos en los pliegos y de los compromisos asumidos en su oferta. 
+ 
+De conformidad con el régimen de penalidades establecido contractualmente, tomando como referencia los 
+artículos 192 a 195 de la LCSP, se establecen las siguientes penalidades: 
+ 
+1. Penalidades por demora. 
+ 
+Cuando la empresa contratista, por causas imputables a la misma, incurra en demora respecto del plazo total de 
+ejecución o de los plazos parciales correspondientes a las fases de la Prestación A, incluido el plazo ofertado 
+para la Fase 2, el órgano de contratación podrá optar, atendidas las circunstancias del caso, por la resolución del 
+contrato o por la imposición de penalidades diarias en la proporción de 0,60 euros por cada 1.000 euros del 
+precio del contrato, IVA excluido, de conformidad con los artículos 193.3 y 193.5 de la LCSP. 
+ 
+Cada vez que las penalidades por demora alcancen un múltiplo del 5 % del precio del contrato, IVA excluido, el 
+órgano de contratación podrá acordar la resolución del contrato o la continuidad de su ejecución con imposición 
+de nuevas penalidades, conforme al artículo 193.4 de la LCSP. 
+ 
+2. Penalidades por incumplimiento parcial o cumplimiento defectuoso. 
+ 
+Se establecen las siguientes penalidades por incumplimientos imputables a la empresa contratista: 
+ 
+• Disponibilidad del alojamiento inferior al 99,5 % mensual, calculada conforme a las condiciones 
+establecidas en el PPT: 10 % de la mensualidad de referencia de la Prestación B por cada medio punto 
+porcentual, o fracción, por debajo de dicho nivel, con un máximo del 100 % de dicha mensualidad. 
+ 
+
+--- página 13 ---
+ 
+13 
+ 
+• Falta de una copia de seguridad válida conforme a la cláusula 4.3 del PPT, o falta de aviso cuando una 
+copia falle: 25 % de la mensualidad de referencia de la Prestación B por cada incumplimiento. 
+ 
+• Incumplimiento del tiempo de respuesta ofertado para incidencias críticas o del establecido en el PPT 
+para incidencias altas: 5 % de la mensualidad de referencia de la Prestación C por cada incidencia, con 
+un máximo mensual del 50 % de dicha mensualidad. 
+ 
+• Incumplimiento de los tiempos máximos de resolución de incidencias establecidos en la cláusula 8 del 
+PPT durante el periodo de garantía de la actualización: 10 % de la mensualidad de referencia de la 
+Prestación C por cada incidencia. 
+ 
+• Incumplimiento del compromiso de adscripción de medios personales o materiales establecido en el 
+apartado I.10: 1 % del precio de adjudicación, IVA excluido, por cada incumplimiento acreditado. 
+ 
+• Incumplimiento de la prestación efectiva de los servicios de soporte y alojamiento durante el periodo 
+adicional ofertado conforme al criterio D del apartado J: 1 % del precio de adjudicación, IVA excluido, 
+por cada semana de incumplimiento o fracción. 
+ 
+• Incumplimiento de las obligaciones de devolución del servicio, entrega de datos, código fuente, 
+configuración de servidores y demás documentación exigida en la cláusula 4.4 del PPT: 1 % del precio 
+de adjudicación, IVA excluido, por cada semana de retraso imputable a la empresa contratista o 
+fracción. 
+ 
+A efectos del cálculo de las penalidades, se entenderá por mensualidad de referencia el importe mensual, IVA 
+excluido, correspondiente a la respectiva prestación conforme a la oferta adjudicataria, con independencia de 
+que exista o no facturación durante el periodo en que se produzca el incumplimiento. 
+ 
+Las penalidades serán aplicables durante los periodos en los que resulte exigible la obligación incumplida, 
+incluidos, cuando corresponda, el periodo de garantía y el periodo adicional de soporte y alojamiento ofertado. 
+ 
+Las penalidades previstas en este apartado serán proporcionales a la gravedad del incumplimiento. La cuantía 
+individual de cada penalidad no podrá superar el 10 % del precio del contrato, IVA excluido, ni su importe 
+acumulado superar el 50 % de dicho precio, conforme al artículo 192.1 de la LCSP. 
+ 
+No procederá la imposición duplicada de penalidades por un mismo incumplimiento. 
+ 
+3. Retrasos no imputables a la empresa contratista. 
+ 
+Cuando se produzcan retrasos por motivos no imputables a la empresa contratista y esta se ofrezca a cumplir 
+sus compromisos si se amplía el plazo inicial de ejecución, el órgano de contratación concederá una ampliación 
+por un periodo, al menos, igual al tiempo perdido, salvo que la empresa contratista solicite otro menor. 
+ 
+El responsable del contrato emitirá un informe en el que se determine si el retraso resulta imputable a la empresa 
+contratista, conforme al artículo 195.2 de la LCSP. 
+ 
+La solicitud de ampliación deberá formularse en los términos y plazos establecidos en el artículo 100 del 
+RGLCAP, sin perjuicio de las obligaciones de comunicación inmediata de las incidencias y retrasos previstas en 
+el PPT. 
+ 
+4. Indemnización de daños y perjuicios. 
+ 
+En los supuestos de incumplimiento parcial, cumplimiento defectuoso o demora en la ejecución en los que no 
+esté prevista penalidad o, estándolo, esta no cubra los daños causados a LA FUNDACIÓN, se exigirá a la 
+empresa contratista la correspondiente indemnización por daños y perjuicios, conforme al artículo 194.1 de la 
+LCSP. 
+ 
+5. Procedimiento de imposición de penalidades. 
+ 
+Las penalidades se impondrán mediante acuerdo motivado del órgano de contratación, adoptado a propuesta del 
+responsable del contrato, previa tramitación de un procedimiento contradictorio en el que se garantizará el 
+trámite de audiencia a la empresa contratista. 
+ 
+El acuerdo será exigible desde su adopción en los términos establecidos contractualmente y las penalidades se 
+harán efectivas mediante deducción de las cantidades que, en concepto de pago total o parcial, deban abonarse 
+a la empresa contratista, conforme al régimen previsto en el artículo 194.2 de la LCSP. 
+
+--- página 14 ---
+ 
+14 
+ 
+ 
+Cuando no existan cantidades pendientes de abono suficientes, LA FUNDACIÓN podrá reclamar directamente a 
+la empresa contratista el importe correspondiente. 
+ 
+APARTADO R. PLAZO DE GARANTÍA 
+ 
+ 
+X SI. Se establece un plazo de garantía técnica de la actualización de TRES (3) MESES, contado desde 
+la puesta en producción del sistema, en los términos establecidos en la cláusula 8 del PPT. 
+ 
+Durante dicho periodo, la empresa adjudicataria estará obligada a corregir, sin coste adicional para LA 
+FUNDACIÓN y sin imputación a la Prestación C, cuantos errores o defectos resulten atribuibles a los 
+trabajos de actualización y migración, respetando los tiempos de respuesta y resolución establecidos en 
+el PPT. 
+ 
+Los primeros treinta (30) días de dicho plazo coincidirán con el periodo de garantía de la validación y 
+soporte reforzado previsto en la cláusula 3.9 del PPT. 
+ 
+La finalización de este último periodo y el inicio de la Prestación C no extinguirán ni limitarán las 
+obligaciones derivadas de la garantía técnica de la actualización. 
+ 
+La presente garantía técnica tiene carácter contractual y es independiente de la exención de 
+constitución de garantía definitiva prevista en el apartado H del presente Anexo. 
+ 
+□ No se considera necesario establecer plazo de garantía. 
+ 
+ 
+APARTADO S. PAGO 
+ 
+El precio de la Prestación A se abonará por hitos:  
+ 
+• 18 % a la aprobación del plan de migración (Fase 1),  
+• 32 % a la entrega y aceptación del entorno de validación con los datos migrados,  
+• 30 % a la firma del acta de puesta en producción y 20 % a la firma del acta de recepción de la 
+actualización.  
+ 
+Las prestaciones B y C se abonarán mediante pagos mensuales a mes vencido, por el importe de las 
+mensualidades ofertadas: el alojamiento desde el inicio de la Fase 2 y la asistencia técnica de soporte y mejoras 
+desde la finalización de la garantía de la validación, conforme al desglose del apartado E.3, sin perjuicio de la 
+aplicación del IVA correspondiente. 
+La garantía de tres meses de la cláusula 8 del PPT, incluido el soporte reforzado de los primeros 30 días de la 
+cláusula 3.9, es independiente de la Prestación C y no se imputa a sus mensualidades. 
+ 
+El abono de cada mensualidad estará condicionado a la efectiva realización de las prestaciones 
+correspondientes al periodo facturado y a su previa comprobación y conformidad por la persona responsable del 
+contrato. 
+ 
+A estos efectos, dentro de los cinco primeros días hábiles del mes siguiente al que corresponda la prestación, la 
+empresa adjudicataria deberá presentar: 
+ 
+• las peticiones de soporte y mejora atendidas y su estado; 
+• el tiempo dedicado y las tareas planificadas para el mes siguiente; 
+• el cumplimiento de los tiempos de atención; 
+• la disponibilidad del servicio, las copias de seguridad realizadas y los parches aplicados; 
+• las incidencias producidas y, en su caso, las medidas adoptadas; 
+ 
+Una vez comprobada la correcta ejecución de las prestaciones, la persona responsable del contrato emitirá la 
+correspondiente conformidad, tras lo cual la empresa adjudicataria presentará la factura electrónica por el 
+importe de la mensualidad correspondiente. 
+ 
+No procederá el pago anticipado de cantidad alguna ni el abono de prestaciones que no hayan sido 
+efectivamente realizadas y verificadas. Cuando las prestaciones correspondientes a una mensualidad se hayan 
+ejecutado de manera incompleta o defectuosa, LA FUNDACIÓN requerirá su subsanación y podrá prestar 
+conformidad parcial por la parte correctamente ejecutada o aplicar la penalidad proporcionada del apartado Q, 
+
+--- página 15 ---
+ 
+15 
+ 
+sin retener la mensualidad completa por defectos aislados de escasa entidad, sin perjuicio de las penalidades o 
+demás consecuencias contractuales que procedan. 
+ 
+La última mensualidad incorporará, en su caso, las diferencias derivadas del redondeo y únicamente será 
+abonada una vez entregados y aceptados la copia completa de los datos, el código fuente, la configuración de 
+los servidores y demás elementos necesarios para la devolución del servicio conforme a la cláusula 4.4 del PPT. 
+ 
+El pago se efectuará dentro de los plazos establecidos en el artículo 198.4 LCSP. 
+ 
+APARTADO T. OBLIGACIONES MEDIOAMBIENTALES, SOCIALES O LABORALES Y CONDICIONES 
+ESPECIALES DE EJECUCIÓN 
+ 
+De conformidad con lo dispuesto en el artículo 202, será de observancia obligatoria en la ejecución del contrato, 
+alguna de las siguientes condiciones de carácter social: 
+ 
+La empresa adjudicataria deberá implantar y mantener durante toda la ejecución del contrato las medidas 
+técnicas y organizativas necesarias para garantizar la confidencialidad, integridad, disponibilidad y seguridad de 
+toda la información económica, financiera, administrativa y documental a la que tenga acceso como 
+consecuencia de la ejecución del contrato, cualquiera que sea su soporte o procedencia, asegurando el 
+cumplimiento de la normativa vigente en materia de protección de datos personales, seguridad de la información 
+y deber de confidencialidad. 
+ 
+El deber de confidencialidad subsistirá una vez finalizada la ejecución del contrato respecto de toda la 
+información obtenida durante su desarrollo, sin perjuicio de las obligaciones legales de conservación y de 
+colaboración con las Administraciones Públicas competentes. 
+ 
+Forma de acreditación: 
+ 
+La Fundación podrá requerir en cualquier momento durante la ejecución del contrato la acreditación documental 
+del cumplimiento de esta condición especial de ejecución, mediante la aportación de declaraciones 
+responsables, protocolos internos de seguridad de la información, procedimientos de gestión 
+documental, evidencias formativas del personal adscrito al contrato o cualquier otra documentación que 
+resulte adecuada para verificar el cumplimiento de las obligaciones asumidas. 
+ 
+Con carácter de condición especial de ejecución, la adjudicataria garantizará la formación o instrucción 
+específica del personal con acceso al ERP en protección de datos, gestión segura de credenciales, tratamiento 
+de incidencias y prevención de accesos no autorizados antes de su incorporación efectiva a las tareas, y la 
+acreditará documentalmente cuando lo requiera LA FUNDACIÓN. Asimismo, el contratista se someterá durante 
+toda la ejecución a la normativa nacional y de la Unión Europea sobre protección de datos, obligación de carácter 
+contractual esencial conforme a los artículos 202.1, 122.2 y 211.1.f) LCSP. 
+ 
+APARTADO U. OTRAS CAUSAS DE RESOLUCIÓN. 
+ 
+Además de las causas de resolución del contrato indicadas en la cláusula 41, se establecen las siguientes 
+causas de resolución: 
+ 
+X NO se establecen más causas de resolución. 
+□ SI, se establecen las siguientes causas de resolución: 
+ 
+ 
+EL ÓRGANO DE CONTRATACIÓN 
+ 

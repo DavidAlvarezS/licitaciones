@@ -1,0 +1,875 @@
+
+
+--- página 1 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE 
+LA  PRESTACIÓN  DE  SERVICIO  DE  VIDEOACTAS,  GRABACIÓN  Y 
+RETRANSMISIÓN EN STREAMING DE LAS SESIONES DE PLENO Y OTROS 
+EVENTOS
+ÍNDICE
+1. Introducción
+2. Objeto del contrato
+3. Situación actual
+4. Plataforma Video Acta
+5. Alcance y funcionalidades requeridas
+5.1 Interfaz y accesibilidad
+5.2 Portal público
+5.3 Portal de gestión de órganos colegiados
+5.4 Gestión de plenos e indexación
+5.5 Firma de vídeos y documentos
+5.6 Grabación de los plenos y retransmisión en streaming
+6. Infraestructura y seguridad
+7. Almacenamiento cloud independiente y custodia de archivos
+7.1 Requisitos del almacenamiento
+7.2 Traspaso del bucket al finalizar el contrato
+8. Documentos generados por la plataforma
+9. Condiciones del servicio (SaaS)
+10. Soporte, mantenimiento y actualizaciones
+11. Obligaciones de compatibilidad e integración con el sistema actual
+11.1 Automatización de la realización audiovisual
+11.2 Tablet de control integrada
+11.3 Indexación automática en tiempo real
+11.4 Disponibilidad de asistencia técnica durante las sesiones   plenarias
+12. Criterios técnicos de evaluación
+13. Condiciones de finalización de contrato y traspaso
+ 
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 1 de 15
+
+--- página 2 ---
+1 INTRODUCCIÓN
+Desde febrero de 2023 el Ayuntamiento dispone de un sistema de Video actas 
+que permite modernizar el sistema de grabación y publicación de las actas del 
+pleno corporativo así como de las comisiones y órganos de gobierno.. Incluye la 
+firma de los documentos y los vídeos asociados a las actas..
+En este documento se definen las condiciones para realizar un contrato del 
+servicio y  mantenimiento del sistema de video acta actualmente operativo en la 
+institución. 
+2 OBJETO DEL CONTRATO
+El presente Pliego de Prescripciones Técnicas tiene por objeto establecer las 
+condiciones  técnicas  que  debe  cumplir  la  plataforma  audiovisual  para  la 
+creación,  gestión  y  publicación  de  Video  Actas  de  sesiones  plenarias 
+municipales, en régimen de Software como Servicio (SaaS).
+La  plataforma  deberá  permitir  gestionar,  publicar  y  consultar  los  plenos 
+municipales, comisiones, órganos de gobierno y autónomos a través de una 
+interfaz  visual  responsiva,  accesible  desde  cualquier  tipo  de  dispositivo  con 
+conexión a internet, así como facilitar el control de flujos de trabajo para la firma 
+digital de grabaciones y la generación de Video Actas con la documentación 
+asociada.
+La empresa adjudicataria quedará obligada a cumplir íntegramente los requisitos 
+técnicos descritos en el presente pliego desde la puesta en marcha del servicio y 
+durante toda la vigencia del contrato.
+Junto  al  sistema  de  videoactas,  se  requiere  la  contratación  del  servicio  de 
+grabación y streaming para otros eventos que puedan ser de interés para el 
+Ayuntamiento y nuestra ciudadanía, a realizar en las instalaciones del salón de 
+plenos del M.I. Ayuntamiento de Requena
+3 SITUACIÓN ACTUAL
+Actualmente el ayuntamiento cuenta con un rack desde donde se centraliza todo 
+el  sistema  de  grabación,  streaming,  sistema  de  automatización,  control  de 
+tiempos  de  intervenciones,  salidas  de  audio  y  video  para  prensa  (radio  y 
+televisión) y salidas auxiliares a pantallas externas.
+El equipamiento en el salón de plenos está compuesto por:
+EQUIPO MARCA MODELO UNIDADES
+Unidad central gestión audio Creator/Vissonic DCP2000-DCAT2000 1
+Micrófono de Presidencia Creator/Vissonic VIS-DVC-T 1
+Micrófono de delegado Creator/Vissonic VIS-DVC-T 22
+Cámara PTZ tipo NDI RGB Link PTZ-12x NDI 3
+Sistema audio en Sala UDE AC-1070 6
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 2 de 15
+
+--- página 3 ---
+4 PLATAFORMA DE VIDEO ACTA
+El sistema está formado por las siguientes licencias y elementos que son objeto 
+del contrato de soporte y mantenimiento:
+ Sistema de grabación y reproducción   en local y en cloud.
+ Sistema de automatización de las grabaciones e indexación de puntos del 
+orden del día y de las intervenciones. 
+ Plataforma de firma y almacenamiento de las video actas   en cloud
+ Portal de consultas del ciudadano   de los plenos municipales
+ Portal  de  consultas,  con  acceso  autorizado,  de  comisiones,  órganos  de 
+gobierno y autónomos. 
+ incluyendo la adquisición de las licencias de uso indefinido, necesarias 
+para la implantación en el Ayuntamiento. 
+5 ALCANCE Y FUNCIONALIDADES REQUERIDAS
+5.1 Interfaz y accesibilidad
+Se deberá mantener la accesibilidad y disponibilidad del que tiene la plataforma 
+actual. Una interfaz web HTML5 completamente responsiva y adaptada a los 
+siguientes entornos:
+ Ordenadores de escritorio y portátiles
+ Tabletas (tablets)
+ Teléfonos inteligentes (smartphones)
+ Sistemas operativos: Windows, macOS, Android e iOS
+La  interfaz  deberá  permitir  su  personalización  completa  con  la  imagen 
+corporativa del Ayuntamiento, incluyendo:
+ Logotipos institucionales
+ Tipografía corporativa
+ Paleta de colores institucional
+La plataforma deberá permitir la implementación de streaming en directo y bajo 
+demanda de las sesiones plenarias desde la propia plataforma.
+5.2 Portal público
+La parte pública de la plataforma, accesible sin autenticación, deberá incluir los 
+siguientes elementos y funcionalidades:
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 3 de 15
+
+--- página 4 ---
+Elementos y funcionalidades
+ Cabecera con logos y colores corporativos del Ayuntamiento
+ Buscador rápido: búsqueda de palabras en los puntos del orden del día de 
+todos  los  plenos.  Al  seleccionar  un  resultado,  el  sistema  navegará 
+automáticamente al inicio del punto del orden del día correspondiente
+ Buscador avanzado: búsqueda por fechas, palabras clave, y plenos
+ Listado de plenos organizado por años
+ Función de copia de URL para plenos completos, puntos del orden del día 
+e intervenciones individuales
+ Descarga  selectiva:  vídeo  completo,  por  punto  del  orden  del  día,  por 
+intervención  o  mediante  rango  de  tiempo  definido  por  el  usuario. 
+Disponible en formato vídeo y audio
+ Gestión de documentos públicos: convocatoria del pleno, acta firmada, 
+extracto de acuerdos, con posibilidad de descarga
+ Visualización de firmas electrónicas: datos del firmante y descarga del 
+fichero de firma para validación independiente
+ Panel  de  punto  del  orden  del  día  activo,  indicando  el  punto  que  se 
+reproduce en cada momento
+ Panel  de  interviniente  activo,  nombre,  cargo  y  partido  político  del 
+interviniente
+ Posibilidad de subtítulos activables/desactivables generados a partir de la 
+transcripción
+ Controles  del  reproductor:  retroceso/avance,  silencio,  velocidad  de 
+reproducción, pantalla completa
+ Navegación  por  orden  del  día  e  intervenciones  con  enlace  directo  al 
+momento exacto del vídeo
+ Posicionamiento dinámico del reproductor durante el scroll para no perder 
+la visualización
+ Compartir sesión en redes sociales
+5.3 Portal de gestión de órganos colegiados
+La solución deberá incluir un portal accesible con autenticación de usuarios para 
+la gestión de comisiones, órganos de gobierno y órganos autónomos.
+El portal permitirá organizar, consultar y gestionar la información asociada a los 
+distintos órganos y reuniones municipales, facilitando el acceso a convocatorias, 
+órdenes del día, documentación, actas, grabaciones, intervenciones, acuerdos y 
+demás información relacionada.
+El acceso al portal deberá estar protegido mediante sistema de autenticación, de 
+forma  que  cada  usuario  acceda  únicamente  a  los  apartados,  órganos, 
+comisiones o reuniones para los que disponga de permisos. La solución deberá 
+permitir  la  configuración  de  distintos  perfiles  y  roles  de  usuario,  asignando 
+permisos diferenciados según las funciones de cada persona o área municipal.
+El portal deberá contar con una interfaz accesible, clara y sencilla, compatible 
+con criterios de accesibilidad web, que permita su uso por parte de los usuarios 
+autorizados de forma cómoda y segura.
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 4 de 15
+
+--- página 5 ---
+Asimismo, el sistema deberá permitir la gestión centralizada de la información de 
+comisiones,  órganos  de  gobierno  y  órganos  autónomos,  garantizando  la 
+trazabilidad,  la  seguridad  en  el  acceso  y  la  correcta  organización  de  la 
+documentación y contenidos asociados a cada sesión.
+5.4  Gestión  de  plenos,  comisiones,  órganos  de  gobierno,  órganos 
+autónomos e indexación
+La plataforma deberá disponer de un módulo de gestión que incluya:
+ Importación de puntos del orden del día desde ficheros XML mediante 
+interfaces estándar de comunicación entre sistemas
+ Creación del índice del vídeo por puntos del orden del día
+ Creación del índice del vídeo por intervenciones
+ Creación del índice por votaciones
+ Revisión y minutado de las grabaciones previo a la firma electrónica
+5.5 Firma electrónica de vídeos y documentos
+La plataforma deberá permitir la firma electrónica avanzada y reconocida de 
+vídeos y documentos mediante certificados digitales admitidos por la plataforma 
+@firma de la Administración General del Estado. El formato estándar de firma de 
+vídeos será XAdES de firma electrónica longeva.
+Deberá ser posible verificar la autenticidad de las firmas mediante herramientas 
+independientes.. El acceso al módulo de firmas quedará restringido a los roles 
+autorizados
+5.6  Grabación  de  los  plenos  y  retransmisión  en  streaming
+5.6.1. El servicio contemplará la grabación y retransmisión en directo de los 
+plenos municipales ordinarios y extraordinarios que se celebren en el periodo de 
+vigencia del contrato.
+La solución propuesta deberá tener la posibilidad de retransmitir por Internet los 
+plenos en directo a través, bien de un servicio de streaming proporcionado por el 
+adjudicatario o con servicios de streaming estándar disponibles en el mercado, 
+que en cualquier caso, deben resultar gratuitos para la ciudadanía.
+El servicio de streaming suministrado deberá cumplir los siguientes requisitos:
+- El servicio de streaming en directo deberá soportar una amplia variedad de 
+formatos y protocolos de streaming como al menos RTSP con H.264/MPEG4 y 
+Quicktime Movies, HTTP Live Streaming y Smooth Streaming.
+-  El  consumo  de  los  servicios  de  streaming  deberá  poderse  realizar  desde 
+ordenadores personales y dispositivos móviles basados en Apple iOS y Google 
+Android.
+-  El  servicio  de  streaming  en  directo  deberá  soportar  un  mínimo  de  100 
+conexiones concurrentes en cualquier momento.
+5.6.2. El adjudicatario del contrato se encargará de la realización y emisión de 
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 5 de 15
+
+--- página 6 ---
+los contenidos en directo y de su correcta presentación. El sistema debe permitir 
+definir el enfoque de cámara para cada uno de los potenciales intervinientes, de 
+forma completamente autónoma en el momento de la intervención y siempre 
+bajo la prioridad necesaria establecida por el moderador (Alcaldía).
+5.6.3. El adjudicatario deberá aportar los recursos humanos (personal técnico in 
+situ) y materiales para la producción de los contenidos de los plenos: personal, 
+mesa  de  realización,  mezclado  y  monitorización,  así  como  los  sistemas 
+pertinentes para grabar, reproducir, almacenar, streaming y ayuda en la firma de 
+documentos digitales.
+5.6.4. El adjudicatario deberá encargarse de las tareas de montaje y desmontaje 
+de la infraestructura necesaria para un correcto servicio, de la realización de la 
+emisión  y  grabación  del  pleno  sean  necesarias.  Así  mismo,  la  empresa 
+adjudicataria será responsable de la asistencia y coordinación con el Servicio de 
+Informática para integrar la retransmisión en la web del ayuntamiento.
+5.6.5.La empresa adjudicataria aportará un sistema redundante de seguridad, el 
+cual facilite, en caso de fallo del sistema de streaming y videoacta, la grabación 
+en audio y video del pleno o la actividad a cubrir en el salón de plenos, de tal 
+forma que exista documento audiovisual que pueda respaldar este posible fallo 
+del sistema.
+5.6.6.El adjudicatario suministrará los vídeos de las actas al M.I. Ayuntamiento 
+de  Requena,  al  menos  en  Codificación  H.264/MPEG-4.  El  formato  de  las 
+grabaciones entregadas por el adjudicatario al Ayuntamiento deberá cumplir los 
+requisitos  de  estándares  abiertos  enunciados  por  el  Esquema  Nacional  de 
+Interoperabilidad (ENI).
+5.6.7. El adjudicatario deberá de guardar y gestionar todo en su plataforma en la 
+nube, deberá de tener la tecnología y la programación, para que en caso de 
+cambiar de empresa/proveedor, el M.I. Ayuntamiento de Requena, nunca tenga 
+problemas  en  migrar  dicha  documentación,  audio,  vídeo,  videoactas,  y  que 
+funcione en otro servidor de iguales características. Por tanto, se hace necesario 
+que  las  url’s  creadas  en  las  videoactas  sean  conforme  a  nuestro  dominio 
+www.requena.es, así como a los subdominios creados a tal efecto.
+5.6.8. Así mismo, el adjudicatario entregará anualmente, en formato digital, al 
+final de cada año, una copia totalmente legible al Servicio de Informática, del 
+trabajo realizado el mismo año. También realizará la entrega total de los trabajos 
+realizados  durante  la  duración  del  contrato,  siendo  en  todo  momento  el 
+Ayuntamiento el propietario de todos los contenidos.
+5.6.9. Cuando finalice el contrato la empresa adjudicataria deberá remitir al M.I. 
+Ayuntamiento de Requena todos los datos generados durante la duración de 
+éste, de forma que estos datos sean fácilmente exportables a cualquier otra 
+plataforma.También se deberá proceder a posteriori al borrado y destrucción 
+segura de todos estos datos que obren en poder del adjudicatario.
+6 INFRAESTRUCTURA Y SEGURIDAD
+La  plataforma  deberá  estar  alojada  en  infraestructura  cloud  de  alta 
+disponibilidad. La empresa licitadora deberá acreditar el cumplimiento de los 
+siguientes requisitos de seguridad:
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 6 de 15
+
+--- página 7 ---
+Requisitos de la plataforma de cómputo
+ Alojamiento  en  instancias  de  computación  en  la  nube  de  alta 
+disponibilidad. 
+ Almacenamiento y reproducción de vídeos en servicio de almacenamiento 
+de objetos de alto rendimiento y seguridad.
+ Despliegue  mediante  tecnología  de  contenedores  y  orquestación  para 
+escalabilidad y distribución de carga.
+ La arquitectura deberá garantizar la continuidad del servicio mediante una 
+infraestructura  distribuida  que  permita  la  sustitución  automática  de  los 
+componentes en caso de fallo, evitando puntos únicos de fallo que puedan 
+afectar a la disponibilidad de la plataforma. 
+ La solución deberá permitir el escalado automático de los recursos de 
+proceso  y  almacenamiento  cuando  sea  necesario,  sin  interrupción  del 
+servicio ni intervención manual. 
+ Realización de copias de seguridad (backups) diarias de todos los datos y 
+vídeos.
+ El  sistema  deberá  disponer  de  mecanismos  de  recuperación  ante 
+incidencias que permitan restaurar tanto la plataforma como los datos 
+almacenados manteniendo su integridad y trazabilidad. 
+Estándares de seguridad exigibles en el servidor cloud
+ El servicio cloud debe cumplir el Esquema Nacional de Seguridad (ENS) 
+en su categoría ALTA (RD 3/2010 y normativa vigente)
+ Certificación ISO/IEC 27001 en gestión de la seguridad de la información, 
+o equivalente acreditado
+ Cifrado de datos en tránsito (TLS 1.2 o superior) y en reposo
+ Autenticación multifactor disponible para los roles de administración
+Es  requisito  indispensable  la  certificación  ENS  nivel  medio  a  nombre  de  la 
+empresa licitadora y que den soporte a los servicios de la plataforma de video 
+actas para la grabación y gestión de sesiones de los órganos colegiados de 
+instituciones públicas, incluyendo las funcionalidades de automatización de la 
+producción audiovisual.
+En caso que la empresa no cuente a su nombre como mínimo con este 
+grado de certificación del ENS medio, será excluida.  El certificado deberá 
+encontrarse vigente en la fecha de finalización del plazo de presentación de 
+ofertas. 
+7 ALMACENAMIENTO  CLOUD  INDEPENDIENTE  Y  CUSTODIA  DE 
+ARCHIVOS
+Este apartado establece una condición esencial del contrato: todos los archivos 
+de vídeo de los plenos municipales deberán almacenarse en un bucket cloud 
+cuya titularidad corresponderá al Ayuntamiento al término del contrato.
+7.1 Requisitos del almacenamiento
+La empresa adjudicataria deberá garantizar el almacenamiento de todos los 
+archivos de vídeo de las sesiones plenarias en un servicio de almacenamiento 
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 7 de 15
+
+--- página 8 ---
+de objetos en la nube (bucket) que cumpla los siguientes requisitos:
+ El  bucket  deberá  ser  creado  y  configurado  en  una  cuenta  cloud 
+independiente, claramente diferenciada de la infraestructura propia de la 
+empresa adjudicataria
+ El Ayuntamiento tendrá derecho a acceder en lectura a dicho bucket en 
+cualquier momento durante la vigencia del contrato, previa solicitud
+ Todos  los  archivos  de  vídeo  en  formato  mp4  deberán  conservarse 
+íntegramente en el bucket
+ La empresa adjudicataria facilitará al Ayuntamiento, en el momento de la 
+firma del contrato, la documentación técnica que acredite la ubicación, 
+estructura y acceso al bucket
+7.2 Traspaso del bucket al finalizar el contrato
+Al término del contrato, ya sea por vencimiento del plazo, resolución anticipada o 
+cualquier otra causa, la empresa adjudicataria queda obligada a:
+ Transferir la titularidad y el control total del bucket cloud al Ayuntamiento 
+en el plazo máximo de 30 días naturales desde la extinción del contrato
+ Proporcionar  al  Ayuntamiento  todas  las  credenciales  de  acceso  y  la 
+configuración necesaria para gestionar el bucket de forma autónoma
+ Garantizar que en el momento del traspaso el bucket contendrá todos los 
+archivos de vídeo íntegros generados durante la vigencia del contrato, sin 
+excepción
+ Entregar  un  inventario  detallado  de  los  archivos  almacenados,  con 
+indicación de pleno, fecha, nombre de archivo.
+ No  eliminar,  modificar  ni  reubicar  ningún  archivo  del  bucket  desde  el 
+momento de notificación de extinción del contrato hasta la confirmación de 
+traspaso por parte del Ayuntamiento
+El incumplimiento de las obligaciones de traspaso del bucket será considerado 
+infracción grave y podrá dar lugar a la aplicación de las penalidades previstas en 
+el  Pliego  de  Cláusulas  Administrativas  Particulares,  sin  perjuicio  de  la 
+responsabilidad por daños y perjuicios que pudiera corresponder.
+8 DOCUMENTOS GENERADOS POR LA PLATAFORMA
+La plataforma deberá generar automáticamente, como resultado del flujo de 
+trabajo de cada sesión plenaria, los siguientes documentos:
+ Documento PDF con el título y fecha de la sesión, huella digital única y el 
+minutado de los puntos del orden del día con los correspondientes enlaces
+ Vídeo en formato MP4
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 8 de 15
+
+--- página 9 ---
+9 CONDICIONES DEL SERVICIO (SaaS)
+El servicio se prestará en modalidad Software como Servicio (SaaS), lo que 
+implica:
+ La  empresa  adjudicataria  será  responsable  del  alojamiento, 
+mantenimiento y actualización de la plataforma
+ El Ayuntamiento accederá a la plataforma a través de navegador web, sin 
+necesidad de instalación de software específico
+ La disponibilidad mínima garantizada del servicio será del 99,5% mensual, 
+excluidos los períodos de mantenimiento programado comunicados con al 
+menos 48 horas de antelación
+ El tiempo máximo de resolución de incidencias críticas (que impidan el 
+acceso a la plataforma o la celebración de un pleno) será de 4 horas 
+desde la notificación
+ El tiempo máximo de resolución de incidencias graves será de 24 horas
+ El tiempo máximo de resolución de incidencias menores será de 5 días 
+hábiles
+10 SOPORTE, MANTENIMIENTO Y ACTUALIZACIONES
+La  empresa  adjudicataria  deberá  prestar  los  siguientes  servicios  durante  la 
+vigencia del contrato:
+ Soporte técnico en horario laborable, con canal de atención por correo 
+electrónico  y  teléfono.  Compromiso  máximo  de  tiempo  de  respuesta 
+telefónica: 4 horas
+ Soporte extraordinario telefónico y en línea el mismo día del pleno, de 
+18:30h a 23:59h 
+ Mantenimiento correctivo: resolución de errores y fallos del sistema
+ Mantenimiento evolutivo: mejoras de interfaz, nuevas funcionalidades y 
+actualizaciones tecnológicas, sin coste adicional para el Ayuntamiento
+ Actualizaciones  de  seguridad  con  aplicación  inmediata  ante 
+vulnerabilidades críticas
+ Formación inicial al personal del Ayuntamiento en el uso de la plataforma 
+(mínimo 4 horas)
+ Elaboración y entrega de manual de usuario en castellano
+Cualquier mejora de la plataforma, ya sea interna, de interfaz o de nuevas 
+funcionalidades,  se  implementará  sin  coste  adicional  para  el  Ayuntamiento 
+durante la vigencia del contrato.
+El adjudicatario garantizará la compatibilidad de todas las actualizaciones con la 
+infraestructura  actualmente  instalada  en  el  Ayuntamiento,  sin  que  puedan 
+requerirse  sustituciones  de  hardware,  modificaciones  del  flujo  de  trabajo  ni 
+costes adicionales derivados de dichas actualizaciones
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 9 de 15
+
+--- página 10 ---
+11 OBLIGACIONES  DE  COMPATIBILIDAD  E  INTEGRACIÓN  CON  EL 
+SISTEMA EXISTENTE
+La  solución  ofertada  deberá  ser  totalmente  compatible  con  el  sistema 
+actualmente  implantado  en  el  Ayuntamiento  y  deberá  integrarse  con  el 
+equipamiento existente sin que sea necesaria su sustitución.
+El adjudicatario deberá garantizar el correcto funcionamiento de la solución con 
+la  infraestructura  actualmente  instalada,  compuesta  por  el  siguiente 
+equipamiento:
+EQUIPO MARCA MODELO UNIDADES
+Unidad central gestión audio Creator/Vissonic DCP2000-DCAT2000 1
+Micrófono de Presidencia Creator/Vissonic VIS-DVC-T 1
+Micrófono de delegado Creator/Vissonic VIS-DVC-T 22
+Cámara PTZ tipo NDI RGB Link PTZ-12x NDI 3
+Sistema audio en Sala UDE AC-1070 6
+El licitador deberá acreditar documentalmente la compatibilidad de la solución 
+ofertada  con  el  equipamiento  actualmente  instalado,  describiendo 
+detalladamente  el  método  de  integración  utilizado,  las  interfaces  de 
+comunicación empleadas y garantizando el correcto funcionamiento de todos los 
+elementos desde el momento de la puesta en servicio, sin necesidad de sustituir 
+ninguno de los equipos existentes.
+Dicha documentación se presentará junto con la oferta económica, en caso de 
+no aportarse o justificarse adecuadamente la compatibilidad de la solución con el 
+equipamiento municipal la oferta sera rechazada.
+La implantación deberá preservar el funcionamiento actualmente operativo del 
+Ayuntamiento,  manteniendo  los  procedimientos  habituales  de  trabajo  del 
+personal  municipal  y  garantizando  que  la  sustitución  o  actualización  de  la 
+plataforma no suponga alteraciones en la operativa diaria ni interrupciones del 
+servicio 
+El Ayuntamiento podrá requerir al licitador propuesto como adjudicatario, con 
+carácter  previo  a  la  adjudicación,  una  demostración  práctica  de  la  solución 
+ofertada  para  verificar  la  compatibilidad  e  integración  con  los  requisitos 
+establecidos en el presente apartado. Dicha demostración tendrá únicamente 
+carácter de comprobación de las funcionalidades y prestaciones declaradas en 
+la oferta, sin que pueda implicar su modificación o mejora. 
+11.1 Automatización de la realización audiovisual
+La  solución  ofertada  deberá  incorporar  un  sistema  de  automatización  de  la 
+realización  audiovisual  plenamente  integrado  con  el  sistema  de  microfonía 
+existente,  permitiendo  la  selección  automática  de  cámaras  en  función  del 
+interviniente activo.
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 10 de 15
+
+--- página 11 ---
+El sistema deberá cumplir, como mínimo, los siguientes requisitos:
+ Integración  con  la  unidad  central  VIS-DCP2000-D  para  la  detección 
+automática del micrófono activo.
+ Control automático de las cámaras PTZ instaladas.
+ El sistema deberá mantener de forma permanente la sincronización entre 
+el estado del sistema de conferencias, las cámaras PTZ, la grabación, la 
+retransmisión en directo y el proceso de indexación automática, evitando 
+desajustes entre los distintos subsistemas 
+ La automatización deberá ejecutarse íntegramente durante la celebración 
+de la sesión sin requerir intervención manual por parte del operador, salvo 
+actuaciones excepcionales 
+ Gestión inteligente de las transiciones entre planos, evitando que durante 
+la emisión sean visibles los movimientos de giro, inclinación o zoom de las 
+cámaras PTZ.
+ Utilización de técnicas de realización audiovisual automatizadas (cortes, 
+fundidos  o  mecanismos  equivalentes)  que  garanticen  una  calidad  de 
+emisión profesional.
+ Incrustación automática del rótulo de la persona que está interviniendo y el 
+partido al que pertenece.
+El  licitador  deberá  describir  la  arquitectura  de  la  solución,  el  método  de 
+integración  con  el  sistema  existente  y  el  funcionamiento  del  sistema  de 
+automatización.
+11.2 Tablet de control integrada y tablet de control de tiempos
+Tablet de control integrada
+La solución deberá incorporar una tablet de control integrada con el sistema de 
+grabación y realización audiovisual, desde la cual se permita la gestión completa 
+del sistema instalado en el salón de plenos.
+Como mínimo, deberá permitir:
+ Activación y desactivación individual de los micrófonos del sistema de 
+conferencia desde la propia tablet.
+ Añadir puntos del orden del día
+ Selección manual y forzado de cualquier plano de cámara.
+ Inicio y parada de la grabación de la sesión y del streaming en directo.
+ Inicio y parada de la indexación de los puntos del orden del día y de las 
+intervenciones.
+ Control de tiempos de las intervenciones
+La tablet deberá funcionar mediante conexión Wi-Fi y no requerirá la instalación 
+de nuevo cableado específico en el salón de plenos.
+La consola de control deberá permitir el acceso inmediato a todas las funciones 
+necesarias para la gestión ordinaria de las sesiones plenarias desde una única 
+interfaz, evitando la utilización simultánea de aplicaciones independientes para 
+el control del sistema. 
+Tablet de control de tiempos
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 11 de 15
+
+--- página 12 ---
+La solución deberá incluir una tablet de control de tiempos destinada a la gestión 
+de las intervenciones durante las sesiones plenarias.
+La  tablet  dispondrá  de  botones  configurables  para  iniciar  distintos  tipos  de 
+intervención,  incluyendo,  como  mínimo:  primera  intervención,  segunda 
+intervención, alusiones y mociones, así como cualquier otro tipo de turno que el 
+Ayuntamiento pueda necesitar implementar.
+Cada botón deberá permitir la configuración y modificación del tiempo asignado, 
+de forma que el Ayuntamiento pueda ajustar la duración de cada intervención 
+según sus necesidades o normativa interna.
+El sistema funcionará mediante cuenta atrás regresiva. Durante la intervención 
+se mostrará el tiempo restante de forma clara, acompañado de una barra visual 
+de color que facilite la identificación del estado del turno. Además, el sistema 
+emitirá  un  aviso  sonoro  10  segundos  antes  de  la  finalización  del  tiempo 
+asignado.
+El tiempo restante deberá visualizarse también en una pantalla de 64” situada en 
+la  pared  frontal  de  Presidencia,  permitiendo  que  tanto  los  miembros  de  la 
+Corporación como el público asistente puedan conocer en todo momento el 
+tiempo disponible de cada intervención.
+11.3 Indexación automática en tiempo real
+La  plataforma  deberá  realizar  la  indexación  automática  de  todas  las 
+intervenciones durante el desarrollo de la sesión plenaria, sin necesidad de 
+intervención manual.
+Para ello deberá cumplir, como mínimo, los siguientes requisitos:
+ Detectar automáticamente el interviniente activo mediante integración con 
+el sistema de microfonía.
+ Registrar automáticamente el inicio y final de cada intervención.
+ Asociar cada intervención al concejal correspondiente y al punto del orden 
+del día.
+ Integrarse directamente con la plataforma de video actas.
+ Finalizada  la  sesión,  el  vídeo  deberá  encontrarse  completamente 
+indexado  y  disponible  para  su  publicación,  sin  necesidad  de  realizar 
+procesos manuales posteriores.
+ Durante la sesión, el sistema deberá mantener sincronizados los datos de 
+grabación,  las  intervenciones  registradas  y  el  índice  generado, 
+garantizando  que  la  información  publicada  posteriormente  coincida 
+exactamente con el desarrollo de la sesión celebrada 
+11.4 Disponibilidad de asistencia y soporte técnico extraordinario durante 
+las sesiones plenarias
+El adjudicatario deberá estar disponible para dar soporte y asistencia técnica 
+remota  durante  la  celebración  de  todas  las  sesiones  plenarias  ordinarias  y 
+extraordinarias del Ayuntamiento, desde las 18:30 horas hasta las 23:59h del día 
+de la sesión.
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 12 de 15
+
+--- página 13 ---
+La asistencia técnica incluirá, como mínimo:
+ Verificación previa del correcto funcionamiento del sistema de microfonía 
+IP y de su integración con el software de grabación.
+ Comprobación  del  correcto  funcionamiento  y  posicionamiento  de  las 
+cámaras PTZ.
+ Verificación del sistema automático de realización audiovisual.
+ Comprobación del correcto inicio de la grabación y de la retransmisión en 
+streaming.
+ Supervisión técnica durante toda la sesión.
+ Resolución  inmediata de  cualquier incidencia  que  pudiera afectar a la 
+grabación, retransmisión, automatización o indexación de la sesión.
+La asistencia técnica será obligatoria durante toda la vigencia del contrato y 
+estará incluida en el precio ofertado, sin que pueda suponer coste adicional 
+alguno para el Ayuntamiento.
+El incumplimiento por parte del licitador de cualquiera de estos puntos, será 
+motivo de exclusión.
+El  adjudicatario  deberá  disponer  de  personal  técnico  con  conocimiento 
+específico  del  sistema  implantado  en  el  Ayuntamiento  y  capacidad  para 
+intervenir de forma inmediata sobre la totalidad de los componentes que integran 
+la  solución  de  videoacta,  incluyendo  la  plataforma  software,  el  sistema  de 
+automatización audiovisual y la integración con el equipamiento instalado. 
+12 CRITERIOS DE EVALUACIÓN
+Las ofertas se valorarán sobre un máximo de 100 puntos, distribuidos entre los 
+siguientes criterios de adjudicación:
+Criterio 1  : Oferta económica   60   puntos  
+Mejora del precio del coste del servicio de mantenimiento, actualizaciones 
+gestión y confección de videoactas (40 puntos)
+Puntos = 40 x Raiz cuadrada (Oferta más baja / Oferta) 
+Costes por acto realizado, de personal técnico in situ y materiales para la 
+producción de los contenidos de los plenos y eventos (20 puntos)
+Puntos = 20 × (Oferta más baja / Oferta del licitador 
+Criterio 2  : Calidad técnica y experiencia acreditada   25   puntos  
+2.1  Experiencia  acreditada  en  integración  con  el  sistema  de  conferencias 
+instalado (25 puntos)
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 13 de 15
+
+--- página 14 ---
+Se valorará que el licitador acredite, mediante certificados de buena ejecución o 
+contratos  vigentes,  experiencia  previa  de  integración  con  procesadores  de 
+conferencia Vissonic de la serie VIS-DCP o equivalentes funcionales.  y series 
+VIS-DCC/VIS-DCD, incluyendo detección automática de micrófono activo para 
+automatización de cámaras PTZ.
+ Se otorgarán 1 punto por cada implantación acreditada en funcionamiento 
+en una entidad pública, hasta un máximo de 25 puntos.
+ No se admitirán implantaciones en fase de pruebas o sin puesta en 
+producción efectiva de al menos 6 meses.
+Criterio 3:   Mejoras y garantias adicionales de servicio   15 puntos  
+3.1 Plazo de puesta en marcha (10 puntos)
+Se  valorará  el  compromiso  de  plazo  máximo  para  la  puesta  en  producción 
+completa y operativa del servicio (incluyendo integración con el equipamiento 
+existente  conforme  al  apartado  11,  migración  de  contenidos  históricos  si 
+procede, y disponibilidad plena del portal público y de gestión), contado en días 
+naturales desde la formalización del contrato:
+Puesta en producción en 10 días naturales o menos: 10 puntos
+Entre 11 y 21 días naturales: 5 puntos
+Entre 22 y 30 días naturales: 2 puntos
+Más de 30 días naturales: 0 puntos
+El plazo comprometido quedará recogido como obligación contractual, sujeta a 
+las penalidades previstas en el Pliego de Cláusulas Administrativas Particulares 
+en caso de incumplimiento.
+3.2 Mejora de los tiempos de resolución de incidencias (5 puntos)
+Sobre los tiempos mínimos exigidos en el apartado 9 (4h críticas / 24h graves / 5 
+días hábiles menores), se puntuará la reducción comprometida:
+ Reducción entre 25-49%: 2 puntos
+ Cumplimiento del mínimo exigido sin mejora: 0 puntos
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 14 de 15
+
+--- página 15 ---
+13 CONDICIONES DE FINALIZACIÓN DE CONTRATO Y TRASPASO
+Con independencia del motivo que origine la finalización del contrato, la empresa 
+adjudicataria queda obligada a garantizar una transición ordenada del servicio, 
+que incluirá como mínimo:
+ Notificación de la fecha prevista de baja del servicio con una antelación 
+mínima de 60 días naturales
+ Mantenimiento del servicio en plenas condiciones de funcionamiento hasta 
+la fecha efectiva de baja
+ Transferencia de la titularidad del bucket cloud al Ayuntamiento, conforme 
+a lo dispuesto en el apartado del presente pliego
+ Entrega de un inventario completo de todos los vídeos y documentos 
+almacenados,  con  sus  correspondientes  hashes  de  verificación  de 
+integridad
+ La  empresa  adjudicataria  deberá  garantizar  que  la  totalidad  de  la 
+información  generada  durante  la  vigencia  del  contrato  pueda  ser 
+transferida  al  Ayuntamiento  manteniendo  su  estructura,  organización  y 
+relaciones entre los distintos elementos, de forma que resulte posible su 
+utilización posterior sin pérdida de información ni de funcionalidad. 
+ El proceso de reversibilidad no podrá implicar la pérdida de metadatos, 
+registros  de  actividad,  configuraciones,  índices  o  cualquier  otra 
+información necesaria para preservar la integridad funcional del sistema. 
+La  empresa  adjudicataria  no  podrá  eliminar,  restringir  el  acceso  ni  reubicar 
+ningún  dato,  documento  o  archivo  de  vídeo  desde  el  momento  en  que  se 
+comunique la finalización del contrato hasta que el Ayuntamiento confirme por 
+escrito la recepción completa de todos los activos digitales.
+DOCUMENTO FIRMADO ELECTRÓNICAMENTE
+En Requena, a la fecha de la firma
+Servicio de Informática
+Expediente 2834177H
+NIF: P4621500J
+PPT 
+- 
+Servicio 
+Videoactas 
+- 
+SEFYCU 
+8481019
+La comprobación de la autenticidad de este documento y otra información está disponible en https://requena.sedipualba.es/
+Código Seguro de Verificación: J7AA A2FR F9M4 4UTL WNXV
+AYUNTAMIENTO DE REQUENA
+FIRMADO POR
+El Jefe del Servicio de Informática
+P.D. 991 de 26/02/2025
+José Francisco Serrano Soriano
+01/08/2026
+Pág. 15 de 15

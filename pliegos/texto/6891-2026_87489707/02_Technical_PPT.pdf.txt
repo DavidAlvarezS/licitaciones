@@ -1,0 +1,831 @@
+
+
+--- página 1 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS QUE HA DE REGIR EL CONTRATO DE SUMINISTROS 
+SUMINISTRO    DE  MATERIAL  INFORMÁTICO  PARA  EL  FUNCIONAMIENTO  DE  LAS   
+DEPENDENCIAS  MUNICIPALES         DEL         AYUNTAMIENTO         DE         ISLA         CRISTINA  ,  POR   
+PROCEDIMIENTO ABIERTO SIMPLIFICADO ABREVIADO. 
+1.OBJETO DEL CONTRATO
+El presente contrato tiene por objeto la contratación de los servicios informáticos de licenciamiento 
+en modalidad de suscripción/SaaS (Software as a Service), implantación, parametrización, migración 
+de datos, formación del personal municipal, soporte técnico continuado y mantenimiento correctivo, 
+evolutivo y adaptativo de las siguientes soluciones informáticas para el Ayuntamiento de Isla Cristina:
+ • Lote 1: Software de gestión operativa e incidencias para la Agrupación Local de Voluntarios de 
+Protección Civil y Emergencias.
+ • Lote 2: Software corporativo de copias de seguridad (backup) con almacenamiento inmutable 
+(tecnología anti-ransomware) y recuperación ante desastres (ENS/RGPD).
+ • Lote 3: Software de gestión integral de la Oficina Municipal de Información al Consumidor (OMIC), 
+mediación de consumo e integración con la Sede Electrónica municipal.
+• Lote 4: Protección de la Seguridad Ciudadana y Movilidad.
+De conformidad con el Reglamento (CE) n.º 213/2008 de la Comisión, las prestaciones objeto de la 
+presente licitación se adscriben a los siguientes códigos de la nomenclatura CPV: 
+ PV Principal:
+o 48000000-8: Paquetes de software y sistemas de información.
+ CPV Secundarios (Servicios de implantación, mantenimiento y soporte Cloud/SaaS):
+o 72268000-1: Servicios de suministro de software.
+o 72261000-2: Servicios de asistencia para software y mantenimiento.
+o 72263000-6: Servicios de aplicación de software.
+2.NECESIDAD A SATISFACER 
+La necesidad de incoar el presente expediente responde a imperativos operativos, organizativos y 
+legales debidamente acreditados:
+Lote 1: Software de Gestión Operativa de Protección Civil
+La Agrupación Local de Voluntarios  de Protección  Civil  de Isla Cristina  precisa disponer  de una 
+herramienta moderna para la cobertura de dispositivos de riesgo, eventos masivos e intervenciones 
+de emergencia.
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 21 
+
+--- página 2 ---
+ Problemática: La  gestión  mediante  partes  en  papel  o  plantillas  ofimáticas  genera 
+fragmentación, lentitud en la activación de retenes e imposibilidad de geolocalizar recursos 
+en tiempo real.
+ Idoneidad de  la solución: Una plataforma Cloud con App móvil permitirá la gestión del 
+expediente digital del voluntario, asignación de cuadrantes, control de inventario y vestuario, 
+seguimiento por GPS en mapa interactivo y comunicación directa con la Jefatura y el 112.
+Lote 2: Software de Copias de Seguridad, Backup e Inmutabilidad
+El cumplimiento del Esquema Nacional de Seguridad (Real Decreto 311/2022) y del artículo 32 del 
+RGPD impone a la entidad local la obligación de garantizar la disponibilidad, resiliencia y recuperación 
+de los datos ante ciberincidentes.
+ Problemática: Los ciberataques actuales por  ransomware atacan de forma prioritaria los 
+sistemas de copia de seguridad tradicionales para impedir la restauración de los servidores 
+municipales.
+ Idoneidad  de  la  solución: Se  requiere  un  software  de  backup  con  tecnología  de 
+inmutabilidad (Object Lock / WORM) que impida el borrado o cifrado no autorizado de las 
+copias.
+ Lote 3: Software de Gestión de la OMIC
+La Oficina Municipal de Información al Consumidor (OMIC) presta un servicio público esencial de 
+atención ciudadana, recepción de reclamaciones de consumo, mediación entre vecinos y empresas, 
+y tramitación de expedientes hacia la Junta Arbitral de Consumo.
+ Problemática: El incremento de la tramitación telemática exige conectar la OMIC con la Sede 
+Electrónica  municipal  y  disponer  de  una  gestión  procedimental  automatizada  de  plazos, 
+requerimientos y citaciones.
+ Idoneidad de la solución: El software permitirá la recepción omnicanal de reclamaciones, 
+control de plazos de mediación, generación de expedientes normalizados, agenda de cita 
+previa,  comunicaciones  certificadas  SMS/Email  y  emisión  automática  de  memorias 
+estadísticas para la Consejería de Consumo.
+Lote 4: Software de Control, Movilidad y Análisis de datos.
+La Jefatura de la Policía Local de Isla Cristina presta un servicio público esencial a la atención a la 
+ciudadanía y movilidad.
+ Problemática: Incremento de la circulación y detección de vehículos no autorizados para la 
+circulación.
+ Idoneidad de la solución: El software permitirá la recepción de información de la DGT en 
+tiempo real, “listas de Interés Policial”, zonas restringidas y vehículos autorizados.
+3. CARACTERÍSTICAS TECNICAS DEL SERVICIO.
+El presente contrato tiene por objeto la contratación de los servicios informáticos de licenciamiento 
+en modalidad de suscripción/SaaS (Software as a Service), implantación, parametrización, migración 
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 21 
+
+--- página 3 ---
+de datos, formación del personal municipal, soporte técnico continuado y mantenimiento correctivo, 
+evolutivo y adaptativo de las siguientes soluciones informáticas para el Ayuntamiento de Isla Cristina, 
+dividido en cuatro lotes, pasando a desglosar las características técnicas mínimas de cada uno:
+ •  Lote 1: Software de gestión operativa e incidencias para la Agrupación Local de Voluntarios de 
+Protección Civil y Emergencias.
+UDS. Elementos y características mínimas exigidas
+1 - Plataforma web de gestión integral para agrupaciones y servicios de Protección Civil. 
+- El servicio deberá disponer de Certificación de Conformidad con el Esquema 
+Nacional de Seguridad (ENS), conforme al Real Decreto 311/2022, con categoría 
+mínima MEDIA, se deberá aportar certificado vigente que lo acredite.
+- Capacidad para gestionar hasta 200 usuarios. 
+- Aplicaciones móviles compatibles con iOS y Android. 
+- Gestión de servicios ilimitados. 
+- Asignación de personal, funciones y roles a vehículos. 
+- Gestión de cuadrantes y turnos. 
+- Central de coordinación con geolocalización GPS. 
+- Informes de servicios, personal y horas trabajadas. 
+- Módulo de analítica de datos. 
+- Gestión de personal, grupos, capacidades, filiaciones y asistencias. 
+- Gestión de usuarios administradores y usuarios temporales. 
+- Gestión de flota de vehículos y disponibilidad. 
+- Gestión de capas geolocalizadas, hasta 50 capas y elementos ilimitados por capa. 
+- Visualización de información geográfica mediante central GPS e importación de 
+archivos KML. 
+- Gestión y revisión de hidrantes mediante aplicación móvil. 
+- Sistema de envío de comunicados y gestión de contactos, hasta 200. 
+- Gestor documental con capacidad de almacenamiento de hasta 5 GB. 
+- Creación y gestión de trámites y formularios personalizados, con número ilimitado de 
+trámites activos. 
+- Gestión de tesorería y gestión económica. 
+- Gestión de inventario y multialmacén. 
+- Gestión de planes de emergencia, hasta 6 planes. 
+- Opciones de seguridad avanzada. 
+- Soporte técnico y atención al cliente. 
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 21 
+
+--- página 4 ---
+- Servidores de la aplicación alojados en la Unión Europea.
+ • Lote 2: Software corporativo de copias de seguridad (backup) con almacenamiento inmutable 
+(tecnología anti-ransomware) y recuperación ante desastres (ENS/RGPD).
+UDS. Elementos y características mínimas exigidas
+1 Protección de 2 workstion físicos mediante copias de seguridad automatizadas.
+FUNCIONALIDADES PRICIPALES DE COPIA DE SEGURIDAD
+- Copias de seguridad completas a nivel de imagen.
+- Copias de archivos y carpetas.
+- Protección de discos y volúmenes.
+- Protección de equipos físicos, servidores y máquinas virtuales.
+- Programación y gestión de las copias mediante consola centralizada.
+- Programación automática de copias.
+- Políticas configurables de retención.
+- Compresión y optimización del almacenamiento.
+- Cifrado de las copias de seguridad.
+- Posibilidad de combinar almacenamiento local y cloud.
+- Recuperación granular de archivos y carpetas.
+- Recuperación completa de equipos y servidores.
+- Recuperación Bare Metal.
+- Recuperación sobre hardware diferente al original.
+- Almacenamiento de las copias en 2 TB de espacio cloud independiente de la 
+infraestructura local.
+- Protección frente a ransomware.
+- Administración centralizada.
+- Monitorización del estado de las copias.
+- Alertas e informes de ejecución y protección.
+ADMINISTRACIÓN Y MONITORIZACIÓN
+- Consola de administración web y centralizada para servidores.
+- Programación y gestión de políticas de copia de seguridad.
+- Monitorización del estado de las copias y generación de alertas ante errores o 
+incidencias.
+- Posibilidad de ampliar el número de servidores, usuarios y capacidad de 
+almacenamiento durante la vigencia del servicio.
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 21 
+
+--- página 5 ---
+- Soporte y actualizaciones durante el período de vigencia de las licencias.
+ • Lote 3: Software de gestión integral de la Oficina Municipal de Información al Consumidor 
+(OMIC), mediación de consumo e integración con la Sede Electrónica municipal. 
+La Base de Datos también se compone de las siguientes aplicaciones:
+ EXPEDIENTES DE RECLAMACIONES: es la aplicación que gestiona los expedientes y que 
+permite llevar a cabo todas las gestionas y flujos de trabajo que conllevan.
+ CONSULTAS:  es  la  herramienta  que  almacena  toda  la  actividad  relacionada  con  las 
+consultas que llegan a la OMIC personalmente, telefónicamente o por correo electrónico.
+Lote 4: Software de Control, Movilidad y Análisis de datos de la Policía Municipal
+UDS. Elementos y características mínimas exigidas
+1 - FUNCIONALIDADES PRICIPALES DE COPIA DE SEGURIDAD
+- Lectura de las matrículas de los vehículos; Estacionados en movimiento el 
+agente, etc.
+- • Análisis OCR continúo en propio dispositivo móvil.
+-  • Búsqueda de vehículos:
+- o En Consulta en la DGT.
+- o En las listas dadas de alta en “Listas de Interés Policial” personalizadas.
+- o Integrado con el Software Policial VinfoPOL.
+- • Identificación de vehículos no autorizados en zonas Restringidas: 
+Autorizados, Residenciales, etc.
+- • Detección y Localización de vehículos con Órdenes de Alejamiento, Violencia 
+de género y Doméstica.
+- • Acceso a datos de la DGT en tiempo real de manera inmediata.
+- • Integración con Plataforma PSAN que permite el envío automático y en el 
+momento a la Dirección General de Tráfico mediante el boletín digital de 
+denuncia
+- • Incorpora una funcionalidad que permite generar Listas Operativas para 
+facilitar el control de aquellas zonas en las que el estacionamiento estará 
+restringido por un periodo determinado (Cabalgatas, Procesiones, Podas, 
+Mudanzas…). Facilita levantar acta de vehículos estacionados e identifica en un 
+control posterior qué vehículos son sancionables.
+- • Permite identificar Vehículos de interés que serán compartidos por todos los 
+clientes con salto de alarma en el dispositivo cuando se identifique un vehículo 
+de interés tanto en el propio municipio como si es de interés en otras jefaturas
+- Servicio correctivo: Corrección de las incidencias y problemas que se 
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 21 
+
+--- página 6 ---
+presenten imputables al software, incluyendo la recuperación de datos 
+erróneos generados por el mal funcionamiento de la aplicación.
+- Servicio evolutivo: Actualización e inclusión de las nuevas funcionalidades o 
+mejoras que el producto contemple durante su evolución. En este concepto se 
+contempla la implantación de nuevas versiones de la aplicación y 
+documentación.
+- Servicio adaptativo: Adaptación del software a los cambios motivados por 
+modificaciones de la normativa legal o de procedimiento.
+4. CARACTERÍSTICAS  TÉCNICAS  COMUNES  DE  LOS  CUATRO  (4)  LOTES: 
+SOPORTE TÉCNICO Y MANTENIMIENTO INTEGRAL
+1. Servicio de Atención y Soporte Técnico a Usuarios
+El contratista dispondrá de un servicio de soporte integral para asistir al personal 
+municipal en el uso operativo, funcional y técnico de los aplicativos.
+a) Asesoramiento y soporte funcional: El adjudicatario ofrecerá soporte directo 
+en el desarrollo de los procedimientos y registro de operaciones, favoreciendo la 
+explotación integral del producto. Este soporte se prestará vía telefónica, correo 
+electrónico  y/o  a  través  de  una  plataforma/extranet  web  de  atención  e 
+incidencias a disposición del Ayuntamiento de Isla Cristina.
+b) Servicio de atención y seguimiento de incidencias: Canal para la notificación 
+de  disfunciones,  recepción  de  soluciones  y  seguimiento  en  tiempo  real  del 
+estado de tramitación de los trabajos de asistencia.
+c) Canales de comunicación: La empresa adjudicataria facilitará obligatoriamente 
+la atención multicanal (teléfono, correo electrónico y portal web de soporte).
+d)  Cualificación  del  personal:  El  servicio  de  asesoramiento  y  resolución  de 
+incidencias será prestado por personal técnico especializado asignado por la 
+empresa adjudicataria.
+e) Soporte técnico e infraestructura: Apoyo al personal del Departamento de 
+Informática en los procesos de actualización del software y en la administración 
+de  la  base  de  datos  relacional  (SQL  Server  o  equivalente)  asociada  a  las 
+aplicaciones.
+f) Horario y disponibilidad del soporte:
+ - Soporte funcional ordinario (Hot-Line): De lunes a viernes, en horario de 09:00 
+a 14:00 horas (días hábiles).
+ - Soporte de emergencias e incidencias críticas (Lotes 1 y 4 - Protección Civil y 
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 21 
+
+--- página 7 ---
+Policía Local): Canal de atención de respuesta inmediata 24x7 para incidencias 
+de gravedad alta que paralicen  la  operativa  de los  servicios de seguridad  y 
+emergencias.
+2. Servicio  de  Actualización,  Adaptación  Legal  y  Mantenimiento 
+Correctivo y Evolutivo
+El servicio de mantenimiento de software incluirá de forma obligatoria y sin coste 
+adicional para el Ayuntamiento las siguientes prestaciones:
+a) Mantenimiento evolutivo y nuevas versiones: Acceso a las nuevas versiones, 
+parches de seguridad y mejoras funcionales que desarrolle el proveedor sobre 
+las aplicaciones contratadas durante la vigencia del contrato.
+b)  Adaptación  legal  y  normativa  permanente:  Actualización  continua  del 
+aplicativo  para  su  plena  adecuación  a  las  modificaciones  legislativas, 
+reglamentarias o procedimentales de ámbito estatal, autonómico o local que se 
+produzcan durante la vigencia contractual, garantizando la plena operatividad de 
+la  norma  en  sus  plazos  legales  de  entrada  en  vigor,  sin  que  proceda  la 
+repercusión de costes adicionales al Ayuntamiento.
+c) Mantenimiento correctivo y reparación de defectos: Subsanación de errores, 
+disfunciones, fallos de seguridad o vicios ocultos en el software o en sus bases 
+de  datos.  Cuando  la  complejidad  o  gravedad  de  la  incidencia  impida  su 
+resolución  remota,  el  adjudicatario  desplazará  un  técnico  especialista  a  las 
+dependencias  del  Ayuntamiento  de  Isla  Cristina  sin  repercusión  de  costes 
+adicionales.
+3. NIVELES DE SERVICIO, RECEPCIÓN Y RESOLUCIÓN DE INCIDENCIAS (SLA / ANS)
+1.Recepción y Trazabilidad Multicanal
+La notificación de incidencias y averías de carácter correctivo se realizará a través de los siguientes 
+canales:
+ a) Atención Telefónica directa de soporte.
+ b) Correo electrónico corporativo de soporte.
+ c) Portal Web / Extranet de Gestión de Incidencias 24x7, con asignación automática de número de 
+tique y seguimiento del estado en tiempo real.
+2. Clasificación de Incidencias y Tiempos Máximos de Respuesta y Subsanación
+a) INCIDENCIA MUY GRAVE (CRÍTICA):
+ • Definición: Avería o fallo que provoca la paralización del sistema, imposibilidad de prestar el servicio 
+público, pérdida/corrupción de datos, o que afecte a los módulos de intervención 24x7 de Protección 
+Civil (Lote 1) y Policía Local (Lote 4).
+ • Tiempo Máximo de Respuesta (Acuse de recibo y asignación): Menos de 1 HORA (disponible 24x7 
+para Lotes 1 y 4).
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 21 
+
+--- página 8 ---
+ • Tiempo Máximo de Resolución / Solución de Contorno: Menos de 6 HORAS.
+b) INCIDENCIA GRAVE:
+ • Definición: Fallo que degrada significativamente el rendimiento del software o inhabilita un módulo 
+funcional relevante, existiendo alternativas provisionales para mantener la gestión.
+ • Tiempo Máximo de Respuesta: Menos de 4 HORAS (en horario lectivo de soporte).
+ • Tiempo Máximo de Resolución: Menos de 24 HORAS HÁBILES.
+c) INCIDENCIA LEVE:
+ • Definición: Anomalía menor, error estético o duda funcional que no impide el uso normal de la 
+aplicación.
+ • Tiempo Máximo de Respuesta: Menos de 8 HORAS HÁBILES.
+ • Tiempo Máximo de Resolución: Menos de 48 HORAS HÁBILES.
+4. Obligatoriedad de Subsanación
+El adjudicatario queda estrictamente obligado a la subsanación de la totalidad de los errores, fallos y 
+disfunciones detectados en las aplicaciones y sus bases de datos relacionales, sin que proceda en 
+ningún  caso  la  alegación  de  imposibilidad  de  resolución  para  eximirse  de  sus  obligaciones 
+contractuales.
+4.PRESUPUESTO BASE DE LICITACIÓN
+El Presupuesto Base de Licitación del presente contrato asciende a la cantidad total de VEINTICUATRO 
+MIL SETENTA Y NUEVE EUROS (24.079,00 €), I.V.A. incluido (Base Imponible: 19.900,00 €; I.V.A. 21 %: 
+4.179,00 €), correspondiendo al periodo de duración inicial pactado para cada uno de los lotes, con el 
+siguiente desglose:
+LOTE 1: SOFTWARE DE GESTIÓN PARA PROTECCIÓN CIVIL
+- Duración inicial: Cuatro (4) años naturales.
+- Presupuesto Base de Licitación (4 Años): 5.450,00 € (Base Imponible) + 1.144,50 € (I.V.A. 21 %) = 
+6.594,50 € (Total con IVA).
+- Desglose por anualidades (PBL):
+ • Año 1: 1.250,00 € Base + 262,50 € IVA = 1.512,50 € Total
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 21 
+
+--- página 9 ---
+ • Año 2: 1.300,00 € Base + 273,00 € IVA = 1.573,00 € Total
+ • Año 3: 1.400,00 € Base + 294,00 € IVA = 1.694,00 € Total
+  • Año 4: 1.500,00 € Base + 315,00 € IVA = 1.815,00 € Total
+- Previsión Prórroga Potestativa (Año 5 - No computable en el PBL): 1.600,00 € Base + 336,00 € IVA = 
+1.936,00 € Total.
+LOTE 2: SOFTWARE DE ALMACENAMIENTO Y SEGURIDAD
+- Duración inicial: Tres (3) años naturales.
+- Presupuesto Base de Licitación (3 Años): 2.850,00 € (Base Imponible) + 598,50 € (I.V.A. 21 %) = 
+3.448,50 € (Total con IVA).
+- Desglose por anualidades (PBL):
+  • Año 1: 950,00 € Base + 199,50 € IVA = 1.149,50 € Total
+  • Año 2: 950,00 € Base + 199,50 € IVA = 1.149,50 € Total
+ • Año 3: 950,00 € Base + 199,50 € IVA = 1.149,50 € Total
+- Prórroga: No se prevén prórrogas.
+LOTE 3: SOFTWARE DE GESTIÓN PARA LA OMIC
+- Duración inicial: Cuatro (4) años naturales.
+- Presupuesto Base de Licitación (4 Años): 9.000,00 € (Base Imponible) + 1.890,00 € (I.V.A. 21 %) = 
+10.890,00 € (Total con IVA).
+- Desglose por anualidades (PBL):
+ • Año 1: 2.250,00 € Base + 472,50 € IVA = 2.722,50 € Total
+ • Año 2: 2.250,00 € Base + 472,50 € IVA = 2.722,50 € Total
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 21 
+
+--- página 10 ---
+ • Año 3: 2.250,00 € Base + 472,50 € IVA = 2.722,50 € Total
+ • Año 4: 2.250,00 € Base + 472,50 € IVA = 2.722,50 € Total
+- Previsión Prórroga Potestativa (Año 5 - No computable en el PBL): 2.250,00 € Base + 472,50 € IVA = 
+2.722,50 € Total.
+LOTE 4: SOFTWARE DE CONTROL, MOVILIDAD Y ANÁLISIS DE DATOS DE LA POLICÍA MUNICIPAL
+- Duración inicial: Cuatro (4) años naturales.
+- Presupuesto Base de Licitación (4 Años): 2.600,00 € (Base Imponible) + 546,00 € (I.V.A. 21 %) = 
+3.146,00 € (Total con IVA).
+- Desglose por anualidades (PBL):
+  • Año 1: 650,00 € Base + 136,50 € IVA = 786,50 € Total
+  • Año 2: 650,00 € Base + 136,50 € IVA = 786,50 € Total
+ • Año 3: 650,00 € Base + 136,50 € IVA = 786,50 € Total
+ • Año 4: 650,00 € Base + 136,50 € IVA = 786,50 € Total
+- Prórroga: No se prevén prórrogas.
+5.OBLIGACIONES DEL ADJUDICATARIO.
+5.1 De conformidad con lo dispuesto en el artículo 211.1.f) de la Ley 9/2017, de 8 de noviembre, de 
+Contratos  del  Sector  Público  (LCSP),  se  atribuye  expresamente  el  carácter  de  OBLIGACIONES 
+CONTRACTUALES ESENCIALES a las estipulaciones que se detallan a continuación.
+El incumplimiento de cualquiera de estas obligaciones por parte de la empresa adjudicataria dará 
+lugar, previa  audiencia  del contratista, a la resolución  del contrato  o indemnización  de daños y 
+perjuicios,  salvo  que  el  Órgano  de  Contratación  opte  motivadamente  por  la  imposición  de  las 
+penalidades graves previstas en el artículo 192.1 de la LCSP.
+5. 2. CATÁLOGO DE OBLIGACIONES CONTRACTUALES ESENCIALES
+A) Fidelidad técnica y calidad de los bienes suministrados (Lotes 1 y 2)
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 21 
+
+--- página 11 ---
+1. Conformidad estricta con las Prescripciones Técnicas: Entrega de equipos nuevos de fábrica, 
+no recondicionados ni descatalogados, con las especificaciones técnicas mínimas fijadas en 
+el Pliego de Prescripciones Técnicas (PPT) y la propuesta de la empresa.
+2. Autenticidad  y  compatibilidad:  Aportación  de  accesorios  y  componentes  originales  o 
+formalmente  homologados  para  garantizar  la  total  compatibilidad  con  la  infraestructura 
+informática y el sistema de CCTV de la Policía Local.
+B) Cumplimiento del plazo de entrega e instalación
+3. Respeto escrupuloso al plazo de ejecución: Ejecución de la entrega en el Departamento de 
+Informática (Lote 1) y del montaje en el Edificio de la Policía Local (Lote 2) dentro del plazo 
+máximo obligatorio de 10 DÍAS NATURALES (o el plazo reducido efectivamente ofertado en la 
+licitación).
+C) Condición Especial de Ejecución Ambiental (Huella de Carbono)
+4. Agrupación de envíos y logística sostenible: Realización de la entrega total del material en un 
+MÁXIMO DE DOS (2) EXPEDICIONES O ENTREGAS, con la finalidad de optimizar las rutas de 
+transporte y reducir las emisiones de gases de efecto invernadero.
+D) Confidencialidad, Seguridad de la Información y Protección de Datos (RGPD / LOPDGDD)
+5. Deber de secreto y custodia de datos policiales: Compromiso absoluto de confidencialidad 
+respecto a la información, plano de instalaciones, credenciales o imágenes a las que el 
+personal del contratista tenga acceso durante el montaje de la cámara en la Jefatura de la 
+Policía Local (Lote 2) o la configuración de los equipos (Lote 1), conforme a la Ley Orgánica 
+3/2018 (LOPDGDD) y el Reglamento (UE) 2016/679.
+E) Asistencia técnica y cobertura de garantía (36 meses)
+6. Mantenimiento y reposición de elementos defectuosos: Prestación del servicio de garantía 
+integral durante un período de 36 meses (más la ampliación ofertada), procediendo a la 
+reparación o sustitución de equipos averiados en un plazo no superior a 10 días desde su 
+notificación por el Responsable del Contrato.
+F) Cumplimiento de la normativa laboral, de PRL y gestión de residuos (RAEE)
+7. Seguridad laboral y sostenibilidad: Cumplimiento de la normativa de prevención de riesgos 
+laborales durante las tareas de montaje y entrega a gestor autorizado de las baterías y 
+residuos electrónicos generados (Ley 7/2022 y RD 110/2015 sobre RAEE).
+5.3. RÉGIMEN DE PENALIZACIONES Y CONSECUENCIAS DEL INCUMPLIMIENTO
+De conformidad con los artículos 192 y 211 de la LCSP, ante la constatación de un incumplimiento de 
+las obligaciones esenciales anteriores, el Órgano de Contratación podrá acordar:
+1. Resolución  del  Contrato  (Art.  211.1.f  LCSP):  Incoación  del  procedimiento  de  resolución 
+contractual con incautación de las garantías prestadas y exacción de indemnización por 
+daños y perjuicios excedentes.
+2. Imposición de Penalidades Gravosas (Art. 192.1 LCSP): Cuando se considere oportuno para 
+garantizar la continuidad del servicio público, imposición de una penalización proporcional de 
+entre el 5 % y el 10 % del precio de adjudicación del contrato (IVA excluido), que se detraerá 
+del importe de la factura pendiente de pago.
+3. Prohibición  de  Contratar  (Art.  71.2.c  LCSP):  El  incumplimiento  grave  de  las  obligaciones 
+esenciales calificadas como tales en los pliegos podrá dar lugar a la iniciación del expediente 
+de prohibición de contratar con las Administraciones Públicas.
+6. PLAZO DE EJECUCIÓN, DURACIÓN DEL CONTRATO, RECEPCIÓN Y PRECIOS
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 21 
+
+--- página 12 ---
+6.1. Plazo de Implantación Inicial y Duración del Contrato por Lotes (Art. 29 LCSP)
+De conformidad con lo dispuesto en el artículo 29 de la Ley 9/2017, de 8 de noviembre, de Contratos 
+del Sector Público (LCSP), la duración del contrato se establece atendiendo a la naturaleza de las 
+prestaciones  informáticas  y  al  tiempo  estrictamente  necesario  para  su  correcta  ejecución, 
+estructurándose conforme a las siguientes fases y plazos:
+A) Plazo de Implantación, Parametrización y Puesta en Servicio Inicial (Común a los 4 Lotes):
+El plazo máximo para el despliegue Cloud, entrega de licencias, parametrización inicial y puesta en 
+funcionamiento operativo de las plataformas en cada uno de los cuatro Lotes será de DIEZ (10) DÍAS 
+NATURALES, contados a partir del día siguiente a la formalización del contrato o desde la fecha 
+señalada en la orden de inicio expedida por el Responsable del Contrato. En el supuesto de que la 
+empresa  adjudicataria  hubiera  ofertado  un  plazo  de  implantación  inferior  en  su  proposición  en 
+aplicación  de  los  criterios  de  adjudicación  del  pliego,  el  plazo  vinculante  será  el  efectivamente 
+reducido y ofertado.
+B) Plazo de Duración del Contrato y Mantenimiento por Lotes:
+Una  vez  completada  y  recibida  de  conformidad  la  implantación  inicial  mediante  la  firma  de  la 
+correspondiente Acta de Recepción y Puesta en Servicio, la duración del contrato para la prestación 
+de las licencias SaaS, soporte técnico y mantenimiento se fija de la siguiente forma:
+• Lote 1 (Software de Gestión Operativa de Protección Civil): Duración ordinaria de CUATRO (4) AÑOS, 
+a contar desde la firma del Acta de Recepción de la implantación  inicial.  El contrato podrá ser 
+prorrogado expresamente por UN (1) AÑO ADICIONAL por acuerdo del Órgano de Contratación antes 
+de la finalización del plazo inicial (art. 29.2 LCSP), previa notificación formal al contratista con una 
+antelación mínima de dos (2) meses, alcanzando una duración máxima total acumulada de CINCO (5) 
+AÑOS.
+• Lote 2 (Software de Copias de Seguridad Inmutables): Duración de TRES (3) AÑOS de soporte, 
+licenciamiento y mantenimiento, a contar desde la firma del Acta de Recepción de la implantación 
+inicial, sin posibilidad de prórroga.
+• Lote 3 (Software de Gestión Integral de la OMIC): Duración ordinaria de CUATRO (4) AÑOS, a contar 
+desde la firma del Acta de Recepción de la implantación inicial. El contrato podrá ser prorrogado 
+expresamente por UN (1) AÑO ADICIONAL por acuerdo del Órgano de Contratación antes de la 
+finalización  del  plazo  inicial  (art.  29.2  LCSP),  previa  notificación  formal  al  contratista  con  una 
+antelación mínima de dos (2) meses, alcanzando una duración máxima total acumulada de CINCO (5) 
+AÑOS.
+• Lote 4 (Software de Control, Movilidad y Análisis de Datos de la Policía Local): Duración ordinaria de 
+CUATRO (4) AÑOS, a contar desde la firma del Acta de Recepción de la implantación inicial, sin 
+posibilidad de prórroga.
+6.2. Lugar de entrega, despliegue e integración de los servicios
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 21 
+
+--- página 13 ---
+Las actuaciones de despliegue, configuración, acceso a plataformas SaaS e integración técnica de 
+los servicios se coordinarán con la siguiente dependencia del Ayuntamiento de Isla Cristina:
+• Departamento de Informática y Nuevas Tecnologías
+• Dirección: Avda. del Carnaval, 35 - 21410 Isla Cristina (Huelva).
+6.3. Examen, pruebas de conformidad y Acta de Recepción (Art. 310 LCSP)
+Tras  el  despliegue  e  implantación  inicial  de las  soluciones  en cualquiera  de los  cuatro  lotes,  el 
+Responsable del Contrato  o el personal  técnico del Área de Informática dispondrá de un plazo 
+máximo de DIEZ (10) DÍAS NATURALES para examinar los sistemas, verificar la migración de datos y 
+realizar las pruebas de aceptación y conformidad técnica correspondientes. De conformidad con el 
+artículo 310 de la LCSP:
+A) Si los servicios operan satisfactoriamente y cumplen la totalidad de los requerimientos funcionales 
+del Pliego de Prescripciones Técnicas, se procederá a la firma del Acta de Recepción y Conformidad.
+b)  En  caso  contrario,  se  rechazarán  las  prestaciones  que  presenten  fallos  de  integración, 
+inconsistencias de datos, errores de código, rendimiento insuficiente o incumplimiento de exigencias 
+de  ciberseguridad  (ENS/RGPD),  requiriendo  a  la  contratista  su  subsanación  inmediata  sin  coste 
+adicional para la Administración.
+6.4. Gastos incluidos y revisión de precios (Arts. 102 y 103 LCSP)
+Todos los gastos derivados del licenciamiento, alojamiento Cloud/SaaS, migración de datos, soporte 
+técnico, formación del personal, infraestructura tecnológica y tributos aplicables serán de cuenta y 
+cargo exclusivo de la empresa adjudicataria. Los precios adjudicados tendrán el carácter de precios 
+finales cerrados, no procediendo en ningún caso la revisión de precios durante toda la vigencia del 
+contrato (art. 103 LCSP).
+7. DOCUMENTACIÓN A PRESENTAR Y REGLAS DE EXCLUSIÓN
+7.1. Documentación para la evaluación técnica y económica
+La  relación  detallada  de  artículos,  cantidades  y  precios  máximos  unitarios  por  lote  se 
+establece en el Anexo I del presente pliego. Para la válida evaluación de las proposiciones, 
+las empresas licitadoras deberán presentar a través de la Plataforma de Contratación del 
+Sector Público (PLCSP) la siguiente documentación:
+a)  Proposición  Económica:  Cumplimentada  formalmente  conforme  al  modelo  oficial 
+recogido en el Anexo II del PCAP, firmada electrónicamente por el representante legal.
+b)  Ficha  técnica  y  descriptiva  del  fabricante:  Documentación  técnica  oficial  de  cada 
+producto ofertado, con indicación expresa de la marca, modelo exacto, especificaciones 
+técnicas detalladas y plazo de garantía aplicable.
+c)  Certificados  de  calidad  y  marcado  ambiental:  Acreditación  del  marcado  CE  de  los 
+equipos, así como de los certificados de cumplimiento de normas de gestión de la calidad 
+(UNE-EN ISO 9001 o equivalente) y gestión ambiental aplicables.
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 21 
+
+--- página 14 ---
+7.2. Reglas de exclusión de proposiciones
+Serán  causas  directas  de  exclusión  del  procedimiento  de  licitación  las  siguientes 
+circunstancias:
+• Incumplimiento de prescripciones técnicas mínimas: Todos los artículos ofertados deberán 
+cumplir o mejorar las características técnicas mínimas exigidas en su correspondiente lote 
+en el Anexo I. El incumplimiento de cualquier especificación técnica mínima fijada en el 
+pliego supondrá la exclusión directa de la oferta en ese lote.
+•  Inadmisibilidad  de  ofertas  parciales  por  lote:  Las  proposiciones  deberán  cubrir 
+obligatoriamente la totalidad de los artículos, unidades y prestaciones informadas para el 
+lote o lotes a los que se concurra. No se admitirán en ningún caso ofertas parciales o 
+subordinadas a la adjudicación de una fracción de los bienes integrantes del lote.
+8.CRITERIOS DE ADJUDICACIÓN
+De conformidad con lo dispuesto en el artículo  159.6 de la Ley 9/2017, de 8 de noviembre, de 
+Contratos  del  Sector  Público  (LCSP),  al  tramitarse  el  presente  expediente  por  el  procedimiento 
+abierto simplificado abreviado, la adjudicación del contrato se realizará atendiendo exclusivamente a 
+criterios cuantificables mediante la aplicación de fórmulas automáticas, hasta un máximo de 100 
+puntos, asignándose el contrato a la proposición que obtenga la mayor puntuación total conforme al 
+siguiente desglose:
+LOTE  2:  SOFTWARE  DE  ALMACENAMIENTO  Y  SEGURIDAD  Y  LOTE  4 
+SOFTWARE DE CONTROL, MOVILIDAD Y ANÁLISIS DE DATOS DE LA POLICÍA 
+MUNICIPAL
+A. Oferta económica (Puntuación máxima: 70 puntos)
+ Se valorará con la máxima puntuación (70 puntos) la oferta económica (Base Imponible) más baja de 
+las recibidas que cumpla íntegramente con los Pliegos. 
+Las demás ofertas se valorarán de forma proporcional conforme a la siguiente fórmula: 
+Oferta más baja (Base Imponible)
+Puntuación = 70 x ----------------------------------------------------
+    Oferta objeto de valoración (Base Imponible) 
+Notas y causas de exclusión: • Quedarán automáticamente EXCLUIDAS aquellas ofertas que dejen 
+algún  artículo  sin  ofertar  dentro  del  correspondiente  Lote  o  que  superen  los  precios  unitarios 
+máximos o el Presupuesto Base de Licitación fijado para dicho Lote en el Anexo I del PPT
+    
+ B) Mejora: Bolsa de horas de formación técnica adicional (Hasta 15,00 puntos)
+Se valorará la bolsa de horas de formación técnica adicional que las empresas licitadoras ofrezcan 
+impartir anualmente para cada Lote, sin coste añadido para el Ayuntamiento, dirigida al personal 
+municipal usuario o administrador de las aplicaciones.
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 21 
+
+--- página 15 ---
+La asignación de la puntuación a cada licitador se realizará de forma directamente proporcional al 
+número de horas ofertadas en el Lote correspondiente, mediante la aplicación de la siguiente fórmula 
+matemática: 
+          Pmáx × OfP
+Puntos = ------------
+             MOf
+Donde:
+• Puntos: Puntuación asignada a la oferta del licitador que se evalúa en el Lote (redondeo a dos 
+decimales). 
+• Pmáx: Puntuación máxima asignada al criterio (15,00 puntos). 
+• OfP: Número de horas de formación anuales adicionales ofertadas por la empresa licitadora objeto 
+de valoración para ese Lote. 
+• MOf: Mayor número de horas de formación anuales adicionales ofertadas entre todas las empresas 
+licitadoras admitidas en ese Lote, fijándose un LÍMITE MÁXIMO VALORABLE DE HORAS ANUALES.
+Reglas de aplicación y condiciones de la mejora:
+1. Límite máximo y proporcionalidad: Se establece un tope máximo valorable de 40 horas anuales de 
+formación adicional por Lote. Las ofertas que igualen o superen dicho límite recibirán la puntuación 
+máxima (15,00 puntos), no computándose el exceso a efectos de la fórmula.
+2. Puntuación mínima: La no oferta de horas de formación adicionales (0 horas) se valorará con 0,00 
+puntos. 
+3. Contenido e impartición: Las horas de formación ofertadas deberán ser impartidas por personal 
+técnico cualificado del adjudicatario, coordinándose las fechas, contenidos y modalidades 
+(presencial o teleformación) de común acuerdo con el Responsable del Contrato. 
+4. Gratuidad e inalterabilidad: Las horas ofertadas como mejora tendrán carácter totalmente gratuito 
+para la Administración, no pudiendo facturarse ni repercutirse importe alguno por este concepto.
+C) Mejora: Bolsa de horas de asistencia técnica y soporte especializado (Hasta 15,00 puntos)
+Se  valorará  la  bolsa  de  horas  de  asistencia  técnica,  consultoría  especializada,  parametrización 
+avanzada y  soporte  técnico  (presencial  o  remoto)  que  las empresas  licitadoras  ofrezcan añadir 
+anualmente para cada Lote, sin coste adicional para el Ayuntamiento, sobre el mínimo obligatorio 
+exigido en el Pliego de Prescripciones Técnicas.
+La asignación de la puntuación a cada licitador se efectuará de forma directamente proporcional al 
+número de horas adicionales ofertadas para el Lote correspondiente, mediante la aplicación de la 
+siguiente fórmula matemática:
+          Pmáx × OfP
+Puntos = ------------
+             MOf
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 21 
+
+--- página 16 ---
+Donde:
+• Puntos: Puntuación asignada a la oferta del licitador que se evalúa en el Lote (con redondeo a dos 
+decimales).
+• Pmáx: Puntuación máxima asignada al criterio (15,00 puntos).
+• OfP: Número de horas de asistencia técnica anuales adicionales ofertadas por la empresa licitadora 
+objeto de valoración en ese Lote.
+• MOf: Mayor número de horas de asistencia técnica anuales adicionales ofertadas entre todas las 
+empresas licitadoras admitidas en ese Lote, fijándose un LÍMITE MÁXIMO VALORABLE DE HORAS 
+ANUALES.
+Reglas de aplicación y condiciones de la mejora:
+1. Límite máximo valorable: Se establece un tope máximo valorable de 50 horas anuales de asistencia 
+técnica adicional por Lote. Las ofertas que igualen o superen dicho límite recibirán la puntuación 
+máxima (15,00 puntos), no computándose el exceso a efectos de la fórmula.
+2. Puntuación mínima: La no oferta de horas de asistencia técnica adicionales (0 horas) se valorará 
+con 0,00 puntos.
+3.  Ámbito  de  las  horas  ofertadas:  Las  horas  de  asistencia  técnica  podrán  ser  consumidas  a 
+requerimiento del Responsable del Contrato para trabajos de soporte especializado, parametrización 
+de nuevos módulos, adaptación a cambios normativos o del Esquema Nacional de Seguridad (ENS), 
+resolución de incidencias complejas e integración con otros sistemas municipales.
+4. Carácter gratuito y bolsa no acumulable: Las horas ofertadas tendrán carácter totalmente gratuito 
+para la Administración. Las horas ofertadas para una anualidad que no sean consumidas dentro de 
+dicho ejercicio no generarán derecho a compensación económica alguna a favor de la contratista.
+5. Partes de trabajo y control: La ejecución de las horas requerirá la emisión previa de un parte de 
+trabajo  o  solicitud  formal  por  el  Departamento  de  Informática  y  Nuevas  Tecnologías,  donde  se 
+detallará el objeto del trabajo y la estimación de horas a deducir de la bolsa.
+LOTE 1:   SOFTWARE DE GESTIÓN Y   LOTE 3:   SOFTWARE DE GESTIÓN OMIC  
+A. Oferta económica (Puntuación máxima: 70 puntos)
+ Se valorará con la máxima puntuación (70 puntos) la oferta económica (Base Imponible) más baja de 
+las recibidas que cumpla íntegramente con los Pliegos. 
+Las demás ofertas se valorarán de forma proporcional conforme a la siguiente fórmula: 
+Oferta más baja (Base Imponible)
+Puntuación = 70 x ----------------------------------------------------
+    Oferta objeto de valoración (Base Imponible) 
+Notas y causas de exclusión: • Quedarán automáticamente EXCLUIDAS aquellas ofertas que dejen 
+algún  artículo  sin  ofertar  dentro  del  correspondiente  Lote  o  que  superen  los  precios  unitarios 
+máximos o el Presupuesto Base de Licitación fijado para dicho Lote en el Anexo I del PPT
+    
+B). Horas de formación anuales (hasta un máximo de 15 puntos)
+Se valorará la bolsa de horas de formación técnica adicional que las empresas licitadoras ofrezcan 
+impartir anualmente para cada Lote, sin coste añadido para el Ayuntamiento, dirigida al personal 
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 21 
+
+--- página 17 ---
+municipal usuario o administrador de las aplicaciones.
+La asignación de la puntuación a cada licitador se realizará de forma directamente proporcional al 
+número de horas ofertadas en el Lote correspondiente, tomando como referencia la mayor oferta 
+presentada, mediante la aplicación de la siguiente fórmula matemática:
+              Pmáx × OfP
+Puntos = ------------
+                 MOf
+Donde:
+• Puntos: Puntuación asignada a la oferta del licitador que se evalúa en el Lote (redondeo a dos 
+decimales). 
+• Pmáx: Puntuación máxima asignada al criterio (15,00 puntos). 
+• OfP: Número de horas de formación anuales adicionales ofertadas por la empresa licitadora objeto 
+de valoración para ese Lote. 
+• MOf: Mayor número de horas de formación anuales adicionales ofertadas entre todas las empresas 
+licitadoras admitidas en ese Lote.
+Reglas de aplicación y condiciones de la mejora:
+  Proporcionalidad sobre la mejor oferta: La empresa licitadora que oferte el mayor número de horas 
+de formación adicionales en el Lote (MOf) obtendrá la puntuación máxima de  15,00 puntos. Las 
+demás proposiciones se valorarán de manera estrictamente proporcional a dicha cifra máxima.
+  Puntuación mínima e inasistencia de ofertas: La no oferta de horas de formación adicionales (0 
+horas) se valorará con  0,00 puntos. En el supuesto de que ninguna de las empresas licitadoras 
+admitidas en un Lote oferte horas de formación MOf = 0), todas obtendrán 0,00 puntos en este 
+apartado.
+  Contenido e impartición: Las horas de formación ofertadas deberán ser impartidas por personal 
+técnico  cualificado  del  adjudicatario,  coordinándose  las  fechas,  contenidos  y  modalidades 
+(presencial o teleformación) de común acuerdo con el Responsable del Contrato.
+  Gratuidad e inalterabilidad: Las horas ofertadas como mejora tendrán carácter totalmente gratuito 
+para la Administración, no pudiendo facturarse ni repercutirse importe alguno por este concepto 
+durante toda la vigencia del contrato ni de sus eventuales prórrogas.
+ C) Reducción del plazo de implantación inicial (Hasta 15,00 puntos)
+Se valorará la reducción en el plazo máximo de implantación, parametrización inicial y puesta en 
+servicio  operativo  del  software  sobre  el plazo  de diez (10)  días  naturales  exigido como  mínimo 
+obligatorio en el Pliego de Prescripciones Técnicas, sin coste adicional para el Ayuntamiento.
+La asignación de la puntuación a cada licitador se efectuará de forma directamente proporcional al 
+número  de  días  naturales  de  reducción  ofertados  para  el  Lote  correspondiente,  mediante  la 
+aplicación de la siguiente fórmula matemática:
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 21 
+
+--- página 18 ---
+         
+ Pmáx × OfP
+Puntos = ------------
+             MOf
+Donde:
+• Puntos: Puntuación asignada a la oferta del licitador que se evalúa en el Lote (redondeo a 
+dos decimales).
+• Pmáx: Puntuación máxima asignada al criterio (15,00 puntos).
+• OfP: Número de días naturales de reducción del plazo de implantación ofertados por la 
+empresa licitadora objeto de valoración.
+• MOf: Mayor número de días naturales de reducción del plazo ofertados entre todas las 
+empresas licitadoras admitidas en ese Lote.
+Reglas de aplicación y condiciones de la mejora:
+1. Puntuación mínima: La no oferta de reducción de plazo (0 días de antelación, manteniendo el plazo 
+base de 10 días naturales) se valorará con 0,00 puntos.
+2.  Límite  máximo  de  reducción  valorable:  A  efectos  de  garantizar  la  viabilidad  técnica  de  la 
+parametrización, migración de datos, pruebas de integración y ciberseguridad (ENS/RGPD), se fija un 
+LÍMITE MÁXIMO VALORABLE DE REDUCCIÓN DE CINCO (5) DÍAS NATURALES (garantizando un plazo 
+mínimo real  de ejecución de 5 días). Las ofertas que propongan reducciones de 5 o más días 
+recibirán la puntuación máxima (15,00 puntos), no computándose el exceso a efectos de la fórmula.
+3. Carácter vinculante y penalizaciones: El plazo reducido de implantación que resulte ofertado por la 
+empresa adjudicataria se incorporará al contrato con carácter de obligación contractual vinculante, 
+siendo su incumplimiento computable a efectos del régimen de penalizaciones por demora (art. 192 
+LCSP).
+Criterios de desempate: En caso de empate en la puntuación final entre dos o más ofertas, el 
+desempate se resolverá aplicando las preferencias sociales contempladas en el artículo 147.2 de la 
+LCSP o, en su defecto, a favor de la proposición que haya obtenido la mayor puntuación en la oferta 
+económica (Criterio A).
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 21 
+
+--- página 19 ---
+ANEXO I
+PRECIOS UNITARIOS    CONTRATACIÓN  DEL  SERVICIO    DE  PAQUETES DE SOFTWARE   
+PARA DIFERENTES DEPARTAMENTOS          DEL         AYUNTAMIENTO         DE         ISLA         CRISTINA  
+LOTE 1: SOFTWARE DE GESTIÓN PARA PROTECCIÓN CIVIL
+CTDAD
+. CONCEPTO
+IMPORTE 
+UNITARIO SIN 
+IVA
+IMPORTE 
+SIN IVA IVA 21 % IMPORTE TOTAL
+1
+SOFTWARE DE 
+GESTIÓN PARA 
+PROTECCIÓN CIVIL
+5.450,00
+€ 5.450,00€ 1.444,50€ 6.594,50 €
+TOTAL, PRESUPUESTO SIN IVA  5.450,00€
+TOTAL, IVA (21 %) 1.444,50€
+TOTAL, PRESUPUESTO CON IVA 6.594,50 €
+LOTE 2: Software de Almacenamiento y seguridad
+CTDAD
+. CONCEPTO
+IMPORTE 
+UNITARIO 
+SIN IVA
+IMPORTE 
+SIN IVA
+IVA 21 
+%
+IMPORTE 
+TOTAL
+1
+Software de 
+Almacenamiento y 
+seguridad
+2.850,00 € 2.850,00€ 598,50€ 3.448,50€
+  TOTAL, PRESUPUESTO SIN IVA 2.850,00€
+  TOTAL, IVA (21 %) 598,50 €
+  TOTAL, PRESUPUESTO CON IVA 3.448,50€
+LOTE 3: Software de gestión OMIC
+CTDAD
+. CONCEPTO
+IMPORTE 
+UNITARIO 
+SIN IVA
+IMPORTE 
+SIN IVA IVA 21 % IMPORTE TOTAL
+1 Software de gestión OMIC 9.000,00€ 9.000,00 € 1.890,00 € 10.890,00€
+  TOTAL, PRESUPUESTO SIN IVA 9.000,00€
+  TOTAL, IVA (21 %) 1.890,00 €
+  TOTAL, PRESUPUESTO CON IVA 10.890,00€
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 21 
+
+--- página 20 ---
+LOTE 4: Software de Control, Movilidad y Análisis de datos de la Policía 
+Municipal
+CTDAD
+. CONCEPTO
+IMPORTE 
+UNITARIO 
+SIN IVA
+IMPORTE 
+SIN IVA
+IVA 21 
+%
+IMPORTE 
+TOTAL
+1
+Software de 
+Control, 
+Movilidad y 
+Análisis de 
+datos de la 
+Policía 
+Municipal
+2.600,00 € 2.600,00€ 546,00€ 3.146,00 €
+  TOTAL, PRESUPUESTO SIN IVA 2.600,00 €
+  TOTAL, IVA (21 %) 546,00 €
+  TOTAL, PRESUPUESTO CON IVA 3.146,00€
+Isla Cristina, a fecha y firma electrónica.
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 21 
+
+--- página 21 ---
+ayuntamiento@islacristina.org     islacristina.org      T. 959 331 912 / F: 959 330 199
+Excmo. Ayuntamiento de Isla Cristina.       C/ Gran Vía 43, 21410    Isla Cristina (Huelva)       CIF: P-2104200-G
+Cód. Validación: 44E62ER64D7NSTFN5QNSPLNYL 
+Verificación: https://islacristina.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 21 de 21 
