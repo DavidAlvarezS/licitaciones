@@ -3,7 +3,7 @@
 - Órgano: Gerencia Fundación para la Investigación de Málaga en Biomedicina y Salud (FIMABIS)
 - Expediente: 2026068
 - Importe sin IVA: 50000 €
-- Fin de plazo: 2026-12-07 15:00:00
+- Fin de plazo: 2026-12-11 15:00:00
 - CPV: 72000000
 - Desarrollo (clasificación automática): quizá
 - Ficha en la plataforma: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1JK2hNImB9NxseVhcqrkhw%3D%3D

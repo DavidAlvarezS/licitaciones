@@ -3,7 +3,7 @@
 - Órgano: Presidencia del Centro de Desarrollo Rural La Serena
 - Expediente: 149/2026
 - Importe sin IVA: 6000 €
-- Fin de plazo: 2026-12-10 00:00:00
+- Fin de plazo: 2026-12-11 00:00:00
 - CPV: 72000000,72415000
 - Desarrollo (clasificación automática): si
 - Ficha en la plataforma: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jA%2F67sCULAkeIBJRHQiPkQ%3D%3D

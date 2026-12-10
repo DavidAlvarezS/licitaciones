@@ -1,0 +1,1149 @@
+
+
+--- página 1 ---
+ 
+1 
+ 
+ 
+Vicerrectorado de Investigación  
+ 
+Expediente: AS 34/2026 
+Pliego de Prescripciones Técnicas. Procedimiento: abierto simplificado 
+Tramitación: ordinaria. 
+ 
+ 
+ 
+Asunto: Servicio de mantenimiento, soporte, actualización y 
+configuración de la plataforma de revistas científicas de la UNED 
+basada en Open Journal Systems (OJS). 
+ 
+ 
+ 
+ 
+ 
+Documento firmado por: Javier Sanz Gozalo, Vicerrector de Investigación, Transferencia y 
+Divulgación Científica. 
+Pliego redactado por: Inma Bernal Fernández, Jefa de Servicio de Publicación en Abierto. 
+ 
+A la vista de lo dispuesto expresamente en la Ley 9/2017, de 8 de noviembre, de Contratos 
+del Sector Público (LCSP), y de la necesidad de definir las condiciones técnicas aplicables 
+a la contratación del servicio, se expide el presente 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+ 
+2 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN 
+DEL SERVICIO DE MANTENIMIENTO, SOPORTE, ACTUALIZACIÓN 
+Y CONFIGURACIÓN DE LA PLATAFORMA DE REVISTAS 
+CIENTÍFICAS DE LA UNED BASADA EN OPEN JOURNAL SYSTEMS 
+(OJS) 
+Contenido 
+1. Objeto del contrato............................................................................ 3 
+2. Ámbito de aplicación .......................................................................... 5 
+3. Régimen de prestación de los servicios ..................................................... 5 
+4. Situación actual y entorno tecnológico ..................................................... 6 
+5. Modelo de servicio y prestaciones requeridas ............................................. 8 
+5.1 Parte fija: mantenimiento preventivo, correctivo y adaptativo .................... 9 
+5.2 Parte fija: soporte técnico y funcional, diagnóstico y gestión de incidencias ... 10 
+5.3 Seguridad y actuaciones urgentes ...................................................... 10 
+5.4 Parches, correcciones, actualizaciones y cambios de versión ...................... 11 
+5.5 Integraciones y protocolos .............................................................. 12 
+5.6 Parte variable: bolsas de horas ......................................................... 13 
+5.7 Soporte técnico especializado e incidencias .......................................... 17 
+6. Requisitos funcionales, de diseño, metadatos e interoperabilidad .................... 19 
+7. Adscripción de medios personales y materiales .......................................... 19 
+8. Organización, dirección y seguimiento del servicio ...................................... 20 
+8.1 Responsables e interlocución ........................................................... 20 
+8.2 Reuniones e informes .................................................................... 21 
+8.3 Informes de seguimiento ................................................................ 21 
+9. Formación y transferencia de conocimiento .............................................. 21 
+10. Documentación, entregables, propiedad intelectual y derechos de uso ............ 22 
+11. Plan de inicio, transición y devolución del servicio .................................... 23 
+11.1 Inicio del servicio ........................................................................ 23 
+11.2 Devolución del servicio ................................................................. 23 
+12. Exclusiones y delimitación entre parte fija y variable ................................. 23 
+13. Penalizaciones y efectos del incumplimiento ........................................... 24 
+14. Garantía de los trabajos .................................................................... 24 
+15. Seguridad, confidencialidad y protección de datos..................................... 25 
+ 
+
+--- página 3 ---
+ 
+3 
+ 
+1. Objeto del contrato 
+El presente Pliego de Prescripciones Técnicas tiene por finalidad definir las condiciones 
+técnicas que regirán la contratación del servicio de mantenimiento, soporte técnico y 
+funcional, actualización, formación y configuración de la plataforma institucional de 
+revistas científicas de la Universidad Nacional de Educación a Distancia (UNED), basada en 
+Open Journal Systems (OJS). 
+La UNED promueve la publicación científica en acceso abierto y pone a disposición de su 
+comunidad docente e investigadora esta plataforma para la creación, gestión, publicación 
+y difusión de revistas científicas digitales. 
+Open Journal Systems es una aplicación de código abierto desarrollada y mantenida por 
+Public Knowledge Project (PKP), específicamente concebida para gestionar de forma 
+integrada el ciclo editorial de las revistas científicas. La plataforma incorpora las 
+funcionalidades necesarias para la recepción de originales, la revisión por pares, la 
+comunicación con autores y revisores, la edición, la publicación, la consulta y la difusión 
+de los contenidos. 
+Asimismo, la plataforma permite la asignación y gestión de identificadores digitales 
+persistentes DOI para los artículos publicados, la gestión y exposición de metadatos, la 
+interoperabilidad con otros sistemas y servicios mediante estándares y protocolos como 
+OAI-PMH y SWORD, así como facilitar la indexación y difusión de los contenidos en sistemas 
+de información científica y su exportación, recuperación y, cuando proceda, preservación 
+digital, de acuerdo con los procedimientos, integraciones y servicios establecidos por la 
+UNED 
+En la actualidad, la plataforma presta servicio a 41 revistas activas, relacionadas en el 
+Anexo, y a sus respectivos equipos editoriales. Gestiona información y procesos críticos, 
+entre ellos revistas y números publicados, artículos y materiales complementarios, envíos 
+en curso, revisiones, decisiones editoriales, usuarios y roles, plantillas de correo, 
+metadatos, identificadores, estadísticas, temas gráficos, plugins e integraciones. 
+Debido a su carácter estratégico como infraestructura de apoyo a la investigación, la 
+ciencia abierta y la difusión de la producción científica de la universidad, la plataforma 
+requiere un mantenimiento y una actualización continuados que garanticen su seguridad, 
+estabilidad, disponibilidad, accesibilidad, compatibilidad tecnológica, interoperabilidad y 
+mejora funcional, así como la conservación íntegra de sus contenidos, configuraciones y 
+procesos editoriales. 
+La prestación se articula mediante una parte fija anual, destinada a garantizar de forma 
+continuada el mantenimiento preventivo, correctivo y adaptativo de la plataforma, el 
+soporte técnico y funcional, la atención y resolución de incidencias, la aplicación de 
+parches y correcciones, el mantenimiento de compatibilidad de temas, plugins, librerías, 
+dependencias e integraciones existentes, así como las actualizaciones menores y mayores 
+y los cambios de versión que resulten necesarios para mantener OJS en una versión estable 
+y con soporte vigente de Public Knowledge Project (PKP), y una parte variable, integrada 
+por una bolsa de horas para actuaciones de configuración y parametrización y otra bolsa 
+de horas para formación especializada dirigida al PDI y al PTGAS de la UNED. 
+
+--- página 4 ---
+ 
+4 
+ 
+Las prescripciones contenidas en este pliego constituyen requisitos técnicos mínimos 
+exigibles. Los compromisos adicionales ofrecidos por quien resulte adjudicatario, siempre 
+que hayan sido valorados como criterios de adjudicación conforme al PCAP, serán 
+vinculantes y se incorporarán a la ejecución contractual. El PPT define las prestaciones y 
+su comprobación técnica; la ponderación, las fórmulas y los tramos de puntuación 
+corresponden al PCAP. 
+Las soluciones propuestas por el adjudicatario deberán respetar las licencias de software 
+libre aplicables a OJS y a sus componentes, evitar dependencias técnicas injustificadas 
+respecto del proveedor y garantizar que la UNED conserva el control funcional, técnico y 
+documental de la plataforma. 
+La plataforma podrá incluir configuraciones específicas, personalizaciones, plugins, 
+integraciones y desarrollos propios incorporados con anterioridad al inicio del contrato. 
+Durante la fase de transición y arranque del servicio, el adjudicatario deberá adquirir el 
+conocimiento técnico necesario sobre dichos componentes, revisar su estado y 
+compatibilidad con la versión de OJS implantada y documentar, cuando proceda, las 
+dependencias, riesgos o necesidades de actuación detectadas. Estas tareas se 
+considerarán incluidas en la cuota fija del contrato. Las tareas objeto de esta contratación 
+son las siguientes: 
+• Mantener la plataforma OJS operativa, segura, accesible, estable y 
+actualizada. 
+• Prevenir la obsolescencia del núcleo de OJS, sus dependencias, temas, plugins 
+e integraciones. 
+• Resolver las incidencias funcionales y técnicas que afecten al portal o a los 
+procesos editoriales. 
+• Asegurar la integridad de las revistas, números, artículos, envíos, revisiones, 
+usuarios, metadatos, configuraciones y estadísticas. 
+• Facilitar la adecuación de los flujos editoriales, la usabilidad, la 
+interoperabilidad y la visibilidad de las revistas. 
+• Documentar las actuaciones realizadas y transferir conocimiento al personal 
+designado por la UNED. 
+Toda referencia incluida en este Pliego a normas europeas, normas nacionales, estándares 
+técnicos o etiquetas deberá entenderse realizada a dichas referencias o a otras 
+equivalentes, de conformidad con lo previsto en el artículo 126.5.b) de la Ley 9/2017, de 
+8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento 
+jurídico español las Directivas 2014/23/UE y 2014/24/UE del Parlamento Europeo y del 
+Consejo, de 26 de febrero de 2014. 
+En consecuencia, la contratación pretende garantizar un nivel adecuado y estable de 
+servicio mediante la adscripción de medios personales con experiencia y cualificación 
+suficientes para la correcta ejecución de las prestaciones objeto del contrato, sin exigir 
+una determinada estructura empresarial ni un número mínimo de personas cuando ello 
+no resulte necesario ni proporcionado atendiendo a las características de la prestación, 
+y asegurando la aplicación de buenas prácticas técnicas y organizativas en la ejecución 
+de los trabajos. 
+
+--- página 5 ---
+ 
+5 
+ 
+2. Ámbito de aplicación 
+El contrato comprende los servicios de mantenimiento, soporte, actualización, formación 
+y configuración de la instalación multirrevista OJS de la UNED y de los elementos 
+directamente vinculados a su funcionamiento, tanto de la página principal del Portal de 
+Revistas Científicas de la UNED, concebida como punto de entrada institucional, como de 
+cada una de las revistas alojadas en la plataforma. 
+Quedan comprendidas en el ámbito de aplicación las operaciones sobre OJS y sobre los 
+componentes técnicos, configuraciones generales y específicas del portal y de cada 
+revista, módulos, hojas de estilo, temas gráficos, plantillas, elementos de identidad 
+visual, APIs, integraciones, scripts, automatizaciones, flujos, formularios, roles, permisos, 
+plantillas de correo, metadatos, identificadores, estadísticas, servicios de recolección, 
+informes y documentación directamente vinculados a la plataforma de revistas. Asimismo, 
+comprenderá, cuando resulte necesario, la depuración y corrección de registros y datos 
+de usuarios vinculados a OJS, así como la configuración, mantenimiento y aplicación de 
+mecanismos de protección y mitigación frente a bots, tráfico abusivo, ataques 
+automatizados u otras amenazas que puedan afectar a la disponibilidad, rendimiento o 
+seguridad de la plataforma, siempre dentro del ámbito de OJS y de los accesos autorizados 
+por la UNED. 
+Cuando la resolución de estas incidencias requiera actuaciones sobre servidores, sistema 
+operativo, red, comunicaciones u otros elementos de infraestructura cuya administración 
+corresponda a la UNED, el adjudicatario deberá identificar la necesidad, aportar la 
+información técnica necesaria y coordinarse con la unidad responsable para su resolución. 
+Con carácter general, el adjudicatario deberá prestar el servicio de forma coordinada con 
+la UNED, respetando sus políticas internas, calendarios y procedimientos de cambio, 
+controles de seguridad, normas de acceso a los sistemas, pautas de gestión documental y 
+criterios técnicos de aceptación. 
+3. Régimen de prestación de los servicios 
+Periodo 
+El plazo de duración inicial del contrato será de un año, a contar desde el 1 de enero de 
+2027 o desde el día siguiente a la formalización del contrato, si esta fuera posterior. El 
+contrato podrá prorrogarse por periodos anuales, hasta un máximo de cuatro años 
+adicionales. En consecuencia, la duración máxima del contrato, incluidas las posibles 
+prórrogas, será de cinco años. 
+Modalidad y ubicación 
+El servicio será prestado por la persona o personas adscritas a la ejecución, que deberán 
+contar con la cualificación y experiencia adecuadas a los entornos tecnológicos y 
+prestaciones descritos en el presente pliego. La prestación podrá realizarse de forma 
+remota utilizando medios electrónicos o telefónicos. 
+
+--- página 6 ---
+ 
+6 
+ 
+Cuando resulte necesario para reuniones, formación o actuaciones específicas, la UNED 
+podrá requerir la participación presencial de la persona o personas adscritas a la 
+ejecución, previa planificación. 
+Disponibilidad y horario de soporte  
+La plataforma institucional está concebida para prestar servicio de forma continuada, 24 
+horas al día y 365 días al año. Este carácter permanente del servicio no constituye un 
+compromiso de disponibilidad imputable al adjudicatario respecto de la infraestructura 
+que no administra. El alojamiento, la administración de servidores y sistema operativo, 
+las comunicaciones y las copias de seguridad de infraestructura corresponden a la UNED o 
+al proveedor de infraestructura que esta designe. El servicio de mantenimiento y soporte 
+objeto de este contrato se prestará en el horario ordinario indicado en el apartado 5.7, 
+sin perjuicio de las obligaciones de respuesta ante incidencias graves dentro de dicho 
+horario. 
+4. Situación actual y entorno tecnológico 
+La conectividad de la UNED con Internet se articula a través de su integración en la red 
+académica y de investigación RedIRIS-NOVA, lo que permite disponer de una 
+infraestructura de comunicaciones de alta capacidad para el acceso a servicios digitales, 
+plataformas institucionales y recursos tecnológicos externos. La estructura de la red 
+nacional y su conectividad con redes externas puede consultarse en la dirección 
+http://www.rediris.es/lared/ 
+La disponibilidad, capacidad y capilaridad de la red de comunicaciones de la UNED 
+facilitan el uso de plataformas software prestadas en modalidad remota, así como la 
+integración con servicios externos y sistemas corporativos de la Universidad. 
+La UNED dispone, asimismo, de un sistema de gestión de la investigación basado en 
+Universitas XXI, que permite gestionar información relativa al personal docente e 
+investigador, grupos, proyectos, contratos y ayudas a la investigación, desde su 
+convocatoria hasta su finalización. Adicionalmente, cuenta con un portal de investigación 
+basado en tecnología DialnetCRIS, concebido como punto de acceso a los resultados de la 
+actividad investigadora del personal investigador, incluyendo publicaciones científicas, 
+patentes, tesis dirigidas y otros resultados de investigación. Este portal permite presentar 
+de forma estructurada la producción científica y ofrecer una visión global del rendimiento 
+investigador de la institución. La UNED utiliza asimismo otros sistemas corporativos, como 
+FACe o DIR3, entre otros. 
+Las aplicaciones y servicios telemáticos de la UNED utilizan mecanismos de identificación 
+basados en credenciales institucionales, mediante identificador y contraseña, así como, 
+cuando procede, mediante certificado digital y sistema Clave 
+La UNED cuenta igualmente con una plataforma corporativa de colaboración basada en 
+soluciones de Microsoft, que facilita la creación de espacios de trabajo, comunicación y 
+coordinación, entre ellos Microsoft Teams. 
+
+--- página 7 ---
+ 
+7 
+ 
+La UNED dispone de una instalación institucional multirrevista basada en Open Journal 
+Systems, que aloja 41 revistas activas. La plataforma gestiona información y procesos 
+críticos, entre ellos números y artículos publicados, envíos en curso, revisiones por pares, 
+decisiones editoriales, usuarios y roles, plantillas de correo, metadatos, identificadores, 
+estadísticas, temas, plugins e integraciones. 
+La UNED dispone de entornos de producción y preproducción para la plataforma 
+institucional de revistas. En la fecha prevista de inicio del contrato, la instalación partirá 
+de Open Journal Systems (OJS) 3.5, versión a la que se encuentra actualmente 
+actualizando la UNED. La configuración técnica de partida se articula sobre los 
+componentes propios de OJS y de su infraestructura de alojamiento, con la siguiente 
+referencia funcional: 
+- Software: Open Journal Systems (OJS) 3.5, en la versión menor o de mantenimiento 
+que se encuentre implantada al inicio de la ejecución, con tema e interfaz 
+adaptados a las necesidades específicas de la UNED. 
+- Tecnología de aplicación: PHP y las extensiones, librerías y dependencias 
+requeridas por la versión de OJS implantada. 
+- Infraestructura de alojamiento: sistema operativo de servidor y servidor web 
+administrados con carácter general por la UNED o por el proveedor de 
+infraestructura que esta designe. La administración general de estos elementos 
+queda fuera del objeto del contrato, sin perjuicio de las actuaciones técnicas que 
+la UNED autorice al adjudicatario cuando resulten necesarias para el diagnóstico, 
+contención o resolución de incidencias directamente relacionadas con OJS o que 
+afecten a su disponibilidad, rendimiento o seguridad. Estas actuaciones podrán 
+comprender, cuando proceda y dentro del ámbito de los accesos autorizados, 
+ajustes de configuración, reinicio de servicios y otras medidas técnicas de 
+mitigación frente a tráfico abusivo, bots, ataques automatizados u otras amenazas 
+que afecten a la plataforma 
+- Servidor web: el configurado en la infraestructura institucional para servir OJS, 
+compatible con los requisitos de OJS 3.5 y de las versiones soportadas que se 
+implanten durante la vigencia. 
+- Base de datos: motor relacional compatible con OJS y con la configuración 
+institucional existente. Las actuaciones sobre datos, esquemas o consultas 
+vinculadas directamente a OJS se realizarán únicamente dentro del alcance 
+autorizado del contrato. 
+- Temas, plugins, integraciones y protocolos: los existentes en la instalación 
+institucional y, entre otros, los vinculados a OAI-PMH, DOI/Crossref, ORCID, DOAJ, 
+PN y los restantes servicios de interoperabilidad indicados en el apartado 6. 
+- Entornos: producción y preproducción. Las pruebas de parches, actualizaciones, 
+cambios de configuración, plugins, temas e integraciones se realizarán con 
+carácter previo en preproducción siempre que la naturaleza de la actuación lo 
+permita. 
+El entorno de preproducción se utilizará para reproducir de forma suficientemente 
+representativa la configuración de producción, realizar pruebas y validar las actuaciones 
+
+--- página 8 ---
+ 
+8 
+ 
+antes de su puesta en servicio. Para garantizar dicha representatividad, se realizarán, 
+cuando resulte necesario y previa coordinación con la UNED, las actualizaciones o 
+sincronizaciones de configuraciones, datos o contenidos entre los entornos de producción 
+y preproducción que resulten técnicamente adecuadas. Cuando estas actuaciones 
+impliquen datos o archivos procedentes de producción, deberán realizarse conforme a las 
+instrucciones de la UNED y a las obligaciones aplicables en materia de seguridad y 
+protección de datos.  
+El adjudicatario deberá disponer de un entorno propio de desarrollo o trabajo, bajo su 
+responsabilidad, en el que realizará inicialmente las configuraciones, parametrizaciones 
+y modificaciones, así como las pruebas técnicas necesarias antes de su despliegue en los 
+entornos de la UNED. Dicho entorno no formará parte de la infraestructura de la UNED y 
+no podrá contener datos personales, credenciales o información real de producción salvo 
+autorización expresa de la Universidad y con las medidas de seguridad que resulten 
+aplicables. 
+Una vez superadas satisfactoriamente las pruebas en el entorno de desarrollo, los cambios 
+se desplegarán en el entorno de preproducción de la UNED, donde se realizarán las pruebas 
+de integración, funcionales y de aceptación que correspondan. Solo tras su validación y 
+previa autorización de la UNED podrán desplegarse en producción. 
+Los servicios objeto del contrato deberán contemplar actuaciones sobre ambos entornos, 
+garantizando la seguridad, estabilidad y adecuada actualización técnica y funcional de la 
+plataforma dentro del ámbito de responsabilidad del adjudicatario. La versión OJS 3.5 
+constituye la línea de base técnica del contrato y no se configura como una migración 
+inicial a cargo de este expediente. Al comienzo del servicio se verificará la versión exacta 
+instalada y el estado de compatibilidad de temas, plugins e integraciones. Durante la 
+vigencia del contrato, la plataforma deberá mantenerse sobre una versión estable y con 
+soporte vigente de PKP. Las actualizaciones menores y mayores y los cambios de versión 
+principal que resulten necesarios para mantener dicho soporte estarán incluidos en la 
+parte fija del contrato. 
+5. Modelo de servicio y prestaciones requeridas 
+El adjudicatario será responsable de prestar el servicio de soporte, mantenimiento, 
+actualización y configuración de la plataforma institucional de revistas científicas durante 
+la vigencia del contrato. 
+El servicio se estructura en: 
+a) Una parte fija anual, destinada a garantizar el mantenimiento preventivo, correctivo y 
+adaptativo, el soporte técnico y funcional, la gestión y resolución de incidencias, la 
+supervisión preventiva, la aplicación de parches y correcciones, el mantenimiento de 
+compatibilidad de los componentes existentes, la documentación y seguimiento ordinarios 
+y las actualizaciones menores y mayores y los cambios de versión necesarios para 
+mantener OJS en una versión estable y con soporte vigente de PKP. 
+b) Una parte variable, integrada por una bolsa de horas de actuaciones de configuración 
+y parametrización no incluidas en el mantenimiento ordinario ni en las actualizaciones 
+
+--- página 9 ---
+ 
+9 
+ 
+cubiertas por la parte fija, y por una bolsa de horas de formación especializada dirigida al 
+PDI y al PTGAS de la UNED. 
+La inclusión de una actuación en la parte variable requerirá solicitud de la UNED, 
+estimación previa de horas, alcance y entregables, autorización expresa, ejecución 
+documentada y aceptación de los trabajos. No podrán imputarse a la parte variable 
+prestaciones que formen parte de la cuota fija. 
+5.1 Parte fija: mantenimiento preventivo, correctivo y adaptativo 
+La cuota fija comprenderá, al menos: 
+• El seguimiento periódico del estado de las versiones soportadas de OJS y de sus 
+principales componentes, así como de los avisos de seguridad, vulnerabilidades, 
+correcciones, nuevas versiones y recomendaciones publicadas por PKP y por los 
+responsables de dichos componentes. Este seguimiento deberá permitir identificar 
+con suficiente antelación las actuaciones necesarias para mantener la plataforma 
+segura, estable y en una versión con soporte vigente, informando a la UNED de 
+aquellas que requieran planificación o intervención. 
+• La plataforma deberá mantenerse en una versión estable de OJS con soporte 
+vigente de PKP, preferentemente la más reciente que resulte técnicamente 
+compatible con el entorno y con los requisitos del servicio, evitando versiones 
+obsoletas o sin soporte. Cuando no sea posible adoptar la versión más reciente, el 
+adjudicatario deberá justificarlo técnicamente y proponer un plan de 
+actualización. 
+• La revisión periódica de logs, tareas programadas, colas de correo, errores de 
+aplicación, rendimiento, configuración y procesos esenciales de OJS. 
+• La supervisión del estado y compatibilidad de temas, plugins, librerías, 
+dependencias, protocolos e integraciones existentes. 
+• La comprobación preventiva de formularios, flujos editoriales, funcionalidades 
+esenciales y servicios vinculados directamente a OJS. 
+• El diagnóstico y la corrección de incidencias de la capa de aplicación OJS y de su 
+configuración que afecten al funcionamiento de la plataforma. 
+• La aplicación de parches de seguridad, correcciones de errores y ajustes de 
+configuración necesarios para mantener la plataforma estable y segura. 
+• Las adaptaciones de temas, plugins, librerías, dependencias, configuraciones e 
+integraciones existentes que resulten necesarias para conservar la funcionalidad 
+ya disponible o mantener su compatibilidad. 
+• El mantenimiento preventivo, correctivo y adaptativo de la página principal del 
+Portal de Revistas Científicas de la UNED, concebida como punto de entrada 
+institucional y catálogo unificado de las revistas alojadas en OJS, incluyendo sus 
+contenidos, estructura, elementos gráficos, funcionalidades y configuraciones 
+existentes. 
+
+--- página 10 ---
+ 
+10 
+ 
+• La coordinación con la UNED en materia de copias de seguridad, restauración, 
+certificados, servidores, comunicaciones y seguridad cuando resulte necesaria para 
+ejecutar o validar actuaciones sobre OJS. 
+Todas las prestaciones anteriores se entienden incluidas en la cuota fija anual y no 
+consumirán horas de la parte variable, incluida su documentación ordinaria, pruebas y 
+seguimiento cuando formen parte del mantenimiento, corrección o actualización de la 
+plataforma. 
+5.2 Parte fija: soporte técnico y funcional, diagnóstico y gestión de 
+incidencias 
+El adjudicatario prestará soporte técnico y funcional en castellano mediante una 
+herramienta que permita el registro y seguimiento de las solicitudes. 
+La cuota fija comprenderá: 
+• La recepción, registro, clasificación y priorización de incidencias y consultas. 
+• El análisis, diagnóstico y seguimiento de los problemas comunicados. 
+• La identificación de la causa probable y de los componentes afectados. 
+• La adopción o propuesta de medidas de contención, corrección, recuperación o 
+reversión dentro del ámbito de OJS. 
+• La resolución de las incidencias que puedan corregirse mediante mantenimiento 
+preventivo, correctivo o adaptativo, parches, ajustes de configuración o 
+actuaciones incluidas en la cuota fija. 
+• La resolución de consultas funcionales ordinarias relativas a funcionalidades 
+existentes de OJS y la asistencia funcional a los equipos técnicos de la Biblioteca 
+y editoriales de las revistas en su utilización. 
+• El escalado documentado a PKP, proveedores o responsables de sistemas externos 
+cuando la causa o la solución dependa de terceros. 
+• Las reuniones ordinarias de coordinación y los informes periódicos previstos en el 
+contrato. 
+• La elaboración, cuando proceda, de una estimación previa de horas para aquellas 
+necesidades que constituyan una actuación de configuración y parametrización 
+imputable a la parte variable. 
+No podrá imputarse a la parte variable la resolución ordinaria de incidencias ni la 
+ejecución de correcciones, parches, actualizaciones, cambios de versión o adaptaciones 
+de compatibilidad incluidas en la parte fija. 
+5.3 Seguridad y actuaciones urgentes 
+Cuando se detecte una vulnerabilidad o incidencia de seguridad, el adjudicatario deberá: 
+
+--- página 11 ---
+ 
+11 
+ 
+• Informar a la UNED con la mayor brevedad posible. 
+• Analizar su gravedad, impacto y ámbito de afectación. 
+• Proponer y, cuando proceda dentro del ámbito de OJS, aplicar las medidas de 
+contención y corrección necesarias. 
+• Aplicar, con cargo a la parte fija, los parches de seguridad, correcciones y ajustes 
+de configuración de OJS necesarios para resolver o mitigar la incidencia. 
+• Realizar las pruebas necesarias en preproducción, siempre que la urgencia y la 
+naturaleza de la actuación lo permitan.  
+• Coordinar con la UNED la disponibilidad de copias de seguridad y los mecanismos 
+de reversión antes de cambios que puedan afectar a datos, configuraciones o 
+funcionamiento de la plataforma. 
+Cuando la solución exija actuaciones sobre servidores, sistema operativo, red, 
+almacenamiento u otros elementos de infraestructura ajenos al objeto del contrato, el 
+adjudicatario deberá documentar la necesidad y coordinarse con la unidad responsable de 
+la UNED. Solo cuando la necesidad constituya una actuación de configuración y 
+parametrización no incluida en la parte fija podrá tramitarse con cargo a la parte variable. 
+Los desarrollos de software a medida quedan fuera del objeto del contrato. 
+En los casos de urgencia, la autorización de cambios en producción podrá documentarse 
+mediante correo electrónico o a través de la herramienta de gestión de incidencias, sin 
+perjuicio de su posterior incorporación al informe de seguimiento. 
+5.4 Parches, correcciones, actualizaciones y cambios de versión 
+Forman parte de la cuota fija anual y no consumirán horas de la parte variable: 
+• Los parches de seguridad. 
+• Los parches y correcciones de errores de OJS y de los componentes vinculados 
+directamente a su funcionamiento. 
+• Las actualizaciones menores de OJS. 
+• Las actualizaciones mayores y los cambios de versión principal que resulten 
+necesarios para mantener la plataforma en una versión estable y con soporte 
+vigente de PKP. 
+• Las actualizaciones de temas, plugins, librerías y dependencias necesarias para 
+mantener su compatibilidad con la versión de OJS implantada. 
+• Las adaptaciones de temas, plugins, librerías, dependencias, configuraciones e 
+integraciones existentes que resulten estrictamente necesarias como consecuencia 
+de una actualización o cambio de versión. 
+
+--- página 12 ---
+ 
+12 
+ 
+• Las correcciones de configuraciones, base de datos, correo, tareas programadas, 
+formularios o flujos editoriales necesarias para conservar o recuperar la 
+funcionalidad existente. 
+• El análisis previo de compatibilidad y de impacto de la actuación. 
+• Las pruebas funcionales y técnicas en preproducción, siempre que la naturaleza de 
+la actuación lo permita.  
+• La comprobación previa de la existencia de mecanismos de copia de seguridad y 
+reversión adecuados, en coordinación con la UNED. 
+• La planificación y ejecución del despliegue en producción. 
+• La validación posterior a la puesta en producción y, cuando resulte necesario, la 
+reversión de la actuación. 
+• La documentación técnica y funcional de los cambios y la actualización del registro 
+de versiones, parches, configuraciones e integraciones afectadas. 
+• La parte fija comprenderá igualmente las pruebas y adaptaciones necesarias para 
+que las funcionalidades existentes continúen operativas tras una actualización o 
+cambio de versión. 
+• Antes de una actualización mayor o cambio de versión principal, el adjudicatario 
+deberá presentar a la UNED un plan de actuación que incluya compatibilidad de 
+componentes, riesgos, pruebas, estrategia de migración, validación, calendario y 
+plan de reversión. 
+• La puesta en producción requerirá la autorización expresa de la UNED y se realizará 
+en la ventana de cambio que esta determine. 
+• El adjudicatario deberá prever dentro de la cuota fija anual los recursos necesarios 
+para ejecutar estas actuaciones. La necesidad de una actualización o cambio de 
+versión no podrá condicionarse a la existencia de saldo en la bolsa de horas de 
+configuración y parametrización. 
+Solo podrán imputarse a la parte variable las actuaciones de configuración y 
+parametrización adicionales que, aun pudiendo realizarse aprovechando una 
+actualización, no sean necesarios para conservar la funcionalidad existente ni para 
+mantener OJS en una versión soportada. 
+5.5 Integraciones y protocolos 
+La cuota fija comprenderá la supervisión, soporte, diagnóstico y mantenimiento correctivo 
+y adaptativo de los protocolos, conectores e integraciones existentes en la plataforma 
+institucional. 
+Dentro de la cuota fija se incluyen, en particular: 
+• La corrección de incidencias técnicas de las integraciones existentes. 
+
+--- página 13 ---
+ 
+13 
+ 
+• Los ajustes de endpoints, credenciales, certificados, mappings o parámetros 
+necesarios para mantener operativa una integración existente, siempre que no 
+impliquen su rediseño sustancial. 
+• Las adaptaciones necesarias ante cambios menores de APIs, protocolos o servicios 
+externos cuando permitan conservar la funcionalidad ya disponible. 
+• Las adaptaciones de compatibilidad derivadas de actualizaciones o cambios de 
+versión de OJS incluidos en la parte fija. 
+• Las pruebas, documentación, despliegues y validaciones vinculados a las 
+actuaciones anteriores. 
+• Se imputarán a la parte variable únicamente la activación y configuración de 
+integraciones, conectores o protocolos ya disponibles para OJS que no estén 
+implantados, así como la reconfiguración de una integración existente cuando no 
+sea necesaria para conservar la funcionalidad ya disponible. El desarrollo de nuevas 
+integraciones, APIs o conectores a medida queda fuera del objeto del contrato. 
+5.6 Parte variable: bolsas de horas 
+La parte variable se ejecutará únicamente previa solicitud de la UNED, presentación por 
+el adjudicatario de una estimación de horas, alcance y entregables, autorización expresa 
+de la persona responsable del contrato, ejecución documentada y aceptación de los 
+trabajos realizados. 
+La parte variable estará integrada por: 
+• Una bolsa máxima de 30 horas anuales de formación especializada dirigida al PDI 
+y al PTGAS de la UNED. 
+• Una bolsa máxima de 70 horas anuales de actuaciones de configuración y 
+parametrización. 
+La estimación de horas tendrá carácter previo y deberá identificar, al menos, la necesidad 
+de la actuación, su alcance técnico, las tareas que se realizarán, los componentes 
+afectados, el número de horas previsto, los riesgos, las pruebas, la documentación y los 
+entregables correspondientes. 
+La autorización de la UNED podrá comprender la totalidad de las horas estimadas o 
+establecer un límite inferior. Cualquier desviación respecto de la estimación inicialmente 
+autorizada requerirá una nueva justificación y autorización expresa antes de continuar los 
+trabajos. 
+5.6.1 Bolsa de formación especializada 
+La bolsa de formación podrá destinarse a acciones dirigidas al PDI y al PTGAS de la UNED, 
+incluidos equipos editoriales, personas administradoras de la plataforma, personal 
+técnico, de gestión, y administración y servicio, personal bibliotecario u otros perfiles que 
+determine la Universidad. 
+
+--- página 14 ---
+ 
+14 
+ 
+Las acciones formativas podrán referirse, entre otras materias, a: 
+• Administración y configuración de OJS. 
+• Gestión de revistas, usuarios, roles, permisos y flujos editoriales. 
+• Procesos de envío, revisión, edición, corrección y publicación. 
+• Utilización de temas, plugins y funcionalidades disponibles en la plataforma. 
+• Uso de nuevas funcionalidades incorporadas durante la vigencia del contrato. 
+• Gestión de metadatos, identificadores, estadísticas, indexación, accesibilidad e 
+interoperabilidad. 
+• Formación asociada a la incorporación de nuevas revistas o a cambios relevantes 
+en los procesos de trabajo. 
+Cada acción formativa deberá quedar documentada mediante su programa, duración y 
+materiales. El precio unitario por hora de formación incluirá la preparación de la sesión, 
+los materiales necesarios y su impartición, sin facturación adicional por dichos conceptos. 
+Cuando la UNED lo solicite, la sesión podrá ser grabada para su utilización interna. 
+5.6.2 Bolsa de actuaciones de configuración y parametrización 
+La bolsa de actuaciones de configuración y parametrización se destinará exclusivamente 
+a trabajos no recurrentes sobre la plataforma ya implantada que no formen parte del 
+mantenimiento ordinario ni de las actualizaciones incluidas en la cuota fija. Estas 
+actuaciones se limitarán a configurar, parametrizar y adaptar los componentes existentes 
+o disponibles de OJS. No incluyen el desarrollo de software a medida ni la creación de 
+nuevas aplicaciones, módulos o funcionalidades que incrementen la capacidad de la 
+plataforma o prolonguen su vida útil, cuyo gasto tendría la naturaleza de inversión 
+(Capítulo 6). Podrá comprender, entre otras, las siguientes prestaciones: 
+• Instalación, configuración y adaptación de plugins y temas disponibles para OJS, y 
+elaboración de scripts de apoyo a la configuración o a la carga de datos. 
+• Activación y configuración de integraciones, conectores o protocolos de 
+intercambio de información ya disponibles para OJS (como ORCID, Crossref, DOAJ, 
+OAI-PMH u OpenAIRE). 
+• Reconfiguración de integraciones existentes no necesaria para conservar la 
+funcionalidad ya disponible. 
+• Ajuste y parametrización del tema y de las plantillas existentes. 
+• Configuración de formularios, flujos de trabajo y procesos editoriales con las 
+herramientas de OJS. 
+• Parametrización de informes, estadísticas, exportaciones o explotaciones de datos 
+con las herramientas de la plataforma. 
+
+--- página 15 ---
+ 
+15 
+ 
+• Mejoras de accesibilidad, usabilidad o interoperabilidad sobre la funcionalidad 
+existente que excedan de las correcciones o adaptaciones incluidas en la cuota 
+fija. 
+• Incorporación, configuración, validación y puesta en producción de nuevas revistas 
+científicas promovidas o publicadas por la UNED. 
+• Migración de revistas, datos o contenidos desde otras instalaciones o plataformas, 
+cuando no derive de un cambio de versión de OJS incluido en la cuota fija. 
+• Transformaciones de datos o metadatos no necesarias para el mantenimiento, 
+corrección o actualización de la plataforma. 
+• Otras configuraciones o parametrizaciones de la plataforma solicitadas 
+expresamente por la UNED. 
+• Las pruebas, documentación, despliegues y validaciones directamente vinculados 
+a las actuaciones variables autorizadas. 
+• No podrán imputarse a esta bolsa los parches, correcciones, actualizaciones 
+menores o mayores, cambios de versión ni las adaptaciones de compatibilidad 
+necesarias para conservar la funcionalidad existente, por estar incluidos en la 
+cuota fija. 
+• Otras actuaciones de configuración y parametrización no recurrentes directamente 
+vinculadas a OJS y comprendidas dentro del objeto del contrato. 
+5.6.3 Incorporación de nuevas revistas 
+La bolsa podrá destinarse a la incorporación de nuevas revistas científicas a la plataforma 
+institucional OJS durante la vigencia del contrato. 
+La incorporación de una nueva revista podrá comprender, según las necesidades indicadas 
+por la UNED: 
+• Creación y alta de la revista en la instalación multirrevista de OJS. 
+• Configuración de sus datos generales, identidad, idioma o idiomas y políticas 
+editoriales. 
+• Configuración de secciones, roles, permisos, usuarios y equipos editoriales. 
+• Configuración de los flujos de envío, revisión, edición, corrección y publicación. 
+• Configuración y adaptación de plantillas de correo y notificaciones. 
+• Aplicación o adaptación del tema visual institucional y de los elementos gráficos 
+facilitados por la UNED. 
+• Configuración de plugins, metadatos, identificadores persistentes, estadísticas, 
+indexación y sistemas de preservación o difusión. 
+
+--- página 16 ---
+ 
+16 
+ 
+• Configuración de integraciones, APIs y protocolos utilizados por la plataforma 
+institucional. 
+• Creación o adaptación de páginas informativas, avisos legales, políticas de 
+privacidad y mecanismos de gestión de cookies. 
+• Carga inicial de configuraciones o contenidos. 
+• Pruebas funcionales, revisión de accesibilidad, validación, documentación y puesta 
+en producción. 
+Cuando la revista ya exista en otra plataforma o instalación, la actuación podrá incluir la 
+migración de números, artículos, archivos, galeradas, usuarios, metadatos, 
+configuraciones, estadísticas y procesos editoriales, en la medida en que resulte 
+técnicamente viable y haya sido previamente autorizada por la UNED. 
+La estimación deberá diferenciar entre la creación de una revista mediante la reutilización 
+de configuraciones y modelos existentes y aquellas incorporaciones que requieran 
+personalizaciones, configuraciones o integraciones específicas o migración de 
+información. 
+Una vez finalizada la implantación, superadas las pruebas y aceptada la revista por la 
+UNED, su mantenimiento, supervisión, soporte, diagnóstico ordinario y actualizaciones 
+quedarán incluidos en la parte fija del contrato. Las posteriores actuaciones solo se 
+imputarán a la bolsa de configuración y parametrización cuando constituyan nuevas 
+actuaciones de este tipo no cubiertas por la parte fija. 
+5.6.4 Condiciones de utilización de las bolsas 
+Las horas previstas para cada anualidad constituyen límites máximos y no implican 
+obligación de consumo íntegro por parte de la UNED. 
+Únicamente se abonarán las horas: 
+• Previamente estimadas y autorizadas. 
+• Efectivamente ejecutadas. 
+• Registradas en los correspondientes partes de trabajo. 
+• Documentadas mediante la descripción de las tareas realizadas y los resultados 
+obtenidos. 
+• Aceptadas expresamente por la persona responsable del contrato. 
+Los partes de trabajo deberán indicar, al menos, la fecha de realización, la actuación 
+autorizada, el personal interviniente, las horas empleadas, las tareas ejecutadas, los 
+componentes afectados y los entregables generados. 
+Las horas no consumidas durante una anualidad no se acumularán a la anualidad siguiente. 
+No podrán imputarse a la parte variable: 
+
+--- página 17 ---
+ 
+17 
+ 
+• La subsanación de errores o daños imputables al adjudicatario. 
+• La repetición de trabajos incorrectamente ejecutados. 
+• Las actuaciones cubiertas por el plazo de garantía. 
+• Los tiempos destinados al aprendizaje, formación interna o adaptación de las 
+personas adscritas por el adjudicatario a la ejecución del contrato. 
+• La corrección de incumplimientos contractuales o de los niveles de servicio. 
+• La recepción, registro, clasificación, diagnóstico inicial y seguimiento ordinario de 
+incidencias. 
+• Las reuniones, informes y tareas de coordinación incluidas en la cuota fija. 
+• Asimismo, quedan incluidas en la cuota fija la preparación de estimaciones previas 
+y las actuaciones de mantenimiento, actualización y compatibilidad que no 
+constituyan actuaciones de configuración y parametrización previamente 
+autorizadas. 
+5.7 Soporte técnico especializado e incidencias 
+El adjudicatario proporcionará soporte funcional y técnico en castellano para la resolución 
+de consultas e incidencias relativas a la administración y utilización de OJS, análisis de 
+errores, configuración, estadísticas, procesos editoriales e integraciones existentes. El 
+soporte ordinario y la resolución de incidencias comprendidas en el mantenimiento 
+preventivo, correctivo o adaptativo se consideran incluidos en la cuota fija. 
+El adjudicatario deberá disponer, como mínimo, de los siguientes canales: 
+- Correo electrónico o herramienta web de soporte con registro y seguimiento de 
+solicitudes. 
+- Canal telefónico o equivalente para incidencias críticas durante el horario de 
+soporte. 
+- Reuniones por videoconferencia cuando la complejidad técnica o funcional lo 
+requiera. 
+No se establece un porcentaje general de disponibilidad de la plataforma imputable al 
+adjudicatario, al corresponder a la UNED o a los proveedores que esta determine la 
+administración general de la infraestructura de alojamiento, sistema operativo, 
+comunicaciones, almacenamiento y copias de seguridad de infraestructura. 
+Sin perjuicio de lo anterior, el adjudicatario deberá atender y colaborar en la resolución 
+de las incidencias que afecten a la disponibilidad, estabilidad o rendimiento de OJS dentro 
+del ámbito de sus responsabilidades y accesos autorizados. Se incluyen, entre otras, las 
+actuaciones de diagnóstico, contención y corrección relacionadas con la aplicación, su 
+configuración, base de datos, plugins, temas, integraciones y otros componentes 
+directamente vinculados a OJS, así como las actuaciones necesarias para mitigar 
+comportamientos anómalos, tráfico abusivo o ataques automatizados cuando puedan 
+abordarse dentro de dicho ámbito. 
+
+--- página 18 ---
+ 
+18 
+ 
+Cuando la solución requiera actuaciones sobre elementos de infraestructura cuya 
+administración corresponda a la UNED, el adjudicatario deberá identificar la causa 
+probable, facilitar la información técnica necesaria y coordinarse con la unidad 
+responsable para su resolución.  
+El horario ordinario de soporte será de lunes a viernes, de 9:00 a 17:00 horas, hora 
+peninsular española, excepto festivos aplicables en el municipio de Madrid. Todos los 
+plazos de respuesta, diagnóstico y propuesta establecidos en este apartado se computarán 
+exclusivamente dentro de dicho horario de soporte. Las incidencias comunicadas fuera de 
+este horario se entenderán recibidas al inicio de la siguiente jornada de soporte. 
+Las incidencias se clasificarán como graves y leves: 
+• Incidencia grave: aquella que impida totalmente la prestación del servicio, 
+comprometa de forma relevante la seguridad de la plataforma o afecte de manera 
+generalizada a la publicación o gestión editorial. El tiempo máximo para la primera 
+respuesta será de una hora de soporte y el tiempo máximo para realizar el 
+diagnóstico inicial, proponer medidas de contención y, cuando proceda, presentar 
+una estimación de la actuación técnica será de cuatro horas de soporte. 
+• Incidencia leve: aquella que afecte a una o varias funcionalidades sin impedir la 
+continuidad general del servicio. El tiempo máximo de primera respuesta será de 
+ocho horas de soporte y el tiempo máximo para realizar el diagnóstico y presentar 
+la propuesta de actuación será de veinticuatro horas de soporte. 
+Mejoras de los niveles de servicio: los plazos anteriores constituyen máximos obligatorios. 
+Si la oferta adjudicataria incluye reducciones de los tiempos máximos de primera 
+respuesta y diagnóstico valoradas automáticamente conforme al PCAP, se aplicarán 
+durante toda la ejecución los tiempos inferiores efectivamente ofertados, para las 
+categorías de incidencia y los conceptos expresamente comprendidos en la mejora. El 
+adjudicatario deberá registrar en el sistema de incidencias la fecha y hora de recepción, 
+primera respuesta, diagnóstico o propuesta y cierre, permitiendo verificar los plazos en 
+horas de soporte y su cumplimiento en los informes mensuales. Las reducciones ofertadas 
+no modificarán el horario ordinario de soporte ni crearán una obligación de atención fuera 
+de dicho horario. 
+Cuando la incidencia pueda resolverse mediante una actuación incluida en la parte fija, 
+el adjudicatario procederá a su resolución sin imputación alguna a la parte variable. 
+Cuando la resolución definitiva no pueda completarse dentro del plazo máximo de 
+diagnóstico y propuesta, el adjudicatario deberá comunicar dentro de dicho plazo el 
+diagnóstico, las medidas de contención que procedan, la actuación prevista y una 
+estimación razonable del plazo de resolución, manteniendo informada a la UNED hasta el 
+cierre de la incidencia. 
+Cuando una necesidad comunicada a través del soporte requiera una actuación de 
+configuración y parametrización no incluida en la parte fija, el plazo de ejecución de 
+dicha actuación comenzará a computarse desde que concurran conjuntamente la 
+autorización expresa de la UNED, la aprobación del número máximo de horas, la 
+determinación del alcance y entregables, la disponibilidad de los accesos necesarios y la 
+confirmación del calendario de ejecución. 
+
+--- página 19 ---
+ 
+19 
+ 
+La solicitud de soporte técnico para la resolución de incidencias se realizará mediante 
+cualquier medio que permita tener constancia de esta: correo electrónico o página web 
+de soporte, en su caso, así como un número de teléfono de atención a incidencias del 
+sistema. Cada solicitud generará una incidencia numerada que permita su seguimiento. 
+Cuando la resolución definitiva dependa de actuaciones de terceros, de la comunidad OJS, 
+de proveedores externos, de la infraestructura de la UNED o de decisiones funcionales 
+pendientes, el adjudicatario deberá documentar la causa, proponer medidas de 
+contención y mantener informado al responsable del contrato. Estos supuestos no eximirán 
+de la obligación de respuesta, diagnóstico, seguimiento y propuesta de solución. 
+6. Requisitos funcionales, de diseño, metadatos e 
+interoperabilidad 
+El adjudicatario deberá mantener y actualizar la plataforma OJS de revistas de acuerdo 
+con los estándares y buenas prácticas aplicables a las plataformas de revistas científicas, 
+la ciencia abierta y la comunicación digital. Las actuaciones técnicas deberán facilitar la 
+localización, accesibilidad, interoperabilidad y reutilización de los contenidos. 
+El servicio deberá atender, al menos, los siguientes ámbitos: 
+ 
+Ámbito Requisito técnico  
+Identidad y diseño Mantener la identidad visual institucional, la presentación homogénea de 
+las revistas y el carácter responsive del portal. 
+Avisos legales y 
+cookies 
+Mantener operativos y actualizados los avisos legales, la política de 
+privacidad y los mecanismos de información o consentimiento que 
+determine la UNED. 
+Flujos editoriales Preservar y mejorar los procesos de envío, revisión por pares, edición, 
+publicación, notificación y gestión de roles. 
+Metadatos Mantener la calidad y exposición de metadatos, esquemas, vocabularios, 
+citas, licencias y datos necesarios para indexación y evaluación. 
+Interoperabilidad Mantener, cuando estén configurados, OAI-PMH, APIs, DOI, ORCID, Crossref, 
+DataCite, DOAJ, PN, Dialnet, DialnetCRIS, Google Scholar, SWORD y otras 
+integraciones determinadas por la UNED. 
+Accesibilidad Aplicar el Real Decreto 1112/2018 y la UNE-EN 301 549:2022, y corregir 
+incidencias de accesibilidad dentro del alcance del contrato. 
+Preservación y 
+exportación 
+Mantener mecanismos de exportación, copia, recuperación y, cuando 
+proceda, preservación digital o integración con servicios de preservación. 
+Estadísticas Mantener la recogida y consulta de estadísticas y facilitar extracciones o 
+informes autorizados por la UNED. 
+7. Adscripción de medios personales y materiales 
+Se exige a los licitadores un compromiso de adscripción de los medios personales y 
+materiales suficientes para la correcta ejecución del contrato, al amparo del artículo 76 
+de la Ley 9/2017, de Contratos del Sector Público. La exigencia se refiere a la suficiencia 
+y cualificación de los medios y no presupone una forma jurídica determinada, una 
+estructura empresarial concreta ni un número mínimo de personas. 
+
+--- página 20 ---
+ 
+20 
+ 
+Los medios personales adscritos deberán disponer de conocimientos y experiencia 
+suficientes en la administración, configuración, mantenimiento, soporte, actualización e 
+integración de entornos OJS y de sus componentes asociados, incluyendo, entre otros, OJS 
+3.5 y versiones posteriores soportadas, PHP, bases de datos relacionales compatibles con 
+OJS, servidores web, HTML, CSS, JavaScript, control de versiones, flujos editoriales, 
+desarrollo o adaptación de plugins y temas, APIs de OJS, metadatos, OAI-PMH, 
+DOI/Crossref, ORCID, accesibilidad y herramientas de despliegue utilizadas por la versión 
+implantada. 
+Podrán concurrir empresarios individuales que reúnan la capacidad, solvencia y demás 
+requisitos exigidos. El adjudicatario deberá designar una persona responsable o 
+coordinadora técnica del servicio, con la experiencia mínima establecida en el PCAP, que 
+actuará como interlocutora principal ante la UNED y asumirá la coordinación y supervisión 
+general de la ejecución. 
+Cuando el adjudicatario sea un empresario individual y ejecute directamente las 
+prestaciones, podrá asumir simultáneamente las funciones de coordinación técnica y de 
+ejecución, sin obligación de adscribir personal adicional salvo que resulte necesario para 
+cumplir las prestaciones y niveles de servicio establecidos. Cuando intervengan varias 
+personas, la persona coordinadora podrá distribuir entre ellas las distintas prestaciones 
+en función de su especialización y no será necesario que ejecute personalmente todas 
+las actuaciones, siempre que las personas intervinientes dispongan de los conocimientos 
+y capacidades adecuados a las tareas que tengan encomendadas. 
+El adjudicatario deberá adscribir asimismo los medios materiales suficientes para 
+cumplir los plazos y asegurar el buen desarrollo del contrato. Serán de su cargo los 
+equipos informáticos, herramientas y licencias de software que resulten necesarios para 
+las personas adscritas a la ejecución, salvo los accesos, sistemas o recursos que deban 
+ser proporcionados expresamente por la UNED. 
+8. Organización, dirección y seguimiento del servicio 
+Se atenderá a la siguiente organización de seguimiento del servicio: 
+8.1 Responsables e interlocución 
+La UNED designará una persona responsable del contrato y, en su caso, interlocutores 
+funcionales y técnicos. El adjudicatario designará la persona responsable o coordinadora 
+técnica prevista en el apartado 7, que actuará como interlocutora principal ante la UNED 
+y coordinará las actuaciones, incidencias, entregables, informes y reuniones. Cuando el 
+adjudicatario sea un empresario individual que ejecute directamente el servicio, podrá 
+asumir personalmente esta función. 
+La dirección funcional, validación, priorización y aceptación de los trabajos corresponderá 
+en todo caso a la UNED. El adjudicatario no podrá introducir cambios en producción sin 
+autorización expresa de la Universidad. 
+
+--- página 21 ---
+ 
+21 
+ 
+8.2 Reuniones e informes 
+Se celebrará una reunión de arranque al inicio del contrato. Durante la ejecución se 
+celebrarán reuniones de seguimiento con periodicidad mensual, salvo que la UNED 
+determine una periodicidad distinta por razones de necesidad del servicio. Dichas 
+reuniones podrán celebrarse por videoconferencia. 
+En las reuniones se revisarán, al menos, el estado de incidencias, actuaciones ejecutadas, 
+planificación de cambios, consumo de horas, riesgos, actualizaciones, documentación, 
+cumplimiento de niveles de servicio y propuestas de mejora. 
+El adjudicatario proporcionará en las reuniones de seguimiento un informe de las tareas 
+realizadas durante el periodo, identificando, cuando resulte relevante, la persona o 
+personas intervinientes, así como la documentación actualizada y pormenorizada de las 
+actuaciones ejecutadas. 
+8.3 Informes de seguimiento 
+El adjudicatario deberá remitir a la UNED un informe mensual de seguimiento, con 
+carácter previo a la reunión periódica correspondiente o en la fecha que determine la 
+Universidad. Dicho informe deberá incluir, al menos, la actividad realizada durante el 
+periodo, la relación de incidencias abiertas, cerradas y pendientes, su clasificación por 
+prioridad, los tiempos de respuesta y resolución, el grado de cumplimiento de los acuerdos 
+de nivel de servicio, las actuaciones preventivas, correctivas y adaptativas y las de 
+configuración y parametrización ejecutadas, el estado de consumo de la bolsa de horas, 
+los trabajos previstos para el periodo siguiente, los riesgos detectados y las propuestas de 
+mejora. Asimismo, deberá mantenerse actualizado el registro de versiones, parches, 
+configuraciones, despliegues e integraciones afectadas por las actuaciones realizadas. 
+El informe mensual identificará separadamente, cuando existan, los tiempos máximos 
+mejorados ofertados y su cumplimiento por cada tipología de incidencia; las horas de 
+formación correspondientes a la bolsa ordinaria y las horas de formación adicionales 
+ofertadas sin coste; y las actuaciones de configuración y parametrización sujetas al plazo 
+de garantía ofertado, con indicación de fechas de aceptación y vencimiento. 
+9. Formación y transferencia de conocimiento 
+El adjudicatario impartirá la formación solicitada por la UNED con cargo a la bolsa anual 
+máxima de 30 horas, al precio unitario ofertado y dentro del límite contractual. Las 
+acciones podrán dirigirse al PDI y al PTGAS de la UNED, incluidos equipos editoriales, 
+personas administradoras de la plataforma, personal técnico, de gestión, bibliotecario u 
+otros perfiles que determine la Universidad. 
+Si la oferta adjudicataria incluye horas adicionales de formación especializada sin coste 
+para la UNED, valoradas conforme al PCAP, estas horas serán complementarias de la bolsa 
+máxima ordinaria de 30 horas anuales. Se impartirán únicamente a solicitud de la 
+Universidad, con las mismas exigencias de preparación, materiales, impartición, 
+documentación y aceptación que la formación ordinaria, sin precio adicional ni reducción 
+de las horas de la bolsa contratada. Su número máximo anual y las condiciones de 
+
+--- página 22 ---
+ 
+22 
+ 
+exigibilidad serán los comprometidos en la oferta y recogidos en el PCAP; las horas 
+adicionales no solicitadas no generarán derecho de compensación ni se trasladarán 
+automáticamente a anualidades posteriores. 
+La formación se realizará preferentemente mediante videoconferencia, sin perjuicio de 
+sesiones presenciales cuando sean autorizadas. Deberá incluir programa, objetivos, 
+materiales editables, relación de asistentes y resolución de dudas. Cuando la UNED lo 
+solicite, las sesiones serán grabadas y el adjudicatario emitirá certificados de asistencia. 
+Las explicaciones breves, la resolución de consultas funcionales y la transferencia de 
+conocimiento directamente necesarias para documentar una actuación incluida en la 
+cuota fija no podrán facturarse como formación adicional. Las sesiones formativas 
+estructuradas o solicitadas expresamente por la UNED se imputarán a la bolsa de 
+formación. 
+10. Documentación, entregables, propiedad intelectual y 
+derechos de uso 
+La documentación constituye una parte esencial del servicio. El adjudicatario deberá 
+mantenerla actualizada y entregarla en formato editable, reutilizable y por medios 
+electrónicos. La documentación deberá ser suficiente para que la UNED pueda conocer, 
+explotar, mantener, revisar y actualizar la plataforma institucional de revistas científicas 
+sin dependencia técnica indebida del adjudicatario. 
+Las configuraciones, scripts, parametrizaciones, documentación, informes, manuales, 
+adaptaciones y demás entregables generados específicamente para la UNED durante la 
+ejecución del contrato deberán ponerse a disposición de la Universidad en formato 
+editable y reutilizable. 
+El adjudicatario deberá elaborar y mantener actualizados los entregables necesarios para 
+la correcta puesta en marcha, seguimiento, documentación y finalización del servicio. 
+Estos entregables incluirán, al menos, la planificación inicial del servicio, el informe de 
+situación de la plataforma, los informes periódicos de actividad, el registro de cambios, 
+la documentación técnica y funcional, el material formativo que resulte necesario y el 
+plan de devolución al término del contrato, de forma que la UNED disponga en todo 
+momento de información suficiente sobre el estado de la plataforma institucional de 
+revistas científicas, las actuaciones realizadas, las incidencias gestionadas, las horas 
+consumidas y las tareas pendientes o transferibles. 
+La UNED dispondrá de los derechos de uso, modificación, reproducción, adaptación y 
+mantenimiento necesarios para explotar los entregables en el marco de la plataforma 
+institucional de revistas científicas. Estas facultades se ejercerán sin perjuicio de las 
+licencias de software libre aplicables a OJS y a sus componentes. Cuando un plugin, tema, 
+parche, script o adaptación constituya obra derivada de OJS o de otro componente sujeto 
+a licencia libre, se entregará a la UNED bajo la licencia que corresponda, conservando los 
+avisos de copyright y licencia. El adjudicatario garantizará que los trabajos entregados no 
+vulneran derechos de terceros. 
+
+--- página 23 ---
+ 
+23 
+ 
+11. Plan de inicio, transición y devolución del servicio 
+11.1 Inicio del servicio 
+Durante el primer mes de ejecución, el adjudicatario deberá completar la fase de 
+arranque del servicio, incluida en la cuota fija y sin imputación a la bolsa de horas. 
+Comprenderá la recopilación documental, identificación de interlocutores, acceso 
+controlado a entornos, revisión de arquitectura, verificación de la versión exacta de OJS 
+3.5 instalada y del estado de compatibilidad de temas, plugins e integraciones, revisión 
+de incidencias abiertas, validación de canales de soporte, calendario de reuniones e 
+informe inicial de situación. 
+11.2 Devolución del servicio 
+Al finalizar el contrato, cualquiera que sea su causa, el adjudicatario deberá colaborar 
+con la UNED para garantizar la continuidad de la plataforma institucional de revistas 
+científicas y la transferencia ordenada del conocimiento. El plan de devolución tendrá una 
+duración máxima orientativa de cuatro semanas, salvo que la UNED establezca otra 
+planificación. Las actuaciones comprendidas en esta fase —entrega de documentación 
+técnica y funcional actualizada, scripts, configuraciones, parametrizaciones y registros de 
+cambios, relación de incidencias abiertas, tareas pendientes, riesgos y recomendaciones, 
+y soporte a la transición— están incluidas en la cuota fija y no podrán imputarse a la bolsa 
+de horas ni generar facturación adicional. 
+- Entrega de documentación técnica y funcional actualizada. 
+- Entrega de scripts, configuraciones, parametrizaciones y registros de cambios 
+generados para la UNED. 
+- Relación de incidencias abiertas, tareas pendientes, riesgos y recomendaciones. 
+- Soporte a la transición. 
+12. Exclusiones y delimitación entre parte fija y variable 
+Quedan excluidas del objeto del contrato, salvo que se trate de actuaciones de 
+configuración y parametrización expresamente comprendidas en la parte variable y 
+previamente autorizadas por la UNED, las siguientes prestaciones: 
+• El alojamiento y la administración general de servidores, sistema operativo, 
+redes, comunicaciones, almacenamiento y copias de seguridad de 
+infraestructura, salvo las actuaciones expresamente autorizadas que estén 
+directamente vinculadas a OJS y comprendidas en el objeto del contrato. 
+• La edición científica, corrección de textos, maquetación de artículos o 
+realización de tareas propias de los equipos editoriales. 
+• La catalogación manual de contenidos, salvo automatizaciones o apoyos 
+técnicos autorizados. 
+• El desarrollo de software a medida, incluida la creación de nuevas aplicaciones, 
+módulos, funcionalidades, APIs o integraciones, cuyo gasto tendría la 
+naturaleza de inversión (Capítulo 6). 
+
+--- página 24 ---
+ 
+24 
+ 
+• La adquisición de licencias, servicios de terceros o infraestructura no incluidos 
+expresamente. 
+• Las actuaciones ajenas a la plataforma de revistas o que impliquen el ejercicio 
+de funciones propias de la UNED. 
+A los efectos oportunos, se hace constar que la presente contratación no conlleva 
+obligación de subrogación de personal, al no existir personal de contratistas anteriores 
+adscrito al servicio que deba ser objeto de subrogación. La ejecución del contrato no 
+supondrá, en ningún caso, la sustitución de personal de la UNED ni la asunción por el 
+adjudicatario de funciones propias o reservadas a la Universidad. 
+13. Penalizaciones y efectos del incumplimiento 
+El incumplimiento de los acuerdos de nivel de servicio, de los plazos de entrega y de las 
+restantes obligaciones establecidas en este pliego dará lugar, cuando proceda, a la 
+imposición de las penalidades previstas en el apartado correspondiente del Cuadro 
+Resumen del Pliego de Cláusulas Administrativas Particulares, al que se remite 
+íntegramente en cuanto a cuantías, base de cálculo, límites, procedimiento y efectos. En 
+todo caso, el adjudicatario deberá aportar evidencias suficientes para justificar las 
+demoras no imputables a su actuación. 
+A efectos técnicos, se consideran conductas susceptibles de penalización, entre otras: 
+- Incumplir, por causa imputable al adjudicatario, los tiempos máximos de respuesta, 
+diagnóstico o propuesta exigibles, incluidos los plazos inferiores que, en su caso, 
+se hayan comprometido en la oferta adjudicataria como mejora de los niveles de 
+servicio. 
+- No registrar adecuadamente incidencias, actuaciones o cambios. 
+- Ejecutar cambios en producción sin autorización de la UNED. 
+- No entregar la documentación mínima exigida para la aceptación de trabajos. 
+- No mantener la confidencialidad o incumplir medidas de seguridad aplicables. 
+- No colaborar en la fase de devolución del servicio.  
+- Incumplir el plazo de ejecución expresamente autorizado por la UNED para una 
+actuación variable, cuando la demora sea imputable al adjudicatario. 
+14. Garantía de los trabajos 
+Las actuaciones de configuración y parametrización y las adaptaciones o configuraciones 
+específicamente entregadas y aceptadas por la UNED contarán con una garantía mínima 
+obligatoria de seis meses desde su aceptación. Si la oferta adjudicataria incluye una 
+ampliación de este plazo valorada automáticamente conforme al PCAP, el plazo total 
+ofertado será vinculante respecto de dichas actuaciones. La persona responsable del 
+contrato mantendrá un registro de trabajos aceptados y sus periodos de garantía. Durante 
+el plazo aplicable el adjudicatario corregirá sin coste adicional los defectos, errores o 
+disfunciones imputables a los trabajos realizados. La garantía no supone una obligación 
+adicional de mantenimiento al margen de la cuota fija mientras esté vigente el contrato. 
+
+--- página 25 ---
+ 
+25 
+ 
+La garantía no cubrirá incidencias derivadas de cambios efectuados por terceros sin 
+intervención del adjudicatario, modificaciones de infraestructura ajenas al contrato, 
+errores de uso no imputables al adjudicatario o causas de fuerza mayor, sin perjuicio del 
+deber de colaboración y diagnóstico. 
+15. Seguridad, confidencialidad y protección de datos 
+El adjudicatario queda obligado a mantener absoluta confidencialidad y reserva sobre la 
+información y los datos a los que acceda con ocasión de la ejecución del contrato, 
+especialmente los datos personales de autores, revisores, editores, usuarios registrados y 
+personal de la UNED. La información únicamente podrá utilizarse para las finalidades 
+vinculadas al objeto del contrato y conforme a las instrucciones de la UNED. 
+Cuando la ejecución implique acceso a datos personales por cuenta de la UNED, el 
+adjudicatario actuará como encargado del tratamiento y quedará sujeto al 
+correspondiente contrato de encargo de tratamiento previsto en el PCAP y formalizado 
+conforme al artículo 28.3 del Reglamento (UE) 2016/679. Los accesos a los sistemas se 
+realizarán mediante cuentas nominales o mecanismos autorizados por la UNED y conforme 
+al principio de mínimo privilegio. El adjudicatario deberá aplicar las medidas de seguridad 
+establecidas, mantener el deber de confidencialidad, limitar el acceso a las personas 
+autorizadas y comunicar sin dilación cualquier incidente o violación de seguridad conforme 
+al procedimiento que determine la UNED. 
+A la finalización del servicio, el adjudicatario devolverá o suprimirá, según determine la 
+UNED, los datos personales, credenciales, copias de información y documentación interna 
+a los que hubiera tenido acceso, dejando constancia documental cuando proceda y sin 
+conservar copias salvo obligación legal. Asimismo, cumplirá las medidas que resulten 
+aplicables del Esquema Nacional de Seguridad, aprobado por Real Decreto 311/2022, y del 
+Esquema Nacional de Interoperabilidad, regulado por el Real Decreto 4/2010, en el ámbito 
+de las prestaciones objeto del contrato. 
+En Madrid, a fecha de la firma electrónica  
+ 
+ 
+ 
+ 
+ 
+Javier Sanz Gozalo  
+ Vicerrector de Investigación, Transferencia y Divulgación Científica 
+ 
+ 
+
+--- página 26 ---
+ 
+26 
+ 
+ 
+Anexo 
+Listado de revistas científicas de la UNED 
+ 
+Nº Revista Área temática 
+1 Acción Psicológica Psicología 
+2 Aldaba Humanidades 
+3 Comunitania Trabajo Social 
+4 Educación XX1 Educación 
+5 ELIA Filología 
+6 Empiria Políticas y Sociología 
+7 ÉNDOXA Filosofía 
+8 Epos Filología 
+9 Espacio Tiempo y Forma. Serie I, Prehistoria y 
+Arqueología 
+Geografía e Historia 
+10 Espacio Tiempo y Forma. Serie II, Historia Antigua Geografía e Historia 
+11 Espacio Tiempo y Forma. Serie III, Historia Medieval Geografía e Historia 
+12 Espacio Tiempo y Forma. Serie IV, Historia Moderna Geografía e Historia 
+13 Espacio Tiempo y Forma. Serie V, Historia 
+Contemporánea 
+Geografía e Historia 
+14 Espacio Tiempo y Forma. Serie VI, Geografía Geografía e Historia 
+15 Espacio Tiempo y Forma. Serie VII, Historia del Arte Geografía e Historia 
+16 Historia del Presente Geografía e Historia 
+17 Historia y Memoria de la Educación Educación 
+18 Investigaciones Fenomenológicas Filosofía 
+19 Pi-InnovaMath Ciencias e Ingeniería 
+20 Revista de Derecho de la UNED (RDUNED) Derecho 
+21 Revista de Derecho de la Unión Europea Derecho 
+22 Revista de Derecho Penal y Criminología Derecho 
+23 Revista de Derecho Político Derecho 
+24 Revista de Escritoras Ibéricas Filología 
+25 Revista Estudios Institucionales Derecho 
+26 Revista de Evaluación de Programas y Políticas 
+Públicas 
+Economía 
+27 Revista de Gobierno Administración y Políticas de 
+Salud 
+Ciencias de la Salud 
+28 Revista de Humanidades Humanidades 
+29 Revista de Humanidades Digitales Humanidades 
+30 Revista de lenguas y literaturas catalana, gallega y 
+vasca 
+Filología 
+31 Revista de Psicopatología y Psicología Clínica Ciencias de la Salud 
+32 Revista de Psicoterapia Ciencias de la Salud 
+33 Revista Española de Educación Comparada Educación 
+34 Revista Española de Orientación y Psicopedagogía Educación 
+
+--- página 27 ---
+ 
+27 
+ 
+35 RIED - Revista Iberoamericana de Educación a 
+Distancia 
+Educación 
+36 Revista Iberoamericana de Ingeniería Mecánica Ciencias e Ingeniería 
+37 Rhythmica. Revista Española de Métrica Comparada Filología 
+38 Signa Filología 
+39 Studia Zamorensia (segunda etapa) Humanidades 
+40 Tendencias Sociales. Revista de Sociología Políticas y Sociología 
+41 Teoría y Realidad Constitucional Derecho 
+ 

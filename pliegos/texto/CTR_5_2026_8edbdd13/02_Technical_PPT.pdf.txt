@@ -1,0 +1,1071 @@
+
+
+--- página 1 ---
+1 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS DEL CONTRATO DE IMPLANTACIÓN 
+Y MANTENIMIENTO DE HERRAMIENTAS DE GESTIÓN DE NÓMINAS Y 
+PERSONAL DEL PATRONATO MUNICIPAL DEL TEATRO DE ROJAS 
+TITULAR: Patronato Municipal Teatro de Rojas  
+DOMICILIO: Plaza Mayo s/n  
+LOCALIDAD: Toledo 
+
+--- página 2 ---
+2 
+Tabla de contenido 
+1 INTRODUCCIÓN 
+2 OBJETO DEL CONTRATO 
+3 ALCANCE DEL CONTRATO 
+4 GESTIÓN DE NÓMINAS Y PERSONAL 
+4.1 REQUERIMIENTOS TÉCNICOS 
+4.1.1 Condiciones generales 
+4.1.2 Integración e interoperabilidad 
+4.1.3 Entorno tecnológico 
+4.1.4 Accesibilidad 
+4.1.5 Interfaz 
+4.1.6 Autenticación y auditoría 
+4.2 REQUERIMIENTOS FUNCIONALES 
+4.2.1 Gestión de personal 
+4.2.2 Gestión de nóminas 
+4.2.3 Gestión de Seguridad Social 
+4.2.4 Gestión de IT – Enlace con el sistema DELT@ 
+4.2.5 Gestión de préstamos, anticipos y encargos 
+4.2.6 Modelos 111 y 190 
+4.3 MIGRACIÓN DE DATOS, INFORMACIÓN Y PROCESOS 
+4.4 FORMACIÓN 
+4.5 SERVICIOS DE OPERACIÓN, SOPORTE Y MANTENIMIENTO 
+4.5.1 Plan de soporte a la puesta en marcha 
+4.5.2 Servicios de soporte y mantenimiento 
+4.6 DURACIÓN, PLAZOS Y FASES DEL CONTRATO 
+4.7 PENALIDADES 
+4.8 PLAN DE FACTURACIÓN Y ESTIMACIÓN DE COSTES 
+4.8.1 Plan de facturación 
+4.8.2 Estimación de costes. Presupuesto 
+4.9 PROPUESTA Y VALORACIÓN TÉCNICA 
+4.10 PROPUESTA ECONÓMICA Y CRITERIOS DE EVALUACIÓN AUTOMÁTICOS 
+5 PROTECCIÓN DE DATOS Y CONFIDENCIALIDAD 
+6 PROPIEDAD INTELECTUAL DE LOS DATOS 
+ANEXO I: SITUACIÓN ACTUAL DE LOS SERVICIOS 
+
+--- página 3 ---
+3 
+1 INTRODUCCIÓN 
+La Administración Pública, como organización dirigida a dar servicios a los ciudadanos y al 
+interés general, se debe a los principios de eficacia y eficiencia. Esto conlleva cambios 
+sustanciales en la estructura organizativa de la administración, en la forma en que se 
+entiende la actividad administrativa y en el modo en que se gestionan los recursos humanos. 
+En este sentido, es necesario que la organización administrativa del Patronato Municipal del 
+Teatro de Rojas, en adelante PMTR, se adecúe a los instrumentos organizativos y técnicos 
+que la actual sociedad de la información ha puesto a su alcance. 
+Por ello, es necesario llevar a cabo una gestión innovadora y técnicamente avanzada del 
+capital humano de este PMTR, por lo que se hace necesario contar con una herramienta 
+tecnológica para la gestión de los recursos humanos del PMTR. 
+El Patronato Municipal del Teatro de Rojas actualmente gestiona aproximadamente un 
+volumen medio de 13 empleados estables mensuales (funcionarios, laborales fijos y personal 
+temporal) y dispone de varias soluciones de software distintas para realizar cada una de las 
+tareas de gestión anteriormente descritas. Estas aplicaciones no interrelacionadas, aunque 
+disponen de mecanismos de integración e interoperabilidad, no satisfacen los requisitos 
+necesarios para un correcto y eficiente funcionamiento del Área de Gestión de Personal 
+conforme a los actuales requerimientos previstos para una Administración digital, 
+encontrándose en la actualidad con múltiples problemas derivados de la falta de 
+comunicación entre los diferentes aplicativos. 
+En la actualidad, el PMTR dispone de la aplicación para la gestión de Nóminas (SIGEP – BL-
+Aytos), desarrollada bajo una arquitectura cliente/servidor, siendo necesario acometer una 
+actualización tecnológica que facilite el acceso desde cualquier puesto de trabajo, sin 
+penalizar su rendimiento, y sin necesidad de incurrir en costes adicionales por usuario, tanto 
+directos (software, licencias, capacidad, etcétera), como indirectos (instalación, gestión, 
+operación y mantenimiento), requeridos para el uso de aplicaciones basadas en tecnologías 
+cliente/servidor, cuando se precisa trabajar con ellas desde las distintas sedes, puestos de 
+trabajo y dispositivos. 
+Cabe destacar en este punto, que el Patronato Municipal del Teatro de Rojas dispone de 
+licenciamiento perpetuo de las herramientas, soluciones e infraestructuras que actualmente 
+están en uso, por lo que cualquier coste de reutilización de las mismas, en los términos que 
+pudieran derivarse de la implantación de las nuevas plataformas, no deberá ser repercutido 
+en ningún caso al PMTR. 
+
+--- página 4 ---
+4 
+2 OBJETO DEL CONTRATO 
+El objeto del presente contrato consiste en el suministro de licencias necesarias y servicios 
+aparejados a las mismas, como implantación, puesta en funcionamiento (instalación, 
+formación, migración de datos y apoyo a la puesta en marcha), y mantenimiento, de sistema 
+integral de gestión de nóminas y personal. Cada uno de estos sistemas contendrá todos los 
+módulos y componentes necesarios de los que se precise disponer, tal y como ha quedado 
+expuesto en el apartado anterior. 
+Cada uno de los sistemas propuestos, debe ser completo y modular, pero a la vez homogéneo 
+y plenamente integrable, es decir, ha de quedar garantizada la integración, interoperabilidad 
+y comunicación entre todos los módulos que compongan dicho sistema. 
+Para reforzar y garantizar la capacidad de integración, será requisito que los sistemas 
+ofertados, de manera individual, estén desarrollado bajo una arquitectura tecnológica 
+homogénea, eficiente y consistente, y todos sus módulos y subsistemas compartan una  
+filosofía de dato único o una base de datos única.  
+
+--- página 5 ---
+5 
+3 ALCANCE DEL CONTRATO 
+La solución contemplará tanto el uso en la nube de la aplicación, como los servicios de 
+implantación, puesta en marcha, formación y mantenimiento del aplicativo, así como la 
+migración de los datos necesarios de los aplicativos actuales. 
+El sistema de gestión de nóminas y personal deberá cubrir las siguientes necesidades 
+funcionales como mínimo: 
+ Gestión de nóminas 
+ Gestión de personas 
+ Gestión e integración con procesos de la Seguridad Social (Sistema Delta) y la 
+Agencia Tributaria  -  Modelos 111 y 190 de empleados y terceros 
+ Gestión e integración contable (entornos corporativos del PMTR) 
+Con carácter general, la solución propuesta debe cumplir, durante la vigencia del contrato, 
+los requerimientos legales aplicables a la Administración en materia de Recursos Humanos 
+de acuerdo a las especificaciones del pliego de prescripciones técnicas, que tendrá carácter 
+contractual. 
+Actualmente al Patronato Municipal del Teatro de Rojas realiza la gestión de nóminas a través 
+de la aplicación SIGEP de AYTOS, desplegada en infraestructura local del propio PMTR 
+(servidores y base de datos), por lo que se deberá asumir como punto de partida la 
+actualización tecnológica y migración del presente sistema de información, hacia un entorno 
+en la nube en modo servicio. 
+La migración se realizará de ficheros maestros, incluyendo trabajadores en activo y 
+trabajadores que hayan desempeñado funciones pasadas en el PMTR. También se migrarán 
+los datos históricos referentes al histórico de situaciones administrativas, y otros datos que 
+puedan afectar al cálculo de nómina (antigüedad, trabajos previamente desempañados, etc.). 
+En materia salarial, se migrarán aquellos registros de forma estática, que posibiliten la salida 
+en real del proyecto en el tiempo establecido, y de cara al ejercicio de cálculo establecido. 
+También aquellos parámetros o cantidades que faciliten el cálculo de atrasos, en su caso. 
+En relación a años anteriores, el adjudicatario pondrá a disposición del PMTR formatos de 
+carga que posibiliten la incorporación paulatina de años anteriores, bien en formato fijo, bien 
+en formato de cálculo si fuera necesario. El adjudicatario colaborará dando soporte a dicho 
+proceso, así como estableciendo los testeos de calidad e integridad de datos necesarios que 
+aseguren la correcta incorporación de la información. 
+Se debe garantizar el servicio para todos los usuarios, empleados, administradores y 
+consultores del PMTR durante toda la vigencia del contrato. Esto incluirá la información y 
+gestión tanto de usuario activos, como histórico de empleados del PMTR. 
+La volumetría inicial de usuarios sería la expresada en la siguiente tabla, teniendo que 
+garantizar el adjudicatario que la solución es capaz de gestionar un aumento o descenso de 
+este número de al menos un 10%, valorándose positivamente una capacidad de adaptación 
+mayor: 
+Tipo de usuario Volumetría inicial estimada 
+Empleadas/os 13 de media
+Administradores de la aplicación 1
+Consultores y explotación de datos 1 
+
+--- página 6 ---
+6 
+4 GESTIÓN DE NÓMINAS Y PERSONAL 
+4.1 REQUERIMIENTOS TÉCNICOS 
+4.1.1 Condiciones generales 
+El adjudicatario deberá garantizar la no obsolescencia tecnológica en el tiempo y 
+duración del contrato, permitiendo mantener una evolución con la tecnología de cada 
+momento, capaz de dar respuesta a las necesidades emergentes del sector. 
+El sistema debe facilitar el cumplimiento del Reglamento Europeo de Protección de Datos, 
+disponiendo para ello de herramientas específicas para la gestión y el control de los 
+accesos a la información, como informes de actividad, así como posibilidad de cifrado o 
+seudonimización. Además, la solución propuesta en su conjunto ha de contemplar el 
+Esquema Nacional de Seguridad, en un nivel Alto. 
+Todos los módulos del sistema ofertado deben componer un sistema totalmente 
+homogéneo y consistente, así como todos los módulos y subsistemas de este tendrán 
+una filosofía de dato único, garantizando la integridad de toda la información. 
+El sistema será multi idioma, e incluirá como mínimo y por defecto el español(castellano). 
+Deberá permitir la edición de textos fijos del sistema (etiquetas, documentos, listados, 
+etcétera). 
+4.1.2 Integración e interoperabilidad 
+Debe disponer de funciones de integración que proporcione una colección de servicios 
+web y APIs a través de los que se pueda interactuar, así como consultar información 
+desde sistemas externos, todo ello con objeto de garantizar una perfecta integración 
+con el resto de las aplicaciones informáticas del PMTR. 
+Estas integraciones han de garantizarse a lo largo de todo el tiempo de ejecución del 
+contrato, manteniendo actualizado el sistema y garantizando la evolución técnica y 
+funcional de dicha integración con estas soluciones u otras que las sustituyan. 
+Entre las principales integraciones, que como mínimo deberán garantizarse, se encuentran: 
+ Aplicación para la contabilización de las nóminas. En este momento el aplicativo 
+de gestión contable es SPAI INNOVA. 
+ Aplicaciones de la TGSS, INSS, AEAT, LABORA y SEPE (o entidades que las 
+sustituyan a lo largo del ciclo de vida del contrato). 
+4.1.3 Entorno tecnológico 
+Se requiere un sistema multiplataforma que pueda ser ejecutado en sistemas operativos 
+Windows, IOS, Unix o Linux. 
+La aplicación se instalará en modalidad nube (Cloud – SaaS), es decir, en instalaciones de 
+la empresa adjudicataria, siendo la misma la responsable de las actualizaciones, 
+
+--- página 7 ---
+7 
+mantenimiento y gestión de las copias de seguridad de todo el sistema, y la verificación 
+periódica de las mismas. 
+El entorno cloud deberá disponer al menos de las siguientes características: 
+ Medidas técnicas de seguridad 
+o Barrera perimetral redundante y de propósito específico antiDOS 
+o Almacenamiento de copias de seguridad de un Datacenter 
+independiente al Datacenter principal 
+ Certificaciones de conformidad con las normas aplicables: 
+o Datacenter con certificación TIER III 
+o Certificación ISO 20000 
+o Certificación ISO 27001 
+o Certificación ENS nivel alto 
+ Entorno con alta disponibilidad geográfica 
+o Alta disponibilidad geográfica entre dos Datacenters, deslocalizados 
+geográficamente. 
+o Almacenamiento replicado entre ambos Datacenters. 
+o Medios para garantizar la ejecución del 100% de los recursos, 
+independientemente de la caída de un Datacenter. 
+o Ante la caída de un Datacenter se debe garantizar un RPO de 1 hora 
+(tiempo asumible de pérdida de datos) y un RTO inferior a 3 horas 
+(tiempo de indisponibilidad de la plataforma). 
+o Copias de seguridad (Snapshots) de cabina, que garanticen el RPO 
+anteriormente indicado. 
+o Monitorización de la seguridad 24x7x365 por un SOC (Centro de 
+Operaciones de Seguridad), con personal altamente cualificado en 
+materia de Ciber Seguridad. 
+La aplicación deberá tener una arquitectura que permita, en cualquier momento futuro, 
+realizar una migración a entorno “On premise”. 
+La aplicación debe aportar las máximas garantías de seguridad, valorándose aspectos 
+como la comunicación entre cliente y el servicio cloud se pueda configurar para que ésta 
+sea cifrada, con algoritmos de cifrado avanzado. Para servidores web, la comunicación 
+debe poder realizarse por un canal seguro SSL, comunicación HTTPS, siempre utilizando 
+certificados reconocidos. 
+Al finalizar el contrato actual, el adjudicatario hará entrega de una copia completa y 
+directamente exportable de las BBDD relacionales de la plataforma, valorándose 
+positivamente que estas copias sea en formato Microsoft SQL Server. 
+4.1.4 Accesibilidad 
+El sistema debe ser accesible desde dispositivos en entorno Windows, Linux, Apple Mac, 
+vía web segura a través de navegador o a través de enlaces en el escritorio cliente. No 
+se debe precisar de ninguna instalación de la aplicación en los puestos de trabajo de los 
+clientes y usuarios, a excepción de los administradores y gestores de los propios 
+servicios. 
+4.1.5 Interfaz 
+
+--- página 8 ---
+8 
+La aplicación deberá estar construida bajo una interfaz intuitiva que facilite y agilice 
+todos los procesos. La interfaz debe ser de fácil uso y estar orientada a usuarios sin 
+formación informática específica. 
+Se valorará que los diferentes puntos de menú y de formularios cuenten con su 
+correspondiente ayuda en línea, con el fin de aclarar conceptos y funcionalidades, sin salir 
+de la propia aplicación. 
+4.1.5.1 Escritorio y formularios 
+La aplicación debe permitir, por cada usuario y de forma independiente, el acceso a 
+varios flujos de trabajo desde una única conexión, permitiendo de esta forma tener 
+abiertos en línea diferentes trabajos. Los flujos de trabajo tienen que mostrar agrupadas 
+las diversas rutas de navegación abiertas. 
+El sistema ofrecerá un sistema de búsqueda rápida que permita localizar registros de la 
+base de datos que contengan un valor concreto, mostrando la información de forma 
+ordenada de todas las coincidencias. 
+4.1.5.2 Exportación de información y datos 
+El sistema debe permitir exportar cualquier listado de datos obtenido en cualquier de 
+los formularios disponibles, así como elegir el mecanismo y el formato de salida de la 
+información de dichos listados. 
+La información seleccionada, debe poder obtenerse en cualquiera de los formatos más 
+habituales: html, pdf, dtf, doc / docx, odt, txt, xls, ods, xls / xlsx, csv, xml... 
+4.1.6 Autenticación y auditoría 
+El sistema debe ofrecer una gran facilidad en la definición de usuarios y perfiles, para 
+gestionar el acceso a los datos y las funcionalidades autorizadas a cada uno de ellos, 
+limitando, en su caso, el acceso a funcionalidades que no sean propias de su puesto de 
+trabajo. 
+Como se ha comentado en apartados anteriores, el entorno debe ser único, basado en 
+un sistema integrado y bajo un mismo interfaz de trabajo, compartiendo base 
+tecnológica, y con un sistema de seguridad y auditoria que debe disponer de: 
+ Un único sistema de autenticación de usuarios. 
+ Un sistema de monitorización y auditoría que mantenga un registro de las 
+acciones de cada uno de los usuarios. 
+ Un entorno de administración de seguridad que permita gestionar usuarios del 
+sistema, así como asignar permisos y autorizaciones. 
+La seguridad debe apoyarse en un modelo organizativo basado en usuarios, grupos y 
+roles. Cualquier permiso en cualquier subsistema debe estar asociado a uno de los 
+elementos de dicho modelo organizativo. El sistema de seguridad debe ofrecer, al 
+menos, las siguientes funcionalidades: 
+
+--- página 9 ---
+9 
+ Autenticación 
+o Debe ser el mecanismo responsable de validar las identidades de los 
+usuarios que se conecten al sistema y debe permitir varios métodos de 
+conexión, entre los que estén al menos, los siguientes: 
+ Usuario/contraseña locales 
+ Sincronización con directorio activo de Windows/Azure 
+ Certificado electrónico. 
+ Autorización 
+o Debe ser el responsable de definir y controlar los accesos a los 
+diferentes de recursos, componentes y acciones de la aplicación. 
+o Se encargará de otorgar diferentes tipos de permisos o roles (lectura, 
+escritura, modificación, exportación, delegación, borrado, etcétera, de 
+un dato) de la aplicación. 
+ Auditoría 
+o El sistema debe incluir herramientas para monitorizar eventos 
+relacionados con la seguridad, de forma que permita registrar aquellos 
+eventos que sucedan en el sistema, relacionados con la autorización de 
+recursos. La aplicación deberá disponer de un sistema de trazas 
+personalizables por si fuera necesario realizar el seguimiento de algún 
+problema o para la optimización o mejora de procesos. 
+La solución deberá permitir realizar auditorías de seguridad. El licitador invitado deberá 
+detallar en su oferta técnica las características de funcionamiento. 
+4.2 REQUERIMIENTOS FUNCIONALES 
+La aplicación objeto del presente concurso deberá satisfacer las siguientes 
+especificaciones de carácter general, técnico y funcional. El sistema deberá permitir la 
+gestión de nóminas y personal de la totalidad de las empleadas y empleados del PMTR, y 
+deberá tener capacidad de adaptarse al número de personas y de centros de trabajo 
+existentes en cada momento. 
+La solución deberá contar con un servicio que permita realizar la comunicación con el 
+SEPE y la TGSS vía online, directamente desde el módulo de nómina, de tal modo que, 
+con la creación de un único registro, se podrá dar las altas/bajas de trabajadores junto 
+con la comunicación telemática del contrato de trabajo. En cualquier momento, sin 
+tener que abandonar la aplicación, podrá realizar cualquier tipo de consulta relativa a 
+sus trámites con sistema RED o CONTRAT@. Esta funcionalidad deberá ser detallada y 
+demostrada por parte del licitador en su oferta, pudiendo requerir el PMTR en fase de 
+clasificación la realización de una demostración que verifique su cumplimiento. 
+
+--- página 10 ---
+10 
+4.2.1 Gestión de personal 
+La aplicación deberá permitir dar de alta a personas, con datos mínimos, como nombre, 
+apellido 1 y apellido 2 (no obligatorio su inserción), DNI o NIE, domicilio, correo 
+electrónico, teléfono, NAF, y deberá controlar la no existencia de duplicidades, 
+mediante comprobación de DNI o NIE. Por cada persona tendrá, dentro de la aplicación 
+un identificador único. 
+También relacionado con la persona, se deberá recoger otros datos, tales como los 
+incluidos en el modelo 145 de la AEAT, como una fotografía o imagen (no siendo 
+obligatoria su inserción), o una cuenta bancaria. 
+La solución deberá mantener diferentes versiones/ficheros, donde se recoja las 
+diferentes modificaciones contractuales/nombramientos, recogiéndose, como mínimo, 
+datos suficientes para el alta de la seguridad social, como: 
+ Datos sobre su programa (contabilidad) 
+ Datos sobre su antigüedad en la empresa 
+ Trienios 
+ Puesto de la RPT que ocupa 
+ Datos para la gestión de la nómina mensual y de la seguridad social, así como para 
+la confección de las plataformas trimestrales y anuales del Estado (Orden 
+HAP/2105/2012, de 1 de octubre, por la que se desarrollan las obligaciones de 
+suministro de información previstas en la Ley Orgánica 2/2012, de 27 de abril, de 
+Estabilidad Presupuestaria y Sostenibilidad Financiera o aquella que la sustituya) 
+La aplicación deberá contemplar adicionalmente, las siguientes funcionalidades: 
+ Gestión de múltiples relaciones de servicios y múltiples ocupaciones de los 
+trabajadores del PMTR . 
+ Cálculo del Grado Consolidado. 
+ Gestión de la Antigüedad de los empleados, con el reconocimiento de Trienios 
+de forma diferenciada a personal funcionario y laboral. 
+4.2.2 Gestión de nóminas 
+La gestión de nóminas comprende la tramitación y gestión de todos los expedientes, 
+actas y documentos que integran el sistema retributivo del personal del PMTR. 
+Este apartado debe cumplir como mínimo las siguientes características funcionales: 
+ Gestión de la nómina según las relaciones laborales que se dan en la actualidad 
+(adaptándose a futuras modificaciones): 
+o Funcionarios 
+ Integrados 
+ De carrera 
+ Interinos 
+ En Prácticas 
+o Laborales 
+ Fijos 
+ Fijos discontinuos 
+
+--- página 11 ---
+11 
+ Temporales (atendiendo a los diferentes tipos de contrato 
+previstos en la normativa laboral) 
+o Altos Cargos 
+o Personal Eventual 
+ Dispondrá de una filosofía de dato único de RRHH, en la que la gestión realizada 
+en otros módulos, como en el módulo de gestión de Relaciones de Puestos de 
+Trabajo, Convocatorias de selección, Expedientes administrativos, etcétera, se 
+traspase al módulo de la nómina, mediante un proceso de comunicación 
+interno, en el cual los responsables de la nómina puedan revisar la información 
+que va a formar parte de la nómina, decidiendo en cada caso si se incorpora a 
+la nómina y en qué momento, con una simple validación. 
+ Contemplará el proceso de gestión de cualquier nómina del PMTR (normal, 
+atrasos, ayudas sociales, etcétera), efectuando el cálculo de la misma, la gestión 
+de las cotizaciones a la S.S., el cálculo del IRPF, elaborando la documentación 
+justificativa de la misma a efectos contables y presupuestarios. 
+ Permitirá la generación de las distintas nóminas de un mes para todo el personal 
+o por grupos (de empleados, de puestos, etcétera), pudiéndose realizar todos 
+los recálculos que se quiera mientras la nómina correspondiente al grupo no 
+esté cerrada. 
+ Permitirá la generación de las distintas nóminas de un mes por trabajador al 
+objeto de poder atender excepcionalmente el pago anticipado de la solicitud de 
+cobro de las retribuciones devengadas a la fecha de la solicitud. 
+ Dispondrá de un módulo de generación de nóminas basado en una estructura 
+absolutamente parametrizable, donde se puedan componer distintas tablas 
+salariales, definir distintos tratamientos de los conceptos que componen la 
+nómina a efectos de cotización, tributación, etcétera, así como tratamientos de 
+IT, pagas extras, etcétera. 
+ Tendrá una definición parametrizable de los comportamientos y formulación de 
+conceptos retributivos, que permita además establecer condiciones para la 
+aplicación de dichas fórmulas. Esta definición deberá permitir incorporar 
+nuevos conceptos de una forma ágil y sencilla, de manera que un usuario de la 
+aplicación pudiera definirlos sin necesidad de incluir programación alguna salvo 
+en casos excepcionales, justificados por cambios legales. 
+ Dispondrá de herramientas de actualización de los importes definidos en la 
+estructura retributiva del Organismo. 
+ Reflejará los vencimientos de los contratos por fechas y tipos, o 
+individualmente, así como las prórrogas, las renovaciones, las suspensiones, los 
+períodos de prueba, etcétera. 
+ Permitirá gestionar adecuadamente la antigüedad (habitualmente Trienios), 
+que se reconocerían de forma automática a partir de la fecha de cómputo de 
+antigüedad, que se introdujera a cada trabajador, pudiendo cada empleada o 
+empleado tener de diferentes grupos o subgrupos. 
+ Calculará automáticamente las pagas extras, atendiendo a las diferencias 
+existentes entre personal funcionario y laboral, según la Orden de confección de 
+nóminas vigente, que establece el pago de las pagas extras, y considerando los 
+casos fuera de convenio, prestando especial atención al cómputo de los meses 
+de alta y de baja del trabajador. 
+
+--- página 12 ---
+12 
+ Calculará los tipos de IRPF de acuerdo con las normas de la Agencia Tributaria, 
+tanto a principio de ejercicio, como las correspondientes regularizaciones y la 
+regularización final en el último período del ejercicio, pudiendo indicarse un 
+mínimo de IRPF para cada empleada o empleado, aplicándose el mayor entre 
+este y el calculado por la AEAT, deberá prever un IRPF continuo a los fijos 
+discontinuos para todo el ejercicio natural. 
+ Gestionará las retribuciones en especie teniendo en cuenta los ingresos y las 
+retenciones a cuenta correspondientes. 
+ Permitirá gestionar adecuadamente las bajas por enfermedad, común o 
+profesional, la maternidad, paternidad, las situaciones de bajas por riesgo por 
+embarazo, tanto a nivel retributivo, como a efectos de Seguridad Social (sistema 
+RED), como de gestión, según se indica a continuación: 
+o A nivel de Seguridad Social (Sistema RED) 
+o A nivel retributivo estas situaciones se calcularían de forma interna los 
+conceptos necesarios para efectuar la cotización en los seguros sociales. 
+o A nivel de gestión de partes médicos: el sistema deberá notificar al 
+gestor las fechas en que se deberán ir presentando los partes médicos 
+correspondientes, para ayudar a realizar un control de estas ausencias. 
+o A nivel de INSS, 
+o A nivel de DElt@, 
+ Permitirá realizar la gestión de los anticipos reintegrables. En esta gestión se 
+podrá alterar las condiciones y cuadros de amortización, pudiendo amortizar el 
+anticipo o préstamo en nómina, o fuera de la misma como un pago de caja. 
+ Facilitará la introducción de conceptos retributivos variables, aplicables durante 
+períodos de tiempos concretos (desde fecha hasta fecha), tanto a nivel 
+individual como masivo, admitiendo que los correspondientes importes sean 
+fijos (aunque diferentes para cada individuo) o bien sean el resultado de un 
+cálculo. 
+ Tendrá un módulo de gestión de cargas de incidencias externas masivas para 
+poder recoger información de otros sistemas que contengan información de 
+incidencias que tengan relevancia a efectos retributivos. 
+ Permitirá resolver y regularizar las incidencias que se produzcan entre el día de 
+pago de la nómina hasta el último día del mes de una forma sencilla, sin 
+necesidad de una carga individual diferente a la habitual. 
+ Podrá resolver las incidencias producidas por la llegada de información 
+posterior al cierre de una nómina, tanto dentro como fuera del ejercicio 
+(Incapacidad permanente, licencias, modificación o eliminación de información 
+introducida por error) 
+ Calculará de forma sencilla, con carácter retroactivo, con sus correspondientes 
+liquidaciones, las nóminas de Atrasos de Convenio, producidas por acuerdos a 
+finales del ejercicio. 
+ Contemplará la realización de distintos tipos de liquidaciones de seguros sociales 
+complementarios entre los que cabe destacar por su importancia para el PMTR: 
+o Atrasos de Convenio (L03) y otras liquidaciones complementarias (L09) 
+a todo el personal o bien a un grupo determinado del mismo, realizando 
+las liquidaciones complementarias de los seguros sociales 
+correspondientes. 
+o Salarios de tramitación (L02): Regularizaciones exigidas por sentencia 
+judicial de los salarios de tramitación que se fijen en cada caso, teniendo 
+en cuenta que habría que reconstruir toda la historia de dicho empleado, 
+pudiendo existir otras contrataciones que se superponen a dicha 
+
+--- página 13 ---
+13 
+regularización, pudiéndose tener que reconocer trabajos no realizados 
+previos a la primera contratación. 
+o Liquidaciones (L90): Atrasos de cualquier índole retributivo. 
+o Devolución de prestaciones indebidas (L04): Devolución de las 
+prestaciones por enfermedades que hayan sido descontadas en seguros 
+sociales y que se aplicaron de forma incorrecta. 
+ Generará finiquitos y liquidaciones, teniendo en cuenta que, si se liquidasen 
+vacaciones, se debería realizar una liquidación complementaría L13 de 
+Liquidación de Vacaciones, según establece la legislación vigente. 
+ Deberá generar los ficheros de transferencias según las normas del AEB, 
+permitiendo la posibilidad de una generar pagos a distintas cuentas bancarias, 
+según el concepto que estemos transfiriendo en cada caso. 
+ Emitirá el modelo 190, así como los modelos mensuales 111, y trimestrales 110 
+y los correspondientes certificados de retenciones de IRPF individual que se 
+pondrán automáticamente en el portal del empleado público. Se deberá poder 
+reimprimir estos certificados, por selección del usuario, para perceptores de 
+ejercicios anteriores. La información de la nómina deberá recoger la 
+información de otros módulos, como puede ser la información del módulo de 
+gestión de pagos a los profesionales. Se deberá permitir la carga de un fichero 
+mensual, emitido desde la aplicación de contabilidad del Patronato Municipal 
+del Teatro de Rojas, sobre retención de IRPF de los diferentes actos que una 
+entidad local puede llevar con terceros (subvenciones, ayudas, pago de facturas, 
+etcétera). 
+ Dispondrá de mecanismos para controlar y gestionar las aportaciones realizadas 
+por el promotor al Plan de Pensiones. 
+ Permitirá la realización de consultas, listados y generación de ficheros con 
+información de la nómina por conceptos retributivos 
+/meses/nominas/personas, y por deducciones /meses/nominas/personas, con 
+el nivel de desagregación variable y decidido por el usuario en el momento de 
+la generación. 
+ Dispondrá de informes de modificaciones por conceptos, de forma que se 
+puedan identificar fácilmente las unidades de dichos conceptos que se han ido 
+modificando mes a mes. 
+ Dispondrá de cierres que impidan la modificación de la información de nómina 
+que se haya dado por definitiva. 
+ Podrá reimprimir toda la documentación de una nómina del Histórico, incluidos 
+los recibos, a petición del usuario. 
+ Permitirá el embargo en cumplimiento del artículo 607 de la LEC y la 
+parametrización de conceptos que no están protegidos por dicho artículo. 
+ Permitirá la confección de la nómina de retribuciones de personal ajustada a la 
+Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas 
+(BOE núm.194, de 13 de agosto de 1992), o a la vigente en cada momento, en 
+cuanto a listados y los datos, así como los anexos, de cada uno de estos listados, 
+con la necesaria adaptación a la tipología de personal en el ámbito de la 
+Administración Local, con las siguientes particularidades: 
+o En los modelos se consignará en la columna de variación: 
+ IT-CC: En las bajas laborales por contingencias comunes. 
+ IT-CP: En las bajas laborales por contingencias profesionales. 
+o En los modelos correspondientes se consignarán, en todo caso, las 
+“modificaciones transitorias de nómina” (asignación de retribuciones 
+
+--- página 14 ---
+14 
+por una sola vez) aunque no tengan variación cuantitativa respecto al 
+mes anterior, y se consignará en la columna de variación: 
+ MT-NA: En las modificaciones transitorias de nómina que no 
+suponen un aumento por coincidir en importe con la nómina 
+del mes anterior, pero responden a una causa distinta y se 
+justifican con un documento de autorización o acuerdo que 
+explique el motivo del cambio 
+o En los modelos correspondientes se consignará como “modificaciones 
+transitorias de nómina” además de las previstas en el apartado 4.1.2 de 
+la Orden de 30 de julio de 1992, las siguientes: 
+ 4.1.2.5 Indemnizaciones por razón del servicio. 
+ 4.1.2.6 Asistencias a órganos colegiados de la Corporación. 
+Órganos de gobierno. 
+ 4.1.2.7 Horas extraordinarias. 
+ 4.1.2.8 Otras retribuciones transitorias que al amparo de la 
+normativa local aplicable deban ser objeto de incorporación. 
+4.2.3 Gestión de Seguridad Social 
+La solución permitirá la creación de diferentes Códigos de Cuenta de Cotización (CCC), así 
+como dar altas, bajas y modificaciones en la TGSS de forma automatizada sin necesidad 
+de salirse del programa de gestión mediante la transmisión de los datos previamente 
+introducidos. 
+Como medida de contingencia adicional, y en ningún caso sustituyendo al mecanismo 
+automático anterior, permitirá elaborar los ficheros AFI para efectuar la comunicación 
+a la Tesorería General de la Seguridad Social (TGSS) de las incidencias relativas a la 
+afiliación: altas, bajas, variaciones de datos de trabajadores, así como consultas de 
+trabajadores y empresas, eliminación de movimientos comunicados con anterioridad. 
+Permitirá la gestión de los procesos de liquidación de seguros sociales del mes, en sus 
+diferentes variedades L00, L13, L90 y demás. Generando los RNT y RLC, así como el 
+enlace contable para su carga en el programa de contabilidad. 
+De igual modo la información de requerimientos de pago que envié la TGSS, deberá 
+permitir la carga de dichos datos en el programa de gestión, y su generación de 
+documentos y ficheros. El requerimiento de deuda de la Seguridad Social deberá general 
+ficheros contables. 
+Facilitará listados con las diferencias en las cuotas calculadas por la TGSS y los seguros 
+sociales calculados desde el sistema de gestión de nómina. Estos listados deben reflejar 
+las diferencias generadas sólo de los empleados afectados y se podrá emitir bien 
+desglosado por empleado y por tipo de contingencia o de manera totalizadora por 
+Código Cuenta de Cotización. Así mismo se podrá verificar a través de listados, por 
+empleados, si existen diferencias entre las bases de cotización de nómina y las 
+generadas en los ficheros de bases 
+Asimismo, se deberá permitir la generación de ficheros y documentación para la 
+reclamación de cantidades ingresadas erróneamente ante la TGSS. 
+4.2.4 Gestión de IT – Enlace con el sistema DELT@ 
+
+--- página 15 ---
+15 
+Desde el programa se podrán introducir las diferentes bajas/altas por IT, sincronizando el 
+fichero FIE remitido por el INSS, así como los partes de confirmación y gestionar el control 
+de plazos. 
+La introducción de los partes de baja, confirmación e IT, interactuarán con la nómina 
+generando los complementos que deban generar, en caso de encontrarse la nómina 
+cerrada, lo generará como una rectificación en la nueva nómina. En cada momento se 
+deberá tener en cuenta las cantidades de pago delegado y los complementos de la 
+empresa, siendo estos últimos totalmente adaptables a la negociación colectiva sin 
+necesidad de actuación de la empresa. De igual modo se debe recoger en el enlace 
+contable las rectificaciones necesarias en el pago de la nómina. 
+El alcance de esta área debe abarcar las siguientes funcionalidades: 
+ Gestión y tramitación de datos al sistema RED de forma telemática, mediante 
+enlace del programa. 
+ Gestión y tramitación de los partes de accidente, tanto en modalidad de baja 
+médica, como sin baja médica 
+ Gestión y tramitación de los partes de enfermedad profesional Comunicación 
+con el sistema telemático Delt@, en formato XML (o aquel que en cada 
+momento indique Delt@), tanto para el parte de accidente con baja médica, 
+como de la relación mensual de accidentes sin baja médica 
+ Posibilidad de extracción de la información a través de informes 
+Se debe permitir la comunicación automática de los mismos a Contrat@ sin necesidad de 
+generación de ficheros. 
+4.2.5 Gestión de préstamos, anticipos y embargos 
+El sistema contará con un módulo específico de Préstamos y Embargos. 
+En el capítulo de Préstamos y Anticipos, se deberá contar con la posibilidad de que estos se rijan 
+a criterios de amortización definidos, informándose al empleado del número de vencimientos, 
+interés aplicable, cantidades satisfechas y pendientes de pago, posibilidades de amortización 
+anticipada, etcétera. 
+Se habrá de tener en cuenta el interés legal del dinero, a efectos de IRPF. Toda la información 
+correspondiente deberá poder publicarse en el área prevista dentro del Portal del empleado. 
+Al mismo tiempo, el módulo de Préstamos y Embargos preverá una gestión integral de las 
+retenciones judiciales y administrativas que tienen su deducción en nómina con sus 
+correspondientes pagos e ingresos de cuotas (cuotas fijas, variables por mes o en virtud de la 
+L.E.C.). 
+El módulo de Préstamos y Embargos gestionará todo lo relativo a descuentos de retenciones 
+judiciales y anticipos de nómina reintegrables, entre otros tipos de descuentos mensuales como 
+préstamos con interés. El programa preverá un tratamiento específico para la gestión, control y 
+contabilización de los préstamos concedidos al personal, con sus correspondientes cuadros y 
+forma de amortización del capital pendiente. 
+Del mismo modo, el programa preverá un tratamiento específico para la gestión, control y 
+contabilización de los diferentes tipos de las retenciones administrativas o embargos judiciales 
+practicados al personal, con sus correspondientes pagos. 
+
+--- página 16 ---
+16 
+El sistema calculará de forma automática el importe total a retener, y dispondrá de una opción 
+específica para realizar un control del saldo pendiente de retener. Al mismo tiempo, se permitirá 
+gestionar el pago de la transferencia a través de distintas cuentas bancarias del propio 
+trabajador neto o a cuentas bancarias de otras personas o entidades distintas al trabajador 
+estableciendo una cantidad fija por mes o estableciendo un porcentaje sobre el neto. 
+4.2.6 Modelos 111 y 190 
+La solución permitirá la carga del modelo 111 mensual o trimestral, de los datos de la 
+nómina, así como una carga exterior desde el programa de contabilidad de los diferentes 
+actos del Patronato Municipal del Teatro de Rojas con terceros que conlleve su 
+comunicación en el modelo 111 o 190 de IRPF. 
+4.3 MIGRACIÓN DE DATOS, INFORMACIÓN Y PROCESOS 
+El licitador deberá presentar como parte de su oferta un plan de implantación y 
+migración que detalle todas las fases, tareas y procesos del mismo, así como una 
+planificación temporal y de recursos a emplear. 
+Actualmente Al Patronato Municipal del Teatro de Rojas realiza la gestión de nóminas a 
+través de la aplicación SIGEP de AYTOS, desplegada en infraestructura local del propio 
+PMTR (servidores y base de datos), por lo que se deberá asumir como punto de partida la 
+actualización tecnológica y migración del presente sistema de información, hacia un 
+entorno en la nube en modo servicio. 
+La migración se realizará de ficheros maestros, incluyendo trabajadores en activo y 
+trabajadores que hayan desempeñado funciones pasadas en el PMTR. También se 
+migrarán los datos históricos referentes al histórico de situaciones administrativas, y otros 
+datos que puedan afectar al cálculo de nómina (antigüedad, trabajos previamente 
+desempañados, etc.). 
+En materia salarial, se migrarán aquellos registros de forma estática, que posibiliten la 
+salida en real del proyecto en el tiempo establecido, y de cara al ejercicio de cálculo 
+establecido. También aquellos parámetros o cantidades que faciliten el cálculo de 
+atrasos, en su caso. 
+En relación a años anteriores, el adjudicatario pondrá a disposición del PMTR formatos 
+de carga que posibiliten la incorporación paulatina de años anteriores, bien en formato 
+fijo, bien en formato de cálculo si fuera necesario. El adjudicatario colaborará dando 
+soporte a dicho proceso, así como estableciendo los testeos de calidad e integridad de 
+datos necesarios que aseguren la correcta incorporación de la información. 
+Los trabajos de migración, o de instalación de los datos migrados, que pudieran implicar 
+cortes o degradación de los servicios, se realizarán fuera de la jornada laboral de los 
+empleados que presten dichos servicios en cualquier de los departamentos del PMTR, 
+
+--- página 17 ---
+17 
+por lo que deberán realizarse, al menos, en horario de tarde a partir de las 15:00, con el 
+fin de no obstaculizar el correcto funcionamiento de estos servicios. Esta planificación 
+deberá ser acordada en el momento de los trabajos con el personal responsable que 
+designe el PMTR. 
+El proceso de migración de datos del ejercicio de implantación deberá realizarse de 
+manera que no paralice el funcionamiento del servicio durante más de 10 días 
+laborables. El licitador deberá presentar en sus ofertas su mejor plan de implantación y 
+migración, con especial atención a esta fase crítica. 
+En relación al traspaso de datos, el sistema a implantar deberá incorporar: 
+ Diccionario de datos, debidamente documentado y actualizado, de forma que 
+el personal de Informática del PMTR tenga acceso al diseño de tablas de la 
+aplicación. 
+ Mecanismos para incorporar datos e información, cada vez que se requiera, 
+desde sistemas externos a módulos concretos de la aplicación, de forma que sea 
+sencillo el uso dichos mecanismos por parte de los usuarios, así como la 
+documentación necesaria para poder construir los ficheros origen que 
+alimentarán a los distintos módulos de la aplicación. 
+ Capacidad para realizar cargas iniciales de datos, como cargas periódicas, siendo 
+lo suficientemente sencillo y ágil como para que determinadas gestiones de 
+traspaso de información puedan realizarse de forma autónoma. 
+4.4 FORMACIÓN 
+Se requiere de un Plan de formación adecuado, que garantice el éxito en la puesta en marcha 
+y el mejor aprovechamiento del nuevo sistema durante toda la vigencia del contrato y sus 
+posibles prórrogas. Para que el licitador pueda realizar su mejor plan de formación e 
+implantación, se expone a continuación de manera aproximada y orientativa el número de 
+usuarios que habrán de poder operar con el nuevo sistema: 
+ 1 usuario 
+ 13 empleados finales del PMTR 
+ 1 consultor 
+El licitador invitado ha de presentar en sus ofertas un plan de formación acorde a las necesidades 
+planteadas, indicando el número de jornadas a realizar, presenciales y en remoto, por cada uno 
+de los módulos, el número de usuarios máximo recomendado para cada uno de los perfiles o 
+departamentos, el número de cursos, los medios empleados y cuanto estime conveniente para 
+satisfacer las necesidades formativas. 
+El adjudicatario se compromete a realizar un plan de formación suficiente para todos los 
+usuarios del nuevo sistema de gestión de personal y nóminas. Deberá presentar, a lo largo de 
+la fase de implantación, un plan definitivo que ha de contar con el visto bueno del responsable 
+del contrato, y que se adecuará o en su caso mejorará, lo planteado previamente en su oferta. 
+
+--- página 18 ---
+18 
+4.5 SERVICIOS DE OPERACIÓN, SOPORTE Y MANTENIMIENTO 
+4.5.1 Plan de soporte a la puesta en marcha 
+Corresponde al adjudicatario las acciones proactivas y reactivas necesarias para asegurar la 
+entrada efectiva en funcionamiento de los módulos que componen el nuevo sistema. Por ello, el 
+licitador deberá presentar un plan de puesta en marcha del nuevo sistema, como complemento 
+de los planes de implantación y de formación, y en el que se detallarán, de la misma manera, los 
+medios empleados, la planificación temporal, el detalle de las tareas a realizar, y una descripción 
+pormenorizada del posible impacto en el servicio actual, que incluya la duración de los posibles 
+cortes o indisponibilidades del mismo, así como cuanto estimen conveniente para una mejor 
+descripción de los servicios que habrán de garantizar la entrada en funcionamiento y el mejor 
+aprovechamiento del nuevo sistema a implantar. Este plan podrá ser revisado y ajustado de 
+acuerdo con los responsables que designe el PMTR. 
+4.5.2 Servicios de soporte y mantenimiento 
+El adjudicatario iniciará los servicios de mantenimiento y soporte sobre cada componente del 
+sistema, una vez puesto en marcha el mismo, tras entrega del acta de recepción 
+correspondiente, y durante toda la vigencia del contrato. 
+El adjudicatario deberá prestar los siguientes servicios de mantenimiento sobre los 
+aplicativos ofertados, durante el periodo contractual completo: 
+ Mantenimiento correctivo: La aplicación y cada uno de sus módulos 
+deberán contemplar mediante las correspondientes revisiones o versiones, la 
+corrección de los errores detectados o reportados a través del servicio de 
+soporte, incluyendo la rectificación de los datos en el caso en que dichos errores 
+llegaran a provocar inconsistencias en los mismos.
+ Mantenimiento adaptativo: La aplicación se modificará para recoger los 
+cambios normativos que en materia contable o de gestión pudiera exigirse de 
+forma legal, en plazo y antes de que los cambios referidos entren en vigor.
+ Mantenimiento evolutivo: La aplicación estará sujeta a cuantos planes de 
+mejora se realicen por parte del adjudicatario, relacionados con la mejora 
+general de la aplicación, incorporación de nuevas funciones de interés, mejora 
+de seguridad, etcétera. Esto incluirá la puesta en marcha de nuevas versiones 
+mejoradas del aplicativo, sin coste adicional para el PMTR, siempre y cuanto 
+dichas mejoras no afecten a los requisitos y especificaciones comprometidos. 
+Cualquier modificación en este sentido, deberá ser notificada a los responsables 
+del contrato para su evaluación y aceptación correspondientes.
+Adicionalmente, el adjudicatario ha de prestar un servicio de soporte multicanal, que 
+incluya, al menos, el acceso a dicho servicio de soporte a través de teléfono, correo 
+
+--- página 19 ---
+19 
+electrónico y página web, que garantice de manera continua el buen funcionamiento 
+general del sistema. Este deberá ser perfectamente descrito en la propuesta a entregar 
+por el licitador. 
+El horario mínimo de prestación de servicio de soporte, será de 08:00 a 15:00 horas de 
+lunes a viernes, valorándose positivamente cualquier ampliación del mismo. En general, 
+se intentará ajustar al horario de trabajo del PMTR. 
+Los tiempos de respuesta (TR) y tiempos de resolución y reposición del servicio (TRS), 
+deberán cumplir, los criterios y plazos expresados en la siguiente tabla de acuerdos de nivel 
+de servicio: 
+INCIDENCIAS
+Severidad TR TRS Horario de servicio 
+Crítica 15 minutos 8 horas
+8:00 a 15:00 de L a V Media 1 hora NBD (24 horas)
+Leve NBD 3 días
+Siendo NBD (Next Bussiness Day): El siguiente día laborable 
+Calculándose el TR, como el tiempo transcurrido desde la notificación de una incidencia 
+por parte del personal del Patronato Municipal del Teatro de Rojas, por cualquieras de 
+las vías disponibles, hasta que un técnico de soporte del adjudicatario notifica que se 
+hace cargo de la gestión de la incidencia. El TRS se calculará, para incidencias críticas, 
+como el tiempo transcurrido desde el momento de inicio de la indisponibilidad del 
+servicio hasta la reposición o restauración completa del mismo, y para el resto de 
+severidades de incidencia, como el tiempo transcurrido desde la notificación de la 
+incidencia, hasta su resolución. 
+La severidad de una incidencia se clasificará según los siguientes criterios: 
+ Incidencia crítica: Incidencias que afectan a la disponibilidad completa de la 
+aplicación o alguno de sus módulos funcionales, a una gran parte de los usuarios 
+del servicio y se producen dentro del horario habitual de servicio (de 8:00 a 
+15:00 de lunes a viernes).
+ Incidencia media: Incidencias que afectan a funcionalidades parciales de la 
+aplicación o a parte de los usuarios del servicio y se producen en horario de 
+servicio.
+ Incidencia leve: Incidencias que afectan a funcionalidades menores de la 
+aplicación y no impiden gestionar el servicio, que afectan a usuarios puntuales 
+de la aplicación, o que se producen fuera del horario de servicio.
+Entendemos por disponibilidad de la aplicación o de un servicio, no solo a la capacidad 
+de acceso y gestión de la herramienta en condiciones normales, sino también a su 
+correcta usabilidad en términos de retardo, tiempo de respuesta y fiabilidad. 
+En cuanto a peticiones de servicio y consultas, los tiempos de respuesta (TR) y tiempos 
+de resolución de la petición (TRP), deberán cumplir, los criterios y plazos expresados en 
+la siguiente tabla de acuerdos de nivel de servicio: 
+
+--- página 20 ---
+20 
+PETICIONES DE SERVICIO Y CONSULTAS
+Severidad TR TRP Horario de servicio 
+Importante 4 horas NBD
+8:00 a 15:00 de L a V Normal NBD 3 días
+Consulta 2 días 5 días
+Calculándose el TR, como el tiempo transcurrido desde la notificación de una petición o 
+consulta por parte del personal del Patronato Municipal del Teatro de Rojas, por 
+cualquieras de las vías disponibles, hasta que un técnico de soporte del adjudicatario 
+notifica que se hace cargo de la gestión de la misma. El TRP se calculará como el tiempo 
+transcurrido desde la notificación de la petición o consulta, hasta su resolución. 
+La severidad de una petición o consulta se clasificará según los siguientes criterios: 
+ Petición importante: Solicitudes de modificaciones o ajustes de servicio por 
+cuestiones importantes (legales, técnicas, operativas, etcétera) que pueden 
+afectar a la prestación habitual del servicio.
+ Petición normal: Solicitudes de modificaciones, ajustes del servicio, informes, 
+que no afectan de manera directa o urgente a la prestación del servicio.
+ Consulta: Consultas, preguntas, o solicitudes de información relativas a 
+cualquiera de los servicios de la plataforma.
+4.6 DURACIÓN, PLAZOS Y FASES DEL CONTRATO 
+El contrato tendrá una duración de 41 meses y la ejecución del contrato distinguirá 6 
+fases: 
+ FASE 1: Instalación, configuración inicial del servicio 
+o Plazo máximo de 1 mes desde la firma del contrato para realizar la 
+instalación y configuración del sistema, la análisis y preparación para la 
+migración de los datos actuales, el desarrollo o realización de las 
+integraciones necesarias y la formación a los usuarios. 
+o A la finalización de esta fase se formalizará un acta de instalación que 
+deberá ser validada por los interlocutores que determine el Patronato 
+Municipal del Teatro de Rojas. 
+ FASE 2: Paralelos de cálculo 
+o Plazo máximo de 1 mes tras la anterior fase para realizar los cálculos y 
+comprobar la información una vez el programa esté parametrizado. Se 
+realizarán Paralelos de Nómina consistes en realizar un cálculo 
+completo de Nómina para acto seguido comprobar la validez dato por 
+dato de los resultados contra los resultados calculados por la 
+herramienta a sustituir. Se ha de comprobar todo hasta el céntimo. El 
+nivel de precisión y exigencia en una Fase de Pruebas en estos proyectos 
+es particularmente alto. Además de las pruebas unitarias de todas las 
+funcionalidades se ha de realizar los paralelos de nómina necesarios 
+que serán contrastados hasta el mínimo detalle, empleado por 
+empleado, concepto a concepto, contra datos. 
+o A la finalización de esta fase se formalizará un acta de verificación que 
+deberá ser validada por los interlocutores que determine el Patronato 
+Municipal del Teatro de Rojas. 
+
+--- página 21 ---
+21 
+ FASE 3: Puesta en marcha del servicio 
+o Plazo máximo de 10 días tras la anterior fase para acometer la puesta 
+en marcha del nuevo sistema para dar continuidad a todos aquellos 
+módulos y funcionalidades que se prestan a través de la herramienta 
+actual, incluida la gestión electrónica de la misma. 
+o A la finalización de esta fase se formalizará un acta de puesta en marcha 
+que deberá ser validada por los interlocutores que determine el PMTR. 
+ FASE 4: Finalización del plan de implantación 
+o Plazo máximo de 30 días tras la anterior fase para completar o mejorar 
+la puesta en marcha de todos los módulos del sistema ya en uso, más 
+aquellos que, en caso de no haberse considerado necesarios en las 
+primeras fases, deberán ser abordados ya en este momento. Estos 
+pueden ser el portal del empleado, la gestión del organigrama, cuadros 
+de mando, o cualquier otro que se hubiera considerado aplazable a esta 
+segunda fase, dentro del plan definitivo de implantación, que deberá 
+ser consensuado con el responsable del contrato y en su caso 
+reajustado, tras la firma del mismo. 
+o A la finalización de esta fase se formalizará un acta de fin de 
+implantación e inicio del mantenimiento que deberá ser validada por 
+los interlocutores que determine el Patronato Municipal del Teatro de 
+Rojas. 
+ FASE 5: Soporte y mantenimiento de la solución 
+o Plazo máximo correspondiente al resto de meses del contrato tras la 
+finalización de la anterior fase, durante los cuales se llevarán a cabo los 
+servicios de soporte y mantenimiento de la solución completa. 
+Los plazos reflejados en cada una de las fases tienen el carácter de máximos, pudiendo ser 
+recortados con el objetivo de llegar, con todas las garantías, lo antes posible a la FASE 5. 
+Durante estas fases de ejecución, el adjudicatario se ha de comprometer a asistir de 
+manera remota y presencial cuando se estime necesario, para coordinar acciones de 
+apoyo en el puesto, acciones formativas complementarias o de refuerzo, y cuanto estime 
+necesario para garantizar la correcta puesta en funcionamiento y explotación del nuevo 
+sistema de personal y nóminas. 
+Para poder valorar adecuadamente estos apartados el licitador deberá aportar un plan 
+de trabajo acorde a estos requisitos, y que según lo previsto en los distintos apartados 
+de este documento deberá detallarse en los planes de implantación, de puesta en 
+marcha, de soporte y de formación. 
+ FASE FINAL: Finalización del contrato 
+A la finalización del contrato se deberá establecer un plan de entrega de toda 
+la información alojada en el sistema, así como todos los procesos y 
+configuraciones específicas realizados para el PMTR, de manera que se facilite 
+una posible transición hacia una herramienta de otro tercero. Se entregará un 
+plan de finalización del servicio que detallará los recursos humanos y 
+materiales necesarios para la realización de todas aquellas actividades 
+encaminadas a la planificación y ejecución del cambio de proveedor, con el fin 
+
+--- página 22 ---
+22 
+de minimizar el impacto en la continuidad y calidad de los servicios y facilite la 
+transición entre proveedores de servicio. 
+4.7 PENALIDADES 
+En todos estos casos, el coste de la penalización, si existiera, se minoraría de la factura 
+del siguiente trimestre. 
+Adicionalmente, se establecen las siguientes penalizaciones en caso de incumplimiento 
+de los plazos establecidos en este pliego de prescripciones técnicas documento: 
+Se establecen las siguientes penalizaciones en relación al incumplimiento de los 
+anteriores Acuerdos de Nivel de Servicio (ANS), que se analizarán de manera trimestral, 
+a través de un informe emitido por el adjudicatario del contrato dentro de los 15 días 
+siguientes al término del trimestre, en el que se listarán las incidencias y peticiones 
+cerradas en el periodo analizado, indicando los tiempos de respuesta y de resolución 
+de cada elemento, y su nivel de cumplimiento o incumplimiento. 
+Definición Nivel de servicio trimestral requerido Penalización Factor multiplicativo 
+INCIDENCIAS 
+TR Incidencias críticas 75% de incidencias críticas dentro del ANS 1/20 de la facturación trimestral del servicio de nóminas/personal Cada 10 puntos porcentuales por debajo del requerido 
+TRS Incidencias críticas 90% de incidencias críticas dentro del ANS 1/10 de la facturación  mensual del servicio de  nóminas/personal Cada 10 puntos porcentuales por debajo del requerido 
+TR Incidencias medias y leves 66,6% de incidencias dentro del ANS 1/60 de la facturación trimestral del servicio de nóminas/personal Cada 20 puntos porcentuales por debajo del requerido 
+TRS Incidencias medias y leves 75% de incidencias dentro del ANS 1/30 de la facturación trimestral del servicio de nóminas/personal Cada 10 puntos porcentuales por debajo del requerido 
+PETICIONES DE SERVICIO 
+TR Peticiones importantes 
+60% de peticiones 
+importantes dentro 
+del ANS 
+1/60 de la facturación 
+trimestral del servicio de 
+nóminas/personal 
+Cada 10 puntos 
+porcentuales por 
+debajo del requerido 
+TR Peticiones normales y 
+consultas 
+50% de peticiones 
+dentro del ANS 
+1/80 de la facturación 
+trimestral del servicio de 
+nóminas/personal 
+Cada 20 puntos 
+porcentuales por 
+debajo del requerido 
+En todos estos casos, el coste de la penalización, si existiera, se minoraría de la factura 
+del siguiente trimestre. 
+Adicionalmente, se establecen las siguientes penalizaciones en caso de incumplimiento 
+de los plazos establecidos, para cada una de las fases, en este pliego de prescripciones 
+técnicas, comenzando a contar el retraso desde el día siguiente al vencimiento de los 
+precitados plazos: 
+Definición Penalización requerido Factor multiplicativo 
+
+--- página 23 ---
+23 
+Plazo de instalación, 
+configuración, migración y 
+paralelos 
+1/10 del coste de 
+instalación y migración. Cada 5 días de retraso
+Plazo de puesta en marcha 1/10 del coste de instalación y migración. Cada 5 días de retraso
+Plazo de fin de la 1/20 del coste de 
+instalación y migración. Cada 7 días de retraso
+implantación 
+En estos casos, el coste de la penalización se minoraría de la garantía constituida al 
+inicio del contrato. 
+4.8 PLAN DE FACTURACIÓN Y ESTIMACIÓN DE COSTES 
+4.8.1 Plan de facturación 
+Este contrato tendrá una duración 41 meses. 
+Los costes económicos que deberá valorar cada adjudicatario se dividirán en dos 
+conceptos principales: 
+ Coste de implantación (incluye migración, puesta en servicio y 
+formación): Costes relativos a los procesos de instalación, configuración, 
+migración de datos desde la plataforma actual, formación y puesta en marcha. 
+Que deberá ser prorrateado mensualmente durante la vida del contrato
+ Coste del servicio: Costes mensuales relativos a las cuotas por el uso de los 
+servicios, así como el soporte y mantenimiento de los mismos, descritos en este 
+documento.
+El plan de facturación de estos costes se llevará a cabo de la siguiente manera dentro 
+de los 5 primeros días de mes se emitirá factura por los servicios prestados en el mes 
+anterior: 
+- El importe de implantación, migración, puesta en servicio y formación será prorrateado 
+mensualmente durante la vigencia del contrato. 
+- El importe de cuota de servicio y bolsa de horas de soporte (que será de 32 horas 
+durante la vigencia del contrato se facturará mensualmente) 
+4.8.2 Estimación de costes. Presupuesto. 
+El presupuesto estimado para la ejecución del contrato será de (Importes CON IVA 
+INCLUIDO):  
+ Coste de implantación, migración, puesta en servicio y formación: 23.256,20€
+
+--- página 24 ---
+24 
+ Coste del servicio con soporte y mantenimiento: 15.463,80€
+Lo que supone un coste total estimado para la duración del contrato de: 38.720€  
+Concepto Año 2027 Año 2028 Año 2029 Año 2030 TOTAL 
+Implantación 6.806,25   6.806,25   6.806,25   2.837,45   23.256,20   
+Bolsa horas soporte 32 h. 816,75   816,75   816,75   816,75   3.267,00   
+Servicio 3.569,50   3.569,50   3.569,50   1.488,30   12.196,80   
+TOTAL 11.192,50   11.192,50   11.192,50  5.142,50   38.720,00  
+Los costes se han calculado en el escenario de cumplimiento completo de todos 
+los plazos de ejecución del contrato, y en el mejor de los casos planificados. 
+4.9 PROPUESTA Y VALORACIÓN TÉCNICA 
+Además de lo establecido específicamente en el PCAP y el Cuadro Resumen de Características, 
+el licitador invitado deberá presentar en su proposición (Sobre B) una Memoria Técnica 
+descriptiva que acredite el cumplimiento de todos los requerimientos exigidos en el presente 
+Pliego. El contenido de la proposición no podrá contravenir lo expresado en los Pliegos, 
+Anexos y demás documentos que los acompañan 
+4.10 PROPUESTA ECONÓMICA 
+Además de lo establecido en el PCAP y cuadro de características, el licitador deberá 
+realizar una propuesta económica conforme a lo especificado en los requisitos de la 
+licitación. 
+5 PROTECCIÓN DE DATOS Y CONFIDENCIALIDAD 
+De conformidad con lo dispuesto en la Disposición Adicional vigésima quinta LCSP, el 
+presente contrato deberá respetar en su integridad la Ley Orgánica 3/2018 (LOPDGDD) y el 
+Reglamento (UE) 2016/679 (RGPD). 
+La empresa adjudicataria deberá formar e informar a su personal de las obligaciones que en 
+materia de protección de datos estén obligados a cumplir en el desarrollo de sus tareas para la 
+prestación del servicio objeto del contrato, en especial las derivadas del deber de guardar 
+secreto profesional de los datos de carácter personal de los que tenga conocimiento, así como 
+a tratar los datos conforme a las instrucciones y condiciones de seguridad que dicte el órgano 
+de contratación, respondiendo la empresa adjudicataria personalmente de las infracciones 
+legales en que por incumplimiento de sus empleados se pudiera incurrir. Dicha obligación 
+subsistirá aún después de la finalización del mismo, de acuerdo con el artículo 10 LOPD. 
+
+--- página 25 ---
+25 
+La empresa adjudicataria se compromete de manera expresa a utilizar cualquier información 
+propia del Patronato Municipal del Teatro de Rojas a la que tenga acceso como consecuencia 
+de la ejecución del contrato con la exclusiva finalidad de realizar el suministro y servicio 
+contratado. Se entiende por “información propia” cualquier información relativa a aspectos 
+administrativos, financieros, comerciales y/o técnicos de su funcionamiento que sea 
+suministrada por el Patronato Municipal del Teatro de Rojas al adjudicatario con la finalidad 
+descrita. 
+La información propia del Patronato Municipal del Teatro de Rojas en los términos definidos 
+tendrá la consideración de información confidencial, por lo que el adjudicatario se 
+compromete de manera expresa a no difundir, transmitir, ni revelar a terceras personas, ni a 
+utilizar tal información en interés propio o de terceros, tanto durante la vigencia del contrato, 
+como después de su extinción, sin el previo consentimiento expreso del Patronato Municipal 
+del Teatro de Rojas que habrá de constar necesariamente por escrito. 
+Dicha prohibición se extiende a la reproducción en cualquier soporte de tal información. Así 
+mismo, el adjudicatario se compromete a destruir dicha información en cuanto su uso ya no 
+sea necesario para la ejecución del contrato y a la finalización del mismo. 
+6 PROPIEDAD INTELECTUAL DE LOS DATOS  
+Titularidad de los datos generados
+Todos los datos generados, procesados o almacenados en el marco de la ejecución del contrato 
+serán de titularidad exclusiva del Patronato Municipal del Teatro de Rojas. El adjudicatario se 
+compromete a garantizar la integridad, disponibilidad, y confidencialidad de dichos datos, y no 
+podrá utilizarlos para fines ajenos a la ejecución del contrato sin la autorización expresa y por 
+escrito del órgano de contratación. 
+Derechos sobre la configuración de procesos 
+Las configuraciones, parametrizaciones y scripts desarrollados o implantados de forma 
+específica para la automatización e integración de procesos dentro de la solución comercial 
+serán considerados un resultado del contrato y estarán sujetos a los derechos de propiedad 
+intelectual del órgano de contratación, salvo que se trate de elementos estándar de la solución 
+comercial preexistente. En este último caso, se garantizará el acceso y uso por parte del 
+órgano de contratación en las condiciones establecidas en el presente pliego.
+Uso de soluciones comerciales preexistentes 
+En el caso de que el adjudicatario implemente soluciones basadas en software 
+preexistente o licencias comerciales, este deberá informar al Patronato Municipal del 
+Teatro de Rojas de los términos de uso, licencias aplicables y cualquier limitación 
+derivada de su uso. Será responsabilidad del adjudicatario garantizar que el Patronato 
+Municipal del Teatro de Rojas pueda utilizar la solución sin restricciones durante la 
+duración del contrato, respetando las condiciones contractuales y legales aplicables. 
+Reversión de configuraciones y datos al finalizar el contrato 
+
+--- página 26 ---
+26 
+Al finalizar el contrato, el adjudicatario deberá garantizar la entrega al Patronato 
+Municipal del Teatro de Rojas de todos los datos, configuraciones, parametrizaciones, 
+scripts o su documentación técnica asociada en formatos estándar abiertos y accesibles, 
+que permitan su reutilización y explotación posterior. Asimismo, el adjudicatario deberá 
+garantizar que dichos elementos se encuentren en condiciones óptimas de 
+funcionamiento, y proceder a la eliminación de cualquier copia residual en su poder, salvo 
+autorización expresa en sentido contrario. 
+Obligaciones de transferencia de conocimiento 
+Durante la ejecución del contrato, el adjudicatario estará obligado a realizar actividades 
+de transferencia de conocimiento al personal designado por el Patronato Municipal del 
+Teatro de Rojas, a fin de garantizar la autosuficiencia en la gestión de los procesos 
+automatizados e integrados. Estas actividades incluirán la entrega de manuales, 
+formación y soporte técnico, que deberán documentarse adecuadamente. 
+Protección de la propiedad intelectual del adjudicatario 
+El Patronato Municipal del Teatro de Rojas reconoce los derechos de propiedad 
+intelectual sobre herramientas o desarrollos preexistentes del adjudicatario, siempre 
+que estos hayan sido debidamente identificados y declarados antes de la ejecución del 
+contrato. Queda excluida de cualquier cesión a favor del órgano de contratación 
+los Derechos de Propiedad Industrial e Intelectual que, a fecha de este pliego de 
+cláusulas, ya sean titularidad del contratista. De modo que esta contratación, en 
+ningún caso, será la cesión de los derechos de exclusiva que ya sean titularidad 
+del adjudicatario
+
+--- página 27 ---
+27 
+ANEXO I: SITUACIÓN ACTUAL DE LOS SERVICIOS 
+Todas las versiones, volumetrías y soluciones descritas en este anexo están 
+actualizadas a la fecha de redacción de este documento. 
+Soluciones actuales implantadas:  
+ SIGEP - RRHH básico (3.26.05) 
+Volumen de datos e información incluidas en las soluciones: 
+ Contabilidad: Anualidades contables y datos desde 2015 hasta la actualidad 
+ Nóminas: Media de 13 empleados 
+Arquitectura actual:  
+Los actuales servicios se prestan a través de tres servidores principales: 
+ Servidor principal AYTOS-SICAL-SIGEP: 
+o Windows Server 2019 
+o 1 CPUs (con una media de uso del 15%) 
+Usuarios de acceso actuales:  
+En la actualidad las herramientas cuentan con un usuario 
+Integraciones: 
+En la actualidad existen varios tipos de integraciones entre las aplicaciones 
+corporativas y las herramientas de contabilidad y gestión de nóminas: 
+ SIGEP-SICALWIN 
+o En la actualidad la aplicación SIGEP genera un fichero plano con los 
+datos de nóminas que es cargado en la aplicación de Contabilidad (SPAI 
+INNOVA). El aplicativo contable genera los movimientos contables de 
+gastos contenidos en este fichero tras un proceso de verificación 
+previa. 

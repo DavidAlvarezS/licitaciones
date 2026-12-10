@@ -5150,7 +5150,7 @@
  "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kQ2YBv8zMh/uLBj0I7zUEMRw4sAaxvFu9s0ukHUogsYPGhv3grO46IERMVpIVVVA5bV%2BMZHPHlTSMndpMMDP/TRHjH82yhkBMKSYtAraJzJ7QB3HKyQaFUExmUVQCerk": {
   "estado": "error",
   "error": "HTTP Error 500: Internal Server Error",
-  "intentos": 1
+  "intentos": 2
  },
  "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bVBrT%2ByDwDNI9SJrOxvpVvA23v6OgK1IAsNM4gm5UZiRmc/4DJVxfjMjHR164XH4eAL8PSUED2QMrPWOYQ41EnjvqfujYn9bx6Zv36sbCdCCx2e6p7hqtlp2aFupgHMr": {
   "estado": "ok",
@@ -5764,7 +5764,7 @@
  "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vg%2BjVyZd5DUxb5NywS0FGTaJNLQ9nyWSWsf%2BdJtfskMhG9cCBaSOTbG5tAMTOE2Dc5W/Do8R5gp5nyYh99Ja3UmWco/nHn8EfrcbORr53F73GVhXrFFqN7yFncy7YfRK": {
   "estado": "error",
   "error": "HTTP Error 500: Internal Server Error",
-  "intentos": 1
+  "intentos": 2
  },
  "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AC1eiwn02WnTZ5Yu963cbAGh5qfv5DvllkU/O1tZYqv9k4RWwKSLQFrHm%2BOwRuSeuyIX%2BON7oU0OIaGE0/L4RXWu1ZKo9fv7Oh%2BgY44N1A0ZyAJWGsSt0OzTSTyw9JAs": {
   "estado": "ok",
@@ -5863,5 +5863,404 @@
   "bytes": 58765,
   "texto": false,
   "carpeta": "2026_99_CSER_7d254d7b"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yMp6h3aBXBDBpe7d4VkfNMCk7iHk6b2e6nPLeG5778EcPP19C5fQC8t0sa3fnHiai5C5k/4SlwasKY3Bv0n2uwbhzqhfgZIltYa6xtn5x0oC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "01_Legal_07_PCAP_Servicio_Comunicacion_Sistema_Temprana_Ale.pdf",
+  "bytes": 522963,
+  "texto": true,
+  "carpeta": "01-26_909_Serv_Com_Sistema_Temprana_Aler_a2bb18e0"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OWRU/b6PARESmSReWeh2jQAybeyTwOrI3HOwGcLU9OaMerxt8GWcUtc/u9%2Bg1hK3jerEKFrq4X2WX9RaWbpJPfzNLLqVOJHLCNOI2iQnZ2b6CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "02_Technical_02_ANEXO_II_PPT.pdf",
+  "bytes": 221840,
+  "texto": true,
+  "carpeta": "01-26_909_Serv_Com_Sistema_Temprana_Aler_a2bb18e0"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZgC07Dv2mi6CKPO9tGmPdhgfova3IKu40shkg3%2BU0lsFYeJan2TzR%2B0Z42Q8wWTZVLZTp/tIMpOYqZ092rlNSeX2TZM226mD/j8bGiNVWdmB0nvVKRzfe4rpHcnlPhSZ": {
+  "estado": "ok",
+  "archivo": "01_Legal_report_AS_34-2026_PCAP_OJS.pdf",
+  "bytes": 533376,
+  "texto": true,
+  "carpeta": "AS_34_2026_496a3ca4"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EbBXcs52OJCjpu%2B125adxz5IQZvvbX20K4RH4SD/g99tToJkHMYbfzOP32ihke0170xtoW62gIdPAl0CB0RWlDfpMsnaSu3W0iVlk2zfPLjVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "02_Technical_AS_34-2026_PPT_OJS.pdf",
+  "bytes": 369262,
+  "texto": true,
+  "carpeta": "AS_34_2026_496a3ca4"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=w3BvdXw/E7ybK5xx867N7MghX/Nj0OImbfJZoN1C3ygr6%2Bhw4sMY%2BII7c2QLWKWSPEbX%2Bf2MGMbDoPKRCypGupNR1KmXx4V4oYzEn%2BZmr04//q7NB2iMZvNyf0xrJmjt": {
+  "estado": "ok",
+  "archivo": "01_Legal_PCAP-_26-PA16_-_SEFYCU_4597942.pdf",
+  "bytes": 738841,
+  "texto": true,
+  "carpeta": "26-PA16_7ece39b6"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ANRPGEb4W1nKAd1LHFxWjgBUzj%2BMH%2BpdiSq43QiPNtyCBdseSXBbcSZuMzH3EI0TGQBqeW71i94IODCQ3jjdpn6B9hCGNWJLbwLJ6PDFQLzVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT_26-PA16_-_SEFYCU_4591958.pdf",
+  "bytes": 264410,
+  "texto": true,
+  "carpeta": "26-PA16_7ece39b6"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZlzZEGceZKSx2LYHzqCN7DUtvwjYdlw6aMElaAg0SxSett40msL4B6ND0NcVjUUMz8x2O6GG0%2Bcoe7cSqUzMn3z9xomoTQjH198/tJ8dfAAC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "03_Additional_Aprobacion_del_PPT_26-PA16_SEFYCU_4597952.pdf",
+  "bytes": 371878,
+  "texto": true,
+  "carpeta": "26-PA16_7ece39b6"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=e28TvLa8TNRGxiTwGnXMbS3UaCB7l4k2oAwV722llZXB5TIUOwFCOov%2BzKFtOdBXXLOA5UkglZDzk3tZgsJYJVWtJyZ2lJ9T0hfw9KklfYe1aXEvq3KHa/AEHgtDrQw0": {
+  "estado": "ok",
+  "archivo": "01_Legal_PACP_LICENCIAS.pdf",
+  "bytes": 350345,
+  "texto": true,
+  "carpeta": "2026_CMY_03_000138_9c589b69"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NSnYE3EmrkBB8x6wT4DqNkVV5qfnPyoOb8yoJDUp9KUMgzUHECAZkNKcwnGC0Qj5D6XpkCYJ0HrQU6j2DFWMffzQjSkEbN8H565BiJd8rgS1aXEvq3KHa/AEHgtDrQw0": {
+  "estado": "ok",
+  "archivo": "02_Technical_20261118_PPT_UDS_1-1.pdf",
+  "bytes": 56575,
+  "texto": true,
+  "carpeta": "2026_CMY_03_000138_9c589b69"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2GgA4qxLwl3pwYfbfQtsmiGc2Ki3%2B2eF/SO3bn4PDsx5Dnl1y6iDmVJ17JzJdShxOQT5gneaOlLyg7jp9MzYsHIZgVPgrsihvowz/Bttv3ht/o8fNevwsujgRzaBbugn": {
+  "estado": "ok",
+  "archivo": "01_Legal_ACUERDO_COMISION_DE_GOBIERNO_271126_PLIEGOS_SERVIC.pdf",
+  "bytes": 335001,
+  "texto": true,
+  "carpeta": "11L_2027_SAPA_3.1.1.0011_8392a2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QB2rmzpZ/4PlBPlDR1NHXNX7OChfYUPHK7TsFwhYlkYillR4vvpEDprOr0SlRzfsxIZlt8l1eoEy/PKp1xpxdaLIKEazF3Dwq%2BvyO9SCqADVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "02_Technical_Pliego_tecnico_soporte_informatico_2027.pdf",
+  "bytes": 193000,
+  "texto": true,
+  "carpeta": "11L_2027_SAPA_3.1.1.0011_8392a2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v0U5hblOhRKoCsM2NTFwgWaqDWAIqFhCFhRg4sKpoE48EmCFzTelDxPG/MYpQirbSgoWMNQPcjHdMQstYMp8um%2BORA8L7D/CDgsMoBq6/4jVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "03_Additional_Memoria_e_idoneidad_soporte_informatico_2027.pdf",
+  "bytes": 174264,
+  "texto": true,
+  "carpeta": "11L_2027_SAPA_3.1.1.0011_8392a2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=frQkjlNZciTuevbfmUKTejLno1t6wxNfFDfr2vYfsRjvKhwGBLoSltG0ZwAbOpxYMCOZ%2B2xzzeJ5p1JnPjiIPA65ppFt%2BMUZWuNU7LuQ9%2BF45ClyWkoJ44mKM70IFcOu": {
+  "estado": "ok",
+  "archivo": "04_Additional_Informe_fiscalizacion_previa_soporte_informatico_2.pdf",
+  "bytes": 184635,
+  "texto": true,
+  "carpeta": "11L_2027_SAPA_3.1.1.0011_8392a2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ecXgcu2WwH4jOqMKJW6GGmjIlnqCYOGsk0O65VYVv/YPcuEbb9kSaj1pq%2BqGQnQeydzFkWRzp12VtL5xnCPNTQr2K4iAo39DOCWxtyWi%2B76HAj0WEJrB5sP7amrh2jBD": {
+  "estado": "ok",
+  "archivo": "01_Legal_PCAP_mant_control_horario_anonimizado.pdf",
+  "bytes": 722514,
+  "texto": true,
+  "carpeta": "2026000388_AYTO_SERV_ABR_SP_SMPL_05503efe"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=N%2B0AfReln0vY4L2bP21%2B1T3TOhs5gDi/jRYYhE0xnl5j%2BhdugCPEKBRcxl5YTQ05L05V3ji8IYlyE1V8%2Bq1WyybDs%2BPESuYsF5nNCzyNkZb6CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT_Mant_control_horario_anonimizado.pdf",
+  "bytes": 189202,
+  "texto": true,
+  "carpeta": "2026000388_AYTO_SERV_ABR_SP_SMPL_05503efe"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RI2oQU941SdxGA1LqTLkpLSkxnfdlNaT5SufTubK4sRJhjkLFqSrrPElqnouh9Dex3DTuwQAzyMmfOWzemQZZ2nimQ/%2BRIHAW83zMVKtldq1aXEvq3KHa/AEHgtDrQw0": {
+  "estado": "ok",
+  "archivo": "03_Additional_Anexo_1_mant_control_horario_anonimizado.pdf",
+  "bytes": 415177,
+  "texto": true,
+  "carpeta": "2026000388_AYTO_SERV_ABR_SP_SMPL_05503efe"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Mv8NfbgZfeLPv4MINwZA9dOW50Y1Qiz6rbery9FDGMSELUSqDI7QZas6uXR2geCrtgYh%2BHVcuaQ8wcHZsZfgjnJ1yusgj3AqoX0IF2v%2BW%2BnDdQD9RyhUmzT4jZ2In4zL": {
+  "estado": "ok",
+  "archivo": "01_Legal_CUADRO_DE_CARACTERISTICAS_Y_PPA.pdf",
+  "bytes": 3160508,
+  "texto": true,
+  "carpeta": "CTR_5_2026_8edbdd13"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I13aph92AaekniOl1UUuSGywv8frwLMbvDkjvRWigQXibBTJMfPG70nAuO2ocNI4URmmhT8OmRbMT61b0EqC1tqxT8CiYVOj1ectmAQOWUk//q7NB2iMZvNyf0xrJmjt": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT.pdf",
+  "bytes": 363876,
+  "texto": true,
+  "carpeta": "CTR_5_2026_8edbdd13"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jbirafZgcMclomtfoZH86xw9irPG38VOjEXhfVEzwSh85%2BZlQ0nYsFPotNFrH71wgQ%2BkSz5Ds5aIWsLJwQxEf/u3/rq7XtbPD93NK4kRc9iHAj0WEJrB5sP7amrh2jBD": {
+  "estado": "ok",
+  "archivo": "01_Legal_FB_27_2026_PCA.pdf",
+  "bytes": 783186,
+  "texto": true,
+  "carpeta": "FB_27_2026_9213b439"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=o5HR0bOWC2GtCn20NO1M6%2BBK33mlStIv8akfY5Fv63%2BS2zc0Tz6FN8Y7x5oIbQTVPYc5qkKm7aeryCvlo%2BKoOOIT6ZErnPpxXcyRYp6Go/f6CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "02_Technical_FB_27_2026_PPT.pdf",
+  "bytes": 469691,
+  "texto": true,
+  "carpeta": "FB_27_2026_9213b439"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZQ/VHP7Tptmpc2My/UY41Nwe%2BoYjZ0re9905BmPmUcofjdIsXJF3HApoRhrBva4cJkmbW7zMc%2BBfddfHns6JU61T91PNq5vQ1wi8tJAqDv97QB3HKyQaFUExmUVQCerk": {
+  "estado": "ok",
+  "archivo": "03_Additional_DEUC-SVQ-632026.pdf",
+  "bytes": 110485,
+  "texto": true,
+  "carpeta": "SVQ-63_2026_2a70e79c"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SA89viOXwanf%2BzT2YNjlP4H8HkAHw3LPJOF0qMc9bi689A6zhk4ZmjB1ziZSpPL%2BM/dhg9pZ%2Bh8/VA1Inxkoh0KFHMN0wWvDQ9SVJRo9NVZ45ClyWkoJ44mKM70IFcOu": {
+  "estado": "ok",
+  "archivo": "04_Additional_NOTA_ACLARATORIA_SVQ_63-26_Firmado.pdf",
+  "bytes": 206336,
+  "texto": true,
+  "carpeta": "SVQ-63_2026_2a70e79c"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MU3SKdI7gH7Pw6JugKFtbpJchWV6XEvrL4ujJYhGeolnpxAQzFC1loPkLQnoC9UjEev2PY6dSdleLPachkxiE8rQ/4MbHt0ZyMJxplSqz6AC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "05_Additional_Memoria_Justificativa_de_Inicio_de_Expediente.pdf",
+  "bytes": 133774,
+  "texto": true,
+  "carpeta": "SVQ-63_2026_2a70e79c"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CAI6Ufe7NPY3HelkQ2blyi60yCLVqWUwhjyqcokC4FXyQ0zVRmgNcFGjRj74ZCFQshADESTND/O5mA7j6iml2lLqHVJvf25TL6BHiteNXEP3GVhXrFFqN7yFncy7YfRK": {
+  "estado": "ok",
+  "archivo": "01_Legal_PCAP.pdf",
+  "bytes": 1333381,
+  "texto": true,
+  "carpeta": "3057264A_1de0b0ec"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Fr8vDMRS5M%2BTM%2BYEDioPCA7WYEZdfGfuAHiA2TKj/9SL/43fZUMYhJFri9Ezg%2BGyEzA2XAUE5jQlXvNpX9XotMeXWghI%2BQ5mFMsPIhHoEn36CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT.pdf",
+  "bytes": 939021,
+  "texto": true,
+  "carpeta": "3057264A_1de0b0ec"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UhU7KGtF7%2BsytquiTZiO4FBl1nE0I4z1ryFNP9EAhUlWBdPdN1Ymrbj9R3WnTPK5x5RLbCDLZaRkEnmfI1zPwaiQkmpIwuy70hstr5gY0dbVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "01_Legal_PCAP_CG-2027-2815-0014.pdf",
+  "bytes": 1868627,
+  "texto": true,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NWffnacyQGtRG0DH/Nt0xMMTk74jVZbTmRjZZyy3SUTCS5FMQIAuufD37iXs1d/iaulzDz8%2B80wD3j8FN3xgDwfWy3RJs8gAsznoUhWiiVQZyAJWGsSt0OzTSTyw9JAs": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT.pdf",
+  "bytes": 645626,
+  "texto": true,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7heEKSbsImN6OquOfoNSil6Ui34zSgfhtHhsAg44zzm1ZddmEkyTPwL4p16dw1o7OWXSMFhks/pQdELC9rYyOkMfbRaJZvTHVNFsAWWeAXlt/o8fNevwsujgRzaBbugn": {
+  "estado": "ok",
+  "archivo": "03_Additional_ADHESION-CESMA.pdf",
+  "bytes": 355278,
+  "texto": true,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=H4hqx%2B02RZKOWpqz7QK9tH6asqaOXGtV4umn7r/PCoEK9Lv1U8Cxm7reStvTYtQr6SttlYGDAW8q3yAbuul4K3v3vwbB1S91wxdjrBH694w//q7NB2iMZvNyf0xrJmjt": {
+  "estado": "ok",
+  "archivo": "04_Additional_DEUC.zip",
+  "bytes": 89630,
+  "texto": false,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2MJkkDkzJ9pIawAxJd36tZhU38dofTZrnYkTuYgEjgNYG1R9p0nqyDdXZdxbT8CdBXLAdjzh8htlHLfH0njlXYEyW1OQEJg9dt2qWWHCuUXVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "05_Additional_MEMORIA-CESMA.pdf",
+  "bytes": 633251,
+  "texto": true,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1L7CEdFicdRJKOjEWL0IteR4hVqUHkjh1tKbWRgoXZGhcz8UMH5Gu0eWj7o1Ip3RQU%2BMUG/6TyHCQf%2BZxijYfZZxmcKzcSNwHIReILU6yTy1aXEvq3KHa/AEHgtDrQw0": {
+  "estado": "ok",
+  "archivo": "06_Additional_PPT-CESMA.pdf",
+  "bytes": 363873,
+  "texto": true,
+  "carpeta": "CG-2027_2815_0014_8176edee"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kYz3W4VkAuE4Xb7MQ/nnmzehHi3tfjLkDskXlCrNLSfpE6KFR8dNM72saPDOA47%2BXlJDR6AuEkEEtBgNpM/mrOorD9FuP87Goz2VshoTILWCx2e6p7hqtlp2aFupgHMr": {
+  "estado": "ok",
+  "archivo": "01_Legal_PCAP_SENSORES.pdf",
+  "bytes": 496432,
+  "texto": true,
+  "carpeta": "2111_2026_b3647a03"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BqsKJjJ%2BtvLSyCeCefFFuiFX5VMj9zoJB0Gjg%2BZvYHH6XCal9Pk6OTyFUjjQifEDZ0bEw24lofH5%2BgCXz%2BjrJfIw13fFIPvwOCv/d8VEDpsZyAJWGsSt0OzTSTyw9JAs": {
+  "estado": "ok",
+  "archivo": "02_Technical_PPT.pdf",
+  "bytes": 353713,
+  "texto": true,
+  "carpeta": "2111_2026_b3647a03"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bLLT%2BrgJTJ71ikSjsReAV7qV1%2BtW6w2Q1o%2BDKsc0hPPGq6tyiptxfrw%2BGFzp8En8oDHlj8LgPiiEh1NzPX5iQkEAVcT0cCHiPk/rsGWLHWwC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "01_Legal_PLIEGO_DE_CLAUSULAS_ADMINISTRATIVAS_PARTICULARES.pdf",
+  "bytes": 413609,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z14wO%2BbcMSOHphBL3BQ72NVNy8maPWW1fVp2vm2L7X1NqNBNvHC%2BG2YJX4nEbNm6qAhmH1CXwcvvdv74LWi1VfXAwlGuvUm7sKfdgLl7T0wC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "02_Technical_PLIEGO_DE_PRESCRIPCIONES_TECNICAS.pdf",
+  "bytes": 121682,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5TnW6LkgSoy%2BNB4ILoIzPlwsrY0wubLCHtZznYp1ubO2%2BkeEfg39W9CukKRwizivItoYWiCuw/SVYKlp2SheILIErrK4htyUppjoAhIVvL1t/o8fNevwsujgRzaBbugn": {
+  "estado": "ok",
+  "archivo": "03_Additional_ANEXO_III_DECLARACION_RESPONSABLE_DISCAPACIDAD.pdf",
+  "bytes": 116984,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7gW9TzHB0DAx58oJhfLu%2BY4P4OdFQ5MNNqdme%2By%2BpIIvIKWYK7T1ZPsgNnyKc7DaEQHhvSnJAQN5jv%2BpyD7I2auN/xwk7VGM/WHE5kXipkEC1/zDIE0Kw/PWNnLS0Z0z": {
+  "estado": "ok",
+  "archivo": "04_Additional_ANEXO_IX_DECLARACION_RESPONSABLE_UBICACION_SERVIDO.pdf",
+  "bytes": 59335,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gSfRdghK0hP0eadNrgXa/8m4UPeMagaLTugfp0crWdUfYZojCoQysrWI/L%2BhIpjQVLsKTzlZpMfUKwcf3vhZ2en0dzpz%2Ba/MoZdEGj6H8XB45ClyWkoJ44mKM70IFcOu": {
+  "estado": "ok",
+  "archivo": "05_Additional_ANEXO_V_AVAL.pdf",
+  "bytes": 97036,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KUgrB0W0jCkpfy0b7Z8Yz2o1ruaVGvrxm/VUssqz7SBc%2Bo216YTbqv446aQ6TmiP3Td4nZqjN7wGJWTR%2B%2BDtE3asb/a8elzh0SiXrT3JIl%2B1aXEvq3KHa/AEHgtDrQw0": {
+  "estado": "ok",
+  "archivo": "06_Additional_ANEXO_VII_RELACION_DE_MEDIOS_ADSCRITOS.pdf",
+  "bytes": 67870,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Vr%2BsIBW4xpoYrx8yCEJwTyp9m2FTpWiTcxVWcYE4W58zDAi6Y5x%2B/Wa6cKR1eemOYmXB68Vv7f93NmDgYvwRRFOFV03mn59L3UfsWxjV%2B7vDdQD9RyhUmzT4jZ2In4zL": {
+  "estado": "ok",
+  "archivo": "07_Additional_ANEXO_VI_CERTIFICADO_DE_CAUCION.pdf",
+  "bytes": 101185,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J4VYxvIYvy/5WqFVzElKGEvjUj9Cr6lVhFs0txEQVM7rdJR9O5QuBbEPADkXVqpBv%2B5BdVpktFvhjOEUvKSsLkMQdqbFn1u7I2TqccmzcZE//q7NB2iMZvNyf0xrJmjt": {
+  "estado": "ok",
+  "archivo": "08_Additional_ANEXO_VIII_COMUNICACION_DE_SUBCONTRATACION.pdf",
+  "bytes": 84394,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CImuXrMetAZwjEXXEScbcOEcyDSsBar47yP5DF5Blz16YI%2BJeQxipC5OsyKzJLpIwzt0SncdTWwSh5g8NtYXTsB6FA6sQ8xHT6EjKrxjbYsZyAJWGsSt0OzTSTyw9JAs": {
+  "estado": "ok",
+  "archivo": "09_Additional_ANEXO_I_CUADRO_CARACTERISTICAS_GENERALES.pdf",
+  "bytes": 318430,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ASFa2lQHtkkllouCLzQByt3ON3X/pmsieZAx2ZBrr4CuPd3hlQzRGtJbI9N/fA3nw2RUwZiC1wHLf%2BEdjXN9zA3ef2QwcLp72MnPMqnBIMR45ClyWkoJ44mKM70IFcOu": {
+  "estado": "ok",
+  "archivo": "10_Additional_ANEXO_X_DOCUMENTACION_CONFIDENCIAL.docx",
+  "bytes": 27793,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ANfnasMvFMBfQEOKVFd%2BG/xTtzHSd/a%2BfcHG/OqVWbh4pK6OcSXngxzD5m65XDmCUOqiN8BJfkSlcWMcxdzRJUrakVO9jD7fb91lSic4mY8ZyAJWGsSt0OzTSTyw9JAs": {
+  "estado": "ok",
+  "archivo": "11_Additional_ANEXO_II_DECLARACION_RESPONSABLE.pdf",
+  "bytes": 133556,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7VUbZ2Q0YMnugkHmnTbY122xsqVKBTR0rneppC7Zh7zIw3PKaQR1XZ/iuvc/eoOLS/oWdlWATjuUP0MP/vHRAuUUGSGw2gFBLU942qNsvm9JOVDbGCDM%2BMigrvuVS7Rv": {
+  "estado": "ok",
+  "archivo": "12_Additional_ANEXO_IV_OFERTA_ECONOMICA.pdf",
+  "bytes": 160221,
+  "texto": true,
+  "carpeta": "31_2026_c0fba2da"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=oJviYTCDEstPTH4aw5w7UT2hJbFOI5o9QC7XE/CTa3Jccbcl%2BEf7BbKTaZ4M%2B59LQTDdvB1%2BNRD%2B4BVI1v%2B2vFnKAPn%2B7CuHsc2R82dg3fz3GVhXrFFqN7yFncy7YfRK": {
+  "estado": "ok",
+  "archivo": "01_Legal_report_AS_36-2026_PCAP_Seguimiento_de_Medios.pdf",
+  "bytes": 605330,
+  "texto": true,
+  "carpeta": "AS_36_2026_c9a900c3"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=COaUV5h5J2ob3WR/bMQOy2eJ7dejjbNFunQSXfNtFhQqhx8vTp8xTQWQI4PdUd7bzSk8paPpDKOGO1SLvnocc3FQUhMfvCIZnhRyVzirbnB45ClyWkoJ44mKM70IFcOu": {
+  "estado": "ok",
+  "archivo": "02_Technical_report_AS_38-2026_PPT_SEGUIMIENTO_DE_MEDIOS.pdf",
+  "bytes": 267970,
+  "texto": true,
+  "carpeta": "AS_36_2026_c9a900c3"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=iduk7CcE3/fLY%2BlnGan8NBSK4UkpsyXRdWYRMACDEAkeEqwPQjlLNOjvf3z5CBfBy1bIia/Ub5yvd9x%2BoQpd0TaPYUnt8LR5Nm3T7Zjfi/bDdQD9RyhUmzT4jZ2In4zL": {
+  "estado": "ok",
+  "archivo": "03_Additional_AS_36-2026_Anexo_2_Proposicion_economica.docx",
+  "bytes": 31145,
+  "texto": true,
+  "carpeta": "AS_36_2026_c9a900c3"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6PcF%2BMj9F30Lg9vxiRjxsABsr9DGUvbCkEuNdJD7P/ALHL8o/cl3EEsoGpi/E/5f/XI9%2Be4d0Qm/K/J88NQnQzWCj2b6MN3BWU5ZpOk6tYmCx2e6p7hqtlp2aFupgHMr": {
+  "estado": "ok",
+  "archivo": "04_Additional_AS_36-2026_Anexo_1_Declaracion_responsable.docx",
+  "bytes": 32821,
+  "texto": true,
+  "carpeta": "AS_36_2026_c9a900c3"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v5ak6KYKlD1WOZDlpYBb0xzVCdWC0aiVya/cgEqL6P2hu7qWukoWcT4qEQbxy1lBWHxddBhGKnEPAobfYrno6B4qLcMX9wqXPB16CyK1NML6CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "01_Legal_PAS_3-2026_PCAP.pdf",
+  "bytes": 626686,
+  "texto": true,
+  "carpeta": "PAS_3_2026_cf38c695"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pIDympQK7AJ5J11vYDRZTpHaKmfUG440aohS7qUS8uVfC%2BRxlu3xLv4b8VBZ2Y%2BANsq2lDAyMS4IP6kkFq/mWMo%2BkskcPQXReGVkyrWpcZE//q7NB2iMZvNyf0xrJmjt": {
+  "estado": "ok",
+  "archivo": "02_Technical_PAS_3-2026_PPT.pdf",
+  "bytes": 325080,
+  "texto": true,
+  "carpeta": "PAS_3_2026_cf38c695"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=e4tRrCaA1Rh3q//XLWZJ320iuTJq7v8/GQbxm6QEfqHfRICEl/P949Gxyi3QjxursH3alBJeicSmDZr6GeocdTIxU%2B7paHaKyfakkyepR6vVTD3T98KC0nSgQFM0q%2B5s": {
+  "estado": "ok",
+  "archivo": "01_Legal_26105_5_PCAP_firmado.pdf",
+  "bytes": 1152605,
+  "texto": true,
+  "carpeta": "CMAYOR_2026_ISTC0_0042_74d8df6e"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JkeemUdYNMz3yHgVxcrjpjsR9VoXOpuh7y2Zn86Vg3A1Z08KxzbTzkZUVtQD5GeLQmVI7s2cWNd8WUxNTor3YsDe%2BvDgPg5W33wtuYNTmGmCx2e6p7hqtlp2aFupgHMr": {
+  "estado": "ok",
+  "archivo": "02_Technical_26105_6_PPT.pdf",
+  "bytes": 562344,
+  "texto": true,
+  "carpeta": "CMAYOR_2026_ISTC0_0042_74d8df6e"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjbWYIrzBIzIe16btTjBBWpl0xjTnMe6CtvUR3sDJxHtXhXgplq76TarNnNRDKw6mOMCJB4Fwx9cMFU058XeZVe57QB3HKyQaFUExmUVQCerk": {
+  "estado": "ok",
+  "archivo": "01_Legal_pmi-exp-pmi1302026-0pca.pdf",
+  "bytes": 1178717,
+  "texto": true,
+  "carpeta": "PMI-130_2026_fc1a48cf"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ggc/Y6BY/KELTDQ4N%2Bs7vG8n9m0QnHGcCj6xa2R3M/oH0hYTazaQByTxUclCBpZHsmw6QFVNPWh7YP/l3bKNrc%2BxTv1Wvep6pXBD25xN5WPDdQD9RyhUmzT4jZ2In4zL": {
+  "estado": "ok",
+  "archivo": "02_Technical_pmi-exp-pmi1302026-0ppt.pdf",
+  "bytes": 323855,
+  "texto": true,
+  "carpeta": "PMI-130_2026_fc1a48cf"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jyffJ4b%2BtTuu4P4BldkyHu4wEfiW6raEi4lR%2B72ti1FGYamjj2p0RY0auSoZvWLaAGt0o6z9HERnez9bVte2oiT9zU%2BVwgxNyVqGbBY1Tdz6CYyL7SIrUOBFfNf52ZqA": {
+  "estado": "ok",
+  "archivo": "03_Additional_Memoria_Justificativa_de_Inicio_de_Expediente.pdf",
+  "bytes": 166171,
+  "texto": true,
+  "carpeta": "PMI-130_2026_fc1a48cf"
+ },
+ "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mfmUjNElvVzDdCj1iPgmkfXcM0eS7c2lWeHV78I93vO1HAnwWPFfCW2xiVoa2WxWUE%2Bs6mPI1tgsJof9rNCb2XRTN95EQMxcwAWqjN%2BwrihJOVDbGCDM%2BMigrvuVS7Rv": {
+  "estado": "ok",
+  "archivo": "04_Additional_DEUC-PMI-1302026.pdf",
+  "bytes": 140062,
+  "texto": true,
+  "carpeta": "PMI-130_2026_fc1a48cf"
  }
 }

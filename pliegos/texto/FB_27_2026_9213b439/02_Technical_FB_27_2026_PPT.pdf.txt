@@ -1,0 +1,411 @@
+
+
+--- página 1 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA SOLUCIÓN BACKUP 
+Y RECUPERACIÓN EN MODO SAAS (BACKUP AS A SERVICE) PARA EL ENTORNO DE 
+MICROSOFT OFFICE 365 DEL TENANT DE LA FUNDACIÓN BIODIVERSIDAD, ASÍ COMO SU 
+ADMINISTRACIÓN Y OPERACIÓN. 
+ 
+ 
+Línea estratégica:  Código de proyecto: ATSI00001 
+ 
+ 
+Ref: FB 27/2026 
+1. ANTECEDENTES 
+ 
+La entidad convocante es la Fundación Biodiversidad, F.S.P, (en adelante FB) persona jurídica de 
+naturaleza fundacional y, por ende, sin ánimo de lucro, fundación del sector público estatal 
+constituida en escritura pública de 22 de diciembre de 1998 e inscrita en el Registro de 
+Fundaciones con el registro 1AGR, de nacionalidad española, con domicilio en Madrid, la calle 
+de las Peñuelas nº 10, acceso garaje, C.I.F. n°G-82207671, (www.fundacion-biodiversidad.es). 
+Actualmente, la FB dispone de un entorno corporativo basado en Microsoft 365, a través de un 
+Tenant que permite proporcionar a sus empleados los servicios y herramientas necesarios para 
+el desarrollo de su actividad profesional, entre los que se encuentran el correo electrónico 
+corporativo mediante Exchange Online, las herramientas de comunicación y colaboración de 
+Microsoft Teams, así como los servicios de almacenamiento, gestión y compartición de 
+documentación a través de SharePoint Online y OneDrive. 
+Para garantizar el acceso a estas funcionalidades, la entidad cuenta con un volumen de 
+licencias que oscila entre 450 y 600, distribuidas entre las modalidades Microsoft 365 E3, 
+Premium y Básico, en función de los distintos perfiles profesionales y de las necesidades 
+funcionales de los usuarios. 
+Asimismo, la entidad dispone de una solución de copia de seguridad y recuperación de la 
+información alojada en el entorno Microsoft 365, mediante el servicio Veeam Backup para 
+Microsoft 365, prestado en modalidad Software as a Service (SaaS), que contribuye a garantizar 
+la protección, disponibilidad y recuperación de los datos corporativos. 
+En este contexto, y teniendo en cuenta el carácter esencial de los servicios descritos para el 
+funcionamiento ordinario de la entidad, resulta necesario garantizar la continuidad de las 
+suscripciones y servicios asociados al entorno Microsoft 365, así como disponer de 
+mecanismos adecuados de gestión y soporte que permitan adaptar las licencias y 
+funcionalidades contratadas a las necesidades organizativas y operativas que puedan surgir 
+durante la ejecución del contrato. 
+ 
+
+--- página 2 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+2. OBJETO DEL CONTRATO 
+El objeto del contrato es el suministro de licencias y la prestación del servicio de copia de 
+seguridad de los datos de Microsoft 365 en modalidad Software as a Service (SaaS), mediante 
+la solución Veeam Data Cloud para Microsoft 365 o equivalente. 
+El contrato comprenderá el derecho de uso de las licencias durante el periodo contratado, la 
+disponibilidad del servicio en la nube, su puesta en servicio inicial y el soporte asociado, de 
+acuerdo con las condiciones establecidas en este pliego para un máximo de 500 Usuarios. 
+El adjudicatario deberá suministrar y activar el número de licencias, la edición o plan y el 
+periodo de suscripción definidos en el contrato. 
+El precio ofertado deberá incluir todos los conceptos necesarios para disponer del servicio 
+contratado, incluyendo las licencias, la infraestructura SaaS, el almacenamiento ilimitado 
+incluido en la modalidad seleccionada, la activación inicial y el soporte asociado, sin costes 
+adicionales por estos conceptos. 
+La solución deberá prestarse íntegramente en modalidad SaaS, sin que sea necesaria la 
+adquisición o instalación de servidores, dispositivos de almacenamiento o infraestructura 
+propia por parte de la entidad contratante. 
+La presente licitación no se divide en lotes porque las actuaciones objeto de ejecución forman 
+una unidad indisoluble, imposible de dividir en diferentes aportaciones que pudieran tener 
+independencia propia y ser ejecutadas por diferentes adjudicatarios. 
+3. DESCRIPCIÓN DE LAS ACTUACIONES  
+ 
+3.1 Requerimientos técnicos 
+ 
+La solución ofertada deberá de cumplir, en el momento de presentación de la oferta, con los 
+siguientes requerimientos:  
+Solución de backup y recuperaciones: 
+Datos  
+· La solución ofertada deberá de permitir el descubrimiento automático de usuarios y 
+grupos.  
+· La solución ofertada deberá de dar cobertura y realizar copias de seguridad de los 
+datos, como mínimo, de los siguientes componentes: 
+- Exchange Online: Cualquiera de los elementos en Buzones de correo, 
+Buzones compartidos, Carpetas públicas, Salas.  
+- SharePoint Online: Archivos con todas sus versiones, carpetas, bibliotecas, 
+listas y elementos de lista, sitios y subsitios, páginas, permisos, formularios, 
+plantillas.  
+
+--- página 3 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+- OneDrive for Business: Archivos con todas sus versiones y carpetas.  
+- Teams: Cualquiera de los elementos generados por los usuarios cómo 
+canales, archivos y chats; con sus permisos y metadatos. 
+ · La solución ofertada deberá de permitir, como mínimo, las siguientes 
+recuperaciones:  
+- Exchange Online: Todo el buzón y mensajes de forma granular (tanto sobre el 
+buzón origen como sobre otro diferente), datos de buzones de correo y 
+objetos eliminados, calendarios, contactos. Además, deberá proporcionar 
+funcionalidades avanzadas de búsqueda y ediscovery tanto a nivel de 
+organización cómo del buzón de correo. Posibilidad de restaurar buzones 
+completos o parciales a un fichero .pst.  
+- SharePoint Online: La solución debe permitir la recuperación en SharePoint 
+Online de Sitios de nivel superior y subsitios, documentos, elementos de lista 
+(tanto en la ubicación original como en otra ubicación de este site).  
+- OneDrive for Business: Archivos con todas sus versiones y carpetas (tanto en 
+la ubicación original como en otra ubicación).  
+- Teams: Equipos privados, públicos y equipos de toda la organización de 
+manera completa o granular Arquitectura  
+· Todos los elementos necesarios para la implementación de la solución deberán 
+desplegarse en SaaS.  
+· La solución ofertada debe de garantizar que todos los datos y el acceso a ellos estén 
+protegidos, tanto desde el punto de vista lógico como físico.  
+· No se requerirá ninguna implementación de software o infraestructura On-Premise, 
+excepto la conexión corporativa de la FB con Internet.  
+· No se generará ningún tráfico con la red de la FB para la realización de las copias de 
+seguridad y restauraciones (salvo exportaciones de buzones en pst o archivos si fuera 
+así solicitado), ni para la gestión del servicio. 
+ · La solución permitirá el control detallado del almacenamiento en la nube para las 
+copias de seguridad de los datos de los usuarios inactivos. 
+ · Los periodos mínimos de retención de los elementos serán:  
+- Backup diario: 15 días  
+- Backup semanal: 4 semanas  
+- Backup mensual: 4 años 
+ 
+ 
+Licenciamiento 
+· La modalidad de licenciamiento será por usuario activo con licencia de Office 365 
+asignada del Tenant de la FB, sin ser necesario licenciar todos los usuarios del Tenant. 
+ · No será necesario licenciar a los usuarios inactivos, pero se permitirá acceder a sus 
+datos y restaurarlos desde las copias de seguridad existentes hasta su fecha de 
+expiración, sin cargos adicionales por transacción, entrada/salida o cualquier otro 
+concepto.  
+· El almacenamiento irá incluido en cada una de las licencias de manera Ilimitada. 
+
+--- página 4 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ Herramientas de gestión 
+ · La gestión de la solución se realizará desde una única consola, que será Web, con 
+todas sus funcionalidades implementadas en la nube.  
+· Se generará un registro con el detalle de todas las actividades realizadas, como 
+mínimo: inicios de sesión, cambios de políticas, configuración o permisos, copias de 
+seguridad y restauraciones realizadas. 
+· La solución permitirá planificar varias copias de seguridad diarias, con posibilidad de 
+definir diferentes períodos de retención. 
+· La solución permitirá realizar un número ilimitado de recuperaciones diarias.  
+· Se podrán realizar búsquedas en todo el repositorio de backup, incluyendo 
+búsquedas granulares por asunto, cuerpo, remitente, destinatario, contenido de los 
+archivos y adjuntos de los mensajes de correo. Servicios  
+· Los componentes de la solución propuesta, incluido el almacenamiento en la nube, 
+deberán ser administrados directamente por el contratista, sin intervención por parte 
+de los administradores de la FB. 
+· Los administradores de la FB si que tendrán posibilidad de acceder a la consola para 
+poder ver su estado y hacer restauraciones puntuales de elementos, pero no a la 
+configuración de la plataforma.  
+· Inicialmente, el contratista usará su propia plataforma o sistema para el registro y 
+seguimiento de cualquier incidencia que se produzca en el servicio (por ejemplo, 
+backups no realizados o fallidos), así como para la recepción y seguimiento de 
+incidencias y solicitudes realizadas por la FB. 
+· Se incluirán los siguientes servicios para la solución contratada: 
+- Implementación y configuración para todos los usuarios licenciados.  
+- Gestión operativa del servicio. 
+- Realización de copias de seguridad y restauración a petición de la FB. 
+- Seguimiento continuo del correcto funcionamiento de la plataforma y de la 
+correcta ejecución de las tareas de copia de seguridad según las políticas 
+definidas, y de las restauraciones. 
+- Atención a consultas por parte de los técnicos de la FB. 
+- Resolución de incidencias. 
+3.2 Puesta en servicio 
+El adjudicatario será responsable de realizar las actuaciones necesarias para habilitar el 
+servicio contratado, incluyendo: 
+- Alta y activación de las licencias. 
+- Habilitación del entorno SaaS para la entidad contratante. 
+- Asistencia para establecer la conexión y los permisos necesarios con el tenant 
+de Microsoft 365. 
+- Configuración inicial de la protección de los servicios y usuarios incluidos en el 
+alcance. 
+- Verificación del inicio de las copias de seguridad y de la accesibilidad de la 
+consola de administración. 
+
+--- página 5 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+- Entrega de la documentación básica de acceso, administración y soporte. 
+Las actuaciones se realizarán en coordinación con el personal técnico designado por la entidad 
+contratante, sin perjuicio de que la concesión de permisos administrativos corresponda a esta 
+última. 
+3.3 Acuerdo de Nivel de Servicio (SLA) 
+Disponibilidad de la plataforma SaaS. La solución deberá garantizar una disponibilidad 
+mensual mínima del 99,5 %, permitiendo el acceso a la plataforma y la utilización de sus 
+funcionalidades de copia de seguridad y recuperación. El porcentaje de disponibilidad se 
+calculará sobre el tiempo total del mes natural, excluyendo únicamente las interrupciones 
+programadas y las causas de exclusión expresamente previstas en el contrato y debidamente 
+justificadas. 
+Correcta ejecución de las copias de seguridad. La plataforma deberá garantizar la ejecución de 
+las copias de seguridad conforme a la frecuencia, cobertura, retención y demás parámetros 
+establecidos en el pliego. Se considerará incumplimiento del nivel de servicio cualquier fallo 
+imputable a la solución SaaS que provoque la ausencia de puntos de restauración válidos o la 
+superación del tiempo de recuperación máximo exigido. La plataforma deberá permitir 
+identificar y consultar las ejecuciones fallidas, incompletas o realizadas con advertencias. 
+Integridad y recuperabilidad de los datos. Las copias de seguridad generadas deberán permitir 
+la recuperación efectiva de los datos protegidos, conforme a las funcionalidades y condiciones 
+contratadas. Se considerará incumplimiento del nivel de servicio la imposibilidad de recuperar 
+información incluida en un punto de restauración que debiera ser válido, cuando dicha 
+imposibilidad se deba a corrupción, pérdida, inconsistencia o funcionamiento defectuoso 
+imputable a la solución SaaS. El órgano contratante podrá realizar pruebas de restauración 
+para verificar la integridad y recuperabilidad de los datos. 
+Atención y resolución de incidencias. Las incidencias se clasificarán en función de su gravedad 
+e impacto sobre la disponibilidad, la ejecución de las copias de seguridad y la recuperabilidad 
+de los datos, estableciéndose los siguientes niveles de prioridad: 
+• Prioridad P1 – Crítica: incidencias que provoquen la indisponibilidad total de la 
+plataforma, la imposibilidad generalizada de realizar o recuperar copias de seguridad o 
+la pérdida o corrupción de información crítica sin alternativa válida. Tiempo máximo 
+de primera respuesta de 30 minutos y tiempo máximo de resolución de 1 hora. El 
+adjudicatario deberá disponer de un mecanismo de atención y escalado 24x7x365. 
+• Prioridad P2 – Alta: incidencias que afecten gravemente a la ejecución de copias de 
+seguridad o a la recuperación de información relevante, sin provocar la 
+indisponibilidad generalizada del servicio. Tiempo máximo de respuesta de 1 hora y 
+tiempo máximo de resolución de 4 horas. 
+• Prioridad P3 – Media: incidencias parciales que afecten al funcionamiento de la 
+plataforma, a la ejecución de determinadas copias o a funcionalidades de 
+recuperación, siempre que exista una alternativa operativa y no se comprometa de 
+
+--- página 6 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+forma inmediata la continuidad del servicio. Tiempo máximo de respuesta de 4 horas y 
+tiempo máximo de resolución de 8 horas. 
+• Prioridad P4 – Baja: incidencias menores, consultas técnicas o problemas sin impacto 
+significativo sobre la disponibilidad, protección o recuperación de los datos. Tiempo 
+máximo de primera respuesta 8 horas y tiempo máximo de resolución de 2 días 
+laborables. 
+ 
+El adjudicatario será responsable frente a la Fundación Biodiversidad del cumplimiento de los 
+SLA establecidos en el presente pliego y de asumir las penalidades previstas, con 
+independencia de que sea el fabricante de la solución SaaS o actúe como distribuidor, 
+revendedor o intermediario. 
+Cuando la resolución de una incidencia requiera la intervención del fabricante o de terceros, el 
+adjudicatario deberá realizar las actuaciones necesarias, adoptando las medidas a su alcance 
+para garantizar el cumplimiento de los plazos y niveles de servicio exigidos. 
+El adjudicatario deberá proporcionar información sobre el estado de las incidencias P1 al 
+menos cada hora y de las P2 con una periodicidad máxima de cuatro horas mientras 
+permanezcan abiertas. 
+3.4. Recepción y conformidad 
+La recepción del suministro quedará condicionada a la comprobación por parte de la entidad 
+contratante de que las licencias se encuentran activas, corresponden a la edición y cantidad 
+contratadas y permiten acceder al servicio SaaS. 
+También realizará una prueba funcional de copia de seguridad y posterior restauración de 
+datos en el entorno de producción de Microsoft 365, utilizando elementos de prueba y 
+efectuando la recuperación en una ubicación alternativa, sin alterar los datos originales, con el 
+fin de verificar el correcto funcionamiento de la solución y la integridad de los datos 
+recuperados. 
+La recepción del suministro quedará supeditada al resultado satisfactorio de dichas 
+comprobaciones, debiendo el adjudicatario prestar el soporte técnico necesario para resolver 
+las incidencias que pudieran detectarse y que sean imputables a la solución suministrada. 
+ 
+Asimismo, se verificará la conexión del servicio con el tenant de Microsoft 365 y el inicio 
+satisfactorio de las tareas de copia de seguridad de los elementos incluidos en el alcance. 
+El adjudicatario deberá facilitar la evidencia documental de la activación de las licencias y de la 
+puesta en servicio. La conformidad se otorgará una vez comprobado el cumplimiento de estos 
+requisitos. 
+
+--- página 7 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+4. FECHA DE INICIO Y DURACIÓN DEL CONTRATO 
+ 
+La duración del contrato será de 2 años con una posible prórroga de 2 años más, con una 
+duración máxima de 4 años. 
+ 
+La prórroga se acordará por el órgano de contratación y será obligatoria para el empresario, 
+siempre que su preaviso se produzca al menos con dos meses de antelación a la finalización del 
+plazo de duración del contrato.  
+En ningún caso podrá producirse la prórroga por el consentimiento tácito de las partes. 
+Asimismo, la FB se reserva la posibilidad de rescindir el contrato sin indemnización alguna, en 
+el caso de que el servicio no se desarrolle de forma adecuada. Bastará avisar con un mes de 
+antelación al proveedor para dar por concluido el contrato. 
+5. VALOR ESTIMADO, PRESUPUESTO BASE Y PRECIO 
+ 
+El valor estimado del contrato será de 98.000 €, NOVENTA Y OCHO MIL EUROS (IVA no 
+incluido). 
+El presupuesto base será, de 49.000 € + 10.290 € (IVA) = 59.290 €, CINCUENTA Y NUEVE MIL 
+DOSCIENTOS NOVENTA EUROS, IVA incluido. 
+ 
+La oferta se presentará en base a un PRECIO UNITARIO por licencia, el cual se consignará en el 
+ANEXO II de presentación de oferta, y no podrá superar el siguiente precio máximo: 
+- 4€ por licencia/mes 
+Los precios vienen expresados en euros. No se considerarán propuestas que superen los 
+máximos establecidos.  
+ 
+Para el cálculo del valor estimado se ha tenido en cuenta, con arreglo al art. 101 de la LCSP, la 
+agregación de los costes de la ejecución del contrato y las posibles prórrogas previstas. 
+Asimismo, también se han tenido en cuenta los costes derivados de la aplicación de las 
+normativas laborales vigentes, otros costes que se deriven de la ejecución material de los 
+servicios, los gastos generales de estructura y el beneficio industrial. 
+6. FORMA DE PAGO 
+ 
+La forma de pago será mediante transferencia bancaria mensual, respecto de las licencias 
+utilizadas, previa entrega y aprobación por parte de la FB del producto correspondiente. 
+Si la factura y el informe se ha presentado correctamente y ha superado el procedimiento de 
+conformidad de la dirección del expediente antes del día 10 del mes, se realizará el pago el día 
+25 de dicho mes, y si este fuera inhábil el inmediato hábil siguiente. Si la factura se ha 
+
+--- página 8 ---
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsblF8yLcR
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+presentado correctamente a partir del día 10 del mes, el abono se realizará el día 25 del mes 
+siguiente. 
+Así mismo, se incluirá el código de proyecto ATSI00001 
+Los importes presupuestados, tanto para el contrato inicial como para cada una de las 
+prórrogas, que no sean ejecutados en el periodo previsto debido a una menor cuantía de 
+entregables, podrán reservarse presupuestariamente para las siguientes prórrogas. Se podrá 
+igualmente traspasar presupuestariamente parte de los importes previstos para las sucesivas 
+prórrogas a años anteriores; en los dos supuestos antes indicados, no se podrá superar en 
+ningún caso la fecha máxima de duración del contrato ni el valor estimado del contrato, y en 
+ambos casos debe firmarse correspondiente adenda y declararse aprobadas las prórrogas. 
+7. MOTIVOS PARA LA URGENCIA 
+ 
+No aplica.  
+8. PROCEDIMIENTO DE ADJUDICACIÓN 
+ 
+El presente contrato se adjudicará por procedimiento abierto en base a los umbrales 
+legalmente establecidos, a la cuantía del presupuesto base y de acuerdo con los criterios de 
+adjudicación que se establecen en los pliegos de esta licitación, plazos y requisitos establecidos 
+en la LCSP.  
+La adjudicación recaerá en la entidad licitadora que en su conjunto haga la propuesta relación 
+calidad-precio más ventajosa. 
+ 
+ 
+ 
+ 
+PROPUESTO: 
+ 
+ 
+ 
+ 
+VºBº: CONFORME: 
+Fdo.- 
+PROMOTOR DE LA CONTRATACIÓN 
+Fdo.- 
+AJUSE 
+Fdo.- 
+ÓRGANO DE CONTRATACIÓN 
+ 
+
+--- página 9 ---
+FIRMANTE NOMBRE FECHA NOTAS
+FIRMANTE[1] ALBERTO FERNANDEZ MORA 24/11/2026 09:24 |
+Aprueba | Sello de
+Tiempo: 24/11/2026 15:49
+FIRMANTE[2] PEDRO ANTONIO VILLA GARCIA 24/11/2026 11:09 |
+Aprueba | Sello de
+Tiempo: 24/11/2026 15:49
+FIRMANTE[3] FELIX MONTERO MANSO 24/11/2026 11:25 |
+Aprueba | Sello de
+Tiempo: 24/11/2026 15:49
+FIRMANTE[4] FELIX ROMERO CAÑIZARES 24/11/2026 15:48 |
+Aprueba | Sello de
+Tiempo: 24/11/2026 15:49
+https://run.gob.es/hsblF8yLcRINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc | Puede verificar la integridad de este documento en la siguiente dirección:
+AMBITO CÓDIGO SEGURO DE VERIFICACIÓN
+GEN GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
+DIRECCIÓN DE VALIDACIÓN
+https://run.gob.es/hsblF8yLcR
+GEN-0ca6-0005-95e2-86cf-5164-eda5-1050-41dc
