@@ -1,0 +1,372 @@
+
+
+--- página 1 ---
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO PRESCRIPCIONES TÉCNICAS DEL CONTRATO DEL SERVICIO DE 
+SOPORTE, MANTENIMIENTO Y MEJORA DE LA WEB DEL INSTITUTO 
+INSULAR DE DEPORTES DE GRAN CANARIA 
+ 
+ 
+N.º EXPEDIENTE 825/2026 
+ 
+ 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 8 
+
+--- página 2 ---
+ 
+2 
+ 
+ 
+1. OBJETO DEL CONTRATO. 
+El presente pliego establece las prescripciones técnicas que han de regir la ejecución del 
+contrato de servicio de soporte, mantenimiento y mejora de la web institucional del Instituto 
+Insular de Deportes de Gran Canaria (en adelante, IID), www.grancanariadeportes.com , en 
+los términos del artículo 124 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público (en adelante, LCSP). Las prescripciones aquí contenidas tienen la consideración de 
+requisitos mínimos; las ofertas que no garanticen su cumplimiento serán excluidas. 
+ 
+En caso de discrepancia entre este pliego y el Pliego de Cláusulas Administrativas Particulares 
+o su Cuadro de Características, prevalecerán estos últimos en lo relativo a cuestiones jurídicas, 
+económicas y procedimentales. 
+ 
+2. SITUACIÓN ACTUAL DEL SITIO WEB. 
+El sitio www.grancanariadeportes.com se ejecuta sobre un servidor privado virtual (VPS) con 
+entorno de ejecución PHP y sistema gestor de base de datos PostgreSQL, El sitio web, su 
+código fuente, su base de datos y los contenidos son titularidad del IID, en virtud del artículo 
+308.1 de la LCSP respecto de los desarrollos realizados por cuenta del organismo. El dominio 
+grancanariadeportes.com es titularidad del IID. 
+ 
+3. DESCRIPCIÓN DE LAS PRESTACIONES. 
+3.1. Mantenimiento correctivo. 
+Comprende la detección, el diagnóstico y la resolución de cualquier anomalía que impida o 
+degrade el funcionamiento del sitio, ya proceda del código, de la base de datos, de los 
+componentes de terceros, de la configuración del servidor o de una actualización. El 
+contratista registrará cada incidencia en la herramienta de gestión prevista en el apartado 6, 
+con indicación de su causa, de la solución aplicada y de los tiempos de respuesta y resolución. 
+Cuando la solución inmediata sea provisional, la definitiva deberá implantarse en un plazo 
+no superior a cinco días hábiles. 
+ 
+3.2. Mantenimiento preventivo, de seguridad y de continuidad. 
+El contratista mantendrá actualizados el gestor de contenidos o marco de desarrollo, sus 
+módulos y complementos, el intérprete PHP, el sistema gestor de base de datos y el sistema 
+operativo del servidor, dentro de versiones que cuenten con soporte de seguridad de su 
+fabricante o comunidad. Las actualizaciones ordinarias se aplicarán con periodicidad al 
+menos mensual, previa prueba en un entorno de preproducción equivalente al de 
+producción. Los parches que corrijan vulnerabilidades de severidad crítica o alta se aplicarán 
+en un plazo máximo de 72 horas desde su publicación, salvo imposibilidad técnica justificada, 
+en cuyo caso se adoptarán medidas compensatorias. 
+ 
+Las copias de seguridad se efectuarán con periodicidad diaria, incluirán la base de datos, los 
+ficheros y la configuración, se conservarán al menos durante treinta días y se replicarán en 
+una ubicación distinta de la del servidor de producción, cifradas y dentro del Espacio 
+Económico Europeo. Se fija un punto de recuperación objetivo (RPO) de 24 horas y un tiempo 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 8 
+
+--- página 3 ---
+ 
+3 
+ 
+de recuperación objetivo (RTO) de 8 horas. El contratista realizará una prueba de restauración 
+completa al menos cada trimestre y documentará su resultado. 
+ 
+La disponibilidad del sitio, la validez del certificado TLS y la vigencia del dominio se 
+monitorizarán de forma automatizada y permanente (24 horas, todos los días), con alertas al 
+contratista y, para las caídas superiores a 15 minutos, al responsable del contrato. 
+Mensualmente se efectuará un análisis automatizado de vulnerabilidades y se mantendrá 
+activo un cortafuegos de aplicación web (WAF) o una medida de protección equivalente. 
+ 
+3.3. Alojamiento y servicios asociados. 
+El alojamiento de la página web pertenece al IID, lo que permite mantener el control sobre 
+la infraestructura, la gestión, el almacenamiento y la disponibilidad de los contenidos, 
+garantizando una administración directa de los recursos tecnológicos. 
+ 
+Los servicios asociados al alojamiento web son gestionados por la propia organización, 
+incluyendo la administración del dominio, la gestión de cuentas de correo electrónico, el 
+mantenimiento técnico, las copias de seguridad, la seguridad y la disponibilidad de la 
+plataforma. Esto permite centralizar la gestión y mantener el control sobre los recursos y 
+servicios digitales. 
+ 
+Requisitos mínimos del entorno. Dado que la página web está alojada en los servidores del 
+IID, la infraestructura tecnológica garantizará durante toda la vigencia del contrato unas 
+condiciones adecuadas de disponibilidad, seguridad y mantenimiento. 
+ 
+• Infraestructura: dirección IP pública fija y alojamiento en un centro de datos ubicado 
+en el Espacio Económico Europeo, con certificación ISO/IEC 27001, conformidad con 
+el Esquema Nacional de Seguridad (ENS) o equivalente. 
+• Software: sistema operativo, servidor web, PHP y PostgreSQL actualizados y con 
+soporte de seguridad vigente. Se establecen como versiones mínimas PHP 8.3 y 
+PostgreSQL 15. 
+• Seguridad: acceso exclusivo mediante HTTPS, con TLS 1.2 como mínimo, y acceso 
+administrativo restringido y protegido mediante mecanismos de autenticación 
+robusta. 
+• Entornos: separación entre los entornos de producción y preproducción. 
+• Gestión del código: código fuente alojado en un repositorio Git accesible al IID. 
+• Trazabilidad: conservación de los registros de actividad durante un periodo mínimo 
+de seis meses. 
+ 
+El contratista adecuará el entorno a estos requisitos dentro de los tres meses siguientes al 
+inicio de la ejecución, con cargo al precio de la componente a tanto alzado, y completará 
+cada migración de versión con al menos tres meses de antelación al fin de su soporte. Las 
+referencias a PHP y PostgreSQL obedecen a la tecnología sobre la que está construido el sitio 
+(artículo 126.6 de la LCSP). 
+ 
+3.4. Soporte a usuarios. 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 8 
+
+--- página 4 ---
+ 
+4 
+ 
+El contratista atenderá las consultas e incidencias del personal del IID encargado de la gestión 
+de contenidos, a través de la herramienta de gestión y, subsidiariamente, por correo 
+electrónico y teléfono, dentro del horario de servicio. El soporte incluye la orientación sobre 
+el uso del gestor de contenidos y la resolución de dudas técnicas, pero no la publicación 
+ordinaria de contenidos, que corresponde al IID salvo encargo expreso con cargo a la bolsa 
+de horas. 
+ 
+3.5. Accesibilidad. 
+El contratista efectuará, como mínimo una vez al año o con la mayor frecuencia ofertada, una 
+revisión de la conformidad del sitio con los requisitos de la norma UNE-EN 301549:2022, a la 
+que remite el Real Decreto 1112/2018, de 7 de septiembre, combinando herramientas 
+automáticas y revisión manual de una muestra representativa de páginas. Cada revisión dará 
+lugar a un informe con las no conformidades detectadas y un plan de corrección. Las 
+deficiencias imputables a la plantilla, al código o a la configuración del sitio se subsanarán 
+dentro del precio de la componente a tanto alzado en un plazo máximo de dos meses. Las 
+que deriven de contenidos publicados por el IID se comunicarán al responsable del contrato 
+con indicación de la forma de corregirlas. El contratista colaborará en la actualización de la 
+declaración de accesibilidad del sitio. 
+ 
+3.6. Bolsa de trabajos evolutivos y actuaciones por encargo. 
+Con cargo a la bolsa anual de 80 horas (o las que resulten del precio unitario adjudicado), el 
+IID podrá encargar mejoras técnicas de rendimiento, seguridad o compatibilidad, nuevas 
+funcionalidades, adaptaciones de diseño y actuaciones puntuales de publicación, 
+modificación o retirada de contenidos. 
+ 
+Cada encargo seguirá el procedimiento siguiente. El responsable del contrato formulará la 
+solicitud por escrito; el contratista presentará, en un plazo máximo de tres días hábiles, una 
+estimación en horas con descripción del trabajo y plazo de ejecución; el responsable del 
+contrato aprobará la estimación de forma expresa y previa, sin la cual no podrá iniciarse el 
+trabajo ni facturarse; y, una vez ejecutado y validado el trabajo en preproducción, se pasará 
+a producción y se levantará constancia de su conformidad. Solo se facturarán las horas 
+efectivamente ejecutadas y conformadas, sin que puedan exceder de la estimación aprobada. 
+Las horas adicionales sin coste ofertadas por el adjudicatario se consumirán con prioridad a 
+las de la bolsa retribuida. 
+ 
+Las horas adicionales de evolución sin coste que, en su caso, haya ofertado el contratista se 
+destinarán a las mismas prestaciones de este apartado, se consumirán a petición del IID 
+dentro de cada anualidad, sin acumulación entre anualidades y con prioridad a las horas de 
+la bolsa retribuida, y seguirán el mismo procedimiento de encargo, sin que su ejecución dé 
+lugar a facturación alguna. 
+ 
+Las actuaciones de contenidos por encargo se ejecutarán en un plazo máximo de dos días 
+hábiles desde su aprobación, salvo que el encargo fije otro mayor. 
+ 
+4. NIVELES DE SERVICIO. 
+4.1. Horario de servicio. 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 8 
+
+--- página 5 ---
+ 
+5 
+ 
+El horario de servicio comprende los días laborables en el municipio de Las Palmas de Gran 
+Canaria, de lunes a viernes, de 8:00 a 18:00 horas (hora canaria). Los tiempos de respuesta y 
+resolución se computan dentro de dicho horario. La monitorización automatizada y la 
+aplicación de parches críticos no están sujetas a esa limitación. 
+ 
+4.2. Clasificación de las incidencias. 
+Es incidencia crítica la que provoca la indisponibilidad total del sitio, la caída de una 
+funcionalidad esencial (acceso a la sede electrónica, al portal de transparencia, a las 
+convocatorias o a los formularios de inscripción), un incidente de seguridad que comprometa 
+la confidencialidad, integridad o disponibilidad de la información, o la alteración no 
+autorizada de contenidos. Es incidencia ordinaria cualquier otra anomalía de funcionamiento. 
+Las consultas son peticiones de información o asistencia que no implican anomalía. La 
+clasificación inicial corresponde al IID; el contratista podrá proponer motivadamente su 
+reclasificación. 
+ 
+4.3. Tiempos máximos. 
+Se entiende por tiempo de respuesta el transcurrido desde la comunicación o detección de 
+la incidencia hasta que un técnico del contratista acusa recibo personalizado e inicia el 
+diagnóstico; los acuses automáticos no computan como respuesta. Se entiende por tiempo 
+de resolución el transcurrido hasta el restablecimiento del funcionamiento normal, aunque 
+sea mediante una solución provisional. 
+ 
+Tipo Respuesta máxima Resolución máxima 
+Incidencia crítica 2 horas (o la ofertada) 8 horas (o la ofertada) 
+Incidencia ordinaria 8 horas 3 días hábiles 
+Consulta 1 día hábil 3 días hábiles 
+ 
+4.4. Disponibilidad y rendimiento. 
+La disponibilidad mensual del sitio será igual o superior al 99,5 por ciento, excluidas las 
+paradas programadas comunicadas con 48 horas de antelación y realizadas fuera del horario 
+de 8:00 a 20:00 horas. El tiempo medio de carga de la página de inicio, medido con 
+herramienta estándar, no superará los tres segundos en condiciones normales de conexión. 
+ 
+El incumplimiento de los niveles de servicio dará lugar a las deducciones y penalidades 
+previstas en el Cuadro de Características. 
+ 
+5. EQUIPO DE TRABAJO. 
+El contratista adscribirá a la ejecución, como mínimo, una persona responsable técnica, que 
+actuará como interlocutora única con el IID y coordinará el servicio, con experiencia 
+acreditable de al menos tres años en mantenimiento o desarrollo de sitios web, y una persona 
+con perfil de programación con experiencia en las tecnologías del sitio. Una misma persona 
+podrá desempeñar ambos papeles si reúne los requisitos de ambos, sin perjuicio de que el 
+contratista garantice en todo momento la cobertura del servicio durante ausencias, 
+vacaciones o bajas. Estos requisitos constituyen obligaciones de ejecución y no criterios de 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 8 
+
+--- página 6 ---
+ 
+6 
+ 
+solvencia; su cumplimiento se acreditará ante el responsable del contrato antes del inicio de 
+la ejecución, mediante currículum de las personas adscritas y documentación justificativa de 
+su experiencia (certificados de empresa o de clientes, o documentos equivalentes). 
+ 
+El personal deberá mantenerse durante la ejecución, y solo podrá sustituirse por otro de 
+cualificación igual o superior, previa autorización del responsable del contrato. El personal 
+del contratista dependerá exclusivamente de este, que ejercerá respecto de él todas las 
+facultades inherentes a su condición de empleador, sin que en ningún caso pueda producirse 
+su consolidación como personal del IID (artículo 308.2 de la LCSP). 
+ 
+6. GESTIÓN DEL SERVICIO E INFORMES. 
+El contratista pondrá a disposición del IID, sin coste adicional, una herramienta de gestión de 
+incidencias y peticiones accesible vía web que permita registrar las solicitudes, consultar su 
+estado y obtener el histórico, con indicación de los tiempos de respuesta y resolución. 
+ 
+Dentro de los cinco primeros días hábiles de cada mes, el contratista remitirá al responsable 
+del contrato un informe del mes anterior que recogerá, como mínimo, las incidencias 
+atendidas con sus tiempos y el grado de cumplimiento de los niveles de servicio, la 
+disponibilidad registrada, las actualizaciones y parches aplicados, el resultado de las copias y 
+de las pruebas de restauración, las vulnerabilidades detectadas y su tratamiento, y las horas 
+de la bolsa consumidas y pendientes; diferenciando las horas adicionales sin coste ofertadas, 
+consumidas y pendientes, de las horas retribuidas con cargo a la bolsa. El informe constituye 
+documentación necesaria para la conformidad de la factura. Con periodicidad al menos 
+trimestral se celebrará una reunión de seguimiento. 
+ 
+El contratista mantendrá actualizada la documentación técnica del sitio (arquitectura, 
+inventario de componentes y versiones, procedimientos de despliegue y de recuperación, 
+relación de credenciales y accesos), que entregará al IID cuando este lo requiera y, en todo 
+caso, a la finalización del contrato. 
+ 
+7. SEGURIDAD DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS. 
+El contratista aplicará al servicio las medidas de seguridad del Esquema Nacional de 
+Seguridad, regulado por el Real Decreto 311/2022, de 3 de mayo, que correspondan a la 
+categoría del sistema y acreditará su conformidad mediante declaración o certificación en el 
+plazo de seis meses desde el inicio de la ejecución. Los accesos al sistema serán nominativos, 
+protegidos con autenticación robusta, limitados a lo necesario y registrados. Cualquier 
+incidente de seguridad se comunicará al responsable del contrato sin dilación y, en todo caso, 
+en un plazo máximo de 24 horas desde su detección. 
+ 
+En la medida en que la ejecución implique el acceso a datos personales de los que es 
+responsable el IID, el contratista tendrá la condición de encargado del tratamiento en los 
+términos del artículo 28 del Reglamento (UE) 2016/679 y de la disposición adicional vigésima 
+quinta de la LCSP, y suscribirá el correspondiente acuerdo de encargo. Tratará los datos 
+únicamente conforme a las instrucciones del IID, para la finalidad de prestar el servicio y sin 
+comunicarlos a terceros, guardará secreto profesional aun después de finalizado el contrato 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 8 
+
+--- página 7 ---
+ 
+7 
+ 
+y, a su término, devolverá los datos al IID y suprimirá las copias que obren en su poder, salvo 
+obligación legal de conservación. 
+ 
+8. PROPIEDAD INTELECTUAL. 
+Conforme al artículo 308.1 de la LCSP, todos los desarrollos, adaptaciones, documentación y 
+demás productos generados en ejecución del contrato serán propiedad del IID, al que se 
+ceden con carácter exclusivo, para todo el ámbito territorial y por el máximo plazo permitido 
+por la ley, los derechos de explotación de propiedad intelectual. Los componentes de 
+terceros que se incorporen deberán ser de licencia libre o, en otro caso, contar con 
+autorización previa del IID y licencia a su nombre que permita su uso y mantenimiento por 
+cualquier otro proveedor. 
+ 
+9. FASE DE INICIO DEL SERVICIO. 
+Toma de conocimiento previa. Entre la formalización del contrato y el inicio de su ejecución, 
+el contratista llevará a cabo, sin coste adicional para el IID, las actuaciones de toma de 
+conocimiento del sitio a partir de este pliego y de la documentación técnica, las copias de 
+seguridad y las credenciales que le facilite el responsable del contrato, de modo que el 
+servicio quede plenamente operativo en la fecha de inicio de la ejecución. 
+ 
+Durante los primeros treinta días naturales de ejecución, el contratista asumirá el sistema y 
+llevará a cabo su puesta en marcha incluyendo:  
+• Recepción del código fuente, base de datos, copias de seguridad y credenciales 
+necesarias para la prestación del servicio. 
+• Revisión y análisis del estado técnico de la página web y de su infraestructura de 
+alojamiento, ubicada en los servidores del IID. 
+• Elaboración del inventario técnico del sistema. 
+• Verificación del procedimiento de realización y recuperación de las copias de 
+seguridad, en coordinación con el IID. 
+• Presentación de un plan de mantenimiento preventivo y de seguridad para la 
+anualidad. 
+ 
+Durante esta fase serán exigibles los niveles de servicio establecidos para la atención de 
+incidencias críticas. El IID facilitará al contratista la información y los accesos de que disponga, 
+así como la colaboración del contratista saliente para garantizar una transición ordenada y la 
+continuidad del servicio. 
+ 
+La plena operatividad del servicio en la fecha de inicio de la ejecución y la realización de la 
+migración conforme al plan aprobado tienen el carácter de obligación contractual esencial a 
+los efectos del artículo 211.1.f) de la LCSP. 
+ 
+10. DEVOLUCIÓN DEL SERVICIO A LA FINALIZACIÓN. 
+Con una antelación mínima de dos meses a la finalización del contrato, el contratista 
+presentará un plan de devolución del servicio. A la finalización del contrato, entregará al IID,  
+el código fuente completo y actualizado, la base de datos y los ficheros en formatos estándar 
+y abiertos, la documentación técnica, las credenciales de los accesos bajo su responsabilidad 
+y la documentación relativa a la configuración del entorno de ejecución. Asimismo, prestará 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 8 
+
+--- página 8 ---
+ 
+8 
+ 
+la colaboración necesaria para garantizar una transición ordenada del servicio al IID o al 
+nuevo contratista, asegurando la continuidad operativa de la página web hasta la finalización 
+del contrato. Una vez verificada la correcta devolución de la información y los activos 
+correspondientes, el contratista procederá a la supresión segura de las copias de datos que 
+conserve, salvo aquellas cuya conservación resulte legalmente exigible, y lo acreditará por 
+escrito. 
+ 
+11. LUGAR DE PRESTACIÓN Y MEDIOS. 
+El servicio se prestará de forma remota desde las instalaciones del contratista, que aportará 
+todos los medios materiales, herramientas y licencias necesarios para su ejecución. Las 
+reuniones y sesiones de formación que se acuerden podrán celebrarse presencialmente en 
+las oficinas del IID en la Ciudad Deportiva Siete Palmas o por medios telemáticos. 
+ 
+ 
+En Las Palmas de Gran Canaria, a la fecha que consta en la firma electrónica. 
+ 
+ 
+EL JEFE DE SERVICIO DE ASUNTOS 
+GENERALES 
+ 
+-José María Cabrera Domínguez- 
+ 
+Cód. Validación: 9PW75TGSLWT57ELMHHDZLJJTR 
+Verificación: https://grancanariadeportes.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 8 

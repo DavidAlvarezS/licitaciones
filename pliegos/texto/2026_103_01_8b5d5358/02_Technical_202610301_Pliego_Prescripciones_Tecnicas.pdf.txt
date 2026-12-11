@@ -1,0 +1,542 @@
+
+
+--- página 1 ---
+ 
+1  
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS QUE HA DE REGIR LA ADJUDICACIÓN 
+MEDIANTE PROCEDIMIENTO ABIERTO DEL SERVICIO DE CONSULTORÍA Y 
+MANTENIMIENTO DEL SISTEMA DE CONTROL Y GESTIÓN TÉCNICA DE EDIFICIOS (BMS) 
+DE “MUTUALIA”, MUTUA COLABORADORA CON LA SEGURIDAD SOCIAL Nº 2 
+ 
+ 
+En Bilbao, a 09 de diciembre de 2026 
+ 
+ 
+ 
+CLÁUSULA 1ª.- OBJETO DEL CONTRATO 
+ 
+El objeto del presente Pliego es definir los servicios y las condiciones técnicas que deberá cumplir 
+la empresa adjudicataria para la prestación del servicio de consultoría, mantenimiento preventivo 
+y correctivo, soporte, programación, actualización y mejora continua del sistema de control y 
+gestión técnica de edificios (BMS) de Mutualia, incluyendo los sistemas, equipos, pasarelas, 
+controladores, redes de comunicación, aplicaciones y licencias que lo integran, así como la 
+reparación de los posibles fallos de funcionamiento. 
+ 
+Los servicios incluidos en este contrato se resumen en:  
+  
+ Mantenimiento preventivo y correctivo de los sistemas de control, automatización, 
+supervisión y monitorización integrados en el BMS principal, cualquiera que sea el 
+protocolo o tecnología utilizada en cada instalación. 
+ Mantenimiento preventivo y correctivo de BMS de respaldo, comprobando correcto 
+funcionamiento de las comunicaciones, la correcta realización de copias de seguridad y 
+el buen estado para su funcionamiento en caso de problema en el BMS principal. 
+ Mantenimiento de equipos de control y comunicación, que están conectados a BMS 
+principal, en especial ubicados en la sede de Vitoria-Gasteiz, pero también ubicaciones 
+como por ejemplo Llodio, Bergara, Gernika e Irún. 
+ Soporte de programación, configuración, actualización e integración de nuevos equipos, 
+instalaciones y puntos de control en el BMS. 
+ Mantenimiento de la monitorización energética mediante los analizadores de red eléctrica 
+instalados en los centros de Mutualia, incluyendo la supervisión de comunicaciones, 
+adquisición de datos, históricos y alarmas asociadas al control de consumos. 
+  
+El BMS permite gestionar de forma centralizada las instalaciones integradas, supervisar su 
+funcionamiento, registrar variables, generar alarmas, consultar históricos y apoyar la optimización 
+operativa y energética de los centros. La solución existente combina distintos protocolos y 
+tecnologías de automatización. 
+ 
+  
+
+--- página 2 ---
+ 
+2  
+ 
+En la situación actual, el alcance funcional del BMS comprende: 
+ 
+ El control y la supervisión de las instalaciones integradas del edificio del Hospital de Alta 
+Resolución (HAR). 
+ El control y la supervisión de las instalaciones integradas de los centros de Gernika y 
+Bergara. 
+ El control y la supervisión de la instalación de climatización del centro de Irún. 
+ La monitorización de consumos eléctricos mediante los analizadores de red instalados en 
+los distintos centros de Mutualia, con independencia de que el resto de las instalaciones 
+de dichos centros estén o no integradas actualmente en el BMS. 
+ 
+La arquitectura de regulación, control y monitorización actualmente existente es heterogénea y 
+puede estar formada, según el centro y la instalación, por los siguientes bloques funcionales: 
+ 
+1. El primer bloque, dedicado a la distribución de sensores y actuadores por todo el edificio, 
+está basado en el estándar KNX.  
+2. Para la integración del sistema de clima, mediante MODBUS, y otras funciones 
+necesarias, se usa una cabecera del sistema PLC compatible de forma nativa con KNX y 
+otros muchos protocolos como Bacnet y MBus.  
+3. Para la iluminación interior regulable existe un bus de control basado en el estándar DALI 
+que facilita el diseño del sistema de iluminación. Los sistemas se integrarán en KNX 
+mediante pasarelas.  
+4. Para la monitorización, adquisición de datos, gestión de alarmas y generación de 
+informes, gráficas e históricos se dispone de un sistema BMS, al que se encuentran 
+conectados tanto los sistemas de control de los centros indicados como los analizadores 
+de red eléctrica destinados al seguimiento de consumos energéticos. 
+  
+Para llevar a cabo todos estos servicios la empresa adjudicataria deberá disponer de los medios 
+técnicos necesarios y personal cualificado durante toda la vigencia del contrato.  
+ 
+  
+CLÁUSULA 2ª.- CARACTERÍSTICAS TÉCNICAS DE LOS SERVICIOS DE LOS QUE CONSTA 
+EL MANTENIMIENTO 
+ 
+Los servicios sujetos al contrato consistirán en:  
+  
+2.1 Mantenimiento Preventivo  
+ 
+La empresa licitadora deberá presentar un programa detallado del mantenimiento preventivo 
+que llevará a cabo sobre los sistemas existentes.  
+  
+El programa deberá incluir la revisión de todos los elementos que componen los diferentes 
+sistemas, así como el inventario de tareas de mantenimiento que se deberán realizar en cada 
+uno de los dispositivos.  
+ 
+ 
+
+--- página 3 ---
+ 
+3  
+ 
+Una de las tareas de mantenimiento que la empresa adjudicataria deberá realizar es llevar el 
+control de la garantía que ofrece el fabricante de los equipos, hacer un seguimiento y control e 
+informar periódicamente al área de Gestión de Edificios de Mutualia qué equipos o componentes 
+se deberían sustituir, para provocar el menor impacto en el funcionamiento de las instalaciones, 
+y reducir las tareas de mantenimiento correctivo.  
+  
+La empresa adjudicataria deberá emitir un informe al área de Gestión de Edificios informando de 
+todos los hallazgos detectados para coordinar cuantas acciones se consideren necesarias con la 
+empresa que realiza el mantenimiento general de las instalaciones.  
+ 
+Calendario de mantenimientos anuales  
+  
+El calendario que se incluye en el presente Pliego de Prescripciones Técnicas está basado en 
+mínimos, pudiendo la empresa adjudicataria mejorar las periodicidades aquí indicadas.  
+ 
+  
+CALENDARIO DE MANTENIMIENTOS PREVENTIVOS ANUALES 
+Sistema Periodicidad Observaciones 
+Sistema eléctrico e iluminación  Anual 1 revisión/año 
+Sistema de climatización  Semestral 2 revisiones/año 
+Sistema de monitorización KNX  Anual 1 revisión/año 
+Analizadores de red eléctrica Anual 1 revisión/año 
+ 
+ 
+La empresa adjudicataria se deberá coordinar, como mínimo una vez al año, y siempre a través 
+del interlocutor del área de Gestión de Edificios, con personal de mantenimiento de las 
+instalaciones para realizar una visita conjunta de aquellos elementos que pudieran ser más 
+susceptibles de poder provocar un mal funcionamiento de la instalación.  
+ 
+Dentro de las horas destinadas al mantenimiento preventivo se incluirán asimismo trabajos de 
+consultoría técnica relacionados con los sistemas objeto del contrato. Estos trabajos podrán 
+comprender el análisis del funcionamiento de las instalaciones, asesoramiento sobre mejoras de 
+regulación y control, optimización de estrategias de funcionamiento, análisis de alarmas e 
+históricos, propuestas de mejora de la eficiencia energética, definición de criterios de integración 
+de nuevos equipos o instalaciones, análisis de compatibilidad entre protocolos y tecnologías y 
+apoyo técnico a Mutualia en la toma de decisiones relacionadas con la evolución y mejora del 
+BMS. 
+ 
+Para la ejecución de las actuaciones de mantenimiento preventivo de los sistemas objeto del 
+contrato se establece una bolsa máxima de CUARENTA (40) horas anuales de programador de 
+primer nivel. Estas horas se emplearán en las actuaciones previamente planificadas o solicitadas 
+por Mutualia, incluyendo revisiones de programación, comprobación de comunicaciones y demás 
+tareas preventivas destinadas a garantizar la disponibilidad, fiabilidad y correcto funcionamiento 
+de los sistemas. La empresa adjudicataria únicamente facturará las horas efectivamente 
+realizadas y debidamente justificadas mediante el correspondiente parte de trabajo. 
+ 
+
+--- página 4 ---
+ 
+4  
+ 
+2.2 Mantenimiento correctivo  
+ 
+La empresa adjudicataria será la responsable de corregir los fallos derivados de averías del 
+sistema KNX, y dejar en funcionamiento todos los elementos de la instalación.  
+  
+La empresa adjudicataria será también la responsable de actualizar los sistemas objeto de esta 
+licitación cada vez que haya un cambio en alguno de los elementos de la instalación.  
+  
+Para la atención y resolución de incidencias, averías y necesidades de reprogramación o 
+actualización no planificadas se establece una bolsa máxima de CUARENTA (40) horas anuales 
+de programador de primer nivel. Estas horas se destinarán al diagnóstico y subsanación de fallos, 
+recuperación de comunicaciones, modificación o restauración de la programación, integración o 
+sustitución de equipos y puntos de control, actualización de gráficos y cualquier otra intervención 
+correctiva necesaria para restablecer el funcionamiento de los sistemas objeto del contrato. La 
+empresa adjudicataria únicamente facturará las horas efectivamente realizadas, previa solicitud 
+o autorización de Mutualia y debidamente justificadas mediante el correspondiente parte de 
+trabajo. 
+ 
+La distribución de las horas entre mantenimiento preventivo y correctivo tendrá carácter 
+inicialmente estimativo. Mutualia podrá autorizar la reasignación de horas disponibles entre 
+ambas modalidades cuando las necesidades reales del servicio así lo aconsejen, sin que ello 
+suponga un incremento del límite máximo conjunto de OCHENTA (80) horas anuales ni del 
+importe máximo adjudicado para este concepto. En ningún caso podrán realizarse o facturarse 
+horas que excedan dicho límite sin la previa solicitud y autorización expresa de Mutualia. 
+  
+Las actualizaciones del sistema se deberán realizar de manera presencial en las instalaciones, 
+no pudiendo la empresa adjudicataria repercutir a Mutualia ningún importe adicional en concepto 
+de desplazamientos.  
+ 
+Al inicio de cada anualidad Mutualia emitirá un pedido a la empresa adjudicataria por el total de 
+horas máximas a consumir y, mensualmente la empresa adjudicataria deberá reportar al área de 
+Gestión de Edificios el total de horas consumidas por mes y acumuladas hasta la fecha.  
+ 
+Como justificante de las horas reales realizadas la empresa adjudicataria deberá entregar al área 
+de Gestión de Edificios albarán o parte de trabajo en el que se indique de manera clara las horas 
+realizadas y el concepto. Todos los albaranes o partes de trabajo deberán ir sellados y firmados 
+por la persona responsable de Mutualia, y en caso de que la empresa adjudicataria utilice PDA o 
+elemento de registro similar, el albarán deberá contener nombre, apellidos y DNI de la persona 
+responsable de Mutualia. Cualquier documento que no contenga esta información no será válido 
+y no se contabilizarán dichas horas como realizadas.  
+  
+Si durante una anualidad no se consumieran el total de las horas previstas, Mutualia podrá 
+destinar esas horas sobrantes a proponer tareas de revisión más exhaustivas de todos los 
+sistemas en visita presencial en las instalaciones de Mutualia, o a tareas de formación al personal 
+propio del centro.  
+ 
+
+--- página 5 ---
+ 
+5  
+ 
+La empresa adjudicataria deberá disponer durante toda la vigencia del contrato de, al menos, UN 
+(1) técnico con certificación KNX Tutor, con conocimientos y experiencia suficientes en 
+programación, diagnóstico, configuración e integración de sistemas KNX y de los restantes 
+protocolos objeto del contrato. Esta disponibilidad deberá garantizar la continuidad del servicio y 
+la capacidad de atención ante ausencias, vacaciones u otras circunstancias que pudieran afectar 
+a la disponibilidad del personal habitualmente asignado. 
+ 
+En caso de necesitar horas de mano de obra de programador de 1º nivel, fuera de las horas 
+máximas indicadas en el pliego, Mutualia solicitará a la empresa adjudicataria presupuesto en 
+función de las necesidades y se aplicará el precio resultante de la adjudicación tras la oferta de 
+la empresa que, en ningún caso podrá ser superior a 100,00 €/hora.  
+  
+Cada vez que personal de mantenimiento de las instalaciones de Mutualia realice la sustitución 
+de algún componente, fungible… y siguiendo las indicaciones de la empresa adjudicataria, se 
+enviará parte de trabajo para que se realicen todas las actualizaciones informáticas que se 
+consideren y sean necesarias para el buen funcionamiento del centro.  
+ 
+2.3 Integración de nuevas instalaciones, equipos y ampliaciones 
+ 
+La empresa adjudicataria será responsable de realizar las tareas de programación, configuración 
+e integración en el BMS necesarias como consecuencia de ampliaciones o modificaciones de las 
+instalaciones existentes, así como de la incorporación o sustitución de equipos, controladores, 
+analizadores, pasarelas o nuevos puntos de control que empleen protocolos o tecnologías 
+compatibles con la arquitectura objeto del contrato. 
+ 
+Con carácter previo a cada actuación, la empresa adjudicataria deberá facilitar a Mutualia una 
+estimación de las horas necesarias para efectuar la integración, que deberá ser expresamente 
+autorizada antes de iniciar los trabajos. Las horas efectivamente realizadas se imputarán a la 
+bolsa anual de horas de programación y consultoría prevista en el contrato. 
+ 
+La adquisición, suministro o instalación física de nuevos equipos o materiales que no se 
+encuentren incluidos en el alcance económico del contrato requerirá presupuesto y autorización 
+previa de Mutualia. 
+ 
+2.4 Subsanación de fallos del sistema KNX  
+  
+En el caso de equipamiento y materiales averiados, correspondientes al sistema KNX, las 
+unidades que se indican en la tabla utilizada para la estimación del coste en la cláusula 7ª son 
+aproximadas, por lo que la empresa adjudicataria deberá entregar a Mutualia relación de las 
+unidades realmente sustituidas, que serán las que abonará, no superando en ningún caso las 
+unidades marcadas en este Pliego.  
+ 
+2.5 Sistema de monitorización KNX  
+  
+Resolución de averías propias de la aplicación, configuración o instalación. Actualización del 
+software.  
+
+--- página 6 ---
+ 
+6  
+ 
+ 
+Revisión de la operatividad del sistema, reparando anomalías.  
+  
+Tiempo de respuesta en caso de avería: menos de VEINTICUATRO (24) horas en horario 
+laboral.  
+  
+Las revisiones afectarán a los siguientes elementos:  
+  
+ Comprobación del hardware soporte de la aplicación, mediante las herramientas propias 
+del fabricante.  
+ Revisión de la memoria y estado del disco duro.  
+ Revisión del correcto funcionamiento de la aplicación.  
+ Comprobación del estado de las comunicaciones.  
+ Comprobación de los sensores y de la red KNX.  
+ Comprobación, conjuntamente con el mantenedor de las instalaciones, de los sistemas 
+de climatización, electricidad e iluminación.  
+ 
+ 
+CLÁUSULA 3ª.- FECHA ESTIMADA DE INICIO DE PRESTACIÓN DEL SERVICIO 
+ 
+El servicio se iniciará a mediados de febrero de 2026 aproximadamente por una duración inicial 
+de DOCE (12) meses, con posibilidad de TRES (3) prórrogas de DOCE (12) meses cada una, 
+con una duración total máxima de CUATRO (4) años.  
+ 
+ 
+CLÁUSULA 4ª.- CONTROL Y SEGUIMIENTO DE LA TRAZABILIDAD DEL SERVICIO  
+ 
+El seguimiento de la prestación del servicio se efectuará a partir de los informes resultantes de 
+las acciones de mantenimiento llevadas a cabo. Todos los informes se deberán enviar por correo 
+electrónico a la dirección de email que determine el área de Gestión de Edificios y en formato 
+PDF.  
+ 
+4.1 Informes de mantenimiento preventivo  
+  
+La empresa adjudicataria deberá entregar, según la periodicidad marcada, una hoja de control 
+en la que entre otros deberá incluir:  
+  
+ Fecha y hora en la que se ha realizado el mantenimiento. 
+ Pruebas realizadas y resultados.  
+ Acciones preventivas propuestas.  
+ Presupuesto en caso de que vaya asociada la sustitución de componentes, fungibles… 
+descripción de los elementos objeto del cambio.  
+ 
+ 
+ 
+ 
+
+--- página 7 ---
+ 
+7  
+ 
+4.2 Informes de mantenimiento correctivo  
+  
+Las hojas de control del mantenimiento correctivo incluirán, como mínimo:  
+  
+ Fecha y hora en la que se ha realizado el mantenimiento.  
+ Avería identificada y las causas.  
+ Acción correctiva propuesta por el adjudicatario y presupuesto si hiciera falta con 
+identificación de todos los elementos a sustituir.  
+ 
+4.3 Informe de horas  
+  
+Mensualmente la empresa adjudicataria deberá emitir informe en el que se haga constar:  
+  
+ Horas reales consumidas del total de horas del pack de mantenimiento. Se deberá 
+especificar por día del mes las horas consumidas indicando el motivo de su uso.  
+ Resumen de las horas totales consumidas de meses anteriores y horas restantes 
+pendientes de consumir.  
+ 
+CLÁUSULA 5ª.- SERVICIO DE ATENCIÓN AL CLIENTE Y USUARIOS  
+La empresa adjudicataria pondrá a disposición del contrato una persona interlocutora que deberá 
+velar por el buen funcionamiento del servicio y que realizará labores de coordinación entre 
+empresa adjudicataria y Mutualia.  
+Se deberá iniciar la atención de las incidencias comunicadas por Mutualia en un plazo máximo 
+de VEINTICUATRO (24) horas laborables desde su notificación. 
+Se entenderá por inicio de atención el comienzo efectivo del diagnóstico de la incidencia por 
+personal técnico cualificado, pudiendo realizarse de forma remota cuando la naturaleza de la 
+incidencia lo permita o presencialmente cuando resulte necesaria la presencia física del técnico. 
+Dentro de sus funciones estarán las de atender cualquier incidencia o urgencia que se realice 
+tanto para las operativas como las de carácter administrativo. La empresa adjudicataria deberá 
+indicar nombre, teléfono de contacto y horario de disponibilidad del interlocutor.  
+En caso de incidencias en el servicio en horario festivo o fuera del horario laboral habitual del 
+centro, la empresa adjudicataria deberá indicar también número de teléfono al que el personal 
+del área de Gestión de Edificios de Mutualia deberá dirigirse.  
+CLÁUSULA 6ª.- FACTURACIÓN Y ALBARANES 
+ 
+La empresa adjudicataria emitirá las facturas según lo indicado en el apartado 21.- 
+FACTURACIÓN del Cuadro de Características Particulares del Pliego de Condiciones 
+Particulares.  
+
+--- página 8 ---
+ 
+8  
+ 
+En el caso de que la factura corresponda a la ejecución de trabajos como consecuencia de la 
+aceptación de un presupuesto de sustitución de elementos…. la factura deberá ir acompañada 
+de un albarán en el que quede reflejado el trabajo realizado, con firma y sello del centro o en todo 
+caso cumpliendo lo especificado en el apartado 2.2 del presente Pliego de Prescripciones 
+Técnicas. 
+  
+Toda factura emitida tendrá que incluir el número de pedido que será facilitado por Mutualia.  
+ 
+La empresa adjudicataria deberá indicar a Mutualia la persona responsable de 
+facturación/contabilización con indicación de nombre, teléfono, email y horario.  
+  
+En caso de facturar el servicio correspondiente a las horas mensuales realizadas para los 
+mantenimientos preventivos y correctivos, la factura deberá acompañarse tal y como se indica en 
+el apartado 2.2 del presente Pliego de Prescripciones Técnicas, de los albaranes o partes de 
+trabajo, sin los cuales no se podrá abonar ninguna factura.  
+ 
+ 
+CLÁUSULA 7ª.- IMPORTES UNITARIOS MÁXIMOS E IMPORTE TOTAL MÁXIMO ANUAL 
+ 
+ 
+A) RECAMBIOS SISTEMA KNX    
+DESCRIPCIÓN Uds (U) PRECIO UNITARIO MÁXIMO (sin IVA) IMPORTE MÁXIMO TOTAL (sin IVA) 
+BMS EVOLUTION SERVER sin límite de puntos enracable 1 6.000,00 € 6.000,00 € 
+Fuente de alimentación KNX 640mA 1 280,00 € 280,00 € 
+Router KNX/IP 1 550,00 € 550,00 € 
+Pasarela KNX-DALI 1 600,00 € 600,00 € 
+Pasarela BACNET IP-KNX 500 puntos 1 1.200,00 € 1.200,00 € 
+Pasarela VRV-KNX 1 220,00 € 220,00 € 
+Pasarela MBUS-KNX 1 650,00 € 650,00 € 
+Actuador 4 salidas 16A 5 entradas analógico digitales 1 255,00 € 255,00 € 
+Actuador 6 salidas 16A 6 entradas analógico digitales 1 345,00 € 345,00 € 
+Actuador 4 entradas analógico digitales 1 125,00 € 125,00 € 
+Actuador 8 entradas analógico digitales 1 190,00 € 190,00 € 
+Actuador 4 salidas digitales, 2 salidas analógicas y 4 entradas 
+analógico digitales 1 395,00 € 395,00 € 
+Termostato KNX 8 botones con display 1 350,00 € 350,00 € 
+Pantalla 7" KNX IDDERO 1 1.100,00 € 1.100,00 € 
+Pantalla 4" KNX con web Server incorporado 1 640,00 € 640,00 € 
+Detector de presencia KNX con canal de regulación y canal de 
+clima 4 250,00 € 1000,00 € 
+Estación meteorológica KNX 1 1.000,00 € 1.000,00 € 
+
+--- página 9 ---
+ 
+9  
+ 
+Sensor de calidad de aire CO2 KNX para conducto 1 380,00 € 380,00 € 
+B) MANO DE OBRA PROGRAMADOR    
+Horas de programación y consultoría 80 100,00 € 8.000,00 € 
+TOTAL (IVA excluido)   23.280,00 € 
+ 
+Las cantidades recogidas en la tabla de importes unitarios máximos tienen carácter estimativo y 
+se establecen exclusivamente a efectos de determinación del presupuesto máximo del contrato. 
+Mutualia abonará únicamente las unidades efectivamente suministradas, instaladas y justificadas. 
+En función de las necesidades reales del servicio, Mutualia podrá variar el número de unidades 
+de cada tipología, sin superar el presupuesto máximo anual destinado a repuestos ni los precios 
+unitarios resultantes de la adjudicación. Todo suministro o sustitución requerirá la previa 
+autorización de Mutualia. 
+ 
+ 
+CLÁUSULA 8ª.- PROTECCIÓN DE DATOS PERSONALES  
+  
+Las empresas participantes en el presente expediente de contratación, y especialmente la 
+empresa adjudicataria en la ejecución del contrato, se deberán comprometer a un estricto 
+cumplimiento de la normativa vigente (estatal y de la Unión Europea), en materia de 
+protección de datos de carácter personal y, muy especialmente, a la confidencialidad sobre 
+los datos de carácter personal a los que pueda tener acceso con ocasión de la prestación del 
+servicio.     
+   
+En concreto, se deberá cumplir lo dispuesto en el REGLAMENTO (UE) 2016/679 DEL 
+PARLAMENTO EUROPEO Y DEL CONSEJO de 27 de abril de 2016 General de Protección de 
+Datos (RGPD), en la Ley Orgánica 3/2018 de 5 de diciembre, de Protección de Datos Personales 
+y garantía de los derechos digitales (LOPDGDD; y demás normativa complementaria o que le sea 
+de aplicación vigente o que se apruebe en un futuro, advirtiéndose que esta obligación tiene 
+el carácter de obligación contractual ESENCIAL a los efectos del art. 211.1 f) de la 
+Ley 9/2017 de Contratación del Sector Público como causa de resolución por incumplimiento 
+de la obligación principal del contrato.   
+   
+Conforme al art. 116.1 Ley 9/2017 de Contratación del Sector Público, en aquellos contratos cuya 
+ejecución requiera de la cesión de datos por parte de entidades del sector público al contratista, 
+el órgano de contratación en todo caso deberá especificar en el expediente de contratación cuál 
+será la FINALIDAD del tratamiento de los datos que vayan a ser cedidos. A este respecto, la 
+FINALIDAD del tratamiento de datos de este expediente queda explicitado en el presente Pliego 
+de Prescripciones Técnicas, en el Pliego de Condiciones Administrativas Particulares y/o en el 
+Contrato que se suscriba por Mutualia con la empresa adjudicataria.      
+   
+Conforme a lo dispuesto en el art. 122.2 de la Ley 9/2017 de Contratación del Sector Público, sin 
+perjuicio de lo establecido en el artículo 28.2 del RGPD, en aquellos contratos cuya ejecución 
+requiera el tratamiento por el contratista de datos personales por cuenta del responsable del 
+tratamiento, adicionalmente en este pliego o en el de condiciones administrativas particulares se 
+hará constar:    
+
+--- página 10 ---
+ 
+10  
+ 
+   
+a) La finalidad para la cual se cederán dichos datos.    
+b) La obligación del futuro contratista de someterse en todo caso a la normativa nacional y de la 
+Unión Europea en materia de protección de datos, sin perjuicio de lo establecido en el último 
+párrafo del apartado 1 del artículo 202.    
+c) La obligación de la empresa adjudicataria de presentar antes de la formalización del contrato 
+una declaración en la que ponga de manifiesto dónde van a estar ubicados los servidores y desde 
+dónde se van a prestar los servicios asociados a los mismos.    
+d) La obligación de comunicar cualquier cambio que se produzca, a lo largo de la vida del contrato, 
+de la información facilitada en la declaración a que se refiere la letra c) anterior.    
+e) La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar los 
+servidores o los servicios asociados a los mismos, el nombre o el perfil empresarial, definido por 
+referencia a las condiciones de solvencia profesional o técnica, de los subcontratistas a los que 
+se vaya a encomendar su realización.    
+   
+En el supuesto que esta relación contractual exija el tratamiento por la 
+empresa adjudicataria de datos personales por cuenta de Mutualia de los 
+que esta sea RESPONSABLE, la empresa adjudicataria ostentará la condición jurídica 
+de ENCARGADO de Tratamiento, tal y como señala la vigente normativa de protección de datos 
+personales (salvo que la empresa adjudicataria, por su especial naturaleza jurídica y en base a 
+su normativa sectorial, también tenga la condición de RESPONSABLE en cuyo 
+caso tanto Mutualia como la adjudicataria tendrán la consideración de corresponsables en el 
+tratamiento de los datos personales objeto del contrato).     
+   
+En el supuesto de que la empresa adjudicataria sea ENCARGADO DE 
+TRATAMIENTO, conforme a lo también previsto en el PLIEGO DE 
+CONDICIONES ADMINISTRATIVAS PARTICULARES de este expediente de contratación, se 
+deberá firmar entre ambas partes el correspondiente CONTRATO DE CONFIDENCIALIDAD, 
+SEGURIDAD EN LA INFORMACIÓN Y CUMPLIMIENTO NORMATIVO DE TRATAMIENTO DE 
+DATOS PERSONALES según regula el art. 28 RGPD y los arts. 28 y 33 LOPDGDD.   
+   
+En el caso que la ejecución del contrato principal exija de su tratamiento, los sistemas de 
+información y comunicaciones para la recogida, almacenamiento, procesamiento y gestión de 
+datos de usuarios del Sistema Nacional de Salud, así como los correspondientes tratamientos de 
+sus datos personales, deberán ubicarse y prestarse dentro del territorio de la Unión Europea, 
+conforme dispone el art. 46 bis de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del 
+Sector Público. Estos datos no podrán ser objeto de transferencia a un tercer país u organización 
+internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la 
+Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales; 
+advirtiéndose de que esta obligación tiene el carácter de obligación contractual esencial.     
+   
+Así mismo, en caso de que la empresa adjudicataria pueda legal o 
+contractualmente, o sea expresamente autorizada por Mutualia arealizar SUBCONTRATACIÓN d
+e algún servicio objeto de este contrato que suponga a su vez el tratamiento por la empresa 
+subcontratista de datos personales de los que sea responsable Mutualia, la empresa adjudicataria 
+deberá exigir y supervisar a su vez a la empresa subcontratista (SUBENCARGADO de 
+
+--- página 11 ---
+ 
+11  
+ 
+tratamiento) el cumplimiento por este de la normativa de protección de datos personales vigente, 
+conforme a lo indicado en el arriba citado Pliego de Condiciones Administrativas Particulares. En 
+estos casos de subcontratación, conforme al art. 215.2 b) de la Ley 9/2017 de Contratación del 
+Sector Público (LCSP) la empresa adjudicataria deberá comunicar por escrito, tras la adjudicación 
+del contrato y, a más tardar, cuando inicie la ejecución de este, al órgano de contratación la 
+intención de celebrar los subcontratos, señalando la parte de la prestación que se pretende 
+subcontratar y la identidad, datos de contacto y representante o representantes legales del 
+subcontratista, y justificando suficientemente la aptitud de este para ejecutarla por referencia a 
+los elementos técnicos y humanos de que dispone y a su experiencia, y acreditando que el mismo 
+no se encuentra incurso en prohibición de contratar de acuerdo con el artículo 71.     
+   
+Conforme al art. 215.4 LCSP, los SUBCONTRATISTAS quedarán obligados solo ante 
+el CONTRATISTA PRINCIPAL que asumirá, por tanto, la TOTAL RESPONSABILIDAD DE LA 
+EJECUCIÓN DEL CONTRATO frente a la Administración (en este caso, esta Mutua como poder 
+adjudicador, no administración pública, de este expediente), con arreglo estricto a los pliegos de 
+cláusulas administrativas particulares o documento descriptivo, y a los términos del contrato; 
+incluido el cumplimiento de las obligaciones en materia medioambiental, social o laboral a que se 
+refiere el artículo 201, así como de la obligación a que hace referencia el último párrafo del 
+apartado 1 del artículo 202 referida al sometimiento a la normativa nacional y de la Unión Europea 
+en materia de protección de datos. El conocimiento que tenga la Administración (en este caso, 
+esta Mutua como poder adjudicador, no administración pública, de este expediente) de los 
+subcontratos celebrados en virtud de las comunicaciones a que se refieren las letras b) y c) del 
+apartado 2 del citado art. 215, o la autorización que otorgue en el supuesto previsto en la letra d) 
+de dicho apartado, no alterarán la responsabilidad EXCLUSIVA del contratista principal.    
+ 
+ 
+CLÁUSULA 9ª- APROBACIÓN 
+ 
+Visto el presente pliego de prescripciones técnicas para la contratación del servicio de consultoría 
+y mantenimiento del sistema de control y gestión técnica de edificios (BMS) de Mutualia, junto 
+con el pliego de condiciones particulares que se acompaña como anexo a éste, y del que forma 
+parte inseparable, el Órgano de Contratación de Mutualia ha tenido a bien dar su aprobación. 
+ 
+ 
+ 
+En Bilbao, a 09 de diciembre de 2026 
+ 
+ 
+ 
+LOURDES GONDRA EGUSQUIZA 
+DIRECTORA GERENTE 
+ 
+ 
+ 

@@ -1,0 +1,108 @@
+
+
+--- página 1 ---
+1 
+                                                                                       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN, 
+MEDIANTE PROCEDIMIENTO ABIERTO, DEL SERVICIO 
+MANTENIMIENTO PAGINA WEB, PARA ENWESA OPERACIONES, 
+S.A., S.M.E. 
+ 
+  
+ 
+(EXPEDIENTE. L 51/2026) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+2 
+                                                                                       
+ 
+ 
+Índice 
+I. ANTECEDENTES ................................................................................................................ 3 
+II. CONDICIONES PARTICULARES ................................................................................ 3 
+
+--- página 3 ---
+                                                                                       
+3  
+I. ANTECEDENTES  
+ENWESA es una empresa de servicios especializada en instalaciones industriales, 
+servicios nucleares, fabricación, mantenimiento y montajes. Trabaja regularmente 
+en plantas de producción de energía, petroquímicas, astilleros y plantas de 
+fabricación de automóviles, así como en otros sectores del entorno industrial. 
+Dispone de cuatro unidades de negocio: servicios nucleares, mantenimiento y 
+equipos rotativos, válvulas y fabricación. 
+Para dar cumplimiento con la actividad de ENWESA OPERACIONES, S.A., S.M.E. 
+(en adelante “ENWESA”) y con la finalidad de contratar el mantenimiento de la 
+página web existente de Enwesa Operaciones (https://www.enwesa.com), es 
+necesario llevar a cabo la contratación que se especifica en el presente pliego. 
+II. CONDICIONES PARTICULARES 
+El alcance de los servicios comprende el alojamiento y mantenimiento de la página 
+Web de Enwesa (https://www.enwesa.com) con Certificados SSL, incluyendo:  
+ Realización de doble copia de seguridad diaria in situ y en remoto.  
+ Instalación y puesta en producción de aplicación Ruby-on-Rails con Ruby 
+2.5.5 y postgreSQL11.  
+ Servicio de mantenimiento página web 4 horas mensuales.   
+ Instalación y mantenimiento de sistema de control de versiones con git.  
+ Mantenimiento adaptativo y perfectivo de aplicación web.  
+ Registro y renovación de dominios relacionados  
+ Reuniones bimestrales periódicas en las oficinas de Enwesa.   
+Actualmente, la citada página web se encuentra alojada en un servidor dedicado 
+con 32 GB de RAM y 4TB de disco duro con Plesk. 
+III.1 Soporte e incidencias.   
+El adjudicatario proporcionara un servicio de atención de consultas e incidencias 
+de uso al menos de 7 a 15 horas de lunes a viernes. Además, la empresa 
+adjudicataria tendrá que disponer, al menos de una persona de contacto para 
+incidencias fuera de ese horario.  
+ 
+
+--- página 4 ---
+                                                                                       
+4  
+ Nivel de importancia Tiempo de respuesta Tiempo de resolución 
+Bajo  Antes de 5 horas  Antes de 24 horas  
+Medio  Antes de 3 horas  Antes de 6 horas  
+Critico  Antes de 1 hora  Antes de 2 horas  
+Listado de tipo de incidencias por importancia:  
+ Bajo: Errores en el funcionamiento, que no afectan directa o 
+sustancialmente al servicio.    
+ Medio: Errores que impactan en la funcionalidad (bloqueo de parte de ella), 
+siempre que no sea crítico. Errores que permiten que siga funcionando el 
+servicio, pero no de manera óptima.  
+ Crítico: Errores en el entorno de producción que dan lugar a la 
+caída/bloqueo total de la página. Otros errores que impiden el 
+funcionamiento del servicio, en su totalidad.  
+A petición de Enwesa, la empresa adjudicataria enviará un informe detallando los 
+trabajos realizados en la presentación de servicios de mantenimiento.  
+III.2 Dirección e interlocución   
+La ejecución del contrato se realizará conforme a las directrices proporcionadas 
+por las personas de contacto que a tal efecto designe la FB, que serán las 
+encargadas de las relaciones con la empresa adjudicataria y las que transmitirán 
+las instrucciones precisas para el cumplimiento del objeto del contrato. Al principio 
+del contrato se tendrá que identificar la persona del equipo adjudicatario que va a 
+realizar, entre otras, las labores de coordinación. 
+El incumplimiento de alguna de las condiciones establecidas 
+anteriormente, dará lugar a la aplicación por parte de ENWESA de las 
+correspondientes penalizaciones, reflejadas en el Pliego de Condiciones 
+Particulares.  
+ 
+En Heras, a 11 de diciembre de 2026 
+ 
+ 
+Por delegación, el presidente del Órgano de Contratación. 
+ 

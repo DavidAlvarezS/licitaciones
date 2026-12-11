@@ -1,0 +1,480 @@
+
+
+--- página 1 ---
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+Solución integral para la gestión de Protección Civil 
+ 
+ 
+Contrato de suministro en régimen de arrendamiento de una solución SaaS y aplicación 
+móvil para la gestión de la Agrupación de Voluntarios de Protección Civil 
+ 
+1. Objeto 
+El presente Pliego de Prescripciones Técnicas tiene por objeto definir las condiciones mínimas para el 
+suministro, en régimen de arrendamiento sin opción de compra, de una solución informática en la nube para 
+la gestión integral de la Agrupación de Voluntarios de Protección Civil del Ayuntamiento de Arroyo de la 
+Encomienda. 
+La prestación incluirá, sin coste distinto del precio ofertado: 
+ Licencia corporativa de uso de la plataforma web y de la solución móvil. 
+ Alojamiento de la aplicación, bases de datos, documentos y copias de seguridad. 
+ Configuración, implantación y puesta en servicio. 
+ Migración o conservación de los datos existentes en la solución actualmente utilizada. 
+ Formación inicial y documentación de uso y administración. 
+ Mantenimiento correctivo, adaptativo, tecnológico y evolutivo general. 
+ Actualizaciones de seguridad y compatibilidad. 
+ Soporte técnico y funcional. 
+ Exportación periódica y reversibilidad al finalizar el contrato. 
+2. Situación de partida 
+La Agrupación utiliza actualmente PCAM Gestión. La plataforma contiene información municipal y datos 
+históricos que deberán conservarse. La identificación del producto actual se realiza exclusivamente para 
+describir el origen de los datos y permitir a los licitadores dimensionar la migración; no constituye una 
+exigencia de marca. 
+La solución adjudicada podrá ser la actualmente utilizada u otra equivalente. En ambos casos deberá 
+garantizarse que no se pierda información, que no se interrumpa innecesariamente la operativa y que todos 
+los requisitos queden disponibles en el entorno definitivo asociado al nuevo contrato. 
+3. Alcance y usuarios 
+La licencia tendrá carácter corporativo para la Agrupación y permitirá crear, modificar, suspender y eliminar 
+las cuentas necesarias sin coste unitario adicional. A efectos de dimensionamiento se estima un máximo de 
+70 usuarios activos durante la vigencia, incluyendo voluntarios, responsables, administradores y personal 
+municipal autorizado. 
+La solución deberá admitir, como mínimo, los siguientes perfiles, configurables y acumulables: 
+ Administrador general. 
+ Responsable o coordinador de la Agrupación. 
+ Responsable de área o grupo. 
+ Voluntario o usuario operativo. 
+ Usuario municipal de consulta o supervisión. 
+ Perfil técnico de soporte, limitado y auditado. 
+4. Requisitos funcionales mínimos 
+4.1. Plataforma y acceso 
+ Panel de gestión web accesible mediante HTTPS desde navegadores actuales, sin instalación de 
+componentes propietarios en los equipos municipales. 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 1 de 7
+
+--- página 2 ---
+ Solución móvil compatible con versiones soportadas de Android e iOS, distribuida mediante tiendas 
+oficiales o tecnología equivalente que garantice actualización, seguridad y facilidad de acceso. 
+ Interfaz en castellano, adaptable a ordenadores, tabletas y teléfonos. 
+ Acceso individual mediante usuario y contraseña. Para perfiles administradores deberá existir 
+autenticación multifactor o mecanismo equivalente. 
+ Recuperación segura de credenciales y bloqueo o baja inmediata de cuentas. 
+ Separación lógica de los datos municipales respecto de los de otros clientes. 
+4.2. Gestión de voluntarios y organización 
+ Ficha individual con datos identificativos y de contacto, estado, fecha de alta y baja y observaciones 
+autorizadas. 
+ Cargos, indicativos, áreas, grupos y estructura organizativa configurable. 
+ Formación, cursos, titulaciones, acreditaciones y fechas de caducidad. 
+ Histórico de servicios, horas, incidencias, reconocimientos y anotaciones. 
+ Uniformidad, equipos de protección y material entregado, con fecha, estado y devolución. 
+ Adjuntos documentales vinculados a la ficha, con permisos diferenciados. 
+ Disponibilidad para activaciones o emergencias, visible para los responsables autorizados. 
+ Filtros, búsquedas, listados y exportación de la información autorizada. 
+4.3. Grupos, roles y permisos 
+ Creación de grupos de usuarios por áreas, turnos, especialidades, cargos o cualquier criterio operativo. 
+ Asignación de permisos de lectura, alta, modificación, validación, administración y exportación por perfil 
+o grupo. 
+ Envío de avisos, servicios o alertas a toda la Agrupación, grupos concretos o personas seleccionadas. 
+ Imposibilidad de acceso a información no autorizada, especialmente datos sensibles o de carácter 
+personal. 
+ Registro de las altas, bajas y cambios de permisos. 
+4.4. Servicios, eventos y dispositivos 
+ Alta de servicios preventivos, emergencias, simulacros, guardias, reuniones, formaciones y otras 
+actividades. 
+ Información de fecha, horario, ubicación, responsable, descripción, instrucciones, plazas, grupos 
+convocados, medios y vehículos. 
+ Estados configurables: borrador, publicado, pendiente de confirmación, confirmado, en curso, finalizado 
+y cancelado, o equivalentes. 
+ Notificación automática a las personas convocadas. 
+ Confirmación, rechazo o disponibilidad por el usuario, con listado actualizado para los responsables. 
+ Asignación de personal, funciones, vehículos, equipos y materiales. 
+ Registro de entrada y salida o fichaje, con posibilidad de corrección justificada por un responsable. 
+ Control automático de horas y generación de históricos por persona y periodo. 
+ Parte de servicio con asistentes, horarios, medios, actuaciones, incidencias, asistencias prestadas, 
+observaciones, fotografías y documentos. 
+ Cierre y validación del servicio por la persona responsable. 
+ Duplicación de servicios anteriores y plantillas para dispositivos recurrentes. 
+ Calendario general y personal, con filtros por tipo, estado, grupo o usuario. 
+4.5. Comunicaciones y alertas 
+ Notificaciones push o mecanismo equivalente en dispositivos móviles. 
+ Comunicados ordinarios con título, contenido, adjuntos, destinatarios y fecha de publicación. 
+ Alertas urgentes diferenciadas visualmente y con confirmación de recepción cuando sea posible. 
+ Histórico de comunicaciones enviadas, destinatarios y estado de entrega o lectura disponible. 
+ Posibilidad de cancelar o actualizar un aviso y comunicar el cambio. 
+4.6. Vehículos 
+ Ficha de cada vehículo con matrícula, tipo, modelo, asignación, estado y documentación. 
+ Registro de kilometraje, movimientos, conductores, repostajes, consumos, reparaciones e incidencias. 
+ Control de ITV, seguros, permisos, revisiones y mantenimientos. 
+ Adjuntar documentos y fotografías. 
+ Histórico y elaboración de informes por vehículo y periodo. 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 2 de 7
+
+--- página 3 ---
+ Asignación de vehículos a servicios. 
+4.7. Inventario y dotaciones 
+ Catálogo de materiales, equipos, uniformidad, equipos de protección, utillaje sanitario, logístico y de 
+intervención. 
+ Código o identificador, categoría, descripción, ubicación, cantidad, estado, proveedor y documentación. 
+ Altas, bajas, entradas, salidas, movimientos y ajustes con trazabilidad. 
+ Asignación a usuarios, vehículos, almacenes o servicios. 
+ Control de revisiones, caducidades, lotes o números de serie cuando proceda. 
+ Inventarios periódicos y listados de diferencias. 
+ Histórico completo de movimientos y responsables. 
+4.8. Gestión documental 
+ Carga y descarga de documentos en formatos habituales. 
+ Vinculación de documentos a usuarios, servicios, vehículos, materiales, comunicaciones u otras 
+entidades. 
+ Clasificación por tipo, fecha y etiquetas. 
+ Control de acceso conforme al perfil y al contenido. 
+ Conservación de la versión o registro de sustitución de documentos relevantes. 
+ Búsqueda y descarga de la documentación autorizada desde web y, cuando proceda, desde la solución 
+móvil. 
+4.9. Informes, estadísticas y exportación 
+ Informes de actividad individual y global, servicios, horas, asistencia, disponibilidad, vehículos, materiales 
+y formación. 
+ Filtros por fecha, tipo, grupo, usuario, estado y otros campos relevantes. 
+ Exportación al menos a PDF y a formato compatible con hojas de cálculo. 
+ Exportación de listados en CSV, XLSX o formato abierto equivalente. 
+ Cuadros o estadísticas de evolución de actividad, voluntariado y recursos. 
+ Los resultados deberán respetar los permisos y evitar la exposición de datos no necesarios. 
+4.10. Geolocalización operativa 
+ Mapa en tiempo real durante servicios; activación vinculada a la situación de servicio; indicador visible; 
+acceso restringido; sin seguimiento fuera del servicio. 
+4.11. Hidrantes y Capas geolocalizadas 
+ Alta y mapa de hidrantes u otros puntos, ficha técnica, estado, revisiones, fotografías y alertas. 
+4.12. Gestión económica interna 
+ Registro sencillo de ingresos, gastos, categorías y justificantes; sin sustituir a la contabilidad municipal. 
+4.13. Configuración autónoma 
+ Creación por administradores de campos, formularios, filtros, listados o informes sin intervención del 
+proveedor. 
+5. Características funcionales adicionales valorables 
+Las siguientes características no serán excluyentes salvo modificación expresa tras la revisión. Su 
+disponibilidad podrá puntuarse mediante criterios automáticos en el PCAP: 
+Característica Condiciones de verificación 
+Alertas de caducidad Avisos configurables sobre ITV, seguros, titulaciones, material, EPIs, revisiones y otros vencimientos. 
+Trabajo con cobertura limitada Almacenamiento temporal o cola de sincronización de determinadas operaciones cuando no exista conexión. 
+ 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 3 de 7
+
+--- página 4 ---
+6. Requisitos técnicos generales 
+ Modalidad SaaS, sin necesidad de servidores o licencias adicionales en el Ayuntamiento. 
+ Compatibilidad con las tres últimas versiones estables de los principales navegadores. 
+ Diseño adaptable a diferentes tamaños de pantalla. 
+ Comunicaciones cifradas mediante HTTPS y protocolos vigentes. 
+ Actualizaciones incluidas, sin pérdida de configuraciones o datos. 
+ Capacidad suficiente para los usuarios y volúmenes previstos sin degradación apreciable. 
+ Separación de entornos y procedimientos de prueba antes de cambios relevantes. 
+ Monitorización del servicio, registro de errores y gestión controlada de versiones. 
+ No se admitirán componentes obsoletos o sin soporte del fabricante. 
+7. Seguridad y Esquema Nacional de Seguridad 
+El adjudicatario deberá garantizar la conformidad del sistema de información que sustenta el servicio con el 
+Esquema Nacional de Seguridad. Como requisito mínimo aportará una Declaración o Certificación de 
+Conformidad ENS de categoría MEDIA o superior, vigente y cuyo alcance incluya expresamente la solución 
+o servicio SaaS ofertado. 
+ Gestión de identidades, roles y principio de mínimo privilegio. 
+ Autenticación multifactor para administradores o medida equivalente. 
+ Cifrado de comunicaciones y de la información almacenada mediante mecanismos adecuados al riesgo. 
+ Registro de accesos y operaciones relevantes, conservado durante al menos doce meses. 
+ Procedimiento de alta, cambio y baja de usuarios. 
+ Gestión de vulnerabilidades y aplicación de parches críticos en un plazo máximo de 72 horas desde su 
+disponibilidad o antes si el riesgo lo exige. 
+ Copias de seguridad diarias, cifradas y verificadas, con retención mínima de treinta días. 
+ Objetivo máximo de pérdida de datos (RPO) de 24 horas y de recuperación (RTO) de 24 horas. 
+ Plan de continuidad y recuperación ante incidentes. 
+ Comunicación al Ayuntamiento de incidentes que afecten o puedan afectar a sus datos o al servicio, sin 
+dilación indebida y, como máximo, dentro de las doce horas siguientes a su detección. 
+ Colaboración con el Ayuntamiento, su responsable de seguridad y los organismos competentes en la 
+gestión y notificación de incidentes. 
+8. Geolocalización y privacidad 
+La solución incluirá geolocalización y deberá respetar las siguientes condiciones: 
+ La localización solo se activará durante un servicio, dispositivo o situación operativa previamente definida. 
+ El usuario dispondrá de información clara y de un indicador visible de activación. 
+ No se efectuará seguimiento permanente ni fuera del periodo operativo. 
+ El acceso al mapa quedará limitado a responsables autorizados. 
+ El plazo de conservación de posiciones será configurable y no excederá del necesario para la finalidad. 
+ La aplicación minimizará la precisión o frecuencia cuando no sea necesaria. 
+ Quedarán registradas las consultas y exportaciones de información de localización. 
+9. Alojamiento, copias y disponibilidad 
+ El alojamiento, almacenamiento, tráfico y licencias de terceros necesarios estarán incluidos en el precio. 
+ La infraestructura se ubicará en centros que ofrezcan garantías adecuadas y se identificarán país, 
+proveedor y subencargados. 
+ Disponibilidad mensual mínima del servicio: 99,5 %, excluidas ventanas programadas comunicadas con 
+al menos 48 horas y ejecutadas fuera de periodos de actividad crítica. 
+ Las ventanas de mantenimiento programado no excederán de cuatro horas mensuales salvo autorización 
+expresa. 
+ Las copias se probarán periódicamente y el adjudicatario atenderá solicitudes justificadas de restauración. 
+10. Migración y continuidad del servicio 
+El adjudicatario deberá asumir la migración o conservación de la información existente sin coste adicional. El 
+Ayuntamiento facilitará las exportaciones y documentación que puedan obtenerse de la solución actual. No 
+se garantiza acceso directo a bases de datos propietarias del proveedor saliente. 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 4 de 7
+
+--- página 5 ---
+1. Reunión inicial y plan de migración, con identificación de datos, documentos, correspondencias, riesgos 
+y calendario. 
+2. Recepción y custodia segura de las exportaciones de origen. 
+3. Carga de prueba en entorno separado o conjunto de datos representativo. 
+4. Informe de incidencias, datos no migrables y propuesta de tratamiento. 
+5. Validación funcional por el Ayuntamiento. 
+6. Migración definitiva y comprobaciones de integridad. 
+7. Plan de reversión por si se detectaran errores graves. 
+8. Informe final con número de registros y documentos importados, rechazados o transformados. 
+Si el adjudicatario mantiene la plataforma actualmente utilizada, deberá vincular el entorno existente al nuevo 
+contrato, conservar íntegramente los datos, configuraciones, usuarios e históricos y documentar la 
+continuidad. Esta circunstancia no generará puntuación específica ni alterará el precio máximo. 
+La indisponibilidad planificada durante el cambio no podrá superar cuatro horas y deberá coordinarse con 
+Protección Civil. El plazo máximo de implantación será de veinte días naturales desde la formalización, salvo 
+compromiso inferior en la oferta, garantizando en todo caso la continuidad técnica y la conservación íntegra 
+de la información. 
+11. Formación y documentación 
+ Una sesión de formación para administradores y responsables, de al menos tres horas. 
+ Una sesión de formación para usuarios operativos, de al menos dos horas. 
+ Modalidad presencial o telemática, según determine el Ayuntamiento, con grabación o material 
+equivalente cuando sea posible. 
+ Formación adicional sobre cambios sustanciales incorporados durante el contrato. 
+ Manual de administración, manual de usuario, guía rápida y procedimiento de soporte. 
+ Documentación de configuración, copias, seguridad, migración y reversibilidad. 
+ Materiales actualizados durante la vigencia. 
+12. Soporte, mantenimiento y niveles de servicio 
+El precio incluirá mantenimiento preventivo, correctivo, adaptativo, tecnológico y las mejoras generales del 
+producto. El soporte se prestará por correo, sistema de tickets y teléfono. 
+Severidad Descripción orientativa Respuesta máxima Resolución/solución provisional máxima 
+Crítica Servicio no disponible, pérdida de acceso general, riesgo grave de seguridad o imposibilidad de gestionar un dispositivo activo. 4 horas, con canal de comunicación 24×7. 24 horas. 
+Alta Funcionalidad esencial degradada sin alternativa razonable o incidencia que afecta a varios usuarios. 8 horas laborables. 48 horas. 
+Media Error con alternativa operativa o incidencia que afecta de forma limitada. 1 día laborable. 5 días laborables. 
+Baja / consulta Dudas, ajustes menores o solicitudes no urgentes. 2 días laborables. Según planificación acordada. 
+ 
+Se entenderá por tiempo de respuesta el transcurrido hasta el primer contacto técnico efectivo y por tiempo 
+de resolución el transcurrido hasta la recuperación del servicio o la implantación de una solución provisional 
+aceptable. Las horas se computarán de forma continuada para incidencias críticas y dentro del horario laboral 
+para el resto. 
+13. Actualizaciones y mantenimiento evolutivo 
+ Corrección de errores y vulnerabilidades. 
+ Adaptación a versiones soportadas de navegadores y sistemas operativos móviles. 
+ Adaptación a cambios normativos que afecten directamente al funcionamiento contratado. 
+ Incorporación sin coste de actualizaciones y mejoras generales liberadas para clientes de la misma 
+edición o modalidad. 
+ Aviso previo de cambios relevantes y documentación de novedades. 
+ Prohibición de retirar funcionalidades esenciales sin proporcionar alternativa equivalente y autorización 
+municipal. 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 5 de 7
+
+--- página 6 ---
+14. Accesibilidad y usabilidad 
+ Diseño comprensible y coherente, con navegación clara y mensajes de error útiles. 
+ Compatibilidad con ampliación de texto y uso básico mediante teclado en el panel web. 
+ Contraste, etiquetas y elementos de interacción adecuados. 
+ Cumplimiento del Real Decreto 1112/2018 y de los estándares de accesibilidad aplicables, en la medida 
+que corresponda al tipo y uso de la solución. 
+ No se exigirán conocimientos técnicos para las operaciones ordinarias de administración. 
+15. Interoperabilidad y exportación 
+ Exportación de listados en CSV o XLSX y de informes en PDF. 
+ Exportación completa de entidades y relaciones en CSV, JSON, XML u otro formato abierto acordado. 
+ Documentos y fotografías en sus formatos originales, organizados y relacionados mediante 
+identificadores. 
+ Posibilidad de obtener exportaciones durante la vigencia sin intervención manual extraordinaria o, cuando 
+sea necesaria, en un máximo de diez días hábiles. 
+ Las integraciones con directorio, correo, portafirmas u otros sistemas municipales no son requisito inicial. 
+Podrán estudiarse posteriormente y requerirán definición técnica y autorización. 
+16. Reversibilidad y finalización 
+El adjudicatario presentará, dentro de los primeros treinta días de contrato, un plan de reversibilidad que 
+deberá mantenerse actualizado. Al término del contrato deberá: 
+ Entregar una exportación completa, coherente, legible y documentada. 
+ Aportar diccionario de datos y correspondencias necesarias. 
+ Mantener acceso de consulta durante al menos treinta días o hasta la aceptación municipal de la entrega, 
+sin exceder el periodo legalmente posible. 
+ Prestar hasta cinco horas de asistencia técnica para aclaraciones al Ayuntamiento o al nuevo proveedor. 
+ Corregir durante tres meses errores imputables a la exportación final. 
+ Eliminar las copias restantes cuando el Ayuntamiento lo autorice y emitir certificado de supresión. 
+17. Verificación técnica de las ofertas 
+Cada licitador deberá presentar: 
+ Declaración o certificación ENS mínima exigida. 
+ Plan resumido de implantación y migración. 
+ Evidencias de las características funcionales adicionales ofertadas. 
+Para verificar el cumplimiento, la oferta facilitará acceso temporal a un entorno de prueba durante al menos 
+diez días naturales o una demostración remota guiada, a elección del Ayuntamiento. La demostración tendrá 
+una duración máxima aproximada de noventa minutos y se limitará a comprobar requisitos y criterios 
+declarados. No se exigirá desarrollar funciones específicas para la licitación. 
+El incumplimiento de un requisito mínimo supondrá la calificación de la oferta como técnicamente no apta. 
+Las funcionalidades adicionales solo se puntuarán si están disponibles en el producto ofertado en la fecha 
+límite de presentación y pueden verificarse. 
+18. Puesta en servicio y aceptación 
+La solución se considerará aceptada cuando: 
+ El entorno definitivo esté operativo y configurado. 
+ Se hayan creado los perfiles y accesos iniciales. 
+ Los datos hayan sido migrados o conservados y validados. 
+ Se hayan superado las pruebas funcionales y de seguridad acordadas. 
+ Se hayan impartido las sesiones iniciales de formación. 
+ Se hayan entregado manuales, plan de soporte, documentación de seguridad y plan de reversibilidad. 
+ Se firme el acta de puesta en servicio por el responsable del contrato. 
+19. Seguimiento e informes 
+ Canal de tickets con identificador, fecha, estado, prioridad y resolución. 
+ Información inmediata sobre incidentes críticos y de seguridad. 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 6 de 7
+
+--- página 7 ---
+ANEXO I. Matriz de cumplimiento técnico 
+N.º Requisito Tipo Cumple (Sí/No) Referencia/evidencia 
+1 
+Panel web SaaS y solución 
+móvil Android/iOS o 
+equivalente 
+Obligatorio   
+2 
+Licencia corporativa sin 
+coste por usuario dentro del 
+dimensionamiento 
+Obligatorio   
+3 
+Gestión de voluntarios, 
+grupos, cargos, formación y 
+dotaciones 
+Obligatorio   
+4 
+Gestión de servicios, 
+avisos, confirmación, 
+fichaje, horas y partes 
+Obligatorio   
+5 
+Vehículos, kilometraje, 
+repostajes, incidencias y 
+documentación 
+Obligatorio   
+6 
+Inventario, movimientos, 
+asignaciones, revisiones y 
+caducidades 
+Obligatorio   
+7 
+Gestión documental, 
+informes, estadísticas y 
+exportación 
+Obligatorio   
+8 
+Roles, permisos, 
+trazabilidad y MFA para 
+administradores 
+Obligatorio   
+9 ENS categoría MEDIA o superior como mínimo Obligatorio   
+10 Copias diarias, RPO/RTO y disponibilidad 99,5 % Obligatorio   
+11 
+Migración/conservación de 
+datos y puesta en servicio ≤ 
+20 días 
+Obligatorio   
+12 Soporte y resolución crítica ≤ 24 h Obligatorio   
+13 Geolocalización operativa con controles de privacidad Obligatorio   
+14 Hidrantes y Capas geolocalizadas Obligatorio   
+15 Gestión económica interna Obligatorio   
+16 Alertas automáticas de caducidad y revisión Valorable   
+17 
+Configuración autónoma de 
+campos, formularios, filtros, 
+listados o informes 
+Obligatorio   
+18 
+Trabajo parcial sin 
+cobertura / sincronización 
+diferida 
+Valorable   
+ 
+ 
+Documento firmado electrónicamente 
+CONTRATACIÓN
+Expediente 1879068R
+NIF: P4701100B
+PPT 
+- 
+SEFYCU 
+7429934
+La comprobación de la autenticidad de este documento y otra información está disponible en https://sede.aytoarroyo.es/
+Código Seguro de Verificación: P2CA ALK9 YXKR 2VUX PY3M
+AYUNTAMIENTO DE ARROYO DE LA ENCOMIENDA
+FIRMADO POR
+Jefe del Servicio de Informática
+Roberto Samaniego Millán
+19/11/2026 13:15
+Pág. 7 de 7

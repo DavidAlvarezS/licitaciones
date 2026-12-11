@@ -1,0 +1,665 @@
+
+
+--- página 1 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UN SERVICIO DE GESTIÓN DE 
+APLICACIONES EN ENTORNO MICROSOFT AZURE Y CONSULTORÍA MICROSOFT 365 
+ 
+ 
+Lín ea est rat égica:  Cód igo  d e pr oyect o:  
+ 
+ 
+Ref.: FB 26/2026 
+ 
+1. ANTECEDENTES 
+ 
+La entidad convocante es la Fundación Biodiversidad, F.S.P, (en adelante FB) persona jurídica de 
+naturaleza fundacional y, por ende, sin ánimo de lucro, fundación del sector público estatal 
+constituida en escritura pública de 22 de diciembre de 1998 e inscrita en el Registro de 
+Fundaciones con el registro 1AGR, de nacionalidad española, con domicilio en Madrid, la calle 
+de las Peñuelas nº 10, acceso garaje, C.I.F. n°G-82207671, (www.fundacion-biodiversidad.es). 
+Para el correcto desarrollo de sus actividades, la FB requiere de servicios de desarrollo, evolución 
+y soporte de aplicaciones y servicios de Microsoft Azure Cloud y .NET. 
+ 
+2. OBJETO DEL CONTRATO 
+ 
+El objeto de este contrato es la prestación de servicios especializados de desarrollo, evolución y 
+soporte de aplicaciones y servicios tecnológicos basados en tecnologías Microsoft Azure Cloud 
+y .NET, así como de consultoría, administración y soporte técnico especializado sobre servicios 
+Microsoft 365, mediante un modelo de prestación bajo demanda y bolsa de horas. 
+ 
+Los servicios objeto del contrato tendrán por finalidad atender las necesidades de la FB en 
+materia de desarrollo y mantenimiento de soluciones tecnológicas, así como proporcionar 
+asistencia técnica especializada para la gestión y evolución de los servicios corporativos incluidos 
+en el ámbito del contrato. 
+ 
+La presente licitación no se divide en lotes porque las actuaciones objeto de ejecución forman 
+una unidad indisoluble, imposible de dividir en diferentes aportaciones que pudieran tener 
+independencia propia y ser ejecutadas por diferentes adjudicatarios. 
+ 
+ 
+3. DESCRIPCIÓN DE LAS ACTUACIONES  
+ 
+3.1 Alcance del servicio 
+ 
+El alcance del contrato comprenderá la ejecución de los trabajos que la FB requiera durante la 
+vigencia del mismo, dentro de las siguientes líneas de servicio: 
+ 
+ 
+ 
+
+--- página 2 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+• Desarrollo y mantenimiento de aplicaciones 
+Incluye la realización de actividades de análisis, diseño, construcción, modificación, integración, 
+implantación, mantenimiento correctivo y mantenimiento evolutivo de aplicaciones de una 
+complejidad baja o media, componentes software y servicios tecnológicos, así como el soporte 
+técnico asociado a las soluciones desarrolladas o mantenidas en el marco del contrato. 
+Las actuaciones podrán comprender tanto el desarrollo de nuevas soluciones como la evolución 
+de aplicaciones existentes, incluyendo la adaptación funcional, técnica o tecnológica que resulte 
+necesaria para garantizar su correcto funcionamiento y alineamiento con las necesidades de la 
+FB. 
+ 
+• Consultoría, administración y soporte Microsoft 365 
+Incluye la prestación de servicios de consultoría técnica especializada, configuración, 
+administración y soporte funcional y técnico sobre los servicios Microsoft 365 utilizados por la 
+FB, así como el asesoramiento y apoyo técnico para su evolución, optimización, resolución de 
+incidencias y adaptación a nuevas necesidades organizativas o tecnológicas. 
+ 
+3.2 Ámbito de actuación 
+ 
+Los trabajos objeto del contrato se realizarán sobre las plataformas, aplicaciones, 
+infraestructuras y servicios tecnológicos que formen parte del ecosistema tecnológico de la FB 
+y que estén soportados sobre tecnologías Microsoft. 
+A título enunciativo y no limitativo, podrán ser objeto de actuación las aplicaciones corporativas 
+desplegadas sobre Microsoft Azure, las soluciones desarrolladas en tecnologías .NET, los 
+servicios de integración asociados y los servicios Microsoft 365, incluyendo Exchange Online, 
+Microsoft Teams, OneDrive y SharePoint Online. 
+Asimismo, el ámbito del contrato podrá extenderse a nuevas soluciones, funcionalidades o 
+servicios que la FB incorpore durante la vigencia del contrato y que guarden relación con las 
+tecnologías objeto del mismo. 
+ 
+3.3 Entorno de prestación del servicio 
+Los trabajos objeto del presente contrato se desarrollarán utilizando los entornos tecnológicos 
+corporativos puestos a disposición por la FB dentro de su tenant de Microsoft Azure. 
+El adjudicatario será responsable del diseño técnico, configuración, despliegue y puesta en 
+producción de las soluciones desarrolladas en el marco del contrato, debiendo adaptarlas a la 
+arquitectura tecnológica, políticas de seguridad, requisitos de gobierno, cumplimiento 
+normativo y estándares técnicos definidos por la FB. 
+Para la ejecución de los trabajos, la FB pondrá a disposición del adjudicatario los entornos 
+necesarios para el desarrollo, validación y explotación de las soluciones, incluyendo, al menos, 
+los siguientes: 
+• Entorno de Desarrollo (DEV), destinado al desarrollo, integración y pruebas técnicas. 
+• Entorno de Preproducción (PRE), destinado a la validación funcional y preparación de 
+despliegues. 
+• Entorno de Producción (PRO), destinado a la explotación de las soluciones en servicio. 
+Todos los entornos estarán sujetos a las políticas corporativas de seguridad, operación y 
+gobierno tecnológico de la FB. 
+
+--- página 3 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+El desarrollo de las soluciones deberá realizarse utilizando los repositorios, herramientas y 
+recursos corporativos habilitados por la FB, de forma que el código fuente, configuraciones, 
+scripts, documentación técnica y demás activos asociados a los desarrollos queden almacenados 
+y gestionados dentro de la infraestructura tecnológica de la organización. 
+Desde el inicio de los trabajos, todo el código fuente y los elementos asociados al desarrollo 
+deberán mantenerse en los repositorios corporativos habilitados por la FB. No se permitirá el 
+uso de repositorios externos ni el almacenamiento de activos del proyecto fuera de los sistemas 
+corporativos, salvo autorización expresa del responsable del contrato. 
+El adjudicatario deberá disponer de los medios y herramientas necesarios para la ejecución de 
+los trabajos, siendo de su responsabilidad su provisión, licenciamiento y mantenimiento. 
+El acceso del personal del adjudicatario a los entornos y herramientas corporativas se realizará 
+mediante las identidades y mecanismos de autenticación autorizados por la FB, quedando 
+sometido a las políticas de control de acceso, trazabilidad y auditoría establecidas por la 
+organización. 
+ 
+ 
+3.4 Organización del servicio 
+ 
+3.4.1 Metodologías  
+El marco metodológico en el que se enmarcan los servicios del presente contrato debe estar 
+definido por los procesos y metodologías ampliamente reconocidas y utilizadas en el sector. Se 
+permitirá cualquier tipo de metodología (cascada, ágil, mixta, etc.) utilizándose la que mejor se 
+adecue a las necesidades del proyecto.  
+El adjudicatario tendrá en cuenta la calidad del software durante todo su ciclo de vida 
+tomándose como referencia la norma ISO/IEC 25010. 
+El uso específico de estas metodologías será objeto de acuerdo en la fase inicial del proyecto. 
+ 
+3.4.2 Bolsa de horas 
+La prestación de los servicios objeto del presente contrato se realizará mediante una bolsa de 
+horas de asistencia técnica especializada. 
+Las horas serán consumidas exclusivamente previa solicitud y autorización del responsable del 
+contrato, no existiendo obligación alguna por parte de la FB de agotar la totalidad de las horas 
+contratadas. 
+Las actuaciones serán valoradas previamente por el adjudicatario mediante una estimación de 
+esfuerzo expresada en horas de trabajo, que deberá ser validada por el responsable del contrato 
+antes del inicio de los trabajos. 
+El consumo de horas se registrará de forma detallada, indicando como mínimo la actuación 
+realizada, el recurso participante, la fecha de ejecución y el número de horas imputadas. 
+No podrán facturarse horas que no hayan sido previamente autorizadas o que no dispongan de 
+la correspondiente validación por parte de la FB. 
+ 
+3.4.3 Procedimiento de solicitud de trabajos 
+Las actuaciones objeto del contrato se realizarán a petición de la FB mediante solicitudes de 
+trabajo emitidas por el responsable del contrato o por las personas expresamente autorizadas 
+por este. 
+Una vez recibida la solicitud, el adjudicatario deberá realizar un análisis preliminar de la 
+actuación requerida y presentar una estimación de esfuerzo expresada en horas de trabajo, 
+
+--- página 4 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+incluyendo una descripción de las tareas a realizar y, cuando resulte necesario, una planificación 
+orientativa de ejecución. 
+La ejecución de los trabajos requerirá la validación previa de la estimación por parte de la FB. 
+Las variaciones significativas respecto a la estimación inicialmente aprobada deberán ser 
+comunicadas de forma inmediata al responsable del contrato, quien deberá autorizar 
+expresamente cualquier incremento de esfuerzo antes de su ejecución. 
+La aceptación final de los trabajos corresponderá a la FB, que verificará el cumplimiento de los 
+requisitos funcionales, técnicos y documentales establecidos para cada actuación. 
+ 
+3.4.4Horario de prestación del servicio 
+Salvo que se indique expresamente lo contrario en una solicitud concreta, los Acuerdos de Nivel 
+de Servicio establecidos en el presente pliego serán de aplicación en horario laboral de lunes a 
+viernes, excluidos festivos nacionales, autonómicos y locales aplicables a la sede de la FB, 
+comprendido entre las 08:00 y las 18:00 horas. 
+Los tiempos de respuesta y resolución establecidos en los ANS se computarán exclusivamente 
+dentro de dicho horario de prestación del servicio. 
+Las actuaciones que requieran cobertura fuera de este horario deberán ser expresamente 
+autorizadas por la FB y serán objeto de planificación específica entre las partes. 
+ 
+3.4.5 Equipo de trabajo 
+El adjudicatario deberá disponer durante toda la vigencia del contrato de los recursos humanos 
+necesarios para garantizar la correcta prestación de los servicios objeto del contrato, 
+asegurando la disponibilidad de perfiles profesionales con experiencia acreditada en las 
+tecnologías solicitadas en este pliego. 
+Los trabajos podrán ser realizados por uno o varios profesionales del adjudicatario en función 
+de la naturaleza, complejidad y volumen de las actuaciones requeridas por la FB. 
+Los recursos asignados deberán disponer de experiencia en las tecnologías objeto del contrato, 
+en particular en Microsoft Azure, desarrollo sobre plataformas .NET y servicios Microsoft 365, 
+en función de la naturaleza de los trabajos encomendados. 
+La acreditación de la solvencia técnica y profesional del adjudicatario, así como de las 
+certificaciones y cualificaciones exigidas para participar en la licitación, se realizará conforme a 
+lo establecido en el correspondiente Pliego de Cláusulas Administrativas Particulares. 
+El adjudicatario será responsable de la organización de sus recursos, de la continuidad en la 
+prestación del servicio y de la adecuada transferencia de conocimiento entre los profesionales 
+que participen en la ejecución de los trabajos. 
+La sustitución de los recursos asignados no deberá afectar a la calidad del servicio ni generar 
+costes adicionales para la FB, debiendo garantizarse en todo momento la continuidad de los 
+trabajos en curso. 
+El adjudicatario deberá garantizar que los trabajos objeto del contrato son realizados por 
+profesionales con la formación, experiencia y conocimientos adecuados a las tecnologías y 
+servicios requeridos en cada actuación. 
+ 
+3.4.6 Modalidad de trabajo 
+El equipo de desarrollo del proyecto tendrá fundamentalmente una modalidad remota, si bien 
+podrá solicitarse la presencia física en las dependencias de la FB del interlocutor del 
+adjudicatario. 
+ 
+3.5 Gestión del servicio  
+
+--- página 5 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+3.5.1 Responsable del contrato 
+Por parte de la FB se designará un responsable del contrato que actuará como interlocutor 
+principal con el adjudicatario y que será el encargado de: 
+• Priorizar las solicitudes.  
+• Validar los trabajos realizados.  
+• Autorizar consumos de horas.  
+• Supervisar el cumplimiento del contrato.  
+ 
+3.5.2 Interlocutor del adjudicatario 
+El adjudicatario designará un interlocutor único responsable de la coordinación de los trabajos, 
+planificación de actuaciones, seguimiento de solicitudes y comunicación con la FB. 
+ 
+3.5.3 Seguimiento del servicio 
+Se podrán celebrar reuniones periódicas de seguimiento, con la frecuencia que determine la FB, 
+para revisar: 
+• Solicitudes realizadas.  
+• Estado de los trabajos.  
+• Consumo de horas.  
+• Incidencias relevantes.  
+• Actuaciones previstas.  
+ 
+3.6 Acuerdos de nivel de servicio  
+ 
+El adjudicatario deberá cumplir los Acuerdos de Nivel de Servicio (ANS) que siguen a 
+continuación. La FB podrá modificar o determinar nuevos indicadores en función de las 
+necesidades del servicio, que serán comunicados y acordados con el adjudicatario, así como la 
+fecha de aplicación.  
+El incumplimiento de los ANS acordados dará lugar a la aplicación de las penalizaciones 
+establecidas en el apartado Penalidades. La medición del grado de cumplimiento de los ANS se 
+hará según las tablas siguientes. El adjudicatario deberá suministrar los informes con el detalle 
+establecido y acordado con la FB, que podrán consultarse en cualquier momento. La FB podrá 
+solicitar al adjudicatario la realización de auditorías de la ejecución del servicio con la 
+periodicidad que estime oportuno. El adjudicatario pondrá a disposición de la FB los elementos 
+necesarios para realizar el seguimiento de los ANS establecidos. 
+ 
+3.6.1 ANS de entregables 
+   
+Acuerdo de Nivel de Servicio Descripción 
+Cumplimiento de plazos de los 
+entregables con los criterios de 
+conformidad exigidos.  
+Número de días de retraso respecto a los plazos 
+de entrega acordados.  
+Cumplimiento del plazo de entrega de 
+los diferentes módulos, fases, o 
+funcionalidad aceptados por la FB 
+Número de días de retraso respecto a la fecha 
+de entrega acordada.  
+Cumplimiento de la fecha de puesta 
+en marcha pactada.  
+Número de días de retraso respecto a la fecha 
+de inicio del servicio  
+   
+
+--- página 6 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+Criterios de no conformidad de documentos:  
+Errores u omisiones en la documentación entregada que supongan una desviación importante 
+respecto a la realidad documentada, de acuerdo con el criterio establecido por la FB.  
+Criterios de calidad de las aplicaciones, módulos y nueva funcionalidad:  
+Se considera que una aplicación o módulo no reúne los criterios de calidad exigidos si aparecen 
+errores de cualquier tipo durante las pruebas de aceptación.  
+ 
+3.6.2 ANS Mantenimiento correctivo  
+Se define la prioridad de la incidencia según el impacto producido. La siguiente tabla muestra 
+las diferentes prioridades establecidas algunos ejemplos de impactos que definen esa prioridad.  
+ 
+  Crítica  Alta  Media  Baja  
+Impide a los usuarios 
+acceder a la aplicación.  
+   
+Funcionamiento y 
+rendimiento de la aplicación 
+totalmente degradado.  
+   
+Impide el uso de 
+funcionalidad esencial de la 
+aplicación.  
+   
+Impide el trabajo de 
+muchos usuarios  
+   
+Impide el trabajo de usuario 
+VIP  
+   
+Plazo legal  
+   
+Impide realizar un trabajo 
+crítico  
+La incidencia afecta a uno 
+o varios usuarios, pero 
+no hay una pérdida de 
+funcionalidad esencial.  
+   
+Impide el trabajo de 
+usuarios clave  
+   
+Aplicación con 
+problemas 
+intermitentes.  
+   
+Impide realizar un 
+trabajo con un plazo 
+inminente  
+Afecta a varios usuarios 
+únicamente en el uso 
+de funcionalidad no 
+considerada esencial.  
+   
+Impide realizar un 
+trabajo con un plazo 
+medio  
+Afecta a un solo usuario 
+únicamente en el uso 
+de funcionalidad no 
+considerada esencial.  
+    
+   
+Se define el tiempo de respuesta como el tiempo transcurrido entre el reporte de la incidencia 
+por parte de la FB al adjudicatario y el inicio de las actividades por parte del adjudicatario para 
+su resolución. Se define el tiempo de resolución como el tiempo transcurrido entre el inicio de 
+las actividades por parte del adjudicatario y la resolución de la incidencia.  
+En la siguiente tabla se establecen los tiempos máximos de respuesta y resolución de una 
+incidencia de acuerdo con la prioridad asignada:  
+ 
+Prioridad  Tiempo de respuesta  Tiempo de resolución  
+Crítica  < 1 hora  < 4 horas 
+Alta  < 2 horas < 8 horas  
+Media  < 4 horas  < 16 horas  
+Baja  < 8 horas  < 24 horas  
+   
+
+--- página 7 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+3.7 Período de garantía 
+ 
+Una vez realizada la puesta en marcha una nueva aplicación o evolutivo y formalizada su 
+aceptación por parte del responsable del contrato, se establecerá un periodo de garantía de tres 
+(3) meses, contado a partir de la fecha de dicha puesta en marcha. 
+Durante este periodo, la empresa adjudicataria deberá corregir, sin coste adicional alguno, todos 
+los errores, defectos de funcionamiento o desviaciones respecto a los requisitos establecidos en 
+el presente pliego que sean detectados por el responsable del contrato o por los usuarios 
+autorizados.  
+Las tareas de análisis, corrección, pruebas, implantación y cualquier otra actuación necesaria 
+para la resolución de dichos errores o defectos durante el periodo de garantía se considerarán 
+incluidas en el precio del contrato, por lo que el tiempo dedicado a estas actividades no será 
+objeto de facturación independiente ni generará derecho a compensación económica adicional 
+para el adjudicatario. 
+La fase de mantenimiento, que se prestará en modalidad de asistencia técnica una vez finalizada 
+la fase de desarrollo, podrá iniciarse de forma simultánea al periodo de garantía. No obstante, 
+las actuaciones destinadas a la corrección de errores o defectos cubiertos por la garantía 
+deberán ser atendidas por el adjudicatario con cargo a dicha garantía, sin que puedan imputarse 
+al servicio de mantenimiento ni realizarse con cargo a las horas o recursos asignados a este. En 
+consecuencia, el personal adscrito al servicio de mantenimiento no deberá asumir tareas propias 
+del periodo de garantía, ni estas podrán ser objeto de facturación en el marco del servicio de 
+mantenimiento. 
+La finalización del periodo de garantía no eximirá al adjudicatario de las responsabilidades que 
+pudieran derivarse de los defectos o incumplimientos imputables a los trabajos realizados, de 
+acuerdo con lo establecido en la normativa de contratación pública y en el presente pliego.  
+ 
+3.8 Entregables  
+ 
+La empresa adjudicataria deberá elaborar, mantener actualizada y entregar al responsable de 
+proyecto la documentación técnica y de seguimiento necesaria para garantizar la correcta 
+planificación, ejecución, control, implantación, operación y mantenimiento de los desarrollos 
+realizados. 
+El responsable de proyecto facilitará el documento de requisitos funcionales, que deberá ser 
+analizado y validado por la empresa adjudicataria como paso previo al diseño de la solución. 
+Los entregables solicitados a la empresa adjudicataria incluirán, al menos, los siguientes: 
+- La validación de los requisitos funcionales, incluyendo las aclaraciones y precisiones 
+acordadas. 
+- El diseño funcional y técnico de la solución, incorporando la arquitectura, los diagramas 
+necesarios y las decisiones técnicas adoptadas. 
+- El código fuente completo de la solución, que tendrá la consideración de entregable 
+contractual obligatorio y principal activo del proyecto. 
+ 
+El código deberá: 
+o Estar alojado en los repositorios corporativos definidos por la FB. 
+o Estar debidamente estructurado, versionado y etiquetado. 
+o Incluir comentarios y documentación técnica integrada suficientes para 
+garantizar su comprensión. 
+
+--- página 8 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+o Incorporar los ficheros de configuración, scripts de despliegue, definiciones de 
+infraestructura como código y cualesquiera otros artefactos necesarios para su 
+compilación, despliegue y operación. 
+o Permitir su mantenimiento y evolución por parte de la FB o de terceros, sin 
+dependencia técnica del adjudicatario. 
+o El despliegue, operación y mantenimiento de los desarrollos realizados, 
+incluyendo los procedimientos y planes asociados. 
+Toda la documentación y el código fuente deberán entregarse en formato electrónico, 
+mantenerse actualizados durante la vigencia del contrato y ser validados por la FB como 
+condición previa a la aceptación de las horas imputadas. 
+El incumplimiento de las obligaciones documentales o de entrega del código fuente establecidas 
+en el presente apartado podrá dar lugar a la no aceptación de los entregables y a la aplicación 
+de acuerdos de nivel de servicio previstos. 
+ 
+3.9 Medidas de Seguridad 
+ 
+3.9.1 Cumplimiento del Esquema Nacional de Seguridad (ENS) 
+Los servicios de este pliego asociados a la gestión de aplicaciones deberán cumplir con lo 
+establecido en el ENS, de acuerdo con la normativa vigente. El adjudicatario deberá aplicar las 
+medidas organizativas, operativas y de protección que correspondan al nivel de seguridad que 
+se determine para el sistema, garantizando en todo momento los principios básicos de 
+seguridad, la gestión de riesgos, el control de accesos, la protección de la información, la 
+trazabilidad de las actuaciones, la gestión de incidencias y la continuidad del servicio. El 
+adjudicatario deberá colaborar en las tareas de análisis de riesgos, categorización del sistema, 
+elaboración de la documentación de seguridad y, en su caso, en los procesos de auditoría o 
+certificación que determine el responsable del contrato. 
+ 
+3.9.2 Mitigación de vulnerabilidades conforme a OWASP 
+El adjudicatario deberá aplicar buenas prácticas de desarrollo seguro y adoptar medidas 
+específicas para la prevención, detección y corrección de vulnerabilidades, conforme a las 
+recomendaciones y guías de seguridad de OWASP (Open Web Application Security Project). En 
+particular, el desarrollo deberá contemplar la mitigación de las vulnerabilidades recogidas en el 
+listado OWASP Top 10 vigente en el momento del desarrollo, incluyendo, entre otras, las 
+relativas a control de accesos, inyección de código, exposición de datos sensibles, configuración 
+insegura, autenticación débil y validación de entradas. El adjudicatario deberá realizar pruebas 
+de seguridad durante el desarrollo, corregir las vulnerabilidades detectadas antes de la puesta 
+en producción y documentar las medidas adoptadas. 
+ 
+3.9.3 Accesibilidad digital conforme a WCAG 2.2 nivel AA y RD 1112/2018 
+Se deberá cumplir con la normativa vigente en materia de accesibilidad digital para el sector 
+público, en particular con lo establecido en el Real Decreto 1112/2018 y con las Pautas de 
+Accesibilidad para el Contenido Web (WCAG) en su versión 2.2, nivel AA. El adjudicatario deberá 
+diseñar y desarrollar cada aplicación objeto de este contrato de forma que sea perceptible, 
+operable, comprensible y robusta para el mayor número posible de usuarios, incluyendo 
+personas con discapacidad. También deberá realizar las pruebas de accesibilidad 
+correspondientes, corregir los incumplimientos detectados y proporcionar la documentación o 
+informes de accesibilidad que sean requeridos por el responsable del contrato. 
+3.10 Propiedad intelectual y derechos de explotación 
+
+--- página 9 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+La empresa adjudicataria reconocerá expresamente que la totalidad de los trabajos realizados 
+en ejecución del presente contrato, así como la documentación, análisis, diseños, desarrollos, 
+configuraciones, código fuente, código objeto, modelos de datos y cualquier otro resultado 
+obtenido durante su vigencia, serán propiedad exclusiva de la FB, sin más limitaciones que las 
+establecidas por el ordenamiento jurídico. 
+En consecuencia, todos los derechos de explotación sobre los desarrollos realizados al amparo 
+del contrato, incluidos los relativos a reproducción, distribución, comunicación pública, 
+transformación, mantenimiento, evolución y reutilización, corresponderán en exclusiva a la FB 
+desde el momento de su creación o entrega, sin necesidad de autorización adicional por parte 
+de la adjudicataria y sin que ésta pueda reclamar compensación económica distinta de la 
+prevista en el contrato. 
+De la misma forma, corresponderá a la FB la propiedad de los soportes materiales, repositorios, 
+entornos o cualquier otro medio en el que se incorporen los resultados de los trabajos 
+realizados, así como de la documentación generada durante las fases de desarrollo y 
+mantenimiento. 
+La empresa adjudicataria garantizará que los productos, componentes, herramientas, librerías 
+o cualquier otro elemento utilizado para la ejecución del contrato no vulneran derechos de 
+propiedad intelectual o industrial de terceros. A tal efecto, asumirá la responsabilidad por 
+cualquier reclamación que pudiera plantearse frente a la FB como consecuencia de la utilización 
+de dichos elementos, obligándose a mantenerla indemne y a asumir las responsabilidades, 
+costes o indemnizaciones que pudieran derivarse. 
+En el supuesto de que terceros ejerciten acciones o reclamaciones relacionadas con los derechos 
+de propiedad intelectual o industrial sobre los elementos utilizados en el contrato, la 
+adjudicataria deberá hacerse cargo de la defensa correspondiente y prestar a la FB toda la 
+colaboración necesaria, respondiendo de las consecuencias que pudieran derivarse de dichas 
+acciones. 
+La empresa adjudicataria no podrá utilizar el nombre, la marca, los logotipos ni cualquier otro 
+signo distintivo de la FB para fines distintos de los estrictamente necesarios para la ejecución 
+del contrato, ni una vez finalizada su vigencia, salvo autorización expresa y por escrito de la FB. 
+ 
+ 
+4. FECHA DE INICIO Y DURACIÓN DEL CONTRATO 
+ 
+La duración del contrato será de 1 año desde la fecha de firma del contrato, con la posibilidad de 
+realizar 2 posibles prórrogas de 1 año de duración cada una. Por lo tanto, el contrato podrá tener 
+un máximo de 3 años. 
+La prórroga se acordará por el órgano de contratación y será obligatoria para el empresario, 
+siempre que su preaviso se produzca al menos con dos meses de antelación a la finalización del 
+plazo de duración del contrato.  
+En ningún caso podrá producirse la prórroga por el consentimiento tácito de las partes. 
+Asimismo, la FB se reserva la posibilidad de rescindir el contrato sin indemnización alguna, en el 
+caso de que el servicio no se desarrolle de forma adecuada. Bastará avisar con un mes de 
+antelación al proveedor para dar por concluido el contrato. 
+
+--- página 10 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+ 
+ 
+ 
+ 
+5. VALOR ESTIMADO, PRESUPUESTO BASE Y PRECIO 
+ 
+El valor estimado del contrato será de 130.500,00 € CIENTO TREINTA MIL QUINIENTOS € 
+(impuestos no incluidos) para el periodo completo de ejecución del contrato, incluyendo las 
+posibles prórrogas. 
+ 
+El presupuesto base será, de 43.500,00 € + 9.135,00 de IVA = 52.635,00 € (con impuestos 
+incluidos). El importe de cada prórroga será de 43.500,00 € (impuestos no incluidos). 
+ 
+No obstante, la cuota correspondiente del IVA será la que se derive de la legislación vigente en 
+el momento de facturación del servicio.  
+ 
+La adjudicación se llevará a cabo en base a PRECIO UNITARIO €/H. Se facturarán únicamente las 
+horas empleadas en la ejecución de los trabajos en base al precio unitario ofertado por la 
+empresa, precio que será objeto de valoración en base a los criterios de adjudicación 
+establecidos en el PCA. 
+ 
+El precio máximo por hora de servicio contemplado en este pliego es 41 €/hora (sin impuestos 
+incluidos). Los importes del contrato inicial que no sean ejecutados en el periodo previsto podrán 
+reservarse presupuestariamente para el periodo de prórroga. En caso de ser necesario, se podrá 
+igualmente traspasar presupuestariamente parte de los importes previstos para la prórroga, a 
+los años anteriores. En los dos supuestos antes indicados, no se podrá superar en ningún caso la 
+fecha máxima de duración del contrato ni el valor estimado del mismo. 
+ 
+En este pliego el importe del valor estimado determina las cantidades máximas a comprometerse 
+por el órgano de contratación en este contrato. Si llegara a ejecutarse ese límite de gasto el 
+contrato queda automáticamente resuelto, sin necesidad de aviso previo al adjudicatario. 
+ 
+Los precios vienen expresados en euros. No se considerarán propuestas que superen los 
+máximos establecidos.  
+ 
+Para el cálculo del valor estimado se ha tenido en cuenta, con arreglo al art. 101 de la LCSP, la 
+agregación de los costes de la ejecución del contrato y las posibles prórrogas previstas. Asimismo, 
+también se han tenido en cuenta los costes derivados de la aplicación de las normativas laborales 
+vigentes, otros costes que se deriven de la ejecución material de los servicios, los gastos 
+generales de estructura y el beneficio industrial. 
+ 
+6. FORMA DE PAGO 
+ 
+La forma de pago será mediante transferencia bancaria previa entrega y aprobación por parte 
+de la FB del producto correspondiente. 
+
+--- página 11 ---
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN : https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htm
+  
+ 
+c/ Peñuelas, 10 (acceso garaje) –28005 Madrid 
+Teléfono: +34 91 121 09 20 – fundacion-biodiversidad.es 
+ 
+Si la factura y el informe se ha presentado correctamente y ha superado el procedimiento de 
+conformidad de la dirección del expediente antes del día 10 del mes, se realizará el pago el día 
+25 de dicho mes, y si este fuera inhábil el inmediato hábil siguiente. Si la factura se ha presentado 
+correctamente a partir del día 10 del mes, el abono se realizará el día 25 del mes siguiente. 
+Así mismo, se incluirá el código de proyecto ATSI00001. 
+ 
+Los importes presupuestados, tanto para el contrato inicial como para cada una de las prórrogas, 
+que no sean ejecutados en el periodo previsto debido a una menor cuantía de entregables, 
+podrán reservarse presupuestariamente para las siguientes prórrogas. Se podrá igualmente 
+traspasar presupuestariamente parte de los importes previstos para las sucesivas prórrogas a 
+años anteriores; en los dos supuestos antes indicados, no se podrá superar en ningún caso la 
+fecha máxima de duración del contrato ni el valor estimado del contrato, y en ambos casos debe 
+firmarse correspondiente adenda y declararse aprobadas las prórrogas. 
+ 
+7. MOTIVOS PARA LA URGENCIA 
+ 
+No aplica.  
+ 
+8. PROCEDIMIENTO DE ADJUDICACIÓN 
+ 
+El presente contrato se adjudicará por procedimiento abierto en base a los umbrales legalmente 
+establecidos, a la cuantía del presupuesto base y de acuerdo con los criterios de adjudicación 
+que se establecen en los pliegos de esta licitación, plazos y requisitos establecidos en la LCSP.  
+La adjudicación recaerá en la entidad licitadora que en su conjunto haga la propuesta relación 
+calidad-precio más ventajosa. 
+ 
+ 
+ 
+Fdo.-                                                                   Fdo.-                                   Fdo.-                    
+PROMOTOR DE LA CONTRATACIÓN             AJUSE                              ÓRGANO DE CONTRATACIÓN 
+PROPUESTO:                                             VºBº                                        CONFORME: 
+
+--- página 12 ---
+FIRMANTE NOMBRE FECHA NOTAS
+FIRMANTE[1] ALBERTO FERNANDEZ MORA 19/11/2026 12:03 |
+Aprueba | Sello de
+Tiempo: 23/11/2026 18:34
+FIRMANTE[2] PEDRO ANTONIO VILLA GARCIA 19/11/2026 15:44 |
+Aprueba | Sello de
+Tiempo: 23/11/2026 18:34
+FIRMANTE[3] FELIX MONTERO MANSO 19/11/2026 15:55 |
+Aprueba | Sello de
+Tiempo: 23/11/2026 18:34
+FIRMANTE[4] FELIX ROMERO CAÑIZARES 23/11/2026 18:34 |
+Aprueba | Sello de
+Tiempo: 23/11/2026 18:34
+https://sede.administracion.gob.es/pagSedeFront/servicios/consultaCSV.htmINFORME DE FIRMA, no sustituye al documento original | C.S.V. : GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846 | Puede verificar la integridad de este documento en la siguiente dirección:
+AMBITO CÓDIGO SEGURO DE VERIFICACIÓN
+GEN GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846
+DIRECCIÓN DE VALIDACIÓN
+https://sede.administracion.gob.es/pagSedeFront/ser
+vicios/consultaCSV.htm
+GEN-c55c-b0f7-8030-a6bd-a12a-c09b-6603-4846

@@ -1,0 +1,1359 @@
+
+
+--- página 1 ---
+ 
+ 
+T-SU 20.22/11.2026 
+ 
+ 
+C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife T: 922 479 500  F: 922 479 502  www.titsa.com 
+Sociedad inscrita en el Registro Mercantil de Santa Cruz de Tenerife, Inscripción 25º,Hoja 1.087, Tomo 205, Libro 107, Sección 3ª, Folio 96. CIF A-28502144 
+ 
+◼ PLIEGO DE CONDICIONES PARTICULARES PARA LA CONTRATACIÓN, 
+MEDIANTE PROCEDIMIENTO ABIERTO SUPERSIMPLIFICADO, DEL 
+SUMINISTRO DE UN SERVIDOR LLM (LARGE LANGUAGE MODEL) 
+PARA INFRAESTRUCTURA DE IA (INTELIGENCIA ARTIFICIAL) Y 
+SERVICIOS ASOCIADOS, A TRANSPORTES INTERURBANOS DE 
+TENERIFE, S.A. (TITSA) 
+ 
+ 
+ÍNDICE 
+ 
+DISPOSICIONES GENERALES ...................................................................................... 3 
+1. OBJETO DEL CONTRATO ..................................................................................... 3 
+2. RÉGIMEN JURÍDICO Y JURISDICCIÓN .................................................................. 4 
+3. ÓRGANO DE CONTRATACIÓN Y MESA DE CONTRATACIÓN ................................. 4 
+4. CONDICIONES DE PARTICIPACIÓN ...................................................................... 5 
+4.1 Aptitud para contratar .................................................................................. 5 
+4.2 Solvencia económica y financiera .................................................................. 6 
+4.3 Solvencia técnica .......................................................................................... 6 
+4.4 Subcontratación. .......................................................................................... 6 
+4.5 Aceptación de los Pliegos .............................................................................. 7 
+4.6 Código ético y Manual de prevención de delitos de TITSA ............................. 7 
+4.7 Plazos, lugar de presentación de ofertas e información ................................. 7 
+4.8 Requisitos formales ...................................................................................... 8 
+5. DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES .................................... 8 
+Sobre único ........................................................................................................ 8 
+6. PLAZO DE EJECUCIÓN ...................................................................................... 11 
+7. PRESUPUESTO DE LICITACIÓN Y VALOR ESTIMADO .......................................... 12 
+8. PUBLICIDAD ..................................................................................................... 12 
+9. CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS................................................. 13 
+ADJUDICACIÓN DEL CONTRATO .............................................................................. 14 
+10. PROCEDIMIENTO Y CRITERIO DE ADJUDICACIÓN ............................................ 14 
+11. CALIFICACIÓN DOCUMENTAL, VALORACIÓN Y APERTURA DE LAS OFERTAS .... 15 
+12. PROPUESTA Y ADJUDICACIÓN DEL CONTRATO ............................................... 15 
+13. FORMALIZACIÓN DEL CONTRATO ................................................................... 18 
+
+--- página 2 ---
+  
+ 
+ 
+2 
+DEL CONTRATO ...................................................................................................... 19 
+14. RESPONSABLE DEL CONTRATO ....................................................................... 19 
+15. EJECUCIÓN DEL CONTRATO ............................................................................ 19 
+15.1 Riesgo y ventura ....................................................................................... 19 
+15.2 Permisos, licencias y/o autorizaciones. ..................................................... 19 
+15.3 Recursos adscritos al contrato ................................................................... 19 
+15.4 Condiciones de las prestaciones ................................................................ 20 
+15.5 Obligaciones laborales y en materia de Coordinación de Actividades 
+Empresariales (CAE) ......................................................................................... 20 
+15.6 Obligaciones de carácter medioambiental ................................................. 21 
+15.7 Responsabilidad civil................................................................................. 22 
+15.8 Obligaciones tributarias ............................................................................ 22 
+15.9 Condiciones especiales de ejecución ......................................................... 22 
+16. FACTURACIÓN Y PAGO DEL PRECIO ................................................................ 25 
+17. REVISIÓN DE PRECIOS .................................................................................... 25 
+18. PENALIZACIONES ........................................................................................... 25 
+19. MODIFICACIONES .......................................................................................... 28 
+20. SUBCONTRATACIÓN Y CESIÓN DEL CONTRATO .............................................. 28 
+21. EXTINCIÓN Y RESOLUCIÓN DEL CONTRATO .................................................... 29 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 3 ---
+  
+ 
+ 
+3 
+I 
+ 
+DISPOSICIONES GENERALES 
+ 
+ 
+1. OBJETO DEL CONTRATO 
+ 
+Constituye el objeto del presente contrato el suministro de un servidor LLM (Large Language 
+Model) propio para el desarrollo, validación, mantenimiento y evolución de la nueva Cámara de 
+Compensación del Billete Único de Canarias, así como a los servicios asociados de instalación, 
+configuración y puesta en marcha, a Transportes Interurbanos de Tenerife, S.A. (TITSA), en los 
+términos y condiciones que se detallan en el presente Pliego así como, en particular, en el Pliego 
+de Prescripciones Técnicas. 
+ 
+◼ Código Nomenclatura CPV:  
+48820000 – Servidores 
+51611100 – Servicios de instalación de equipo informático 
+72265000 – Servicios de configuración de software 
+ 
+◼ Adjudicación sin división en lotes.- El objeto del contrato no se divide en lotes. 
+  
+Motivación 
+De conformidad con lo dispuesto en el artículo 99.3 de la LCSP, no procede la división en 
+lotes del objeto del contrato, atendiendo a la naturaleza, características técnicas y finalidad 
+de las prestaciones que lo integran. 
+El suministro del servidor LLM y los servicios asociados de instalación, configuración y puesta 
+en marcha constituyen una unidad funcional, cuya ejecución conjunta resulta necesaria para 
+garantizar la compatibilidad e integración de los componentes de hardware y software, así 
+como el correcto funcionamiento, rendimiento y seguridad de la solución tecnológica. 
+La ejecución independiente de estas prestaciones por distintos contratistas podría generar 
+dificultades técnicas de integración y configuración, comprometer la adecuada realización 
+de las pruebas de funcionamiento y dificultar la delimitación de responsabilidades ante 
+posibles incidencias, tanto durante la puesta en marcha del equipamiento como durante el 
+período de garantía. 
+Por tanto, la división en lotes introduciría riesgos técnicos y de coordinación que podrían 
+comprometer la correcta ejecución del contrato y la consecución de su finalidad. Se 
+considera, en consecuencia, justificada la contratación conjunta de todas las prestaciones 
+bajo la responsabilidad de un único adjudicatario. 
+ 
+
+--- página 4 ---
+  
+ 
+ 
+4 
+2. RÉGIMEN JURÍDICO Y JURISDICCIÓN 
+ 
+El contrato objeto de licitación se regirá en cuanto a su preparación y adjudicación por lo 
+dispuesto en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se 
+transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del 
+Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014 (en adelante “Ley 9/2017”), de 
+aplicación conforme a lo dispuesto en las disposiciones adicionales quinta y octava del Real 
+Decreto-ley 3/2020, de 4 de febrero, de medidas urgentes por el que se incorporan al 
+ordenamiento jurídico español diversas directivas de la Unión Europea en el ámbito de la 
+contratación pública en determinados sectores; de seguros privados; de planes y fondos de 
+pensiones; del ámbito tributario y de litigios fiscales (LSE) y de la propia Ley 9/2017, 
+respectivamente. 
+ 
+El contrato objeto de licitación se califica como contrato mixto de suministro y servicios de 
+naturaleza privada y en cuanto a sus efectos y extinción se regirá por las disposiciones de 
+derecho privado. Además del documento en el que se formalice el contrato, los Pliegos de 
+condiciones, el proyecto, anexos, la oferta de la empresa adjudicataria, los programas de trabajo 
+aceptados y los planos, tendrán carácter contractual a todos los efectos. 
+ 
+Los Pliegos y cuantos trámites sean ventilados durante el procedimiento de adjudicación, 
+podrán ser objeto de impugnación, de acuerdo con el art. 44.6 de la Ley 9/2017, en vía 
+administrativa ante el Cabildo Insular de Tenerife de conformidad con lo dispuesto en la Ley 
+39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones 
+Públicas. Contra la resolución que se dicte, cabrá recurso ante el orden jurisdiccional 
+contencioso-administrativo, conforme a lo establecido en el art.27.1.e) de la Ley 9/2017. 
+ 
+El orden jurisdiccional civil será el competente para resolver las controversias en relación a los 
+efectos, cumplimiento y extinción del contrato, conforme a lo establecido en el art. 27.2 de la 
+Ley 9/2017. 
+ 
+Las partes, renunciando a cualquier otro fuero que en derecho pudiera corresponderles, se 
+someten expresamente a la jurisdicción de los Juzgados y Tribunales de la ciudad de Santa Cruz 
+de Tenerife. 
+ 
+ 
+3. ÓRGANO DE CONTRATACIÓN Y MESA DE CONTRATACIÓN 
+ 
+El órgano de contratación competente para la adjudicación del contrato es la Consejera 
+Delegada de TITSA, a quien se elevará, en los términos expuestos en este pliego, la propuesta 
+de adjudicación de contrato. 
+ 
+
+--- página 5 ---
+  
+ 
+ 
+5 
+El examen de la capacidad y solvencia de los licitadores, así como la valoración de las ofertas 
+recibidas se llevará a cabo por la Mesa de Contratación, constituida a estos efectos e integrada 
+por los siguientes miembros: 
+ 
+-Presidente y suplente. Jefe de servicio de Contratación/ Director de la Oficina Técnica  
+-Vocal y suplente. Técnico jurídico/ Técnico Jurídico. 
+-Vocal y suplente. Controller/ Técnico Jurídico. 
+-Secretario/a y suplente. Asesor/a Jurídico/a / Técnico Jurídico. 
+ 
+Para la valoración de la documentación técnica de los licitadores, la Mesa de Contratación podrá 
+contar con la asistencia de personal del Dpto. Tecnológico e Innovación Digital de TITSA.  
+ 
+Todos los miembros de la Mesa tendrán derecho de voz y voto. En caso de ausencia o vacante 
+de los miembros titulares y suplentes de la Mesa, el órgano de contratación nombrará a sus 
+sustitutos. 
+ 
+ 
+4. CONDICIONES DE PARTICIPACIÓN 
+ 
+4.1 Aptitud para contratar 
+ 
+a) Podrán concurrir al procedimiento de contratación las personas físicas o jurídicas, 
+españolas o extranjeras, que tengan plena capacidad de obrar, no se hallen incursas en 
+ninguna de las causas de prohibición para contratar contempladas en el art. 71 de la Ley 
+9/2017, de 8 de noviembre, de Contratos del Sector Público, tengan por finalidad una 
+actividad que guarde relación directa con el objeto del contrato según resulte de sus 
+estatutos o reglas fundacionales y reúnan las condiciones mínimas de solvencia 
+económica, financiera y técnica exigidas en este pliego. 
+ 
+b) Las agrupaciones de empresas o UTE estarán autorizadas para licitar, siendo en este 
+caso responsables solidarias ante TITSA y debiendo nombrar a un representante o 
+apoderado único, con poderes bastantes para ejercitar los derechos y cumplir las 
+obligaciones que del contrato se deriven hasta la extinción del mismo. Estas 
+agrupaciones podrán contratar sin que sea necesaria la formalización de las mismas en 
+escritura pública hasta que se haya efectuado la adjudicación, en cuyo caso deberán 
+formalizarla antes de la firma del contrato. 
+ 
+El empresario que haya licitado en agrupación con otros empresarios no podrá, a su vez, 
+presentar proposiciones individualmente, ni figurar en más de una agrupación o unión 
+temporal participante en la licitación. El incumplimiento de esta prohibición dará lugar 
+a la no admisión de todas las proposiciones por él suscritas. 
+ 
+
+--- página 6 ---
+  
+ 
+ 
+6 
+c) Las empresas no españolas de Estados miembros de la Unión Europea o signatarios del 
+Acuerdo sobre el Espacio Económico Europeo, tendrán capacidad para contratar 
+siempre que con arreglo a la legislación del Estado en que estén establecidas, se 
+encuentren habilitadas para realizar la prestación de que se trate. Podrán acreditar su 
+capacidad de obrar mediante presentación de certificación o declaración jurada de estar 
+inscritas en alguno de los Registros que se indican en el Anexo I del Real Decreto 
+1098/2001, de 12 de octubre, por el que se aprueba el Reglamento General de la Ley de 
+Contratos de las Administraciones Públicas. 
+ 
+d) Las restantes empresas extranjeras deberán acreditar su capacidad de obrar mediante 
+informe expedido por la Misión Diplomática Permanente u Oficina Consular de España, 
+del lugar del domicilio de la empresa, en la que se haga constar, previa acreditación por 
+la empresa, que figuran inscritas en el Registro local profesional, comercial o análogo o, 
+en su defecto, que actúan con habitualidad en el tráfico local en el ámbito de las 
+actividades a las que se extiende el objeto del contrato, así como el informe de 
+reciprocidad respecto a las empresas españolas. 
+ 
+4.2 Solvencia económica y financiera 
+ 
+Tratándose de un procedimiento abierto supersimplificado, en virtud de lo dispuesto en el 
+artículo 159.6 de la LCSP, se exime a los licitadores de la acreditación de la solvencia económica 
+y financiera. 
+ 
+4.3 Solvencia técnica 
+ 
+Tratándose de un procedimiento abierto supersimplificado, en virtud de lo dispuesto en el 
+artículo 159.6 de la LCSP, se exime a los licitadores de la acreditación de la solvencia técnica o 
+profesional.  
+ 
+No obstante, lo anterior, el licitador habrá de declarar responsablemente, mediante el modelo 
+del ANEXO I, que se compromete, en caso de resultar adjudicatario, a adscribir a la ejecución 
+del contrato todos los recursos, tanto humanos como materiales, necesarios para garantizar la 
+correcta ejecución de las prestaciones bajo las condiciones exigidas en el Pliego. 
+ 
+4.4 Subcontratación 
+ 
+Cuando el licitador tenga el propósito de subcontratar alguna prestación, deberá aportarse 
+declaración responsable, de acuerdo al modelo de ANEXO III, suscrito por el licitador y por el 
+subcontratista (en su caso)1. 
+ 
+1 Si el candidato a la adjudicación, ha aportado el ANEXO III (Subcontratación), sin determinar al subcontratista en la 
+fase de presentación de la oferta, deberá remitirse nuevamente en fase de aportación de documentación previa a la 
+adjudicación regulado en la cláusula 12 del presente pliego, el ANEXO III cumplimentado íntegramente tanto por el 
+licitador como por el subcontratista. 
+
+--- página 7 ---
+  
+ 
+ 
+7 
+ 
+Cuando se autorice la subcontratación, el contratista principal (adjudicatario) responderá 
+durante la vigencia del contrato de la solvencia técnica del subcontratista. 
+ 
+4.5 Aceptación de los Pliegos  
+ 
+La presentación de ofertas en este procedimiento de contratación supondrá para los licitadores 
+la aceptación íntegra e incondicionada de todas las condiciones establecidas en los documentos 
+que lo rigen, sin salvedad o reserva alguna. 
+ 
+4.6 Código ético y Manual de prevención de delitos de TITSA 
+ 
+La presentación de ofertas en este procedimiento de contratación, supone igualmente que los 
+licitadores han tenido acceso al Código Ético y de Conducta y del Manual de Prevención de 
+Delitos de TITSA, aprobados ambos por el Consejo de Administración, y que se encuentran 
+publicado en la web corporativa de TITSA (www.titsa.com); y que se comprometen al 
+cumplimiento de los principios y obligaciones en ellos contenidos; y que se comprometen a 
+facilitar su divulgación y aplicación. 
+ 
+4.7 Plazos, lugar de presentación de ofertas e información 
+ 
+a) El plazo de presentación de ofertas será el que se indique en el anuncio de licitación que 
+se publique, no admitiéndose ofertas a partir de las 23:59 horas del último día,  salvo que 
+éste sea sábado o inhábil, en cuyo caso el plazo concluirá a las 23:59 horas (huso horario 
+peninsular) del primer día hábil siguiente. Una vez presentada la oferta, el licitador estará 
+obligado a mantenerla por un período de 3 meses, computados desde que finalizó el plazo 
+de presentación y durante el cual el órgano de contratación podrá adjudicar el contrato. 
+b) La documentación necesaria para concurrir al procedimiento de contratación se 
+presentará a través de la Plataforma de Contratación del Sector Público: 
+https://contrataciondelestado.es, donde habrá de incorporarse toda la documentación 
+exigida en la cláusula 5 del Presente Pliego, en un único sobre. 
+c) Antes de la finalización del plazo para presentar ofertas, los interesados podrán solicitar 
+a TITSA información o aclaración sobre las bases y condiciones contenidas en los pliegos. 
+A estos efectos, las consultas deberán remitirse a través de la Plataforma de 
+Contratación del Sector Público. En todo caso, estará a disposición como medio de 
+información para cuantas cuestiones afecten al procedimiento de contratación el perfil 
+de contratante de TITSA (consultar en www.titsa.com) y la Plataforma de Contratación 
+del Sector Público. 
+TITSA proporcionará a todos los interesados en el procedimiento de licitación las 
+respuestas correspondientes a las consultas planteadas, siempre y cuando estas últimas 
+
+--- página 8 ---
+  
+ 
+ 
+8 
+se hayan cursado a través de la Plataforma de Contratación del Sector Público y hayan 
+sido formuladas con al menos 3 días hábiles antes del vencimiento del plazo de 
+presentación de ofertas. 
+d) Todas las comunicaciones que se produzcan en este procedimiento de licitación se 
+realizarán a través de la mencionada Plataforma de Contratación del Sector Público. 
+ 
+4.8 Requisitos formales 
+ 
+Los licitadores presentarán su documentación en castellano y la unidad monetaria en la que 
+vengan reflejadas las propuestas económicas será el euro (€). 
+ 
+Si la documentación presentada no cumple las formalidades descritas en este pliego, será causa 
+suficiente para excluir al licitador del procedimiento de contratación, salvo consideración por la 
+Mesa de Contratación de defecto susceptible de subsanación, en cuyo caso se concederá hasta 
+un máximo de tres días hábiles para que subsane las deficiencias advertidas. 
+ 
+ 
+5. DOCUMENTACIÓN A PRESENTAR POR LOS LICITADORES 
+ 
+SOBRE ÚNICO  
+ 
+En el sobre único se incluirá la siguiente documentación: 
+ 
+a) Oferta y declaración responsable, que deberá estar suscrita por el licitador o su 
+representante y redactada conforme al modelo que se adjunta como ANEXO I de este 
+pliego. 
+El precio ofertado se considerará como precio final a abonar por TITSA. Por tanto, en la 
+oferta estarán incluidos los gastos generales y el beneficio industrial, así como 
+cualesquiera otros gastos que requiera el cumplimiento del contrato, incluyéndose 
+todos los servicios y prestaciones accesorias detalladas en el pliego de prescripciones 
+técnicas, así como los importes de los tributos de toda índole que graven la prestación 
+objeto del contrato, con la única excepción del IGIC que habrá de repercutirse de 
+manera independiente.  
+Cada licitador presentará una única oferta, sin admitirse variantes. No se aceptarán 
+aquellas proposiciones incompletas o que tengan omisiones, errores o tachaduras que 
+impidan conocer claramente la oferta, siendo igualmente rechazadas las ofertas cuyo 
+importe ofertado supere el precio global máximo. 
+ 
+ 
+
+--- página 9 ---
+  
+ 
+ 
+9 
+◼ Oferta desproporcionada o anormalmente baja 
+ 
+Se llevará a cabo un control sobre las ofertas de licitación que puedan considerarse 
+anormalmente bajas, consideradas en su conjunto, de acuerdo a lo establecido en los siguientes 
+párrafos: 
+ 
+- En caso de que haya concurrido un solo licitador.-  
+ 
+a) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación igual o 
+superior a 95 puntos: Se considerará oferta desproporcionada o 
+anormalmente baja, aquella que presente un precio inferior a 20 puntos 
+porcentuales respecto al presupuesto de licitación (o precios unitarios 
+máximos). 
+ 
+b) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación igual o 
+superior a 90 puntos: Se considerará oferta desproporcionada o 
+anormalmente baja, aquella que presente un precio inferior a 25 puntos 
+porcentuales respecto al presupuesto de licitación (o precios unitarios 
+máximos). 
+ 
+c) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación inferior a 90 
+puntos: Se considerará oferta desproporcionada o anormalmente baja, 
+aquella que presente un precio inferior a 30 puntos porcentuales respecto 
+al presupuesto de licitación (o precios unitarios máximos). 
+ 
+- En caso de que concurran dos o más licitadores.- 
+ 
+a) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación igual o 
+superior a 90 puntos: Se considerará oferta desproporcionada o 
+anormalmente baja, aquella que presente un precio inferior a 10 puntos 
+porcentuales respecto a la media aritmética de las ofertas presentadas. 
+ 
+b) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación igual o 
+superior a 80 puntos: Se considerará oferta desproporcionada o 
+anormalmente baja, aquella que presente un precio inferior a 15 puntos 
+porcentuales respecto a la media aritmética de las ofertas presentadas. 
+ 
+
+--- página 10 ---
+  
+ 
+ 
+10 
+c) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación igual o 
+superior a 70 puntos: Se considerará oferta desproporcionada o 
+anormalmente baja, aquella que presente un precio inferior a 20 puntos 
+porcentuales respecto a la media aritmética de las ofertas presentadas. 
+ 
+d) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada 
+uno de los criterios de adjudicación se obtenga una puntuación inferior a 70 
+puntos: Se considerará oferta desproporcionada o anormalmente baja, 
+aquella que presente un precio inferior a 25 puntos porcentuales respecto 
+a la media aritmética de las ofertas presentadas. 
+ 
+En caso de que alguna oferta incurra en este supuesto, se solicitará al licitador las justificaciones 
+y explicaciones que considere oportunas sobre la composición de su oferta, con el fin de que el 
+órgano de contratación pueda decidir sobre la viabilidad de la misma.  
+ 
+El licitador dispondrá de un plazo máximo de tres días hábiles, a contar desde el día siguiente a 
+la notificación del requerimiento para presentar las justificaciones que estime convenientes. Si 
+transcurrido este plazo no se hubiera recibido dichas justificaciones, la oferta será rechazada. 
+ 
+b) Documentación complementaria. Además de la documentación anterior, deberá 
+presentarse la siguiente documentación complementaria, según corresponda: 
+ 
+i. Subcontratación (en su caso) 
+ 
+Deberá aportarse la documentación enumerada en la cláusula 4.4 del presente 
+Pliego de Condiciones Particulares, en su caso.  
+ 
+ii. Unión de Empresarios (en su caso)  
+ 
+Si se tratase de una agrupación de empresas que tienen la intención de 
+constituirse formalmente en una Unión Temporal de Empresas (UTE), deberán 
+acompañar: 
+ 
+o El compromiso escrito de constituirse como tal en el caso de resultar 
+seleccionada como adjudicataria, así como copia del proyecto al que se 
+ajustará la futura Unión, indicando los nombres y circunstancias de los 
+empresarios que la suscriban y la participación de cada uno de ellos. 
+También designarán a un representante o apoderado único de la Unión, 
+con poderes bastantes para ejercitar los derechos y cumplir las obligaciones 
+que del contrato se deriven hasta la extinción del mismo, sin perjuicio de la 
+
+--- página 11 ---
+  
+ 
+ 
+11 
+existencia de poderes mancomunados que puedan otorgar las empresas 
+para cobros y pagos de cuantía significativa. 
+ 
+o Cada uno de los miembros de la UTE deberá acreditar su personalidad y 
+capacidad, de acuerdo al modelo de declaración responsable del ANEXO I. 
+ 
+iii. Empresas extranjeras comunitarias e internacionales (en su caso) 
+ 
+Declaración de someterse a la jurisdicción de los Juzgados y Tribunales 
+españoles de cualquier orden, para todas las incidencias que de modo directo o 
+indirecto pudieran surgir del contrato, con renuncia, en su caso, al fuero 
+jurisdiccional extranjero que pudiera corresponder al licitante.  
+ 
+c) Documentación técnica. Si bien esta documentación no será valorada a los efectos de 
+asignación de puntuación, el licitador presentará una Memoria Técnica, cuyo contenido 
+deberá indicar con el mayor detalle posible las características técnicas del servidor 
+ofertado y los servicios asociados a su instalación y configuración. Se deberán detallar 
+al menos todas las características indicadas en el PPT (características técnicas) 
+incluyendo una tabla de cumplimiento punto por punto de los requisitos. 
+ 
+La Memoria Técnica deberá incluir, además de las características técnicas de los equipos 
+ofertados, una descripción lo más detallada posible de los servicios incluidos en el 
+suministro. 
+ 
+La extensión máxima de la documentación de la memoria técnica no podrá exceder de 
+7 páginas (por una sola cara DIN A4, lo que equivale a 7 páginas de contenido) y deberá 
+cumplir con las siguientes pautas: 
+ 
+- Fuente: Calibri 
+- Tamaño de fuente: 11 
+ 
+ 
+6. PLAZO DE EJECUCIÓN  
+ 
+El contrato tendrá un plazo máximo de ejecución de NOVENTA (90) DÍAS, comenzando su 
+cómputo a partir de su entrada en vigor y a cuyos efectos se estará a lo dispuesto en el acuerdo 
+de adjudicación, levantándose, a su finalización, la correspondiente acta de recepción.  
+ 
+Dentro del plazo máximo de ejecución de NOVENTA (90) DÍAS se incluyen el suministro, así como 
+los servicios de instalación, configuración, puesta en marcha y pruebas indicados en el PPT. 
+ 
+ 
+
+--- página 12 ---
+  
+ 
+ 
+12 
+7. PRESUPUESTO DE LICITACIÓN Y VALOR ESTIMADO 
+ 
+◼ Presupuesto máximo de licitación: 63.665,00 euros (IGIC incluido). 
+ 
+El presupuesto máximo de licitación para esta contratación, asciende a 63.665,00 euros (IGIC 
+incluido), de acuerdo con el siguiente desglose: 
+- Presupuesto Licitación (sin IGIC): 59.500,00 euros* 
+o Suministro de un (1) servidor LLM para infraestructuras de IA = 57.000,00 euros 
+o Servicio de configuración e instalación del servidor = 2.500,00 euros 
+- IGIC (7%) = 59.500,00 x 0,07 = 4.165,00 € 
+ 
+◼ Valor estimado del contrato: 59.500,00 euros (sin IGIC). 
+El valor estimado del contrato comprende el importe total estimado, excluido el IGIC, del 
+suministro y de los servicios asociados que constituyen su objeto durante toda su vigencia. 
+Para su determinación no se han considerado importes adicionales correspondientes a opciones 
+eventuales, prórrogas o modificaciones previstas, al no contemplarse tales circunstancias en la 
+presente contratación. 
+En consecuencia, el valor estimado del contrato, calculado a efectos de determinar el régimen 
+de publicidad y las demás reglas aplicables a la licitación, coincide con el presupuesto de 
+licitación, excluido el IGIC, y asciende a un importe total de 59.500,00 euros, de acuerdo con el 
+siguiente desglose: 
+- Valor estimado del Contrato (sin IGIC): 59.500,00 euros (sin IGIC)* 
+o Suministro de un (1) servidor LLM: 57.000,00 euros 
+o Servicio de configuración e instalación del servidor: 2.500,00 euros 
+ 
+◼ Disponibilidad presupuestaria: Existe el crédito adecuado y suficiente para asumir las 
+obligaciones económicas que deriven de la contratación. 
+ 
+Partida presupuestaria.- I2026S20600 
+ 
+ 
+8. PUBLICIDAD 
+ 
+El procedimiento de contratación será objeto de publicidad por medio de anuncio de licitación 
+en el perfil de contratante de TITSA y en la Plataforma de Contratación del Sector Público. 
+
+--- página 13 ---
+  
+ 
+ 
+13 
+La adjudicación del contrato se publicará en el perfil de contratante de TITSA (www.titsa.com) y 
+en la Plataforma de Contratación del Sector Público. 
+ 
+ 
+9. CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS 
+ 
+TITSA no divulgará la información facilitada por los licitadores que éstos hayan designado como 
+confidencial. Dicha información incluye en particular los secretos técnicos o comerciales y los 
+demás aspectos confidenciales que se señalen con tal carácter en las ofertas. 
+ 
+Tras la adjudicación del contrato y durante un plazo de cinco años desde el conocimiento de la 
+información, las partes se comprometen a guardar sigilo respecto a cualesquiera datos o 
+antecedentes que, no siendo públicos o notorios, estén relacionados con el objeto del contrato 
+celebrado y hayan llegado a su conocimiento con ocasión del mismo, comprometiéndose a que 
+toda la información que pueda ser entregada por una a otra parte o a la que pudieran tener 
+acceso como consecuencia de la prestación contractual, se tratará en cualquier caso con 
+carácter confidencial y al único fin de la ejecución del contrato. 
+ 
+La empresa adjudicataria y en su nombre las personas físicas responsables y las encargadas de 
+la ejecución material del contrato, guardarán secreto profesional sobre las informaciones, 
+documentos y cualquier asunto del que pudieran tener conocimiento, esté relacionado o no con 
+la ejecución del contrato, durante el plazo de ejecución de aquél y una vez extinguido el mismo. 
+Si como consecuencia de la ejecución del contrato, el adjudicatario accede a datos personales, 
+se hace constar expresamente en aplicación de lo dispuesto en el Reglamento General de 
+Protección de Datos (RGPD), así como de la normativa española de aplicación en la materia, que 
+el adjudicatario únicamente tratará los datos conforme a las instrucciones del responsable del 
+tratamiento y no los aplicará o utilizará con un fin distinto al que figure en el objeto del contrato, 
+ni los comunicará, ni siquiera para su conservación, a otras personas, salvo con autorización 
+expresa y por escrito de TITSA. Una vez cumplida la prestación contractual, los datos de carácter 
+personal que pudiera conocer deberán ser destruidos o devueltos a TITSA, al igual que cualquier 
+soporte o documentos utilizados. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 14 ---
+  
+ 
+ 
+14 
+II 
+ 
+ADJUDICACIÓN DEL CONTRATO 
+ 
+ 
+10. PROCEDIMIENTO Y CRITERIO DE ADJUDICACIÓN 
+ 
+El contrato se adjudicará mediante procedimiento abierto, a la oferta económicamente más 
+ventajosa y según resulte de la valoración de los siguientes criterios de adjudicación: 
+ 
+◼ Criterios evaluables mediante fórmulas: hasta 70 puntos 
+ 
+Precio global, suministro y servicios                                                                     70 puntos 
+Se asignará la máxima puntuación (70) a la oferta más económica, puntuándose las restantes 
+ofertas a partir de la siguiente fórmula: 
+ 
+P= 70 x Ome / Of 
+Dónde: P: puntuación; Ome: oferta más económica; Of: oferta a valorar 
+ 
+◼ Criterios objetivos evaluables automáticamente: hasta 30 puntos 
+ 
+Criterios de calidad                                                                                                                     30 puntos 
+ 
+◼ Aumento de la memoria RAM instalada (Hasta 20 puntos) 
+ 
+Se asignarán automáticamente 5 puntos por cada módulo adicional de 64GB instalado hasta 
+alcanzar un máximo de 512GB instalados (256 GB adicionales), máximo 20 puntos. Deberá 
+mantenerse el aprovechamiento de todos los canales de memoria. 
+ 
+◼ Aumento de la garantía del fabricante (hasta 10 puntos) 
+ 
+Se otorgarán 10 puntos al licitador que oferte dos (2) años adicionales de la garantía mínima 
+de tres años establecida en el PPT, que deberá incluir la atención in situ en modalidad NBD 
+(Next Business Day). 
+ 
+◼ A los efectos de la valoración final, se sumarán las puntuaciones obtenidas por el 
+licitador en cada uno de los criterios de adjudicación. 
+ 
+◼ Criterio de desempate.- Igualdad en la puntuación obtenida por dos o más 
+propuestas.- En caso de empate entre dos o más ofertas, el empate será resuelto a favor 
+de aquella empresa que, al vencimiento del plazo de presentación de ofertas, tenga en 
+
+--- página 15 ---
+  
+ 
+ 
+15 
+su plantilla un % de trabajadores con discapacidad superior al que sea preceptivo según 
+la normativa (art. 42 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el 
+que se aprueba el texto refundido de la Ley General de derechos de las personas con 
+discapacidad y de su inclusión social). La documentación acreditativa de este criterio 
+social (los correspondientes contratos de trabajo y documentos de cotización de la 
+seguridad social) será requerida a los licitadores en el momento en que se produzca el 
+empate y, no con carácter previo. En todos los supuestos en que varios empresarios 
+concurran agrupados en una unión temporal, se aportará una declaración responsable 
+por cada empresa participante. 
+ 
+ 
+11. CALIFICACIÓN DOCUMENTAL, VALORACIÓN Y APERTURA DE LAS OFERTAS 
+ 
+Concluido el plazo de presentación de proposiciones, la Mesa de Contratación procederá a la 
+celebración del acto de apertura de las ofertas presentadas por los licitadores admitidos (sobre 
+único). 
+Sin perjuicio de lo anterior, y dado que en la presente licitación se emplean medios electrónicos, 
+de acuerdo con lo dispuesto en el artículo 157.4 de la LCSP, la Mesa de Contratación se reserva 
+la posibilidad de celebrar en acto no público la apertura del Sobre único, informando de dicha 
+circunstancia a los interesados a través de la Plataforma de Contratación del Sector Público. 
+Posteriormente, la Mesa de Contratación procederá a comprobar que los licitadores han 
+presentado debidamente todos los documentos exigidos en la cláusula 5 del pliego. 
+ 
+En cuanto a la documentación complementaria, si se observasen defectos, se considerase la 
+necesidad de aclaraciones o de otros documentos que permitan valorar adecuadamente la 
+capacidad y solvencia del licitador, se notificará a través de la Plataforma de Contratación del 
+Sector Público al licitador correspondiente, dejando constancia de dicha notificación en el 
+expediente y concediéndole un plazo no superior a tres días hábiles para que proceda a subsanar 
+o aportar los documentos complementarios que en su caso sean requeridos. Si la 
+documentación de un licitador contuviese defectos sustanciales o deficiencias no subsanables, 
+se propondrá al órgano de contratación la exclusión del licitador del procedimiento de 
+contratación. 
+ 
+ 
+12. PROPUESTA Y ADJUDICACIÓN DEL CONTRATO 
+ 
+Tras el acto de apertura de ofertas la Mesa procederá, previa exclusión, en su caso, de las ofertas 
+que no cumplan los requerimientos del Pliego, a evaluar y clasificar las ofertas con el objetivo 
+de formalizar la propuesta de adjudicación a favor del candidato con mayor puntuación. Si dicha 
+oferta incurriese en el supuesto de oferta desproporcionada u oferta anormalmente baja, de 
+acuerdo a lo indicado en la cláusula 5, se tramitará el procedimiento correspondiente. 
+ 
+
+--- página 16 ---
+  
+ 
+ 
+16 
+Una vez obtenida la oferta con mayor puntuación, la Mesa dirigirá requerimiento al candidato a 
+la adjudicación, a los efectos de que aporte los siguientes documentos: 
+ 
+- Relación de documentos para acreditar la aptitud y capacidad para contratar con el sector 
+público, así como la solvencia económica y financiera y técnica: 
+  
+a) Copia de la escritura de constitución y de modificación en su caso, inscrita en el Registro 
+Mercantil, cuando este requisito fuera exigible conforme a la legislación mercantil que 
+les sea aplicable. Si no lo fuere, deberán presentar el documento de constitución, 
+estatutos o acto fundacional en el que consten las normas por las que se regula su 
+actividad, inscritos, en su caso, en el correspondiente Registro oficial que fuera 
+preceptivo.  
+ 
+b) Copia del DNI del representante del licitador y documento fehaciente acreditativo de la 
+existencia de la representación y del ámbito de sus facultades para licitar mediante 
+poder notarial otorgado a tal efecto.  
+ 
+Nota: En caso de aportarse el certificado de inscripción o clasificación en el Registro de 
+Licitadores y Empresas clasificadas del Estado o de la CCAA de Canarias, los licitadores no 
+tendrán que aportar la documentación a la que se refieren los apartados anteriores. 
+ 
+c) Certificaciones de encontrarse al corriente de sus obligaciones tributarias (de ámbito 
+estatal y autonómico) y con la Seguridad Social.  
+ 
+d) Declaración responsable conforme al modelo que se adjunta en el ANEXO IV, en la que 
+conste el número global de trabajadores de plantilla y (i) el número particular de 
+trabajadores con discapacidad de conformidad con el artículo 42 del Real Decreto 
+Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el texto refundido de la 
+Ley General de derechos de las personas con discapacidad y de su inclusión social (en el 
+caso de haberse optado por el cumplimiento de las medidas alternativas legalmente 
+previstas, una copia de la declaración de excepcionalidad y una declaración con las 
+concretas medidas alternativas a tal efecto aplicadas); así como (ii) si cuenta con un plan 
+de igualdad conforme a lo dispuesto en el artículo 45 de la Ley Orgánica 3/2007, de 22 
+de marzo, para la igualdad de mujeres y hombres. 
+ 
+e) Prevención de riesgos y coordinación de actividades: Declaración responsable del 
+cumplimiento de requisitos en materia de Prevención de Riesgos Laborales, cuyo 
+modelo se adjunta en el ANEXO II del presente Pliego. Se deberá facilitar asimismo el 
+nombre, apellidos, DNI, teléfono de contacto y correo electrónico de la persona 
+encargada de realizar la coordinación con TITSA. 
+ 
+
+--- página 17 ---
+  
+ 
+ 
+17 
+f) A efectos de facturación, el licitador deberá presentar los siguientes documentos (en 
+archivos .pdf independientes): 
+ 
+- Alta/modificación de datos de terceros, firmado electrónicamente por el 
+representante legal, vigente en el año en curso, cuyo modelo se adjunta al presente 
+pliego como ANEXO V (ALTA TERCEROS). 
+ 
+- Certificado de Titularidad Bancaria (emitido, firmado y sellado por su entidad en el 
+año en curso) y firmado electrónicamente por el representante legal. 
+ 
+g) Subcontratación y/o uniones temporales de empresa (en su caso): Cuando el licitador 
+haya indicado en su propuesta que subcontratará con terceros parte de las prestaciones 
+del contrato, o haya concurrido a la licitación agrupado en UTE, deberá aportar la 
+siguiente documentación: 
+ 
+- Subcontratación: Además de toda la anterior documentación, deberá aportarse el 
+ANEXO III cumplimentado íntegramente tanto por el licitador como por el 
+subcontratista. Este Anexo habrá de presentarse exclusivamente cuando en la fase 
+de presentación de ofertas no se hubiere cumplimentado el mismo con todos los 
+datos identificativos del subcontratista. 
+ 
+- Uniones temporales de empresas: Deberá aportarse la siguiente documentación: 
+ 
+o En relación a cada una de las empresas integrantes de la UTE, deberá 
+aportarse la documentación relacionada en los apartados c) y d) de la 
+presente cláusula 12. 
+ 
+o En relación a la UTE, deberá aportarse la documentación relacionada en los 
+apartados a), b), f) y g) de la presente cláusula 12. 
+ 
+Nota: Toda la documentación solicitada deberá entregarse por el interesado dentro del plazo 
+máximo de 7 días hábiles desde el siguiente al envío del requerimiento. 
+ 
+Una vez cumplido por el interesado este trámite, se elevará al órgano de contratación la 
+propuesta de adjudicación correspondiente. A la vista de la propuesta que le fuere elevada por 
+la Mesa, el órgano de contratación acordará la adjudicación del contrato en un plazo máximo de 
+5 días. 
+ 
+De no atenderse o no acreditarse debidamente lo solicitado al licitador, se entenderá que ha 
+retirado su oferta o que no concurren todas las condiciones para adjudicarle el contrato, 
+respectivamente, debiendo estar a lo dispuesto en el artículo 150.2 de la Ley 9/2017, de 8 de 
+noviembre, de Contratos del Sector Público. En estos casos, se procederá a recabar la misma 
+
+--- página 18 ---
+  
+ 
+ 
+18 
+documentación del licitador siguiente, según el orden en que hayan quedado clasificadas las 
+ofertas. 
+ 
+Sin perjuicio de la publicidad de los anuncios que legalmente correspondan, la adjudicación se 
+notificará al licitador en cuyo favor se haya acordado, notificándoles también a los demás 
+concurrentes no adjudicatarios del contrato que la adjudicación se ha producido a favor de otro 
+licitador. 
+ 
+◼ Facultad de desistimiento o renuncia.- El órgano de contratación podrá desistir del 
+procedimiento o renunciar a la celebración del contrato en las condiciones y términos 
+previstos en el art. 152 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público.  
+ 
+ 
+13. FORMALIZACIÓN DEL CONTRATO 
+ 
+El contrato se perfeccionará mediante la firma de aceptación por el contratista de la resolución 
+de adjudicación, dentro de los 5 días hábiles siguientes a la notificación de la misma. 
+ 
+Si el adjudicatario no procediera a la aceptación en el plazo indicado, el órgano de contratación 
+podrá resolver la adjudicación dejándola sin efecto, pudiéndose adjudicar el contrato al licitador 
+siguiente, por el orden en que hayan quedado clasificadas las ofertas. 
+ 
+Cuando el perfeccionamiento del contrato no se llevase a cabo por causa imputable al 
+adjudicatario, se le exigirá el importe del 3% del presupuesto de licitación (IGIC excluido), sin 
+perjuicio de lo establecido en el art.71.2 a) de la LCSP. Si las causas de la no formalización fueren 
+imputables a TITSA, se indemnizará al contratista de los daños y perjuicios que la demora 
+hubiese ocasionado. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 19 ---
+  
+ 
+ 
+19 
+III 
+ 
+DEL CONTRATO 
+ 
+ 
+14. RESPONSABLE DEL CONTRATO 
+ 
+El responsable del contrato designado para esta contratación es el Director del Dpto. 
+Tecnológico e Innovación Digital de TITSA, quien tendrá facultades para supervisar el desarrollo 
+del contrato, incluyendo la suspensión y reinicio del mismo, pudiendo emitir cuantas 
+instrucciones considere oportunas para la buena marcha del mismo. 
+ 
+Por su parte, la empresa adjudicataria habrá de designar a un interlocutor único de contacto 
+que realizará las funciones de coordinación y seguimiento del contrato, por lo que deberá contar 
+con suficiente poder ejecutivo para la adopción de las medidas necesarias para garantizar la 
+buena marcha y fin del contrato. 
+ 
+15. EJECUCIÓN DEL CONTRATO 
+ 
+15.1 Riesgo y ventura 
+ 
+El adjudicatario ejecutará el contrato a su riesgo y ventura, con estricta sujeción a las 
+estipulaciones contenidas en los pliegos y conforme al compromiso asumido en su oferta. 
+ 
+Cualquier tipo de reclamación o acción de resarcimiento de daños que efectúe TITSA por razón 
+del contrato, se dirigirá siempre al adjudicatario (contratista principal), independientemente de 
+la participación en el servicio de terceras personas. 
+ 
+El adjudicatario será responsable de la calidad técnica de las prestaciones ejecutadas, así como 
+de las consecuencias que se deduzcan para TITSA o para terceros de las omisiones, errores, 
+métodos inadecuados o conclusiones incorrectas en la ejecución del contrato. 
+ 
+15.2 Permisos, licencias y/o autorizaciones.  
+ 
+Corresponderá al adjudicatario la solicitud, gestión, obtención o renovación, por su exclusiva 
+cuenta y cargo, de cuantos permisos y licencias fueran precisas para la realización de las 
+prestaciones objeto del contrato. 
+ 
+15.3 Recursos adscritos al contrato 
+ 
+Durante la vigencia del contrato, el adjudicatario se obliga a contar en todo momento con la 
+disponibilidad tanto del personal como de los recursos materiales necesarios para la realización 
+
+--- página 20 ---
+  
+ 
+ 
+20 
+de las prestaciones contratadas, conforme a lo exigido en los pliegos que rigen la contratación y 
+al compromiso asumido en su oferta. 
+ 
+En relación con el personal adscrito a la ejecución del contrato, garantizará que éste se realice 
+por trabajadores con la cualificación necesaria y comprometida en la oferta.  
+ 
+El adjudicatario estará obligado a cubrir, sin cargo alguno que repercuta en TITSA, las eventuales 
+ausencias de personal adscrito al servicio, con independencia de la causa que la produzca, de 
+forma que se mantenga en todo momento el número de personas que garanticen el servicio en 
+el nivel de calidad solicitada, y asumida por el adjudicatario en su oferta. 
+ 
+En caso de resultar necesaria por cualquier causa la sustitución de un miembro del equipo de 
+trabajo adscrito al contrato, la persona sustituta deberá tener igual o superior cualificación y 
+experiencia. 
+ 
+Será causa suficiente para resolver el contrato el que el personal y medios adscritos no reúnan 
+las condiciones mínimas exigidas o asumidas en su oferta. 
+ 
+Antes del comienzo del contrato y siempre que se fueran a utilizar instalaciones de TITSA por 
+personal del adjudicatario o bajo responsabilidad del mismo, se deberá facilitar la 
+documentación que permita identificarlo correctamente. 
+ 
+15.4 Condiciones de las prestaciones 
+ 
+A los efectos de las condiciones de la prestación de los suministros y servicios, se estará a lo 
+dispuesto en el presente Pliego, así como a lo dispuesto en el Pliego de Prescripciones Técnicas. 
+ 
+15.5 Obligaciones laborales y en materia de Coordinación de Actividades Empresariales (CAE) 
+ 
+El adjudicatario estará obligado al cumplimiento de cuantas disposiciones, de carácter 
+normativo o pactado, presentes y futuras, en materia laboral, de Seguridad Social, fiscal y de 
+seguridad e higiene en el trabajo, resulten de aplicación, asumiendo exclusiva e íntegramente 
+cuantas responsabilidades deriven de su incumplimiento. 
+ 
+El adjudicatario tendrá respecto al personal contratado y adscrito a la ejecución del contrato 
+todos los derechos y obligaciones inherentes a su condición de empresario. TITSA en ningún 
+caso y por ningún título asumirá relación laboral, ni responsabilidad o vínculo de especie alguna 
+con las personas que en el momento o con anterioridad a la terminación del contrato hubieran 
+estado bajo responsabilidad del adjudicatario, ya se trate de personal propio o subcontratado. 
+En ningún caso TITSA será responsable de las relaciones existentes entre el adjudicatario y sus 
+trabajadores, aun cuando los despidos y medidas que aquél adopte sean consecuencia directa 
+o indirecta de actuaciones derivadas del contrato. 
+ 
+
+--- página 21 ---
+  
+ 
+ 
+21 
+En materia de prevención de riesgos laborales y en cumplimiento de lo establecido en la Ley 
+31/1995, de 8 de noviembre, de prevención de Riesgos Laborales, las partes mantendrán la 
+coordinación necesaria sobre las normas de seguridad a emplear durante la ejecución del 
+contrato. 
+ 
+El incumplimiento por parte del adjudicatario de las obligaciones referidas en los párrafos 
+anteriores, no implicará responsabilidad alguna para TITSA. En su caso, cualquier 
+responsabilidad que sea exigida a TITSA por incumplimiento del adjudicatario y suponga 
+obligación solidaria o subsidiaria de responder, dará lugar automáticamente al derecho de TITSA 
+a repetir frente a aquél, exigiéndole los importes que se haya visto obligada a sufragar o bien 
+compensándolos en la facturación pendiente. 
+ 
+La empresa adjudicataria será la única responsable ante cualquier siniestro o reclamación 
+(judicial o extrajudicial) relacionada con el personal que trabaje en la ejecución de la prestación, 
+ya sea propio subcontratado, no asumiendo TITSA ningún tipo de responsabilidad por estos 
+incidentes. 
+ 
+El adjudicatario deberá presentar y mantener actualizada la documentación exigida en materia 
+de prevención de riesgos laborales y coordinación de actividades empresariales, en todo caso 
+antes de la entrada en vigor del contrato, garantizando en todo momento su correcta validación 
+en la plataforma CAE habilitada por TITSA. 
+ 
+Dicha obligación tendrá la consideración de obligación esencial, cuyo incumplimiento podrá dar 
+lugar a la imposición de las correspondientes penalizaciones e incluso la resolución del contrato 
+en caso de incumplimiento grave. 
+ 
+15.6 Obligaciones de carácter medioambiental  
+ 
+El adjudicatario respetará en todo momento la legislación ambiental aplicable en todo aquello 
+que le pudiera afectar respecto de la prestación contratada. En ningún caso las 
+responsabilidades medioambientales que le correspondan al adjudicatario podrán generar a 
+TITSA un coste no previsto explícitamente en el contrato. 
+ 
+El adjudicatario deberá asegurar que todo el personal implicado en la ejecución del contrato 
+tiene la formación adecuada y están correctamente informados del trabajo a realizar, incluidas 
+las posibles soluciones incidentales. De igual forma, el adjudicatario contará con las licencias y 
+autorizaciones administrativas pertinentes de carácter ambiental que actualmente sean 
+precisas o que pudieran resultar necesarios en un futuro para la prestación objeto de este 
+contrato. Asimismo, la gestión de los residuos generados durante la realización de los trabajos, 
+deberá llevarse a cabo conforme a la normativa medioambiental que resulte de aplicación en 
+cada caso. 
+ 
+
+--- página 22 ---
+  
+ 
+ 
+22 
+Además, adoptará las medidas oportunas para el estricto cumplimiento de la legislación 
+medioambiental vigente que sea de aplicación. 
+ 
+15.7 Responsabilidad civil 
+ 
+El adjudicatario deberá mantener durante la vigencia del contrato una póliza de seguro 
+responsabilidad civil contratada con una entidad aseguradora legalmente autorizada y que 
+garantice la cobertura de los daños y perjuicios que pudieran causarse como consecuencia 
+directa o indirecta de las operaciones que requiera la ejecución del contrato. En todo caso, la 
+suma asegurada ha de ser por cuantía suficiente para cubrir el nacimiento a cargo del 
+adjudicatario de la obligación de indemnizar a TITSA o a cualquier otro tercero de los daños y 
+perjuicios causados por hechos derivados de los servicios o trabajos objeto del contrato. 
+ 
+En caso de siniestro, cualquier diferencia que surja en el pago de las indemnizaciones, ya sea por 
+aplicación de franquicias, u otro tipo de descubierto en los seguros contratados, deberán ser 
+soportados por el adjudicatario. 
+ 
+Cuando se produzcan daños imputables al adjudicatario y no cubiertos por las pólizas 
+contratadas, deberán repararse a su cuenta. 
+ 
+15.8 Obligaciones tributarias 
+ 
+El adjudicatario se compromete al estricto cumplimiento de sus obligaciones tributarias, 
+conociendo también su obligación de velar por el cumplimiento en esta materia por parte de las 
+empresas subcontratistas que bajo su responsabilidad en su caso intervengan o pudieren 
+intervenir en el contrato.  
+ 
+15.9 Condiciones especiales de ejecución 
+ 
+◼ Condiciones especiales de ejecución de carácter social: 
+ 
+a) Pagos a subcontratistas o proveedores. 
+ 
+En aplicación de lo dispuesto en el art. 216 de la LCSP, los contratistas están obligados al 
+cumplimiento de los plazos de pago que han de hacer a los subcontratistas o suministradores 
+que participen en la ejecución del contrato.  
+ 
+b) Contratación de personal en situación legal de desempleo 
+ 
+En caso de que la entidad adjudicataria necesite contratar personal para la ejecución de la 
+prestación, ya sea al inicio o bien durante la vigencia del contrato, se obliga a hacerlo entre 
+personas inscritas como demandantes de empleo, y con al menos seis meses de antigüedad a la 
+fecha efectiva de contratación. Excepcionalmente, se podrá contratar a otro personal cuando se 
+
+--- página 23 ---
+  
+ 
+ 
+23 
+acredite que los puestos que se precisan han sido ofertados, pero no cubiertos por personas 
+inscritas como demandantes de empleo y con la antigüedad mínima exigida. 
+ 
+c) Lenguaje inclusivo 
+ 
+En toda la documentación, publicidad, imagen o materiales que deban aportar las empresas 
+licitadoras o que sean necesarios para la ejecución del contrato, deberá hacerse un uso no 
+sexista del lenguaje, evitar cualquier imagen discriminatoria de las mujeres o estereotipos 
+sexistas, y fomentar con valores de igualdad la presencia equilibrada, la diversidad y la 
+corresponsabilidad. 
+ 
+d) Cumplimiento del Plan de Igualdad 
+ 
+Durante toda la ejecución del contrato, la empresa adjudicataria, cuando resulte obligada a 
+disponer de un plan de igualdad conforme al artículo 45 de la Ley Orgánica 3/2007, de 22 de 
+marzo, para la igualdad efectiva entre mujeres y hombres, deberá mantenerlo vigente, 
+debidamente inscrito en el registro laboral correspondiente y garantizar la aplicación efectiva 
+de las medidas que afecten al personal adscrito a los servicios asociados a la prestación. En 
+particular, deberá observar las medidas relativas a selección y contratación, promoción, 
+formación, condiciones de trabajo, ejercicio corresponsable de los derechos de conciliación, 
+infrarrepresentación femenina, retribuciones y prevención del acoso sexual y por razón de sexo. 
+ 
+Cualquier circunstancia sobrevenida que afecte a la vigencia o inscripción del Plan de Igualdad 
+deberá comunicarse a TITSA en el plazo máximo de diez días hábiles desde que se produzca. 
+Cuando la empresa adjudicataria no pudiera conocerla en ese momento, el plazo se computará 
+desde la fecha en que tenga conocimiento efectivo de ella. 
+ 
+◼ Condiciones especiales de ejecución de carácter medioambiental: 
+ 
+a) Digitalización.  
+ 
+Con el fin de disminuir el gasto innecesario de recursos y colaborar con la conservación del 
+medio ambiente, todos los trabajos o información a entregar por el adjudicatario durante 
+cualquier fase del contrato, se hará mediante formato electrónico, evitando el uso de papel. 
+Cuando por cualquier razón fuere imprescindible el uso de “soporte documental (papel)”, se 
+deberá tratar de impresiones a doble cara, en papel reciclado (libre de cloro) y en blanco y negro, 
+procurando además reducir el número de páginas, empleando caracteres de tamaño apropiado 
+de letra y reduciendo los márgenes de forma que siendo perfectamente legible, se consiga un 
+uso eficiente del papel. 
+ 
+ 
+ 
+
+--- página 24 ---
+  
+ 
+ 
+24 
+◼ Acreditación de las condiciones especiales de ejecución: 
+A efectos de la acreditación y seguimiento del cumplimiento de las condiciones especiales de 
+ejecución: 
+Condiciones de carácter social: El contratista deberá presentar, cuando proceda, y con carácter 
+previo a la recepción del suministro la siguiente documentación: 
+- Informe sobre los plazos de pago de las facturas emitidas por los subcontratistas que, 
+en su caso, bajo dicho régimen ejecuten algunas prestaciones relacionadas con el 
+contrato adjudicado. 
+- Declaración responsable en la que se indiquen, en su caso, las nuevas contrataciones de 
+trabajadores motivadas por la ejecución de las prestaciones, señalando el tipo de 
+contrato, categoría, jornada y si el trabajador se hallaba con anterioridad en situación 
+de desempleo. 
+ 
+- Lenguaje inclusivo, comprobación automática a partir del contenido de los textos y 
+material entregado por razón de la ejecución del contrato. 
+ 
+- Plan de Igualdad: cuando resulte legalmente exigible, el contratista deberá aportar, en 
+el plazo de un mes desde la formalización del contrato, el justificante de inscripción del 
+plan de igualdad en el registro laboral correspondiente y una declaración responsable 
+sobre su vigencia y aplicación efectiva al personal adscrito al servicio. TITSA podrá 
+solicitar el último informe de seguimiento o evaluación del plan, o documentación 
+equivalente, cuando resulte necesario para comprobar el cumplimiento de esta 
+condición. 
+Condiciones de carácter medioambiental: El contratista deberá presentar, cuando proceda, y 
+con carácter previo a la recepción del suministro la siguiente documentación: 
+- Informe en el que se contenga el número de comunicaciones que -en su caso- y por 
+razón del contrato haya realizado en “soporte documental”, debiendo incorporar los 
+motivos por los que las comunicaciones no pudieron realizarse telemáticamente.  
+Las anteriores obligaciones deberán ser cumplidas por el contratista sin resultar necesaria la 
+intimación previa por parte del responsable del contrato designado por TITSA, quien, en todo 
+caso, será el responsable de verificar el cumplimiento de aquellas y de su debida recepción en 
+plazo y forma. En caso de no atenderse por el contratista este tipo de obligaciones, el 
+responsable del contrato estará facultado para requerir el cumplimiento, debiendo apercibir de 
+la posible penalización en caso de mantenerse el incumplimiento. 
+Todas las condiciones especiales de ejecución que formen parte del contrato serán exigidas 
+igualmente a todos los subcontratistas que participen de la ejecución del mismo y su 
+incumplimiento estará sujeto a penalización. 
+ 
+
+--- página 25 ---
+  
+ 
+ 
+25 
+16. FACTURACIÓN Y PAGO DEL PRECIO 
+ 
+A los efectos del pago, el adjudicatario emitirá una única factura donde se deberá desglosar y 
+detallar todos los conceptos y, previa conformidad de TITSA, será abonada en el plazo de 30 
+días, mediante transferencia bancaria. 
+La factura presentada al cobro habrá de ajustarse a lo establecido en el Real Decreto 1619/2012, 
+de 30 de noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones 
+de facturación, debiendo, además:  
+ 
+- Incluir la referencia del contrato.  
+ 
+- Desglosar los conceptos de facturación con el máximo nivel de detalle indicando el 
+suministro del equipamiento y los trabajos de configuración, instalación y pruebas  
+ 
+- Acompañar copia de los albaranes, recibí o documento que pruebe la realización del 
+Servicio.  
+ 
+TITSA podrá solicitar en cualquier momento documentos o aclaraciones adicionales a los 
+incluidos en los apartados anteriores.  
+ 
+Las facturas deberán ser entregadas a TITSA dentro de los diez (10) primeros días del mes 
+siguiente al de la facturación. La presentación fuera de dicho plazo podrá afectar a la tramitación 
+ordinaria de las facturas y, en consecuencia, no permitirá garantizar el cumplimiento por parte 
+de TITSA de los plazos de pago establecidos.  
+Las facturas deberán remitirse a la dirección de correo: 
+recepcionfacturasproveedores@titsa.com, y además, si se le requiere, a la dirección de correo 
+del área responsable del contrato que se designe.  
+ 
+ 
+17. REVISIÓN DE PRECIOS 
+ 
+No se contempla revisión del precio que resulte de la adjudicación, manteniéndose fijo durante 
+toda la vigencia del contrato. 
+ 
+ 
+18. PENALIZACIONES 
+ 
+El adjudicatario queda obligado al cumplimiento en tiempo y forma de todas las obligaciones que 
+conlleva el contrato. Cualquier tipo de incumplimiento en las obligaciones del adjudicatario, podrá 
+dar lugar a la aplicación de penalizaciones, o bien a la resolución unilateral del contrato, en los casos 
+de incumplimientos graves. 
+ 
+
+--- página 26 ---
+  
+ 
+ 
+26 
+◼ Demora en la entrega del suministro 
+ 
+Cuando el adjudicatario, por causas imputables al mismo, incurra en demora respecto del plazo 
+de entrega (suministro y montaje) máximo establecido, de 90 días, TITSA podrá aplicar una 
+penalización de 10 euros/día y unidad pendiente de entrega. 
+ 
+En caso de incumplimiento grave y reiterado (más de 20 días), TITSA estará facultada para 
+resolver el contrato, sin perjuicio de la reclamación por los daños y perjuicios causados. 
+ 
+◼ Incumplimiento de las obligaciones del contrato 
+ 
+El adjudicatario queda obligado al cumplimiento en tiempo y forma de todas las obligaciones 
+que conlleva el contrato. Cualquier tipo de incumplimiento en las obligaciones del adjudicatario, 
+podrá dar lugar a la aplicación de una penalización que podría alcanzar el 10% del precio de 
+adjudicación del contrato, impuesto excluido, en función de la gravedad del incumplimiento, no 
+pudiendo superar el total de las mismas el 50% del precio del contrato.  
+ 
+Asimismo, el incumplimiento de una obligación contractual, calificada con el carácter de 
+esencial, podrá dar lugar a la resolución unilateral del contrato en virtud de lo estipulado en el 
+art. 211.1 f), apartado segundo de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público. 
+ 
+En particular, se considerarán incumplimientos graves la no adscripción al contrato de los 
+medios suficientes para la ejecución de las prestaciones, la demora injustificada en los tiempos 
+de respuesta establecidos en el Pliego Técnico o la evidente falta de control y organización 
+durante la ejecución de las prestaciones o en la calidad del resultado del trabajo. 
+ 
+◼ Condiciones especiales de ejecución  
+ 
+El incumplimiento de las condiciones fijadas en este Pliego como "condiciones especiales de 
+ejecución" (cláusula 15.9), facultará a TITSA para imponer una penalización de hasta un máximo 
+del 10% del precio del contrato. Cuando este tipo de incumplimiento sea reiterativo, supondrá 
+causa suficiente de resolución del contrato. 
+ 
+◼ Incumplimiento de las obligaciones relativas al Plan de Igualdad 
+Cuando resulte legalmente exigible, el incumplimiento de la obligación de mantener vigente e 
+inscrito el Plan de Igualdad, o la falta acreditada de aplicación efectiva de sus medidas al 
+personal adscrito al contrato, podrá ser penalizado con una cuantía de hasta el 10 % del precio 
+de adjudicación del contrato, IGIC excluido. 
+La reiteración del incumplimiento tendrá la consideración de circunstancia agravante a efectos 
+de determinar la cuantía de la penalización, sin que cada penalización individual pueda superar 
+
+--- página 27 ---
+  
+ 
+ 
+27 
+el 10 % del precio de adjudicación del contrato, IGIC excluido, ni el conjunto de las penalizaciones 
+impuestas durante su ejecución exceder del 50 % de dicho precio. 
+La falta de aportación de la documentación acreditativa dentro del plazo establecido o, en su 
+caso, dentro de los diez días hábiles siguientes al requerimiento de TITSA, dará lugar a una 
+penalización de 50,00 euros por cada día hábil de retraso, con un máximo de 1.000,00 euros por 
+requerimiento. 
+ 
+La penalización se graduará atendiendo a la gravedad y duración del incumplimiento, al número 
+de personas trabajadoras afectadas y a la adopción de medidas correctoras. No procederá 
+imponer simultáneamente, por los mismos hechos, la penalización genérica prevista para el 
+incumplimiento de las condiciones especiales de ejecución. 
+ 
+◼ Condiciones salariales 
+ 
+El incumplimiento o los retrasos reiterados en el pago de los salarios o la aplicación de 
+condiciones salariales inferiores derivadas de los convenios colectivos que sea grave y dolosa, 
+dará lugar a la imposición de una penalización que podrá alcanzar el 10% del precio del contrato. 
+Asimismo, dicho incumplimiento podrá dar lugar a la resolución del contrato conforme a lo 
+previsto en el artículo 211.1.i) de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público. 
+ 
+◼ Subcontratación 
+ 
+Cuando el contratista principal fuere autorizado a subcontratar parte de los trabajos, el 
+incumplimiento de las condiciones de subcontratación previstas en este Pliego, así como de 
+aquellas otras que pudieran exigir las normas vigentes en materia de subcontratación, facultará 
+a TITSA para imponer una penalización de hasta un máximo del 50% del precio de las partidas 
+subcontratadas o bien optar por la resolución del contrato por incumplimiento. 
+ 
+◼ Incumplimientos en materia de coordinación de actividades empresariales (CAE): 
+El adjudicatario, mediante la firma del contrato, declara y asume expresamente que cumple con 
+todas las obligaciones vigentes en materia de prevención de riesgos laborales y de coordinación 
+de actividades empresariales. 
+Cuando el adjudicatario no aporte la documentación preceptiva que permita verificar el 
+cumplimiento efectivo de estas obligaciones, TITSA podrá imponer la penalización de 50 euros 
+por día de incumplimiento, sin perjuicio de las demás responsabilidades que resulten exigibles. 
+Asimismo, TITSA se reserva expresamente la facultad de ordenar la suspensión inmediata de 
+la prestación, o su cese, hasta que el adjudicatario acredite íntegramente la documentación 
+requerida a través de la plataforma habilitada a tal efecto. 
+
+--- página 28 ---
+  
+ 
+ 
+28 
+De igual modo, en caso de persistencia en el incumplimiento, TITSA podrá resolver el contrato, 
+con los efectos previstos en el artículo 213 de la Ley 9/2017. 
+◼ Aplicación de penalizaciones y resolución contractual por incumplimiento 
+ 
+Las penalizaciones y resoluciones contractuales se impondrán y/o acordarán siempre previa 
+audiencia del contratista, concediendo a los efectos un plazo de 5 días hábiles para que alegue 
+lo que estime oportuno.  
+ 
+Como regla general, las penalizaciones se harán efectivas mediante su deducción en el abono 
+de las facturas pendientes.  
+ 
+La aplicación y pago de las penalizaciones no eximen al adjudicatario de cumplir con sus 
+obligaciones y no excluye la indemnización a la que TITSA pueda tener derecho por daños y 
+perjuicios causados por el incumplimiento. 
+ 
+ 
+19. MODIFICACIONES 
+ 
+◼ No se prevén modificaciones para el contrato. 
+ 
+◼ Modificaciones imprevistas.- A los efectos de cualquier modificación que de forma 
+sobrevenida se presente en el contrato, se estará a lo dispuesto en el art. 205 de la Ley 
+9/2017, de Contratos del Sector Público. 
+ 
+En caso de plantearse una modificación del contrato, no tendrá efectos ninguna 
+actuación que en su caso el contratista pudiera llevar a cabo sin haber existido 
+anteriormente el preceptivo informe sobre la necesidad de la modificación y alcance 
+de la misma que habrá de emitirse por el responsable del contrato, el informe jurídico 
+correspondiente que en su caso de viabilidad a la modificación planteada, la 
+aprobación de la modificación por el órgano competente  y en su caso, la pertinente 
+formalización previa de la modificación mediante el correspondiente ANEXO o 
+documento que se elabore a tal fin.  
+ 
+ 
+20. SUBCONTRATACIÓN Y CESIÓN DEL CONTRATO 
+ 
+El adjudicatario solo podrá subcontratar parcialmente los trabajos contratados por TITSA y 
+siempre previa autorización expresa de esta última. En todo caso, la subcontratación no afectará 
+al régimen de responsabilidad del contratista principal sobre el cumplimiento íntegro de las 
+prestaciones que conlleva el contrato, respondiendo el adjudicatario siempre ante TITSA como 
+único responsable. 
+
+--- página 29 ---
+  
+ 
+ 
+29 
+ 
+Los derechos y obligaciones dimanantes del contrato no podrán ser cedidos por el adjudicatario 
+a un tercero, salvo autorización previa y por escrito de TITSA, y en todo caso dentro de los límites 
+y condiciones establecidos en la LCSP. 
+ 
+La contravención de estas cláusulas será causa suficiente de resolución de contrato, sin perjuicio 
+de la indemnización por daños y perjuicios que pudiera corresponder. 
+ 
+ 
+21. EXTINCIÓN Y RESOLUCIÓN DEL CONTRATO 
+ 
+Además de en los supuestos de cumplimiento, el contrato podrá extinguirse por resolución 
+anticipada.  
+ 
+El contrato podrá resolverse por la concurrencia de cualquiera de las causas previstas en el 
+ordenamiento jurídico por la que pueden resolverse los contratos privados, y en particular por 
+las siguientes: 
+ 
+- Acuerdo entre las partes. 
+- Extinción de la personalidad jurídica de la entidad que resulte adjudicataria. 
+- Incurrir el adjudicatario durante la vigencia del contrato en alguna de las prohibiciones de 
+contratar enumeradas en el art.71 de la LCSP. 
+- Incumplimiento grave de las obligaciones de las partes. 
+- La contravención de las normas sobre subcontratación y/o cesión del contrato. 
+- Por la concurrencia de cualesquiera otras causas de resolución expresamente regulada como 
+tal en el Pliego o en el contrato. 
+ 
+La resolución del contrato por incumplimiento imputable al adjudicatario, requerirá acuerdo del 
+órgano de contratación, previa audiencia del adjudicatario, sin perjuicio de las penalizaciones 
+que hayan podido imponerse y de la reclamación de daños y perjuicios que en su caso proceda 
+en concepto de indemnización. 
+ 
+La resolución por causa imputable al adjudicatario tendrá efectos desde la comunicación de 
+TITSA, que podrá realizar mediante carta, remisión por fax o buro fax en la que se indique la 
+decisión de resolver el contrato, causa y fecha del efecto de la resolución. El efecto ejecutivo de 
+la comunicación, lo será sin perjuicio de las acciones que asistan al adjudicatario para 
+impugnarla.  
+ 
+En caso de producirse la resolución del contrato por causa imputable a TITSA, se abonarán al 
+adjudicatario la totalidad de las prestaciones ejecutadas hasta la fecha. 

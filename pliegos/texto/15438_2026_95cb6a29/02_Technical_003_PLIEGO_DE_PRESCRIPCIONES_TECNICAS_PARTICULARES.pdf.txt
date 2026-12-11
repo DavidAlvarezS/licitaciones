@@ -1,0 +1,1465 @@
+
+
+--- página 1 ---
+ 
+Expediente nº.: 15438/2026
+Procedimiento: Contrataciones
+Asunto:  MANTENIMIENTO  INTEGRAL  DEL  SISTEMA  DE  CONTROL  DE 
+ACCESOS, PARQUE DE HARDWARE Y SOPORTE DE CUSTODIA LEGAL DE 
+DATOS HISTÓRICOS DE CONTROL HORARIO
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES 
+TÉCNICAS PARTICULARES (PPT)
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 37 
+
+--- página 2 ---
+CONTRATO  DE  SERVICIOS:  MANTENIMIENTO  INTEGRAL  DEL  SISTEMA  DE 
+CONTROL DE ACCESOS, PARQUE DE HARDWARE Y SOPORTE DE CUSTODIA LEGAL 
+DE DATOS HISTÓRICOS DEL AYUNTAMIENTO DE LAGUNA DE DUERO.
+PROCEDIMIENTO: ABIERTO SIMPLIFICADO ORDINARIO (artículos 159.1 a 159.5 
+de la LCSP)
+TRAMITACIÓN: ORDINARIA
+PERIODO  DE  EJECUCIÓN:  48  MESES  (DESDE  EL  01/01/2027  HASTA  EL 
+31/12/2030 O FECHA DE INICIO EFECTIVA TRAS FORMALIZACIÓN)
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 37 
+
+--- página 3 ---
+1. OBJETO DEL CONTRATO Y ÁMBITO FUNCIONAL
+1.1. Definición General del Objeto
+Constituye el objeto del presente contrato la prestación del servicio integral de 
+asistencia  técnica  especializada,  mantenimiento  correctivo,  preventivo  y 
+normativo del ecosistema municipal de control de accesos físicos y registro de 
+presencia del Ayuntamiento de Laguna de Duero, articulado en tres vertientes 
+operativas complementarias:
+1. Módulo  Activo:  Mantenimiento  continuado,  soporte  y  actualización 
+técnica del software de control de accesos (netAccess).
+2. Módulo  Pasivo:  Soporte  técnico  especializado  para  la  custodia  legal, 
+integridad estructural de la base de datos relacional (Microsoft SQL Server) 
+y extracción pericial de evidencia histórica del software preexistente de 
+registro de presencia (netTime), sobre licencias perpetuas on-premise de 
+titularidad municipal.
+3. Módulo  Hardware:  Mantenimiento  electromecánico  preventivo  y 
+correctivo, con reposición de piezas y mano de obra incluida, sobre la 
+totalidad  de  los  terminales  de  marcaje,  lectores  de  proximidad, 
+controladoras IP y pasillos motorizados/tornos de paso instalados en las 
+dependencias y recintos municipales.
+1.2. Fines Públicos y Objetivos del Servicio
+ Garantizar la continuidad operativa y la seguridad física de los accesos a 
+los  edificios  consistoriales  e  instalaciones  deportivas  y  piscinas 
+municipales.
+ Dar cumplimiento estricto a la obligación legal de custodia documental 
+durante cuatro (4) años de los registros de jornada del personal laboral 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 37 
+
+--- página 4 ---
+(artículo 34.9 del Estatuto de los Trabajadores) y atender a las facultades 
+de  comprobación  horaria,  disciplinaria  y  contable  sobre  el  personal 
+funcionario (TREBEP, Ley 7/1985 y Ley 7/1988 del Tribunal de Cuentas).
+ Suministrar  soporte  técnico  pericial  para  la  emisión  de  informes 
+certificados requeridos por la Inspección de Trabajo y Seguridad Social 
+(ITSS) u órganos jurisdiccionales.
+ Preservar  y  amortizar  las  inversiones  en  equipamiento  físico  mediante 
+revisiones sistemáticas anuales.
+ Garantizar  el  cumplimiento  del  Esquema  Nacional  de  Seguridad  (Real 
+Decreto  311/2022)  y  la  normativa  de  protección  de  datos  personales 
+(RGPD y LOPDGDD).
+2.  CRITERIOS  DE  SOLVENCIA  ECONÓMICA,  FINANCIERA,  TÉCNICA  E 
+INSCRIPCIÓN EN ROLECE (ARTS. 87, 90 Y 159.4 LCSP)
+2.1. Solvencia Económica y Financiera (artículo 87 de la LCSP)
+La solvencia económica y financiera del empresario se acreditará indistintamente 
+por alguno de los siguientes medios:
+ Volumen anual de negocios (artículo 87.1.a de la LCSP): Referido al 
+mejor ejercicio dentro de los tres últimos disponibles en función de las 
+fechas  de constitución  o  de  inicio  de  actividades  del empresario  y  de 
+presentación de las ofertas. Al ser un contrato de duración plurianual (4 
+años), el volumen anual de negocios exigido será de al menos una vez y 
+media el valor anual medio del contrato, fijándose en 11.466,95 euros.
+2.2. Solvencia Técnica o Profesional (artículo 90 de la LCSP)
+La solvencia técnica del empresario se acreditará mediante:
+ Una relación de los principales servicios o trabajos realizados de igual o 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 37 
+
+--- página 5 ---
+similar naturaleza que los que constituyen el objeto del contrato (códigos 
+CPV 72267000-1, 50324100-3 o 42961100-1) en el curso de como máximo 
+los tres últimos años, indicando importe, fecha y destinatario, público o 
+privado.
+ Criterio de correspondencia: Se atenderá a los tres primeros dígitos de 
+los respectivos códigos de la CPV.
+ Umbral mínimo acumulado: El importe anual acumulado en el año de 
+mayor ejecución dentro del trienio será de al menos el 70 por ciento de la 
+anualidad media del contrato, cifrado en 5.351,24 euros.
+ Acreditación  documental:  Certificados  expedidos  o  visados  por  el 
+órgano  competente  cuando  el  destinatario  sea  una  entidad  del  sector 
+público,  o  declaración  del  empresario  acompañada  de  documentos 
+justificativos  cuando  el  destinatario  sea  privado  (artículo  90.1.a  de  la 
+LCSP).
+2.3.  Inscripción  Preceptiva  en  el  Registro  Oficial  (ROLECE)  (artículo 
+159.4.a de la LCSP)
+De conformidad con el artículo 159.4.a) de la LCSP, todos los licitadores que 
+concurran  al  presente  procedimiento  abierto  simplificado  deberán  estar 
+obligatoriamente  inscritos  en  el  Registro  Oficial  de  Licitadores  y  Empresas 
+Clasificadas del Sector Público (ROLECE) o en el registro oficial equivalente de la 
+Comunidad Autónoma de Castilla y León en la fecha final de presentación de 
+ofertas.  La  acreditación  de  la  solvencia  y  la  ausencia  de  prohibiciones  de 
+contratar  se  verificará  de  oficio  por  el  órgano  de  contratación  respecto  del 
+licitador que formule la mejor oferta económica a través del ROLECE.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 37 
+
+--- página 6 ---
+3.  CRITERIOS  DE  ADJUDICACIÓN:  CRITERIO  ÚNICO  ECONÓMICO 
+MEDIANTE FÓRMULA (ARTS. 145.3.g Y 159.1.b159.1.b LCSP)
+3.1.  Justificación  de  Criterio  Único  y  Tramitación  en  Sobre  Único 
+(artículos 145.3.g y 159.4.d de la LCSP)
+Al  amparo  del  artículo  159.1.b)  de  la  LCSP,  en  el  procedimiento  abierto 
+simplificado no existen criterios de juicio de valor que superen el 25% del total. 
+En el presente caso, la ponderación de juicios de valor es del 0%, evaluándose la 
+totalidad de la oferta mediante fórmula matemática objetiva.
+Asimismo, en virtud del artículo 145.3.g) primer párrafo de la LCSP, se justifica la 
+adjudicación  a  criterio  único  de  precio  al  concurrir  de  forma  cumulativa  los 
+presupuestos legales:
+1. Definición técnica cerrada y estandarizada: Las prestaciones consisten en el 
+mantenimiento  integral  de  hardware  periférico  y  pasillos  motorizados 
+preexistentes y en el soporte correctivo de licencias privativas en explotación y 
+custodia histórica, cuyas características técnicas, protocolos, niveles de servicio 
+(SLA) y parque inventariado quedan totalmente tasados en el PPT sin margen a 
+variantes.
+2. Inalterabilidad del servicio: No es posible admitir variación alguna en los plazos 
+de ejecución ni en las condiciones de prestación del servicio, garantizándose la 
+calidad técnica como condición mínima y excluyente de admisión.
+3.  Innecesariedad  de  distorsiones  cualitativas:  Al  quedar  los  requerimientos 
+técnicos y de seguridad asegurados mediante especificaciones de mínimos, el 
+precio constituye el único factor  determinante para la selección de la oferta 
+económicamente más ventajosa.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 37 
+
+--- página 7 ---
+3.2. Ponderación del Criterio Económico (100 Puntos)
+La adjudicación recaerá en el licitador que presente la mejor oferta económica 
+evaluada con arreglo a la siguiente fórmula de proporcionalidad inversa:
+Pi = (Omín / Oi) x Pmax
+Donde:
+ Pi: Puntuación asignada a la oferta económica evaluada.
+ Pmax: Puntuación máxima asignable al criterio económico (100 puntos).
+ Omín: Importe de la oferta económica admitida más baja (mejor oferta 
+económica).
+ Oi: Importe de la oferta económica del licitador que se valora.
+3.3. Tratamiento de Ofertas Anormales o Desproporcionadas (artículo 
+149 de la LCSP)
+La  identificación  y  tramitación  de  las  ofertas  incursas  en  presunción  de 
+anormalidad o temeridad se regirá por lo dispuesto en el artículo 149 de la LCSP 
+y en el artículo 85 del Real Decreto 1098/2001 (RGLCAP).
+4.  OBLIGACIONES  ESENCIALES  DE  EJECUCIÓN  Y  ACCESO  A  SOPORTE 
+OFICIAL
+4.1. Disponibilidad de Soporte Oficial y Acceso a Canales del Fabricante
+En  cumplimiento  de  los  principios  de  libre  concurrencia  y  no  discriminación 
+(artículo  1  de  la  LCSP),  la  licitación  está  abierta  a  cualquier  empresa 
+especializada. No obstante, al constituir una obligación técnica de ejecución, el 
+adjudicatario será el único responsable de disponer de los acuerdos, licencias o 
+canales  de  soporte  requeridos  con  el  fabricante  (SPEC)  para  garantizar  el 
+suministro  legítimo  de  parches  de  software  oficiales,  firmware  y  asistencia 
+técnica de tercer nivel.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 37 
+
+--- página 8 ---
+El Ayuntamiento de Laguna de Duero no asumirá ningún sobrecoste derivado de 
+las relaciones comerciales  entre el adjudicatario  y el fabricante, debiendo  el 
+contratista  garantizar  en  todo  momento  la  compatibilidad,  autenticidad  e 
+idoneidad técnica de las intervenciones.
+5.  VALOR  ESTIMADO  DEL  CONTRATO,  PRESUPUESTO  BASE  DE 
+LICITACIÓN, CON LA INDICACIÓN DE TODOS LOS CONCEPTOS QUE LO 
+INTEGRAN,  INCLUYENDO  SIEMPRE  LOS  COSTES  LABORALES  QUE  LO 
+JUSTIFIQUEN Y JUSTIFICACIÓN DE PRECIOS DE MERCADO
+5.1. VALOR ESTIMADO
+El Valor Estimado del contrato (VEC), calculated conforme al artículo 101 de la 
+LCSP para la duración inicial íntegra de cuatro (4) años (48 meses), sin previsión 
+de prórrogas contractuales ni modificaciones previstas, asciende a la cantidad de 
+30.578,51 euros (excluido el Impuesto sobre el Valor Añadido). 
+Dicha  cuantía  es inferior  al umbral legal de regulación  armonizada  (215.000 
+euros), habilitando plenamente el procedimiento abierto simplificado ordinario 
+(artículo  159.1.a  de  la  LCSP)   conforme  al  artículo  101  de  la  LCSP  para  la 
+duración inicial íntegra de cuatro (4) años (48 meses), sin previsión de prórrogas 
+contractuales ni modificaciones previstas, asciende a la cantidad de 30.578,51 
+euros (excluido el Impuesto sobre el Valor Añadido). Al ser inferior a 215.000 
+euros, se sitúa plenamente dentro del ámbito de aplicación del procedimiento 
+abierto simplificado ordinario (artículo 159.1.a de la LCSP).
+5.2. REVISIÓN DE PRECIOS
+De conformidad con lo dispuesto en el artículo 103 de la LCSP y la Ley 2/2015, de 
+30 de marzo,  de desindexación  de la economía española,  no procederá la 
+revisión periódica ni predeterminada de precios durante la vigencia del 
+contrato,  al tratarse de un contrato  de servicios en el que no concurren los 
+presupuestos legales ni periodo de amortización de inversiones que justifiquen 
+dicha revisión.
+5.3. PRESUPUESTO BASE DE LICITACIÓN
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 37 
+
+--- página 9 ---
+El Presupuesto Base de Licitación (PBL) ha sido determinado con arreglo a los 
+precios  de  mercado  actuales  (artículo  100.2  de  la  LCSP),  desglosando 
+minuciosamente  los  costes  directos  (con  desglose  de  los  costes  salariales 
+derivados del convenio colectivo sectorial aplicable), costes indirectos, gastos 
+generales y beneficio industrial:
+CONCEPTO DE COSTE (PERIODO TOTAL 4 AÑOS: 2027-
+2030)
+IMPORTE 
+(€)
+1. COSTES DIRECTOS TOTALES
+25.696,2
+3 €
+- Mano de obra y personal técnico especializado
+14.800,00 
+€
+*  Técnico  de  sistemas  Nivel  2/3  (soporte  remoto,  SQL): 
+(8.400,00 €)
+*  Técnico  de  campo  (mantenimiento  presencial,  tornos): 
+(6.400,00 €)
+- Repuestos mecánicos/electrónicos y piezas de desgaste 4.896,23 €
+- Soporte Nivel 3 y parches correctivos del fabricante 6.000,00 €
+2.  GASTOS  GENERALES  DE  ESTRUCTURA  (13%  sobre 
+Costes Directos)
+3.340,51 
+€
+3. BENEFICIO INDUSTRIAL (6% sobre Costes Directos)
+1.541,77 
+€
+PRESUPUESTO BASE DE LICITACIÓN (SIN IVA) / VALOR 
+ESTIMADO
+30.578,5
+1 €
+IMPUESTO SOBRE EL VALOR AÑADIDO (IVA 21%)
+6.421,49 
+€
+PRESUPUESTO MÁXIMO DE LICITACIÓN (IVA INCLUIDO) 37.000,0
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 37 
+
+--- página 10 ---
+CONCEPTO DE COSTE (PERIODO TOTAL 4 AÑOS: 2027-
+2030)
+IMPORTE 
+(€)
+0 €
+5.4.  DURACIÓN  DEL  CONTRATO  Y  FORMALIZACIÓN  (ARTS.  29  Y  153 
+LCSP)
+El plazo de duración del contrato será de cuarenta y ocho (48) meses, a contar 
+desde el 1 de enero de 2027 o, en el supuesto de que la formalización del 
+documento contractual se produzca con posterioridad a dicha fecha, desde el día 
+siguiente a la fecha de su formalización en documento administrativo (artículo 
+153 de la LCSP), sin que quepa prórroga contractual expresa ni tácita, sin que 
+quepa prórroga contractual expresa ni tácita. 
+El cómputo del plazo de ejecución finalizará a los 48 meses exactos desde su 
+inicio efectivo. Si como consecuencia de la fecha de formalización la finalización 
+del servicio se desplazase al ejercicio 2031, el contratista continuará prestando el 
+servicio  bajo  idénticas  condiciones  técnicas  y  precio  unitario  mensual  hasta 
+completar los 48 meses contratados, procediéndose al reajuste correlativo de las 
+anualidades presupuestarias en los términos fijados en el apartado 5.9 de este 
+pliego.
+5.5. FACTURACIÓN
+1. La facturación  del servicio será anual y a año vencido, conforme a la 
+efectiva prestación de los servicios y la emisión del preceptivo informe de 
+conformidad técnica emitido por el Responsable del Contrato  (artículos 
+198 y 210 de la LCSP).
+2. La  facturación  se  realizará  mediante  factura  detallada  dirigida  al 
+AYUNTAMIENTO a través del sistema FACe (https://face.gob.es/es), Punto 
+General de Entrada de Facturas Electrónicas, preferentemente antes del 
+15 de diciembre de cada ejercicio presupuestario anual (2027, 2028, 2029 
+y 2030).
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 37 
+
+--- página 11 ---
+3. Datos fiscales y codificación registral obligatoria para la facturación:
+ Ente Receptor: AYUNTAMIENTO DE LAGUNA DE DUERO
+ Código DIR3: L01470761
+ CIF: P4707700C
+5.6. PENALIZACIONES
+El  régimen  de  penalidades  por  demora  en  los  plazos  de  respuesta  o 
+cumplimiento defectuoso se regirá por lo dispuesto con carácter general en los 
+artículos 192 a 195 de la LCSP y por las cláusulas que a tal efecto establezca el 
+Pliego de Cláusulas Administrativas Particulares (PCAP), aplicándose deducciones 
+económicas progresivas ante el incumplimiento injustificado de los Acuerdos de 
+Nivel de Servicio (SLA) fijados en este pliego.
+5.7. PRECIOS DE MERCADO
+Se considera ajustado a los precios del mercado, en virtud de los antecedentes y 
+tras ajustar la justificación del objeto del contrato que sobre este contrato se han 
+producido y con arreglo a la partida presupuestaria correspondiente.
+El valor estimado del contrato se calcula conforme a lo previsto en el artículo 101 
+de la Ley de Contratos del Sector Público y ha sido tenido en cuenta para elegir el 
+procedimiento de licitación aplicable a este contrato y la publicidad a la que va a 
+someterse.
+El precio del contrato será el que resulte de la adjudicación de este y deberá 
+indicar como partida independiente el IVA.
+El cálculo del presupuesto incluye los factores de valoración y gastos que, según 
+los  documentos  contractuales  y  la  legislación  vigente  son  de  cuenta  del 
+adjudicatario, así como los tributos de cualquier índole.
+Las proposiciones que se presenten superando el presupuesto base de licitación 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 37 
+
+--- página 12 ---
+serán automáticamente desechadas.
+5.8. INSUFICIENCIA DE MEDIOS
+De conformidad con lo dispuesto en el artículo 116.4.f de la Ley 9/2017 (LCSP), 
+se justifica la necesidad de contratar externamente la prestación del servicio 
+ante la manifiesta insuficiencia, indisponibilidad y falta de adecuación de los 
+medios materiales y personales del Ayuntamiento de Laguna de Duero:
+ Carencia de personal especializado en electromecánica: La Unidad 
+Administrativa  de  Nuevas  Tecnologías  dispone  de  una  plantilla  técnica 
+dimensionada  estrictamente  para  la  gestión  de  la  infraestructura 
+corporativa  de  red,  servidores,  ciberseguridad  y  soporte  a  puestos  de 
+usuario,  careciendo  de  técnicos  electromecánicos  para  acometer 
+reparaciones  de  precisión,  calibración  de  motores,  sustitución  de 
+cabezales y ajustes mecánicos en los pasillos motorizados y tornos de 
+paso de alta intensidad instalados en los edificios municipales y en las 
+piscinas.
+ Inexistencia  de  taller,  instrumentación  específica  y  stock  de 
+repuestos: El Ayuntamiento no dispone de laboratorio electrónico dotado 
+de  la  instrumentación  técnica  requerida  ni  del  acopio  de  placas 
+electrónicas  propietarias,  fuentes  de  alimentación  industriales  ni 
+componentes  homologados  por  el  fabricante  (SPEC)  necesarios  para 
+efectuar  diagnósticos  y  sustituciones  inmediatas  sin  interrumpir  los 
+accesos.
+ Limitaciones técnicas sobre software propietario: Las plataformas 
+netAccess  y netTime constituyen software  privativo cuyos derechos de 
+explotación y mantenimiento de código fuente corresponden al fabricante, 
+resultando inviable para el personal municipal la compilación de versiones 
+correctivas o la resolución de fallos estructurales de software.
+ Garantía  de  continuidad  operativa: La  asunción  interna  de  estas 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 37 
+
+--- página 13 ---
+labores desbordaría la capacidad operativa de la unidad técnica municipal, 
+comprometiendo  el  correcto  funcionamiento  de  las  funciones  públicas 
+asignadas a Nuevas Tecnologías. Por consiguiente, la contratación externa 
+resulta  imprescindible  para  garantizar  la  seguridad  física  y  el  control 
+horario con los estándares de disponibilidad exigidos.
+5.9. EXISTENCIA DE CRÉDITO, COMPROMISO PLURIANUAL Y REAJUSTE DE 
+ANUALIDADES
+El gasto total derivado del contrato asciende a 30.578,51 euros (base imponible) 
+más 6.421,49 euros (21% IVA), totalizando un Presupuesto Máximo de Licitación 
+de 37.000,00 euros, con un coste mensual cerrado y uniforme de 770,83 euros 
+(IVA incluido) desglosado en:
+ Cuota mensual Mantenimiento Software (Aplicación 9205.20600): 
+431,97 €/mes (IVA incluido).
+ Cuota  mensual  Mantenimiento  Hardware  (Aplicación  9205.216): 
+338,86 €/mes (IVA incluido).
+Dado que la ejecución del presente contrato abarca un periodo de cuatro (4) 
+anualidades (2027 a 2030), la tramitación del expediente requerirá el preceptivo 
+compromiso de consignación presupuestaria plurianual con arreglo a lo dispuesto 
+en el artículo 174 del Real Decreto Legislativo 2/2004 (TRLRHL), así como las 
+Bases de Ejecución del Presupuesto Municipal del Ayuntamiento de Laguna de 
+Duero.
+Dado que la ejecución del presente contrato abarca un periodo de cuatro (4) 
+anualidades (2027 a 2030), la tramitación del expediente requerirá el preceptivo 
+compromiso de consignación presupuestaria plurianual con arreglo a lo dispuesto 
+en el artículo 174 del Real Decreto Legislativo 2/2004 (TRLRHL), así como las 
+Bases de Ejecución del Presupuesto Municipal del Ayuntamiento de Laguna de 
+Duero.
+El  gasto  se  imputará  formalmente  con  cargo  a  las  siguientes  aplicaciones 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 37 
+
+--- página 14 ---
+presupuestarias diferenciadas según la naturaleza de la prestación:
+ Aplicación Presupuestaria 9205.20600 (Mantenimiento y soporte 
+de software): Destinada a cubrir el mantenimiento correctivo y soporte 
+técnico de netAccess y la custodia legal de netTime.
+ Aplicación  Presupuestaria  9205.216  (Mantenimiento  y 
+conservación  de  hardware): Destinada  a  cubrir  el  mantenimiento 
+preventivo, correctivo,  mano de obra, desplazamientos y reposición de 
+componentes del parque periférico y tornos motorizados.
+Desglose por Partidas Presupuestarias y Anualidades (IVA 21% 
+incluido):
+Anualid
+ad
+Aplicación 
+9205.20600 
+(Software)
+Aplicación  9205.216 
+(Hardware)
+Total 
+Anualidad 
+(IVA Inc.)
+2027
+4.284,00 € + 899,64 € 
+(IVA) = 5.183,64 €
+3.360,63 € + 705,73 € 
+(IVA) = 4.066,36 €
+9.250,00 €
+2028
+4.284,00 € + 899,64 € 
+(IVA) = 5.183,64 €
+3.360,63 € + 705,73 € 
+(IVA) = 4.066,36 €
+9.250,00 €
+2029
+4.284,00 € + 899,64 € 
+(IVA) = 5.183,64 €
+3.360,63 € + 705,73 € 
+(IVA) = 4.066,36 €
+9.250,00 €
+2030
+4.284,00 € + 899,64 € 
+(IVA) = 5.183,64 €
+3.360,63 € + 705,73 € 
+(IVA) = 4.066,36 €
+9.250,00 €
+TOTALE
+S
+17.136,00  €  + 
+3.598,56  €  = 
+20.734,56 €
+13.442,51  €  + 
+2.822,93  €  = 
+16.265,44 €
+37.000,00 €
+El Ayuntamiento de Laguna de Duero adquirirá el compromiso de habilitar los 
+créditos oportunos y suficientes en las aplicaciones presupuestarias 9205.20600 
+y 9205.216 en los presupuestos municipales de los ejercicios 2027, 2028, 2029 y 
+2030 para atender puntualmente a las obligaciones económicas dimanantes de 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 37 
+
+--- página 15 ---
+la adjudicación del contrato.
+Cláusula  de  reajuste  automático  de  anualidades  por  formalización 
+diferida:
+De conformidad con el artículo 96 del Real Decreto 1098/2001 (RGLCAP) y el 
+artículo  174  del  TRLRHL,  si  la  formalización  del  contrato  tuviese  lugar  con 
+posterioridad al 1 de enero de 2027, el órgano de contratación procederá en el 
+acto de adjudicación o formalización al reajuste automático de las anualidades 
+presupuestarias para acomodarlas a la fecha efectiva de inicio.
+El importe no dispuesto en el ejercicio 2027 se minorará de dicha anualidad y se 
+trasladará  proporcionalmente  al ejercicio presupuestario  2031 en las mismas 
+aplicaciones  presupuestarias  (9205.20600  y  9205.216),  manteniéndose 
+inalterados  el  precio  mensual,  el  número  total  de  48  mensualidades  y  el 
+presupuesto máximo de licitación de 37.000,00 euros.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 37 
+
+--- página 16 ---
+5.10. PLAZO DE GARANTÍA, GARANTÍA TÉCNICA Y DEVOLUCIÓN DE LA 
+GARANTÍA DEFINITIVA (ARTS. 110, 210, 312 Y 313 LCSP)
+1.  Garantía  Técnica  de  Reparaciones  y  Repuestos:  Toda  actuación  o 
+intervención técnica  realizada  por  el  adjudicatario,  tanto  sobre  el  parque  de 
+hardware  como  en  la  configuración,  parametrización  o  parches  de  software, 
+tendrá un periodo de garantía técnica de doce (12) meses a contar desde la 
+fecha de firma del parte de trabajo o acta de conformidad de la intervención. 
+Durante  dicho  periodo,  el  contratista  estará  obligado  a  subsanar  a  su  costa 
+cualquier deficiencia, error de montaje o desajuste, así como a sustituir cualquier 
+pieza defectuosa, garantizando la total operatividad del elemento afectado sin 
+coste adicional alguno para el Ayuntamiento.
+2. Plazo de Garantía Contractual General (Arts. 312 y 313 LCSP):  De 
+conformidad con lo dispuesto en el artículo 313 de la LCSP, se fija un plazo de 
+garantía general del contrato de doce (12) meses, a contar desde la fecha de 
+recepción formal y positiva de los servicios efectuada por la Administración tras 
+la finalización de los 48 meses de ejecución contractual (artículo 312 de la LCSP).
+Alcance de la garantía contractual: Este plazo de garantía general tiene por 
+objeto  exclusivo  responder  de  los  vicios  ocultos,  defectos  de  ejecución  o 
+desajustes derivados de los trabajos o configuraciones técnicas efectuadas por el 
+contratista durante la vigencia del contrato, así como de las piezas y repuestos 
+instalados  (artículo  313.2 de la LCSP). Queda expresamente aclarado  que el 
+plazo de garantía contractual no implica la prolongación de la prestación del 
+servicio de mantenimiento ordinario ni la cobertura gratuita de nuevas averías o 
+desgastes sobrevenidos con posterioridad a la expiración del plazo contractual 
+establecido.
+3. Devolución y Cancelación de la Garantía Definitiva (Art. 110 LCSP): 
+Cumplido  satisfactoriamente  el  contrato,  transcurrido  el  plazo  de  garantía 
+general de doce (12) meses si no resultasen responsabilidades que hayan de 
+ejercitarse sobre la garantía definitiva constituida.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 37 
+
+--- página 17 ---
+5.11. CÓDIGOS CPV (VOCABULARIO COMÚN DE CONTRATOS PÚBLICOS)
+ CPV Principal: 72267000-1 (Servicios de mantenimiento y reparación de 
+programas informáticos)
+ CPVs Secundarios:
+o 50324100-3 (Servicios de mantenimiento de equipos informáticos)
+o 42961100-1 (Sistema de control de accesos)
+5.12. JUSTIFICACIÓN DE LA NO DIVISIÓN EN LOTES
+De conformidad con lo dispuesto en el artículo 99.3.b de la Ley 9/2017 (LCSP), se 
+justifica la no división del contrato en lotes independientes por concurrir razones 
+técnicas imperativas de interoperabilidad y grave riesgo de menoscabo en la 
+ejecución del servicio:
+ La  plataforma  de  software  netAccess  gestiona  de  forma  unificada  la 
+parametrización  lógica,  sincronización  y  órdenes  electromecánicas  de 
+apertura de los terminales físicos y pasillos motorizados instalados en las 
+dependencias municipales y piscinas.
+ La escisión contractual entre el mantenedor del software y el mantenedor 
+del  hardware  provocaría  una  fragmentación  operativa  inasumible, 
+diluyendo las responsabilidades técnicas ante caídas de servicio, donde 
+cada proveedor tendería a imputar el fallo al otro (alegando defectos en el 
+cableado/firmware frente a errores de la aplicación lógica).
+ El  soporte  a  la  base  de  datos  histórica  de  netTime  comparte  motor 
+relacional y dependencias de infraestructura  con netAccess,  resultando 
+imprescindible un único responsable técnico que preserve la estabilidad de 
+la base de datos y la seguridad del entorno.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 37 
+
+--- página 18 ---
+5.13. AVERÍAS HARDWARE Y DISPONIBILIDAD DE REPUESTOS
+La empresa adjudicataria deberá garantizar, bajo su exclusiva responsabilidad, la 
+previsión  y  aprovisionamiento  continuo  de  cualquier  clase  de  repuestos, 
+componentes  mecánicos  y  placas  electrónicas  necesarias  para  la  resolución 
+diligente de averías. Se podrán sustituir las piezas originales u otros elementos o 
+componentes de otras marcas o fabricantes que sean plenamente compatibles, 
+certificados y de características técnicas similares o superiores, garantizando la 
+total interoperabilidad con el parque instalado y el estricto cumplimiento del 
+artículo 126.6 de la LCSP.
+5.14. GARANTÍA DEFINITIVA (ART. 107 LCSP)
+En  aplicación  del  régimen  general  del  procedimiento  abierto  simplificado 
+ordinario (arts. 159.1 a 159.5 LCSP), el licitador que hubiera presentado la mejor 
+oferta deberá constituir una garantía definitiva por importe del 5 por ciento del 
+precio final ofertado (excluido el IVA), a disposición del órgano de contratación, 
+de conformidad con lo previsto en el artículo 107 de la LCSP, en el plazo de siete 
+(7)  días  hábiles  fijado  en  el  artículo  159.4.f)  de  la  LCSPEn  el  procedimiento 
+abierto simplificado ordinario, el licitador que presente la oferta económicamente 
+más ventajosa deberá constituir a disposición del Ayuntamiento una garantía 
+definitiva  por  importe  equivalente  al  5  por  ciento  del  precio  final  ofertado, 
+excluido el Impuesto sobre el Valor Añadido, de conformidad con lo dispuesto en 
+el artículo 107 de la LCSP.
+5.15.  CONDICIONES  ESPECIALES  DE  EJECUCIÓN  DEL  CONTRATO 
+(ARTÍCULO 202 DE LA LCSP)
+De conformidad con lo dispuesto en el artículo 202 de la Ley 9/2017 (LCSP), se 
+establecen  las  siguientes  condiciones  especiales  de  ejecución  de  obligado 
+cumplimiento para el contratista, vinculadas directamente al objeto del contrato:
+a) Condición  Medioambiental  -  Gestión  Integral  de  Residuos 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 37 
+
+--- página 19 ---
+Electrónicos  (RAEE)  y  Cero  Papel  (Arts.  202.2  LCSP  y  RD 
+110/2015):  El  adjudicatario  será  el  único  responsable  de  la 
+retirada, transporte y entrega a gestor autorizado o punto limpio de 
+la totalidad de piezas, componentes electrónicos, baterías de SAI, 
+placas  de circuitos  y cableado  sustituidos en las operaciones de 
+mantenimiento correctivo y preventivo, en estricto cumplimiento del 
+Real  Decreto  110/2015,  de  12  de  febrero,  sobre  residuos  de 
+aparatos eléctricos y electrónicos (RAEE), quedando expresamente 
+prohibido  su  abandono  en  dependencias  municipales  o 
+contenedores  de  residuos  urbanos.
+Asimismo,  toda  la  documentación  generada  en  la  ejecución  del 
+servicio (partes de intervención, actas de mantenimiento preventivo 
+anual, informes de soporte y facturación) se tramitará y entregará 
+exclusivamente  por  medios  telemáticos  en  formato  electrónico 
+(.pdf / FACe), garantizando el objetivo de residuo cero de papel.
+b) Condición Técnica y Operativa - Garantía de Continuidad y 
+Plan de Transición No Disruptiva (Arts. 202 y 211.1.f LCSP): 
+Para garantizar la continuidad operativa del servicio público y la 
+seguridad  física  de  los  recintos  municipales,  en  el  supuesto  de 
+cambio de contratista, el adjudicatario entrante deberá garantizar la 
+no  desconexión  ininterrumpida  de  los  servidores,  máquinas 
+virtuales, repositorios de bases de datos relacionales SQL Server, 
+redes  y  terminales  de  presencia  y  accesos.  El  adjudicatario 
+mantendrá la configuración y parametrización existente, debiendo 
+presentar a la Unidad de Nuevas Tecnologías, en el plazo máximo 
+de  quince  (15)  días  desde  la  formalización  contractual,  un 
+calendario de relevo y un plan de contingencia ante incidencias. 
+Esta obligación tendrá el carácter expreso de obligación contractual 
+esencial a los efectos previstos en el artículo 211.1.f) de la LCSP.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 37 
+
+--- página 20 ---
+6. LA NECESIDAD DE LA ADMINISTRACIÓN A LA QUE SE PRETENDE DAR 
+SATISFACCIÓN,  MEDIANTE  LA  CONTRATACIÓN  DE  LAS  PRESTACIONES 
+CORRESPONDIENTES, Y SU RELACIÓN CON EL OBJETO DE CONTRATO
+6.1. Diagnóstico de la Situación y Necesidad de Servicio Público
+El Ayuntamiento de Laguna de Duero cuenta con una infraestructura consolidada 
+de control de accesos físicos y registro de presencia implantada en las sedes 
+consistoriales,  dependencias  administrativas  y  recintos  deportivos  y  piscinas 
+municipales.  Esta  infraestructura  presta  soporte  directo  a  dos  necesidades 
+administrativas y de servicio público de carácter crítico:
+1. Seguridad y Control Físico de Accesos: La regulación y aseguramiento 
+de los puntos de entrada y salida tanto de personal municipal como de 
+usuarios  a las dependencias  públicas  e instalaciones  acuáticas  de alta 
+afluencia  (mediante  pasillos  motorizados  y lectores  de proximidad). La 
+inoperatividad de estos sistemas pondría en riesgo la seguridad de las 
+instalaciones municipales, el control de aforo y la recaudación/validación 
+de títulos de acceso.
+2. Cumplimiento de Obligaciones Legales Laborales y Estatutarias: El 
+deber legal ineludible de conservar y custodiar durante cuatro (4) años los 
+registros  de jornada del personal laboral conforme  al artículo 34.9 del 
+Estatuto  de  los  Trabajadores,  así  como  atender  a  las  funciones  de 
+comprobación  y  control  del  cumplimiento  de  la  jornada  y  horario  del 
+personal funcionario al amparo del TREBEP y la fiscalización económico-
+contable del Tribunal de Cuentas (Ley 7/1988).
+6.2.  Relación  Directa  entre  las  Necesidades  Detectadas  y  las 
+Prestaciones Objeto del Contrato
+Existe  una  correlación  directa,  proporcionada  y  causal  entre las  necesidades 
+descritas y las prestaciones que integran el objeto del presente contrato (artículo 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 37 
+
+--- página 21 ---
+28.1 de la LCSP):
+ Mantenimiento  del  Software  netAccess:  Satisface  la  necesidad  de 
+mantener  en  explotación  el  aplicativo  que  gobierna  lógicamente  los 
+permisos, calendarios y apertura de puertas y tornos de las dependencias 
+municipales y piscinas, garantizando su actualización y compatibilidad con 
+los sistemas operativos corporativos.
+ Soporte de Custodia Legal de netTime: Satisface la exigencia legal de 
+mantener  accesible,  inalterable  y  auditable  el  histórico  de  marcajes 
+acumulados previo a la puesta en marcha del nuevo sistema, asegurando 
+la  capacidad  técnica  del  Ayuntamiento  para  expedir  certificados 
+fehacientes ante la Inspección de Trabajo y Seguridad Social o los Juzgados 
+sin incurrir en duplicidades de gestión activa de horarios.
+ Mantenimiento  Integral  del  Parque  de  Hardware:  Satisface  la 
+necesidad  de  maximizar  la  vida  útil,  disponibilidad  y  seguridad 
+electromecánica  de  los  42  terminales,  lectores  y  tornos  motorizados 
+distribuidos  por  el  municipio,  protegiendo  las  inversiones  públicas 
+efectuadas  mediante  un  plan  sistemático  de  revisiones  preventivas 
+anuales  y  resolución  rápida  de  averías  correctivas  con  reposición  de 
+piezas.
+Por  consiguiente,  las  prestaciones  contratadas  constituyen  el  medio  idóneo, 
+estrictamente  necesario  e  imprescindible  para  garantizar  la  continuidad 
+operativa  de  la  administración  municipal  y  el  cumplimiento  del  marco  legal 
+vigente.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 21 de 37 
+
+--- página 22 ---
+7. DESCRIPCIÓN Y ALCANCE DE LAS PRESTACIONES TÉCNICAS
+7.1. Módulo Activo: Software de Control de Accesos (netAccess)
+ Soporte  correctivo  y  resolución  de  incidencias  en  remoto  ante 
+interrupciones operativas.
+ Suministro y despliegue de actualizaciones y parches correctivos liberados 
+por el fabricante que no impliquen cambio de versión mayor.
+ Mantenimiento y verificación de las interfaces de red entre el servidor de 
+base de datos y los concentradores/lectores periféricos.
+ Asesoramiento y soporte funcional a los administradores municipales en la 
+configuración de perfiles, permisos, calendarios de acceso y gestión de 
+tornos de dependencias e instalaciones (incluidas piscinas).
+7.2. Módulo Pasivo: Soporte para Custodia Legal e Integridad Histórica 
+(netTime)
+El software netTime queda restringido a archivo histórico de consulta sobre bases 
+de datos SQL Server municipales. El adjudicatario prestará:
+ Soporte  correctivo  ante  anomalías  técnicas  que  impidan  el  acceso, 
+consulta o comprometan la integridad de la base de datos histórica.
+ Asistencia  técnica  a  los  administradores  para  la  extracción  forense  y 
+parametrización de informes certificados de marcajes ante requerimientos 
+de la ITSS, juzgados o auditorías internas.
+ Aplicación de parches de seguridad críticos sobre el aplicativo para mitigar 
+vulnerabilidades conforme al Esquema Nacional de Seguridad (ENS).
+ Exclusiones expresas: Se excluyen las altas de personal, configuración 
+de calendarios activos y la captura operativa de fichajes en tiempo real.
+7.3. Módulo Hardware: Mantenimiento Integral de Terminales y Pasillos 
+Motorizados
+ Cobertura  completa  de  averías  sobre  los  terminales,  lectores  y  tornos 
+inventariados.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 22 de 37 
+
+--- página 23 ---
+ Asistencia remota y presencial in situ en las dependencias municipales de 
+Laguna de Duero, con desplazamientos y mano de obra incluidos.
+ Cláusula de repuestos (artículo 126.6 de la LCSP): La reposición de 
+componentes se realizará con piezas originales de la marca  fabricante 
+(SPEC) o elementos plenamente equivalentes y certificados que garanticen 
+idéntica interoperabilidad, dimensiones mecánicas y seguridad eléctrica.
+ Equipo de sustitución: En reparaciones que requieran retirada de taller 
+superior a 48 horas, el adjudicatario instalará temporalmente un equipo de 
+sustitución de características operativas equivalentes.
+ Mantenimiento preventivo anual: Revisión técnica anual in situ de la 
+totalidad del parque, con emisión de informe técnico que certifique:
+o Ajuste  electromecánico,  calibración  y  lubricación  de  pasillos 
+motorizados y tornos (PM500).
+o Comprobación del enlace IP y sincronización horaria de terminales 
+SNXXXX-P, PXM7 y XGAXXXX.
+o Verificación de la lectura de tarjetas RFID en todos los lectores de 
+proximidad.
+o Actualización  de  firmware  estable  de  los  dispositivos  si  resulta 
+necesario.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 23 de 37 
+
+--- página 24 ---
+8. INVENTARIO DE ELEMENTOS CUBIERTOS POR EL CONTRATO
+8.1. Licencias de Software y Plataforma en Explotación (Instalaciones 
+On-Premise)
+8.1.1. Relación Contractual de Licencias y Módulos de Software SPEC
+El mantenimiento cubre formalmente los siguientes módulos y ampliaciones de 
+software bajo licenciamiento de SPEC:
+Id
+Núm. 
+Serie
+Marc
+a
+Model
+o
+Descripción / Estado Operativo
+203
+4
+88926
+ SPE
+C
+NTAC32
+0
+ SOFTWARE  NETACCESS  (Activo  /  En 
+producción)
+204
+2
+S/N
+ SPE
+C
+NTXC12
+0
+ SOFTWARE  NETACCESS  AMP.  PISCINAS 
+(Activo / En producción)
+204
+1
+S/N
+ SPE
+C
+NTXC12
+0
+ SOFTWARE  NETACCESS  AMP.  PISCINAS 
+(Activo / En producción)
+203
+7
+S/N
+ SPE
+C
+NTXC12
+0
+ SOFTWARE NETACCESS AMPLIACIÓN (Activo / 
+En producción)
+203
+5
+S/N
+ SPE
+C
+NTXC12
+0
+ SOFTWARE NETACCESS AMPLIACIÓN (Activo / 
+En producción)
+203
+6
+S/N
+ SPE
+C
+NTXC12
+0
+ SOFTWARE NETACCESS AMPLIACIÓN (Activo / 
+En producción)
+202
+6
+88734
+ SPE
+C
+NTAC32
+0
+ SOFTWARE NETACCESS PISCINAS (Activo / En 
+producción)
+202
+8
+88948
+ SPE
+C
+NTH400
+ SOFTWARE  NETTIME  (Custodia  Legal 
+Histórica - Art. 34.9 ET)
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 24 de 37 
+
+--- página 25 ---
+Id
+Núm. 
+Serie
+Marc
+a
+Model
+o
+Descripción / Estado Operativo
+203
+8
+S/N
+ SPE
+C
+NTXP10
+0
+ SOFTWARE NETTIME AMPLIACIÓN (Custodia 
+Legal Histórica)
+8.1.2. Instancias Operativas Desplegadas y Dimensionamiento Técnico 
+en CPD
+Las licencias contractuales anteriores se articulan y explotan técnicamente en 
+dos (2) instancias operativas independientes desplegadas en arquitectura de 64 
+bits (x64) sobre Microsoft SQL Server en el Centro de Procesamiento de Datos 
+(CPD) municipal:
+Instancia  1:  Control  de  Accesos  Municipales  e  Histórico  de  Control 
+Horario (Art. 34.9 ET)
+ Plataforma / Versión: SPEC netTime v6.0.2.19730 (x64)
+ Número de Licencia Municipal: Y96GY
+ Estado Funcional:
+o Control  de  Accesos  a  Edificios  Consistoriales:  ACTIVO  /  EN 
+PRODUCCIÓN
+o Control Horario: ARCHIVO HISTÓRICO / CUSTODIA LEGAL (artículo 
+34.9 del Estatuto de los Trabajadores y TREBEP)
+ Capacidad y Dimensionamiento de Licencia:
+o Usuarios administradores concurrentes: 15 / 20 usuarios
+o Censo total de empleados en sistema: 452 / 600 empleados
+o Módulo de Control de Accesos: 378 / 600 empleados
+o Módulo de Control Horario (Histórico): 231 / 300 empleados
+o Módulo de Marcaje Remoto: 185 / 250 empleados
+o Portal del Empleado: 0 / 300 empleados
+ Módulos, Servicios y Conectores Incluidos en Mantenimiento:
+o Motor de Importación de Datos
+o Repositorio Documental (Document repository)
+o Cliente de Identificación (IdentityClient)
+o Web API corporativa
+o Plugin de comunicación con dispositivos de lectura/escritura RFID
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 25 de 37 
+
+--- página 26 ---
+o Custom workflow plugin: Default workflow
+o Controladores de terminales: SID (IdSense terminal driver) y SNT 
+(1.x.3.x Terminals)
+Instancia  2:  Control  de  Accesos  Piscinas  e  Instalaciones  Deportivas 
+Municipales
+ Plataforma / Versión: SPEC netTime v6.0.2.19481 (x64)
+ Número de Licencia Municipal: 4RNGM
+ Estado Funcional: ACTIVO / EN PRODUCCIÓN (Control de tornos PM500 y 
+accesos)
+ Capacidad y Dimensionamiento de Licencia:
+o Usuarios administradores concurrentes: 10 / 10 usuarios
+o Censo total de usuarios/empleados: 6.968 / 12.000 usuarios
+o Módulo de Control de Accesos: 6.895 / 12.000 usuarios
+ Módulos, Servicios y Conectores Incluidos en Mantenimiento:
+o Motor de Importación de Datos
+o Repositorio Documental (Document repository)
+o Cliente de Identificación (IdentityClient)
+o Módulo OutsideWorks
+o Web API corporativa
+o Gateway Plugin de integración con servidores externos (Empresa: 
+lagunadeduero / Tokens de sesión activos)
+o Plugin de comunicación con dispositivos de lectura/escritura
+o Custom workflow plugin: Default workflow
+o Controladores de tornos y terminales: SID (IdSense terminal driver) 
+y SNT (1.x.3.x Terminals)
+El adjudicatario garantizará el correcto funcionamiento y soporte técnico de la 
+totalidad de módulos, plugins y drivers citados, asegurando la compatibilidad de 
+las comunicaciones con los terminales físicos y las bases de datos relacionales 
+Microsoft SQL Server.
+8.2. Parque de Hardware Periférico y Terminales
+Id
+Núm. 
+Serie
+Marc
+a
+Modelo Tipo de Equipo
+173 88931  SPE PXM27  Lector Proximidad
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 26 de 37 
+
+--- página 27 ---
+Id
+Núm. 
+Serie
+Marc
+a
+Modelo Tipo de Equipo
+5 C
+173
+4
+88924
+ SPE
+C
+PXM27  Lector Proximidad
+173
+0
+113456
+ SPE
+C
+LPM10S  Lector Proximidad
+173
+6
+88919
+ SPE
+C
+PXM27  Lector Proximidad
+173
+9
+88934
+ SPE
+C
+PXM27  Lector Proximidad
+173
+8
+88918
+ SPE
+C
+PXM27  Lector Proximidad
+173
+7
+88922
+ SPE
+C
+PXM27  Lector Proximidad
+508 88933
+ SPE
+C
+PXM27  Lector Proximidad
+507 88920
+ SPE
+C
+PXM27  Lector Proximidad
+512 88932
+ SPE
+C
+PXM27  Lector Proximidad
+509 88921
+ SPE
+C
+PXM27  Lector Proximidad
+200
+9
+88727
+ SPE
+C
+XGA5015I
+P
+ Terminal Control Accesos
+202
+4
+88925
+ SPE
+C
+ISA104  Terminal Control Accesos
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 27 de 37 
+
+--- página 28 ---
+Id
+Núm. 
+Serie
+Marc
+a
+Modelo Tipo de Equipo
+148
+5
+88915
+ SPE
+C
+XGA5015  Terminal Control Accesos
+148
+7
+88930
+ SPE
+C
+XGA5015  Terminal Control Accesos
+149
+6
+88927
+ SPE
+C
+XGA5015  Terminal Control Accesos
+149
+5
+88917
+ SPE
+C
+XGA5015  Terminal Control Accesos
+148
+6
+88928
+ SPE
+C
+XGA5015  Terminal Control Accesos
+148
+3
+88916
+ SPE
+C
+XGA5015  Terminal Control Accesos
+148
+4
+88929
+ SPE
+C
+XGA5015  Terminal Control Accesos
+201
+4
+88729
+ SPE
+C
+MG56
+ Terminal  Control  Accesos 
+Torno
+201
+3
+88728
+ SPE
+C
+MG56
+ Terminal  Control  Accesos 
+Torno
+200
+8
+88726
+ SPE
+C
+XGA5015I
+P
+ Terminal  Control  Accesos 
+Torno
+201
+5
+88733
+ SPE
+C
+XCONTR
+OL
+ Terminal  Control  Accesos 
+Torno
+201
+0
+88730
+ SPE
+C
+MG56
+ Terminal  Control  Accesos 
+Torno
+201 88731  SPE MG56  Terminal  Control  Accesos 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 28 de 37 
+
+--- página 29 ---
+Id
+Núm. 
+Serie
+Marc
+a
+Modelo Tipo de Equipo
+1 C Torno
+201
+2
+88732
+ SPE
+C
+XCONTR
+OL
+ Terminal  Control  Accesos 
+Torno
+149
+0
+88938
+ SPE
+C
+SN5015-P  Terminal Control Horario
+149
+1
+88936
+ SPE
+C
+SN5015-P  Terminal Control Horario
+203
+3
+88947
+ SPE
+C
+PXM7  Terminal Control Horario
+149
+4
+88941
+ SPE
+C
+SN5015-P  Terminal Control Horario
+510 88943
+ SPE
+C
+PXM7  Terminal Control Horario
+148
+9
+88937
+ SPE
+C
+SN5015-P  Terminal Control Horario
+203
+2
+88945
+ SPE
+C
+PXM7  Terminal Control Horario
+149
+3
+88940
+ SPE
+C
+SN5015-P  Terminal Control Horario
+202
+5
+88944
+ SPE
+C
+PXM7  Terminal Control Horario
+202
+7
+88946
+ SPE
+C
+PXM7  Terminal Control Horario
+203
+0
+88942
+ SPE
+C
+PXM7  Terminal Control Horario
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 29 de 37 
+
+--- página 30 ---
+Id
+Núm. 
+Serie
+Marc
+a
+Modelo Tipo de Equipo
+149
+2
+88939
+ SPE
+C
+SN5015-P  Terminal Control Horario
+148
+8
+88923
+ SPE
+C
+SN5015-P
+ Terminal  Horario  y 
+Accesos
+161
+1
+88724
+ SPE
+C
+PM500
+ Torno  de  Acceso 
+Motorizado
+161
+2
+88725
+ SPE
+C
+PM500
+ Torno  de  Acceso 
+Motorizado
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 30 de 37 
+
+--- página 31 ---
+9. ACUERDOS DE NIVEL DE SERVICIO (SLA) Y TIEMPOS DE RESPUESTA
+El horario del servicio será de 08:00 a 15:00 horas, de lunes a viernes laborables:
+ Nivel 1 (Crítico): Inoperatividad total de netAccess, bloqueo de tornos en 
+accesos o corrupción en la base de datos de netTime ante requerimiento 
+pericial/judicial.
+o Tiempo de respuesta telemática: <= 2 horas laborables.
+o Presencia técnica in situ: <= 4 horas laborables.
+o Tiempo  de  resolución  o  equipo  de  sustitución:  <=  24  horas 
+laborables.
+ Nivel  2  (Grave): Avería  física  en  un  terminal  o  lector  existiendo 
+alternativas en el mismo edificio, o fallos de red aislados.
+o Tiempo de respuesta: <= 4 horas laborables.
+o Presencia técnica in situ: <= 24 horas laborables.
+o Tiempo de resolución: <= 48 horas laborables.
+ Nivel 3 (Leve): Consultas de parametrización ordinaria o extracción de 
+datos no urgentes.
+o Tiempo de respuesta: <= 8 horas laborables.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 31 de 37 
+
+--- página 32 ---
+10. CUMPLIMIENTO DEL ESQUEMA  NACIONAL DE SEGURIDAD (ENS) Y 
+PROTECCIÓN DE DATOS (RGPD)
+10.1. Esquema Nacional de Seguridad (Real Decreto 311/2022)
+ Medidas  de  categoría  Media:  Conexiones  remotas  canalizadas 
+exclusivamente  por  la  VPN  corporativa  municipal  con  autenticación 
+multifactor (MFA/2FA) y cuentas nominativas.
+ Prohibición  expresa  de  software  desatendido  de  control  remoto  no 
+autorizado formalmente por el Área de Nuevas Tecnologías.
+ Registro auditable de trazas (logs) de todas las intervenciones técnicas 
+ejecutadas.
+10.2. Protección de Datos Personales (RGPD y Disposición Adicional 25ª 
+de la LCSP)
+ Encargo de tratamiento conforme al artículo 28 del RGPD y Disposición 
+Adicional 25ª de la LCSP.
+ Prohibición de transferencias internacionales o volcado de datos fuera del 
+CPD municipal de Laguna de Duero.
+ Deber formal de confidencialidad y secreto profesional indefinido de todo 
+el personal asignado.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 32 de 37 
+
+--- página 33 ---
+11. ACEPTACIÓN DE LA POLÍTICA DE SEGURIDAD DE LA INFORMACIÓN 
+DEL AYUNTAMIENTO Y COMPROMISO DE CONFIDENCIALIDAD
+El AYUNTAMIENTO dispone de un Marco Normativo en materia de Seguridad de la 
+Información cuyo propósito es proteger la información que posee y procesa. En 
+específico,  el “Manual de Bienvenida al Sistema  Informático  Municipal” y las 
+“Normas de Uso Aceptable” recogen las normas de seguridad que ha de cumplir 
+todos los colaboradores externos.
+En adelante, se mencionan los artículos del Acuerdo de Aceptación de Política de 
+Seguridad  de  la  Información  del  AYUNTAMIENTO  y  Compromiso  de 
+Confidencialidad.
+PRIMERO. - Política de Seguridad.
+El adjudicatario declara que acepta expresamente y conoce la Política 
+de Seguridad de la Información del AYUNTAMIENTO y se compromete 
+al uso responsable de los sistemas de información a su alcance y a 
+mantener, sobre la información a la que tenga acceso en virtud de su 
+actividad profesional, absoluta reserva por tiempo indefinido.
+SEGUNDO. - Información Propia.
+Ambas  partes  acuerdan  que  cualquier  información  relativa  a  sus 
+aspectos  financieros,  comerciales,  técnicos,  y/o  industriales 
+suministrada  a  la  otra  parte  como  consecuencia  de  su  relación 
+profesional, o en su caso, de los acuerdos a los que se lleguen (con 
+independencia  de  que  tal  transmisión  sea  oral,  escrita,  en  soporte 
+magnético o en cualquier otro mecanismo informático, gráfico, o de la 
+naturaleza que sea) tendrá consideración de información confidencial y 
+será tratada de acuerdo con lo establecido en el presente documento. 
+Esa  información,  y  sus  copias  y/o  reproducciones  tendrán  la 
+consideración  de  «Información  propia»  a  los  efectos  del  presente 
+acuerdo.
+TERCERO. - Exclusión del Presente Acuerdo,
+No se entenderá por «Información propia», ni recibirá tal tratamiento 
+aquella información que:
+ Sea de conocimiento público en el momento de su notificación al 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 33 de 37 
+
+--- página 34 ---
+«Destinatario» o después de producida la notificación alcance tal 
+condición  de  pública,  sin  que  para  ello  el  «Destinatario» 
+violentara lo establecido en el presente acuerdo, es decir, no 
+fuera  el  «Destinatario»  la  causa  o  «Fuente»  última  de  la 
+divulgación de dicha información.
+ Pueda ser probado por el «Destinatario», de acuerdo con sus 
+archivos,  debidamente  comprobados  por  la  «Fuente»,  que 
+estaba en posesión de la misma por medios legítimos sin que 
+estuviese vigente en ese momento algún y anterior acuerdo de 
+confidencialidad  al  suministro  de  dicha  información  por  su 
+legítimo creador.
+ Fuese  divulgada  masivamente  sin  limitación  alguna  por  su 
+legítimo creador.
+ Fuese  creada  completa  e  independientemente  por  el 
+«Destinatario»,  pudiendo  este  demostrar  este  extremo,  de 
+acuerdo  con  sus  archivos,  debidamente  comprobados  por  la 
+«Fuente».
+CUARTO. - Custodia y no divulgación.
+Las partes consideran confidencial la «Información propia» de la otra 
+parte  que  le  pudiera  suministrar  y  acuerdan  su  guarda  y  custodia 
+estricta, así como a su no divulgación o suministro, ni en todo ni en 
+parte,  a  cualquier  tercero  sin  el  previo,  expreso  y  escrito 
+consentimiento de «Fuente».
+Tal  consentimiento  no  será  necesario  cuando  la  obligación  de 
+suministrar o divulgar la «información propia» de la «Fuente» por parte 
+del  «Destinatario»  venga  impuesta  por  Ley  en  vigor  o  Sentencia 
+Judicial Firme.
+Este Acuerdo no autoriza a ninguna de las partes a solicitar o exigir de 
+la otra parte el suministro de información, y cualquier obtención de 
+información de/o sobre la «Fuente» por parte del «Destinatario» será 
+recibida por éste con el previo consentimiento de la misma.
+QUINTO. - Soporte de la «Información propia».
+Toda  o  parte  de  la  «Información  propia»,  papeles,  libros,  cuentas, 
+grabaciones, listas de interesados y/o socios, programas de ordenador, 
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 34 de 37 
+
+--- página 35 ---
+procedimientos, documentos de todo tipo o tecnología en el que el 
+suministro fuese hecho bajo la condición de «Información propia», con 
+independencia del soporte que la contuviera, tendrá la clasificación de 
+secreta, confidencial o restringida.
+SEXTO. - Responsabilidad en la Custodia de la «Información 
+propia».
+La  «Información  propia»  podrá  ser  dada  a  conocer  por  el 
+«Destinatario» o sus directivos y/o sus empleados, sin perjuicio de que 
+el  «Destinatario»  tome  cuentas  medidas  sean  necesarias  para  el 
+exacto  y  fiel  cumplimento  del  presente  Acuerdo,  debiendo 
+necesariamente  informar  a  unos  y  otros  del  carácter  secreto, 
+confidencial, o restringido de la información  que da a  conocer,  así 
+como da existencia del presente Acuerdo.
+SÉPTIMO. - Responsabilidad en la custodia de la «Información 
+propia»,
+El «Destinatario» será responsable de la custodia de la «Información 
+propia» y cuantas copias pudiera tener de la misma suministrada por 
+la «Fuente», en orden a su tratamiento, como secreta, confidencial o 
+restringida, en el momento presente y futuro, salvo indicación explícita 
+de la «Fuente».
+Al  objeto  de  garantizar  esta  custodia,  se  deberá  devolver  la 
+«Información  propia»  y  cuantas  copias  pudiera  tener  de  la  misma 
+suministrada  por  la  «Fuente»,  a  la  terminación  de  las  relaciones 
+comerciales,  o  antes,  si  fuera  requerido  por  la  «Fuente»  y 
+respondiendo a los daños y perjuicios correspondientes, en el caso de 
+incumplimiento de lo aquí dispuesto. (En aquellos casos en los que no 
+fuera  necesaria  la  devolución  de  la  «Información  propia»  deberá 
+eliminarse este párrafo)
+OCTAVO. - Incumplimiento
+El incumplimiento de las obligaciones de confidencialidad plasmadas 
+en este documento, por cualquiera de las partes, sus empleados o 
+directivos, facultará a la otra a reclamar por la vía legal que estime 
+más  procedente,  a  la  indemnización  de  los  daños  y  perjuicios 
+ocasionados, incluido el lucro cesante.
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 35 de 37 
+
+--- página 36 ---
+NOVENO. - Duración del Acuerdo de Confidencialidad
+Ambas  partes  acuerdan  mantener  el  presente  Acuerdo  de 
+Confidencialidad,  aún  después  de  terminar  sus  relaciones 
+profesionales.
+ 
+DOCUMENTO FIRMADO ELECTRÓNICAMENTE
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 36 de 37 
+
+--- página 37 ---
+ANEXO I - Modelo de Proposición Económica
+D./Dª …………………………………………………., con DNI nº…………………………… y 
+domicilio  en…………………………………………………………………………………., 
+enterado de las condiciones y requisitos precisos para participar en la licitación, 
+objeto del contrato, se compromete
+ [  ] En su propio nombre y derecho
+ [  ]  En  nombre  y  derecho  de  la  empresa……………………………………….  con 
+domicilio en …………………………………… con NIF/CIF …………………………………. , 
+a la que legítimamente represento, a tomar a su cargo la ejecución del contrato, 
+en el supuesto de resultar adjudicataria de la licitación, con estricta sujeción a los 
+requisitos  y  condiciones  en  él  expresados  aceptando  incondicionalmente  las 
+cláusulas del Pliego de Cláusulas Administrativas Particulares y de Prescripciones 
+Técnicas y declarando responsablemente que reúne todas y cada una de las 
+condiciones exigidas para contratar con la Administración.
+A  los  efectos  expresados  se  compromete  a  ejecutar  el  contrato  de 
+MANTENIMIENTO  INTEGRAL  DEL  SISTEMA  DE  CONTROL  DE  ACCESOS, 
+PARQUE  DE  HARDWARE  Y  SOPORTE  DE  CUSTODIA  LEGAL  DE  DATOS 
+HISTÓRICOS DE CONTROL HORARIO, por la cantidad total de:
+Precio total sin IVA …………………………… 
+IVA 21% …………………………… 
+Precio total con IVA ……………………………………………………… (letra y número)
+En _________________a __ de 20__
+FIRMA ELECTRÓNICA
+Ayuntamiento de Laguna de Duero
+Plaza Mayor 1, Laguna de Duero. 47140 (Valladolid). Tfno. 983540058. Fax: 983541310
+Cód. Validación: 3FJ9J3DPC9R6QFDR2E7ZZJ2NN 
+Verificación: https://lagunadeduero.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 37 de 37 

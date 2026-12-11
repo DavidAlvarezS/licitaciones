@@ -1,0 +1,455 @@
+
+
+--- página 1 ---
+ 
+T-SU 20.22/11.2026 
+ 
+1 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+◼ PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA 
+CONTRATACIÓN, MEDIANTE PROCEDIMIENTO ABIERTO 
+SUPERSIMPLIFICADO, DEL SUMINISTRO DE UN SERVIDOR LLM 
+(LARGE LANGUAGE MODEL) PARA INFRAESTRUCTURA DE IA 
+(INTELIGENCIA ARTIFICIAL) Y SERVICIOS ASOCIADOS, A 
+TRANSPORTES INTERURBANOS DE TENERIFE, S.A. (TITSA) 
+ 
+ 
+ 
+ÍNDICE 
+ 
+1. Objeto del contrato ........................................................................................... 2 
+2. Contexto y antecedentes ................................................................................... 2 
+2.1 Justificación técnica y funcional ................................................................. 2 
+2.1.1 Infraestructura de inteligencia artificial propia ....................................... 2 
+2.1.2 Preservación y aprovechamiento del conocimiento especializado .......... 3 
+2.1.3 Optimización del desarrollo y mantenimiento ........................................ 3 
+2.1.4 Automatización de controles y validaciones ........................................... 3 
+2.1.5 Validación con datos reales de múltiples operadores ............................. 4 
+2.1.6 Seguridad, confidencialidad y autonomía tecnológica ............................ 4 
+2.1.7 Reducción de costes y sostenibilidad ...................................................... 4 
+2.2 Escalabilidad y aplicación al conjunto de Canarias ...................................... 5 
+2.3 Conclusión ................................................................................................. 5 
+3. Características técnicas mínimas del equipo a suministrar .................................. 6 
+4. Entrega, instalación y puesta en marcha ............................................................ 8 
+5. Servicios de instalación y configuración ............................................................. 9 
+6. Documentación entregable ................................................................................ 9 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+ 
+T-SU 20.22/11.2026 
+ 
+2 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+1. Objeto del contrato 
+ 
+El objeto del contrato es el suministro de un servidor LLM (Large Language Model) propio para 
+el desarrollo, validación, mantenimiento y evolución de la nueva Cámara de Compensación del 
+Billete Único de Canarias. El contrato incluye los servicios de instalación, configuración y puesta 
+en marcha del servidor. 
+ 
+Esta infraestructura permitirá disponer de capacidades de inteligencia artificial en un entorno 
+propio y controlado, con el objetivo de optimizar los procesos de desarrollo, automatizar 
+controles de conciliación, facilitar el análisis de información y preservar el conocimiento técnico 
+y funcional del proyecto, reduciendo la dependencia de servicios externos. 
+ 
+2. Contexto y antecedentes 
+ 
+El desarrollo de la nueva Cámara de Compensación del Billete Único de Canarias se fundamenta 
+en la experiencia y el conocimiento especializado (know-how) adquiridos durante el desarrollo 
+y mantenimiento de la Cámara de Compensación del transporte público de Tenerife. 
+ 
+Este sistema constituye una referencia especialmente relevante, ya que gestiona procesos de 
+conciliación y compensación económica entre más de siete operadores de transporte, con 
+diferentes sistemas de venta, validación y liquidación. La experiencia acumulada ha permitido 
+adquirir un conocimiento profundo de las reglas de negocio, los procesos de conciliación, el 
+tratamiento de incidencias y los mecanismos de control necesarios para garantizar una correcta 
+distribución de los ingresos entre operadores. 
+ 
+Asimismo, la disponibilidad de datos reales de la Cámara de Compensación de Tenerife ofrece 
+la posibilidad de validar la nueva solución en un entorno complejo y representativo, 
+comprobando su funcionamiento frente a situaciones operativas reales antes de su 
+implantación en el conjunto de Canarias. 
+ 
+2.1 Justificación técnica y funcional 
+ 
+2.1.1 Infraestructura de inteligencia artificial propia 
+ 
+La adquisición de un servidor LLM permitirá disponer de una infraestructura de inteligencia 
+artificial integrada en el entorno tecnológico del proyecto, evitando depender exclusivamente 
+de plataformas y servicios externos. Esta infraestructura facilitará la ejecución de modelos de 
+lenguaje adaptados a las necesidades específicas de la Cámara de Compensación, 
+proporcionando capacidades de análisis, consulta de documentación, asistencia al desarrollo y 
+automatización de tareas técnicas y funcionales. 
+ 
+
+--- página 3 ---
+ 
+T-SU 20.22/11.2026 
+ 
+3 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+Además, permitirá mantener un mayor control sobre la disponibilidad, configuración, 
+rendimiento y costes de los servicios de inteligencia artificial utilizados durante el ciclo de vida 
+del proyecto. 
+ 
+2.1.2 Preservación y aprovechamiento del conocimiento especializado 
+ 
+Uno de los principales activos del proyecto es el conocimiento técnico y funcional adquirido 
+durante años de desarrollo, mantenimiento y resolución de incidencias en la Cámara de 
+Compensación de Tenerife. 
+ 
+Este conocimiento se encuentra distribuido entre el código fuente, las consultas en bases de 
+datos, las reglas de negocio, la documentación técnica y la experiencia del equipo de desarrollo. 
+ 
+La incorporación de un servidor LLM propio permitirá centralizar, estructurar y aprovechar este 
+conocimiento mediante herramientas de consulta y asistencia basadas en inteligencia artificial, 
+facilitando su reutilización en el desarrollo de la nueva Cámara de Compensación. 
+ 
+De esta forma, se reducirá la dependencia de personas concretas, se facilitará la transferencia 
+de conocimiento y se garantizará una mayor continuidad técnica y funcional del producto. 
+ 
+2.1.3 Optimización del desarrollo y mantenimiento 
+ 
+El servidor LLM proporcionará herramientas de apoyo para el análisis y revisión de código, la 
+optimización de consultas en bases de datos, la identificación de incidencias y la comprobación 
+de reglas de negocio. 
+ 
+Su utilización permitirá agilizar tareas de desarrollo y mantenimiento, reducir los tiempos de 
+análisis y facilitar la evolución de un sistema caracterizado por la complejidad de sus procesos 
+de conciliación y compensación económica. 
+ 
+Asimismo, contribuirá a mejorar la calidad del software y a reducir el esfuerzo necesario para 
+incorporar nuevas funcionalidades o adaptar el sistema a las particularidades de nuevos 
+operadores. 
+ 
+2.1.4 Automatización de controles y validaciones 
+ 
+La Cámara de Compensación del Billete Único de Canarias deberá gestionar información 
+procedente de múltiples operadores con diferentes sistemas y criterios operativos. 
+ 
+El servidor LLM permitirá desarrollar herramientas inteligentes de apoyo a los procesos de 
+verificación, detección de anomalías, análisis de discrepancias y comprobación de reglas de 
+compensación. 
+
+--- página 4 ---
+ 
+T-SU 20.22/11.2026 
+ 
+4 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+Estas capacidades facilitarán la identificación temprana de posibles incidencias y contribuirán a 
+minimizar el riesgo de errores en los procesos de conciliación y liquidación económica entre 
+operadores, manteniendo los cálculos y las decisiones económicas sujetos a reglas verificables 
+y controles específicos. 
+ 
+2.1.5 Validación con datos reales de múltiples operadores 
+ 
+La experiencia de la Cámara de Compensación de Tenerife ofrece una ventaja significativa para 
+el desarrollo del nuevo sistema, al disponer de información operativa correspondiente a más de 
+siete operadores de transporte. 
+ 
+La infraestructura LLM permitirá desarrollar herramientas de apoyo al análisis y validación de 
+estos datos, facilitando la identificación de situaciones excepcionales, inconsistencias y 
+diferencias entre sistemas. 
+ 
+La utilización de datos reales, bajo las medidas de seguridad y autorizaciones correspondientes, 
+permitirá comprobar la robustez de la nueva Cámara de Compensación antes de su despliegue 
+autonómico, reduciendo los riesgos técnicos y funcionales de su implantación. 
+ 
+2.1.6 Seguridad, confidencialidad y autonomía tecnológica 
+ 
+La Cámara de Compensación trabaja con información sensible relacionada con ventas, 
+validaciones, tarjetas y liquidaciones económicas entre operadores. 
+ 
+Disponer de un servidor LLM propio permitirá procesar información y ejecutar modelos de 
+inteligencia artificial dentro de una infraestructura controlada por el proyecto, reduciendo la 
+necesidad de transferir datos y conocimiento especializado a plataformas externas. 
+ 
+Esta arquitectura facilitará la aplicación de políticas propias de seguridad, control de accesos, 
+trazabilidad y protección de la información, de acuerdo con los requisitos normativos y técnicos 
+aplicables. 
+ 
+Asimismo, permitirá conservar el control sobre el conocimiento funcional y técnico del 
+producto, favorecer la independencia tecnológica y disponer de una infraestructura reutilizable 
+durante las distintas fases de desarrollo y explotación. 
+ 
+2.1.7 Reducción de costes y sostenibilidad 
+ 
+La complejidad funcional de una Cámara de Compensación requiere recursos especializados y 
+un conocimiento profundo de los procesos de transporte y liquidación económica. 
+ 
+
+--- página 5 ---
+ 
+T-SU 20.22/11.2026 
+ 
+5 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+El servidor LLM permitirá aprovechar de forma más eficiente los recursos técnicos existentes, 
+automatizando determinadas tareas de análisis, documentación, revisión y soporte al 
+desarrollo. 
+ 
+Esto contribuirá a reducir la dependencia de servicios externos, optimizar los costes de 
+mantenimiento y facilitar la evolución del producto, evitando que determinadas tareas 
+recurrentes requieran continuamente nuevos procesos de transferencia de conocimiento. 
+ 
+Además, la disponibilidad de infraestructura propia permitirá planificar con mayor previsibilidad 
+los costes asociados al uso de inteligencia artificial, en función de la capacidad y los recursos del 
+servidor. 
+ 
+2.2  Escalabilidad y aplicación al conjunto de Canarias 
+ 
+El objetivo del proyecto es desarrollar una Cámara de Compensación que pueda adaptarse a la 
+diversidad de operadores, sistemas de transporte y modelos de gestión existentes en las 
+diferentes islas de Canarias. 
+ 
+La experiencia adquirida en Tenerife, junto con la posibilidad de validar el sistema utilizando 
+datos reales de más de siete operadores, proporciona una base sólida para abordar esta 
+implantación. 
+ 
+El servidor LLM permitirá preservar y reutilizar el conocimiento adquirido, facilitar la 
+incorporación de nuevos operadores, apoyar la adaptación de las reglas de conciliación y agilizar 
+los procesos de integración. 
+ 
+De esta manera, la infraestructura contribuirá al desarrollo de una solución común, escalable y 
+reutilizable para el Billete Único de Canarias, reduciendo los tiempos y esfuerzos necesarios 
+para su implantación y evolución en diferentes entornos. 
+ 
+2.3 Conclusión 
+ 
+La adquisición de un servidor LLM propio constituye una inversión tecnológica estratégica para 
+el desarrollo y mantenimiento de la Cámara de Compensación del Billete Único de Canarias. 
+ 
+Esta infraestructura permitirá aprovechar y preservar el conocimiento especializado adquirido 
+en la Cámara de Compensación de Tenerife, facilitar la validación de la nueva solución con datos 
+reales de más de siete operadores, agilizar los procesos de desarrollo y mantenimiento y reforzar 
+los mecanismos de control y conciliación económica. 
+ 
+Asimismo, disponer de una infraestructura propia permitirá mantener un mayor control sobre 
+la información sensible, el conocimiento técnico y funcional del producto y los costes asociados 
+
+--- página 6 ---
+ 
+T-SU 20.22/11.2026 
+ 
+6 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+al uso de inteligencia artificial, reduciendo la dependencia de proveedores externos y 
+favoreciendo la autonomía tecnológica. 
+ 
+En definitiva, el servidor LLM no constituye únicamente una herramienta de apoyo al desarrollo, 
+sino una infraestructura tecnológica transversal y reutilizable, orientada a mejorar la eficiencia, 
+seguridad, fiabilidad y sostenibilidad de la nueva Cámara de Compensación, facilitando su 
+implantación y evolución en el conjunto del sistema de transporte público de Canarias. 
+ 
+3. Características técnicas mínimas del equipo a suministrar 
+ 
+El suministro consistirá en un (1) servidor nuevo, de primer uso y de fabricación reciente, con 
+aceleradores GPU de gama profesional para centro de datos, junto con todos los componentes, 
+cables, raíles de montaje y licencias necesarios para su funcionamiento inmediato. 
+ 
+El servidor permitirá a TITSA disponer de una infraestructura local de IA en las instalaciones de 
+la empresa para el entrenamiento, ajuste e inferencia de modelos de aprendizaje automático. 
+ 
+Las características técnicas que se indican a continuación son las mínimas que debe cumplir el 
+servidor ofertado: 
+ 
+- Chasis y formato:  
+o Formato rack estándar de 19 pulgadas o workstation tipo torre, siempre que 
+cumpla todos los requisitos técnicos exigidos. 
+o Para el caso de formato rack, altura máxima de 4U, salvo justificación técnica en 
+la oferta. Debe incluir todo lo necesario para enrackarlo. 
+o Diseño apto para alojar el número de GPU exigido con la refrigeración adecuada 
+y disposición de ranuras adicionales para ampliación en el número de GPUs. 
+ 
+- Unidades de procesamiento gráfico (GPU): 
+o Mínimo de dos (2) GPU de gama profesional de alto rendimiento destinada a 
+cargas de trabajo de inteligencia artificial, inferencia de lenguaje y 
+procesamiento acelerado mediante GPU, de la misma marca y modelo. 
+o Memoria mínima de 96 GB por GPU, con corrección de errores (ECC) cuando el 
+modelo la soporte. Ancho de banda mínimo de 1.500GB/s. 
+o Compatibilidad con los entornos y bibliotecas habituales de aprendizaje 
+automático (como CUDA o equivalente, y los marcos de trabajo de uso 
+extendido). 
+o Conexión mediante PCIe 5.0, con ancho de banda suficiente para todas las GPU. 
+o Las ofertas deben indicar el modelo concreto, la memoria, el rendimiento 
+teórico en precisión mixta (FP16/BF16) y el consumo máximo de cada GPU. 
+ 
+ 
+
+--- página 7 ---
+ 
+T-SU 20.22/11.2026 
+ 
+7 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+- Procesador: 
+o Uno o dos procesadores x86-64 de gama servidor, con un mínimo de 32 núcleos 
+físicos por procesador. 
+o Número de líneas PCIe suficiente para conectar todas las GPU al ancho de banda 
+nominal. 
+ 
+- Memoria principal: 
+o Mínimo de 256 GB de memoria DDR5 con ECC. (4x64GB) 
+o Configuración que aproveche todos los canales de memoria y deje ranuras libres 
+para ampliaciones futuras. 
+ 
+- Almacenamiento: 
+o Principal: Dos (2) unidades SSD de, al menos, 480 GB en RAID 1 para el sistema 
+operativo. 
+o Secundario: Capacidad adicional de almacenamiento útil mínima de 7 TB en 
+unidades SSD NVMe para datos, conjuntos de entrenamiento y modelos, con 
+protección frente al fallo de un disco. 
+o Bahías libres para ampliar el almacenamiento. 
+ 
+- Conectividad de red: 
+o Mínimo de dos (2) puertos de red de, al menos, 10 GbE (RJ45 en cobre). 
+o Puerto de red dedicado para la gestión remota. 
+ 
+- Alimentación y refrigeración: 
+o Fuentes de alimentación redundantes (1+1) de intercambio en caliente y alta 
+eficiencia, dimensionadas para la carga máxima del sistema. 
+o Ventiladores redundantes de intercambio en caliente. 
+o La oferta indicará el consumo eléctrico máximo y típico, la potencia de las 
+fuentes y la disipación térmica en BTU/h o kW. 
+o El equipo debe ser compatible con las condiciones eléctricas y de climatización 
+de la ubicación de destino. El adjudicatario podrá realizar una visita previa para 
+verificar la adecuación del emplazamiento. 
+ 
+- Gestión y administración remota: 
+o Controlador de gestión integrado (BMC) con acceso remoto por interfaz web y 
+API estándar. 
+o Funciones de consola remota, monitorización de hardware, alertas y 
+actualización de firmware. 
+o Posibilidad de desactivar los servicios de gestión no utilizados y de establecer 
+credenciales y roles de acceso. 
+ 
+
+--- página 8 ---
+ 
+T-SU 20.22/11.2026 
+ 
+8 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+- Seguridad: 
+o Compatibilidad con arranque seguro y con módulo de plataforma de confianza 
+(TPM). 
+o Posibilidad de cifrado de los discos de datos. 
+o Entrega del equipo con el firmware actualizado a una versión estable y sin 
+credenciales por defecto activas. 
+ 
+- Software y sistema operativo: 
+o Instalación y configuración de un sistema operativo Linux de uso empresarial 
+compatible con el hardware ofertado. 
+o Instalación de los controladores de las GPU, las bibliotecas de cómputo y las 
+herramientas de monitorización necesarias. 
+o Entrega de la documentación de la configuración realizada. 
+ 
+- Normativa y certificaciones: El equipamiento deberá cumplir la normativa vigente 
+aplicable a este tipo de productos en materia de seguridad eléctrica, compatibilidad 
+electromagnética y restricción de sustancias peligrosas y contar con el marcado CE. El 
+licitador aportará las declaraciones de conformidad y las fichas técnicas oficiales del 
+fabricante. 
+ 
+- Garantía y soporte técnico: 
+o Garantía mínima de tres (3) años sobre todos los componentes, incluidas las 
+GPU, con asistencia en las instalaciones de la empresa. 
+o Acceso a las actualizaciones de firmware y controladores durante el período de 
+garantía. La garantía, el soporte técnico y las licencias necesarias para el 
+funcionamiento del equipo estarán incluidos en el precio ofertado. 
+ 
+4. Entrega, instalación y puesta en marcha 
+El suministro se entregará en las instalaciones de TITSA ubicadas en Cuevas Blancas, 
+debidamente embalado y a riesgo y ventura del adjudicatario hasta su recepción. 
+El plazo máximo de ejecución del contrato será de 90 días, contados desde la fecha de entrada 
+en vigor indicada en el acuerdo de adjudicación, de conformidad con lo establecido en la 
+Memoria Justificativa y en el Pliego de Condiciones Administrativas Particulares. Dicho plazo 
+comprenderá la entrega del equipamiento, su instalación, configuración y puesta en marcha, así 
+como la realización de las pruebas de funcionamiento y la entrega de la documentación exigida 
+en el presente pliego. 
+Una vez completadas todas las prestaciones y verificado su correcto cumplimiento por TITSA, se 
+levantará la correspondiente acta de recepción. 
+
+--- página 9 ---
+ 
+T-SU 20.22/11.2026 
+ 
+9 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+ 
+5. Servicios de instalación y configuración 
+ 
+- Revisión previa del servidor. 
+- Montaje físico en el CPD, conexión eléctrica, de red y etiquetado. 
+- Configuración de la BIOS/UEFI, firmware, RAID, almacenamiento y gestión remota. 
+- Instalación del sistema operativo y drivers. 
+ 
+Una vez instalado el equipo, se deberán realizar las pruebas necesarias para verificar: 
+ 
+- El reconocimiento de todos los componentes ofertados. 
+- El funcionamiento estable de las GPU bajo carga sostenida, sin errores ni limitación 
+térmica. 
+- El correcto funcionamiento de la redundancia de fuentes y del almacenamiento. 
+- El acceso a la gestión remota. 
+ 
+La conformidad definitiva quedará condicionada a la superación satisfactoria de estas pruebas. 
+ 
+6. Documentación entregable (Memoria Técnica) 
+ 
+Si bien esta documentación no será valorada a los efectos de asignación de puntuación, el 
+licitador presentará una Memoria Técnica (a incluir en el sobre único), cuyo contenido deberá 
+indicar con el mayor detalle posible las características técnicas del servidor ofertado y los 
+servicios asociados a su instalación y configuración. Se deberán detallar al menos todas las 
+características indicadas en el presente Pliego (características técnicas) incluyendo una tabla de 
+cumplimiento, punto por punto, de los requisitos.  
+ 
+La Memoria Técnica deberá incluir, además de las características técnicas de los equipos 
+ofertados, una descripción lo más detallada posible de los servicios incluidos en el suministro. 
+ 
+En este sentido, el adjudicatario deberá proporcionar a TITSA toda la documentación técnica y 
+operativa relativa al equipamiento suministrado, así como al software y a los componentes 
+asociados que formen parte del objeto del contrato. 
+ 
+La documentación deberá ser suficiente para garantizar la correcta instalación, configuración, 
+administración, explotación y mantenimiento de la solución, permitiendo al personal técnico de 
+TITSA realizar dichas tareas de forma autónoma. 
+ 
+Toda la documentación deberá entregarse en formato electrónico, preferentemente en PDF y, 
+cuando proceda, en formatos editables y reutilizables por TITSA. 
+ 
+
+--- página 10 ---
+ 
+T-SU 20.22/11.2026 
+ 
+10 
+ 
+ C/ Punta de Anaga Nº 1. 38111 Santa María del Mar. Santa Cruz de Tenerife     T: 922 479 500    www.titsa.com 
+La documentación elaborada específicamente para TITSA deberá estar redactada en castellano, 
+admitiéndose en inglés la documentación técnica original de los fabricantes. 
+ 
+La documentación deberá corresponderse con la configuración definitiva del sistema instalado 
+y deberá entregarse antes de la recepción y conformidad del suministro. 
+ 
+ 
+ 
