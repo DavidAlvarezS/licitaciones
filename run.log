@@ -1,52 +1,40 @@
-== Prueba de conexión 2026-12-12T22:17:39Z ==
+== Prueba de conexión 2026-12-13T21:44:45Z ==
 HTTP/1.1 200 OK
 Connection: Keep-Alive
-Date: Sat, 12 Dec 2026 22:17:40 GMT
-Last-Modified: Sat, 12 Dec 2026 19:02:36 GMT
-ETag: "15a62a-6627473aa44ea"
+Date: Sun, 13 Dec 2026 21:44:46 GMT
+Last-Modified: Sun, 13 Dec 2026 19:03:40 GMT
+ETag: "68b15a-6628895569674"
 Vary: Accept-Encoding
 Content-Type: application/atom+xml
-Set-Cookie: TS0177f194=015c41afc05b582f817064d1c9874620e16f2f5b432197c44027221f8d89582ebd5b68c7827d10a36b6b6ca014ac2850ec4f4f61bf; Path=/; Domain=.contrataciondelestado.es
+Set-Cookie: TS0177f194=015c41afc0557d71e7d0e8a116b3e5a578ea4a4cda53be65f992afb6bf75e0c55be46432a5e7d515c87bcfc5b65b9eaaa993b25a85; Path=/; Domain=.contrataciondelestado.es
 Transfer-Encoding: chunked
 
-Historial previo: 2675 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-10 20:10.
+Historial previo: 2677 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-11 19:59.
 Descargando página 1 ...
-  página 1: 1385 KB en 2.7s, 52 entradas, fecha más antigua 2026-12-12 04:16
+  página 1: 6700 KB en 6.4s, 209 entradas, fecha más antigua 2026-12-12 04:16
 Descargando página 2 ...
-  página 2: 14471 KB en 21.6s, 550 entradas, fecha más antigua 2026-12-11 14:01
-Descargando página 3 ...
-  página 3: 13859 KB en 18.7s, 1050 entradas, fecha más antigua 2026-12-11 12:57
-Descargando página 4 ...
-  página 4: 15875 KB en 23.6s, 1547 entradas, fecha más antigua 2026-12-11 11:42
-Descargando página 5 ...
-  página 5: 12896 KB en 19.0s, 2044 entradas, fecha más antigua 2026-12-11 10:30
-Descargando página 6 ...
-  página 6: 14718 KB en 21.0s, 2543 entradas, fecha más antigua 2026-12-11 09:26
-Descargando página 7 ...
-  página 7: 14898 KB en 20.4s, 3043 entradas, fecha más antigua 2026-12-11 07:44
-Descargando página 8 ...
-  página 8: 13448 KB en 18.6s, 3499 entradas, fecha más antigua 2026-12-10 14:42
+  página 2: 14471 KB en 13.7s, 706 entradas, fecha más antigua 2026-12-11 14:01
 Se alcanzó la fecha objetivo.
-Historial guardado: 2677 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
-Entradas leídas: 3499
+Historial guardado: 2686 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
+Entradas leídas: 706
 --- Diagnóstico ---
-Fechas 'updated': de 2026-12-10T14:42:12.843+01:00 a 2026-12-12T19:59:14.309+01:00
-Por estado: {'PUB': 665, 'RES': 1292, 'EV': 995, 'ADJ': 534, 'ANUL': 3, 'PRE': 10}
-Sin CPV: 15 | Sin NUTS: 2 | Sin importe: 0 | Sin fin de plazo: 439
-CPV ['72']: 158 | NUTS []: 0 | ambos: 0
-Ejemplos de NUTS: [('ES300', 517), ('ES70', 273), ('ES523', 252), ('ES618', 146), ('ES521', 125), ('ES', 121), ('ES612', 118), ('ES617', 100)]
-Entradas con documentos: 3004 de 3499; ejemplo: [{'tipo': 'Legal', 'nombre': 'PCAP_7706.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EbVjf4%2BwtYPCuMLPvCrv3IwYMTQCYUEjiEIlyGG5w3iOSb0L2OY9AXaD/H3MpfGGCnVw23f1p981GCrBrM%2BSjmH2s/mV8s4GttVfAb0ZvV57QB3HKyQaFUExmUVQCerk'}, {'tipo': 'Technical', 'nombre': 'PPTP SERV CABALGATA REYES ANTIGUA 7706.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bubKw7iptlNpxueoVAVy0pe9lQv4kT0md2l8%2Bf3EcTs9LZeSA90b%2B5d6/p/N4I9O285Lc3VuLA09LB/IKTaWpT8gBTlxxwklPNSx6eMwy%2BLVTD3T98KC0nSgQFM0q%2B5s'}]
-Ejemplos de fin_plazo: ['2026-12-28 23:59:00', '2027-01-18 23:59:00', '', '2026-11-26 14:00:00']
-Ejemplo de entrada: {'expediente': '7706/2026', 'estado': 'PUB', 'cpv': '79954000', 'lugar_nuts': 'ES704', 'importe_sin_iva': '93279.53', 'fin_plazo': '2026-12-28 23:59:00'}
+Fechas 'updated': de 2026-12-11T14:01:52.461+01:00 a 2026-12-13T19:58:49.911+01:00
+Por estado: {'PUB': 187, 'ADJ': 127, 'RES': 213, 'EV': 177, 'PRE': 2}
+Sin CPV: 5 | Sin NUTS: 1 | Sin importe: 0 | Sin fin de plazo: 58
+CPV ['72']: 43 | NUTS []: 0 | ambos: 0
+Ejemplos de NUTS: [('ES300', 137), ('ES523', 51), ('ES618', 37), ('ES70', 34), ('ES612', 27), ('ES', 25), ('ES243', 20), ('ES521', 17)]
+Entradas con documentos: 635 de 706; ejemplo: [{'tipo': 'Legal', 'nombre': '20261210_PCAP_SERVICIOS_ABIERTO_signed.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dUoFZz9k7CzQCpHIRQ4K8Sk8RVIMqxsEKKz0uuIaCmLIQaeXxSbcJUekEM6eZ%2B3ByJpdvmI0ew%2BbaUJNRMDpZRiy8HkxRlQvV1CnfxkncRK1aXEvq3KHa/AEHgtDrQw0'}, {'tipo': 'Technical', 'nombre': '20261210 PPT-FIO2027.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=B9La4HDVeleszJ1lSsxVVywtwYxMilnznyxCD%2BqduL19%2BJ8Mk88LSbbiU7Ak7HHw6U9ssrodFLVy7nGl1fBPT7Vlee11Flyf63Kx%2BHvlRW0C1/zDIE0Kw/PWNnLS0Z0z'}]
+Ejemplos de fin_plazo: ['2026-12-28 23:59:00', '2026-11-20 23:59:00', '2027-01-11 23:59:00', '']
+Ejemplo de entrada: {'expediente': 'PO06360', 'estado': 'PUB', 'cpv': '44212320,45223800,51000000,79956000', 'lugar_nuts': 'ES431', 'importe_sin_iva': '270000', 'fin_plazo': '2026-12-28 23:59:00'}
 Muestra guardada en muestra_entradas.csv
 Licitaciones que cumplen los filtros: 77 -> licitaciones_filtradas.csv
-[menores] primera página: 195 entradas
-[menores] fin: 5 páginas, 2186 entradas, 50 TIC nuevas/actualizadas, enlazado=True
+[menores] primera página: 213 entradas
+[menores] fin: 2 páginas, 713 entradas, 22 TIC nuevas/actualizadas, enlazado=True
 [cpm] primera página: 514 entradas
 [cpm] fin: 1 páginas, 514 entradas, 64 TIC nuevas/actualizadas, enlazado=True
-[agregadas] primera página: 218 entradas
-[agregadas] fin: 1 páginas, 218 entradas, 21 TIC nuevas/actualizadas, enlazado=True
-  contratos_menores_software.csv: 2504 filas
+[agregadas] primera página: 0 entradas
+[agregadas] fin: 2 páginas, 218 entradas, 21 TIC nuevas/actualizadas, enlazado=True
+  contratos_menores_software.csv: 2520 filas
   ranking_menores_galicia.csv: 23 filas
   consultas_preliminares_tic.csv: 64 filas
   licitaciones_autonomicas.csv: 24 filas
