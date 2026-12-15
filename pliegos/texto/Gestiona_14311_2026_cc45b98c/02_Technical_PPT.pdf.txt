@@ -1,0 +1,416 @@
+
+
+--- página 1 ---
+               
+PLEC  DE  PRESCRIPCIONS  TÈCNIQUES  PER  A  LA  CONTRACTACIÓ,  MITJANÇANT 
+PROCEDIMENT NEGOCIAT SENSE PUBLICITAT PER RAONS D'EXCLUSIVITAT, DEL SERVICI 
+DE  SUBSCRIPCIÓ  EN  NÚVOL  (SaaS)  DE  L'APLICACIÓ  DE  COMPTABILITAT  PÚBLICA 
+SICALWIN («CONTABILIDAD NEXT») DE  L'AJUNTAMENT  DE  MONTSERRAT.  EXPEDIENT 
+14311/2026.
+CLÀUSULA PRIMERA. OBJECTE I QUALIFICACIÓ
+1.1. Objecte del contracte
+L'objecte del present contracte és la prestació del servici de subscripció en núvol (SaaS) de 
+l'aplicació  de  comptabilitat  pública  SicalWin  («Contabilidad  Next»)  per  a  l'Ajuntament  de 
+Montserrat, per a un màxim de cinc (5) usuaris nominals, així com els servicis de posada en marxa 
+necessaris  per  a  traslladar  l'actual  instal·lació  local  de  l'aplicació  a  l'entorn  en  núvol  del 
+contractista.
+Amb esta contractació, l'Ajuntament persegueix els objectius següents:
+a) Garantir  la  continuïtat  de  l'aplicació  de  comptabilitat  municipal  més  enllà  del  31  de 
+desembre  de  2026,  data  en  què  finalitza  el  suport  del  fabricant  per  a  la  modalitat 
+d'instal·lació local.
+b) Mantindre la mateixa aplicació, les dades comptables històriques i els procediments de 
+treball del personal de la Intervenció i la Tresoreria municipals.
+c) Alliberar  la  infraestructura  municipal  dels  servidors,  bases  de  dades  i  llicències  de 
+programari de base associats a l'aplicació.
+d) Millorar la disponibilitat, la seguretat i la capacitat de recuperació davant desastres del 
+sistema comptable, amb ple compliment de l'Esquema Nacional de Seguretat (ENS) i de la 
+normativa de protecció de dades.
+e) Assegurar l'actualització contínua de l'aplicació davant de canvis normatius en matèria de 
+comptabilitat pública.
+1.2. Situació actual
+L'Ajuntament de Montserrat utilitza l'aplicació SicalWin en el departament d'Intervenció des de 
+l'any 2002,  inicialment  a  través de  la  Diputació  de  València  i,  des de  l'any 2012,  mitjançant 
+contractació directa del manteniment amb el fabricant. L'aplicació, juntament amb el mòdul de 
+factura  electrònica  (aytosFactura)  i  la  integració  amb  la  plataforma  municipal  de  gestió 
+d'expedients (Gestiona), està instal·lada actualment en els servidors municipals.
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 11
+
+--- página 2 ---
+               
+El fabricant, BL España Software, S.L.U. (grup Berger-Levrault, anteriorment Aytos Soluciones 
+Informáticas, S.L.U., amb el mateix NIF), ha establit el 31 de desembre de 2026 com a data de 
+finalització del suport de la modalitat d'instal·lació local, i ofereix la mateixa aplicació en modalitat 
+de programari com a servici (SaaS), sota la denominació comercial «Contabilidad Next», allotjada 
+en la infraestructura en núvol d'Amazon Web Services (AWS).
+1.3. Qualificació jurídica del contracte
+El present contracte té la consideració de CONTRACTE DE SERVICIS, de conformitat amb l'article 
+17 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic (d'ara en avant, LCSP), 
+atés  que  el  seu  objecte  és  la  prestació  d'un  servici  integral  en  modalitat  SaaS,  en  el  qual 
+l'Ajuntament no adquirix ni instal·la cap programari ni equipament, sinó que accedix a l'aplicació 
+com a servici gestionat íntegrament pel contractista.
+1.4. Codificació CPV
+La codificació CPV del contracte és la següent:
+Codi CPV Denominació
+72000000-5 Servicis TI: consultoria, desenvolupament de programari, Internet i suport
+48443000-5 Paquets de programari de comptabilitat
+72267000-4 Servicis de manteniment de programari
+1.5. Divisió en lots
+No es preveu la divisió del contracte en lots, de conformitat amb l'article 99.3.b) de la LCSP. La 
+subscripció al servici, l'allotjament de l'aplicació i els treballs de trasllat de dades i posada en 
+marxa constituïxen una prestació unitària, que només pot executar el titular dels drets sobre el 
+programari i que ha de ser coordinada i garantida per un únic responsable.
+CLÀUSULA SEGONA. EXCLUSIVITAT DEL SERVICI
+El programari comptable de l'Ajuntament és un producte comercial desenvolupat per BL España 
+Software, S.L.U., que és la propietària única i titular de tots els drets de propietat intel·lectual sobre 
+l'aplicació i l'única empresa habilitada per a prestar-ne el servici de subscripció, allotjament, suport 
+i manteniment, tant en la modalitat local com en la modalitat en núvol, d'acord amb el certificat 
+d'exclusivitat emés per la mateixa empresa que s'incorpora a l'expedient.
+En  conseqüència,  el contracte  es tramita  mitjançant  procediment  negociat  sense  publicitat,  a 
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 2 de 11
+
+--- página 3 ---
+               
+l'empara de l'article 168.a).2n de la LCSP, en els termes justificats en l'informe de necessitat.
+CLÀUSULA TERCERA. ABAST I PRESTACIONS DEL CONTRACTE
+3.1. Subscripció anual al servici en núvol
+La  subscripció  inclourà,  durant  tota  la  vigència  del  contracte  i  sense  cost  addicional,  les 
+prestacions següents:
+a) Dret d'ús de l'aplicació per a un màxim de cinc (5) usuaris nominals, amb totes les 
+funcionalitats de què disposa actualment l'Ajuntament.
+b) Allotjament  i  operació  de  la  infraestructura:  aprovisionament  i  administració  dels 
+servidors,  bases  de  dades,  sistemes  operatius  i  llicències  de  programari  de  base 
+necessàries per a l'execució de l'aplicació, inclosa l'aplicació de pegats de seguretat.
+c) Còpies de seguretat de les bases de dades i dels sistemes, i restauració de dades a 
+petició de l'Ajuntament.
+d) Supervisió contínua (24×7) de la plataforma, amb sistema d'alertes davant incidències o 
+degradació del servici.
+e) Manteniment  correctiu,  evolutiu  i  normatiu de  l'aplicació,  d'acord  amb  la  Clàusula 
+Cinquena.
+f) Suport tècnic als usuaris mitjançant el centre d'atenció del contractista, d'acord amb les 
+Clàusules Cinquena i Sisena.
+g) Formació  digital  contínua dels  usuaris  (sessions  en  línia,  manuals,  tutorials  i 
+documentació actualitzada).
+h) Gestió d'altes i baixes d'usuaris a sol·licitud de l'Ajuntament.
+3.2. Servicis de posada en marxa
+Els servicis de posada en marxa, de pagament únic, comprendran:
+a) Instal·lació  i  activació de  l'entorn  de  l'Ajuntament  en  la  plataforma  en  núvol  del 
+contractista.
+b) Trasllat  de  dades:  exportació  de  la  totalitat  de  la  base  de  dades  comptable  actual, 
+incloent-hi les dades històriques de tots els exercicis, i càrrega en l'entorn en núvol, amb 
+verificació de la integritat i la coherència de la informació traslladada.
+c) Entorn de proves: accés anticipat dels usuaris a l'entorn en núvol per a verificar-ne el 
+funcionament abans de la posada en producció.
+d) Restabliment de les integracions existents, d'acord amb l'apartat 4.5.
+e) Direcció  de  projecte:  planificació,  coordinació  amb  el  responsable  del  contracte  i 
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 3 de 11
+
+--- página 4 ---
+               
+seguiment de les tasques fins a la posada en producció.
+La posada en marxa conclourà amb la signatura d'una acta de conformitat per part del responsable 
+del contracte,  una  vegada  verificada  la  correcta  migració  de les dades i el funcionament  de 
+l'aplicació en l'entorn en núvol.
+3.3. Servicis no inclosos
+No  s'inclouen  en  el  contracte  els  servicis  addicionals  que  el  contractista  ofereix  amb  tarifes 
+separades  (noves  integracions  amb  sistemes  externs  no  existents  en  l'actualitat,  formació 
+presencial addicional, consultoria per a projectes especials o personalitzats). La seua contractació, 
+si escau, requerirà el corresponent expedient de contractació independent.
+CLÀUSULA QUARTA. REQUERIMENTS TÈCNICS DE LA PLATAFORMA EN NÚVOL
+4.1. Ubicació de les dades i dels servidors
+Les dades i els servidors de producció s'allotjaran en centres de dades situats en territori espanyol. 
+Les còpies de seguretat es podran allotjar en altres centres de dades del mateix proveïdor, sempre 
+que estiguen situats en territori de la Unió Europea. No es permetrà cap transferència internacional 
+de dades a tercers països.
+4.2. Alta disponibilitat
+Els components crítics del servici s'hauran de desplegar en, almenys, dues zones de disponibilitat 
+independents,  amb  mecanismes  de  balanceig  de  càrrega,  replicació  de  dades  i  recuperació 
+automàtica que eviten punts únics de fallada.
+4.3. Còpies de seguretat i recuperació
+El contractista mantindrà un pla de còpies de seguretat i un pla de recuperació davant desastres 
+documentats, que haurà de facilitar a l'Ajuntament a sol·licitud del responsable del contracte. Les 
+còpies es realitzaran, com a mínim, amb periodicitat diària.
+4.4. Dedicació de recursos i seguretat d'accés
+Les bases de dades de l'Ajuntament seran dedicades, sense accés compartit per cap altra entitat. 
+L'accés a l'aplicació es realitzarà mitjançant connexions xifrades, amb autenticació dels usuaris, 
+control d'accessos, bloqueig de sessions i registre d'activitat (traçabilitat) d'acord amb l'ENS.
+4.5. Integracions
+El contractista garantirà, en l'entorn en núvol, el manteniment de les funcionalitats i integracions de 
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 4 de 11
+
+--- página 5 ---
+               
+què disposa actualment l'Ajuntament, i en particular:
+a) La gestió de la factura electrònica i la connexió amb el Punt General d'Entrada de Factures 
+Electròniques (FACe).
+b) La integració amb la plataforma municipal de registre i gestió d'expedients (Gestiona).
+c) Les  comunicacions  i  els  subministraments  d'informació  a  altres  administracions  que 
+l'aplicació realitza en l'actualitat.
+4.6. Requisits dels llocs de treball
+El contractista informarà, abans de la posada en marxa, dels requisits tècnics dels llocs de treball 
+municipals per a l'accés a l'aplicació (navegador, programari client, si n'hi haguera, i connectivitat), 
+així com de les adreces i ports que calga autoritzar en els sistemes de seguretat perimetral de 
+l'Ajuntament.
+CLÀUSULA CINQUENA. SUPORT, MANTENIMENT I ACTUALITZACIONS
+5.1. Manteniment
+S'entén per manteniment el procés de correcció, millora i optimització de l'aplicació, així com la 
+resolució i la prevenció de defectes i deficiències. Comprendrà:
+a) Manteniment correctiu: correcció de les incidències i errors detectats, amb la prioritat 
+que corresponga segons el seu impacte.
+b) Manteniment  normatiu:  adaptació  de  l'aplicació  als  canvis  de  la  normativa  d'obligat 
+compliment en matèria de comptabilitat pública, pressupostària i tributària, en els terminis 
+que permeten complir-la.
+c) Manteniment evolutiu: incorporació de les millores i noves versions que el contractista 
+desenvolupe per al producte.
+Les actualitzacions es desplegaran en l'entorn en núvol sense intervenció dels servicis municipals. 
+El  contractista  comunicarà  amb  antelació  suficient  les  actualitzacions  que  impliquen  canvis 
+funcionals rellevants, i facilitarà la documentació associada.
+5.2. Centre d'atenció a usuaris
+El  contractista  disposarà  d'un  centre  d'atenció  a  usuaris  on  es  reben  i  gestionen  de  forma 
+centralitzada les incidències i consultes. Les incidències es podran comunicar per telèfon, per 
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 5 de 11
+
+--- página 6 ---
+               
+correu electrònic i pel portal web dels clients, el qual permetrà el registre de les sol·licituds en 
+qualsevol moment i el seguiment i la traçabilitat de cada incidència fins al seu tancament.
+5.3. Horari de servici
+La plataforma estarà disponible les 24 hores del dia, tots els dies de l'any, excepte en les finestres 
+de manteniment programat. L'horari d'atenció del centre de suport serà, com a mínim, de 8.00 a 
+15.00 hores en dies laborables.
+CLÀUSULA SISENA. NIVELLS DE SERVICI
+6.1. Disponibilitat de la plataforma
+La disponibilitat mínima mensual de la plataforma serà del 99,5 %, excloses les finestres de 
+manteniment programat, que s'hauran de comunicar amb una antelació mínima de 48 hores i 
+realitzar preferentment fora de l'horari laboral municipal.
+6.2. Atenció telefònica
+Indicador Descripció Valor objectiu
+Cridades 
+abandonades
+Cridades dels usuaris autoritzats que esgoten el 
+temps màxim d'espera (15 minuts) sense ser 
+ateses per un tècnic.
+< 10 % del total de 
+cridades
+Temps de resposta
+Temps que un usuari ha d'esperar abans de ser 
+atés per un tècnic.
+≥ 60 % de les cridades 
+ateses abans de 5 
+minuts
+Tancament 
+d'incidències
+Temps mitjà des del registre fins al tancament 
+de les incidències i consultes.
+< 15 dies naturals
+6.3. Manteniment correctiu
+El 98 % de les incidències es corregiran dins del termini màxim següent:
+Categoria Termini màxim de resolució
+Paralitzants: la incidència suposa la 
+detenció total del sistema per a tots els 
+usuaris.
+Abans de les 20.00 hores del mateix dia, si es 
+comunica abans de les 12.00 hores; abans de les 
+10.00 hores del dia següent, si es comunica 
+després de les 12.00 hores.
+Crítiques: la incidència suposa la detenció 
+total del sistema per a un o més usuaris.
+72 hores
+Normals: la resta d'incidències. 7 dies
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 6 de 11
+
+--- página 7 ---
+               
+6.4. Seguiment
+El contractista facilitarà al responsable del contracte, amb periodicitat semestral i sempre que este 
+el sol·licite, un informe de seguiment del servici amb els indicadors de disponibilitat i de resolució 
+d'incidències.
+CLÀUSULA SETENA. PLA DE POSADA EN MARXA I TERMINIS
+Els servicis de posada en marxa s'iniciaran l'endemà de la formalització del contracte i s'hauran de 
+completar en el termini màxim que ofereca el contractista en la negociació, que no podrà ser 
+superior a dos (2) mesos.
+Durant el període de transició, el contractista garantirà la convivència de l'actual instal·lació local i 
+de l'entorn en núvol, de manera que no es produïsca cap interrupció en l'activitat comptable de 
+l'Ajuntament, i coordinarà amb el responsable del contracte la data de posada en producció, 
+preferentment fora dels períodes de tancament de l'exercici.
+CLÀUSULA HUITENA. SEGURETAT DE LA INFORMACIÓ I PROTECCIÓ DE DADES
+8.1. Esquema Nacional de Seguretat
+El contractista haurà d'acreditar i mantindre durant tota la vigència del contracte la certificació de 
+conformitat amb l'Esquema  Nacional de Seguretat (Reial decret  311/2022, de 3 de maig) en 
+categoria ALTA per al servici objecte del contracte, així com la del proveïdor de la infraestructura 
+en núvol.
+8.2. Protecció de dades
+El contractista tindrà la condició d'encarregat del tractament de les dades personals de les quals 
+és  responsable  l'Ajuntament,  de  conformitat  amb  l'article  28  del  Reglament  (UE)  2016/679 
+(RGPD), la Llei orgànica 3/2018, de 5 de desembre (LOPDGDD), i la disposició addicional vint-i-
+cinquena de la LCSP, i haurà de subscriure el corresponent contracte d'encàrrec del tractament 
+abans de l'inici de la prestació.
+El proveïdor de la infraestructura en núvol tindrà la condició de subencarregat del tractament, en 
+els termes de l'article 28.4 del RGPD.
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 7 de 11
+
+--- página 8 ---
+               
+8.3. Ubicació dels servidors
+D'acord  amb  l'article  122.2  de  la  LCSP,  el  contractista  haurà  de  presentar,  abans  de  la 
+formalització  del  contracte,  una  declaració  en  què  pose  de  manifest  on  estaran  situats  els 
+servidors i des d'on es prestaran els servicis associats, i haurà de comunicar qualsevol canvi que 
+es produïsca en esta informació durant la vigència del contracte.
+8.4. Confidencialitat
+El contractista i el seu personal hauran de guardar secret sobre la informació a què tinguen accés 
+amb ocasió de l'execució del contracte. Esta obligació subsistirà una vegada finalitzat el contracte.
+CLÀUSULA NOVENA. PROPIETAT DE LES DADES, PORTABILITAT I REVERSIÓ
+Les  dades  emmagatzemades  en  la  plataforma  seran  en  tot  moment  propietat  exclusiva  de 
+l'Ajuntament de Montserrat.
+En finalitzar el contracte per qualsevol causa, el contractista haurà d'entregar a l'Ajuntament, o a 
+l'entitat que este designe, la totalitat de la informació gestionada, en formats estàndard i oberts que 
+en permeten la reutilització i la migració a un altre sistema sense pèrdua d'informació, juntament 
+amb la documentació de les estructures de dades i de les integracions existents. Una vegada 
+confirmada  la  correcta  recepció,  el  contractista  suprimirà  les  dades  de  manera  segura  i  en 
+certificarà la supressió.
+El contractista mantindrà l'accés de l'Ajuntament a l'aplicació, almenys en mode de consulta, 
+durant el temps necessari per a completar el procés de reversió, amb un màxim de tres mesos des 
+de la finalització del contracte, sense cost addicional.
+CLÀUSULA DESENA. DURACIÓ DEL CONTRACTE
+El contracte tindrà una duració de TRES (3) ANYS. La subscripció al servici s'estendrà des de l'1 
+de gener de 2027 fins al 31 de desembre de 2029. Els servicis de posada en marxa s'executaran 
+en els terminis establits en la Clàusula Setena. No es preveu la pròrroga del contracte.
+CLÀUSULA ONZENA. PRESSUPOST
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 8 de 11
+
+--- página 9 ---
+               
+El pressupost base de licitació ascendix a 49.770,00 €, més 10.451,70 € en concepte d'IVA (21 %), 
+la qual cosa fa un total de 60.221,70 €, amb el desglossament per anualitats següent:
+Exercici Concepte
+Base 
+imposable
+IVA (21 %) Total
+2027
+Subscripció anual al servici en 
+núvol
+13.990,00 € 2.937,90 € 16.927,90 €
+2027
+Instal·lació en el núvol i trasllat 
+de dades
+5.400,00 € 1.134,00 € 6.534,00 €
+2027 Direcció de projecte 2.400,00 € 504,00 € 2.904,00 €
+Total 2027 21.790,00 € 4.575,90 € 26.365,90 €
+2028
+Subscripció anual al servici en 
+núvol
+13.990,00 € 2.937,90 € 16.927,90 €
+Total 2028 13.990,00 € 2.937,90 € 16.927,90 €
+2029
+Subscripció anual al servici en 
+núvol
+13.990,00 € 2.937,90 € 16.927,90 €
+Total 2029 13.990,00 € 2.937,90 € 16.927,90 €
+Total 
+contracte
+49.770,00 € 10.451,70 € 60.221,70 €
+L’expedient es tramita anticipadament a l’empara de la disposició addicional tercera, apartat 2, de 
+la LCSP.
+ 
+Al tractar-se d'una despesa de caràcter plurianual, s'estarà al que disposa l'article 174 del Text 
+refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 
+de març, i l'autorització o realització de la despesa quedarà subordinada a l'existència de crèdit 
+adequat i suficient en els pressupostos dels exercicis corresponents.
+CLÀUSULA DOTZENA. PREU I FORMA DE PAGAMENT
+La  subscripció  es facturarà  mensualment,  per  mesos  vençuts,  per  un  import  equivalent  a  la 
+dotzena part del preu anual adjudicat. Els servicis de posada en marxa es facturaran en un 
+pagament únic, una vegada signada l'acta de conformitat prevista en l'apartat 3.2.
+Les factures es presentaran en format electrònic a través de FACe i requeriran la conformitat del 
+responsable del contracte.
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 9 de 11
+
+--- página 10 ---
+               
+CLÀUSULA TRETZENA. SOLVÈNCIA TÈCNICA
+Per a garantir la correcta execució del contracte, el licitador haurà d'acreditar que disposa, com a 
+mínim, dels mitjans següents:
+a) Un equip tècnic especialista en comptabilitat pública local.
+b) Un equip tècnic de desenvolupament i manteniment de l'aplicació.
+c) Un equip d'administració de sistemes i bases de dades en entorns en núvol.
+d) Un responsable de seguretat de la informació del servici.
+Així mateix, haurà d'aportar el certificat de conformitat amb l'ENS en categoria ALTA previst en la 
+Clàusula Huitena.
+CLÀUSULA CATORZENA. SUBCONTRACTACIÓ
+Atesos els drets de propietat intel·lectual que determinen el procediment negociat sense publicitat, 
+no es permet la subcontractació de les prestacions principals del contracte. S'admet únicament la 
+subcontractació de la infraestructura en núvol amb el proveïdor indicat en l'oferta (Amazon Web 
+Services), que el licitador haurà d'identificar d'acord amb l'article 122.2 de la LCSP.
+CLÀUSULA QUINZENA. CONDICIONS ESPECIALS D'EXECUCIÓ
+De conformitat amb l'article 202 de la LCSP, s'establixen les condicions especials d'execució 
+següents:
+a) De caràcter social: la plantilla que execute el contracte haurà d'estar composta, almenys, 
+per un 33 % de dones.
+b) En  matèria  de  protecció  de  dades:  l'obligació  del  contractista  de  sotmetre's  a  la 
+normativa nacional i de la Unió Europea en matèria de protecció de dades, que tindrà el 
+caràcter d'obligació contractual essencial.
+CLÀUSULA SETZENA. OBLIGACIONS DEL CONTRACTISTA
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 10 de 11
+
+--- página 11 ---
+               
+A més de les establides en el Plec de Clàusules Administratives Particulars, seran obligacions del 
+contractista:
+a) Prestar el servici amb estricta subjecció a este plec i a la seua oferta.
+b) Comunicar a l'Ajuntament qualsevol canvi en la denominació, la configuració o la ubicació 
+del servici i, en cas de desaparició o substitució del producte, substituir-lo sense cost 
+addicional per un altre funcionalment equivalent o superior que assegure la continuïtat del 
+servici.
+c) Notificar al responsable del contracte, sense dilació indeguda i en tot cas en un termini 
+màxim de 24 hores, qualsevol incident de seguretat que afecte les dades de l'Ajuntament.
+d) Col·laborar en les auditories de seguretat i de protecció de dades que l'Ajuntament estime 
+necessàries.
+CLÀUSULA DISSETENA. RESPONSABLE DEL CONTRACTE
+El responsable del contracte serà el tècnic informàtic municipal, amb les funcions previstes en 
+l'article 62 de la LCSP i en el Plec de Clàusules Administratives Particulars.
+Montserrat, en la data de la signatura electrònica.
+El tècnic informàtic municipal
+DOCUMENT FIRMAT ELECTRÒNICAMENT
+Av. Blasco Ibáñez, 51- 46192 - Montserrat (València) - Tel. 962 988 000 - Fax 962 998 058 - CIF P-4617400-I 
+www.montserrat.es
+Codi Validació: 6ZKLSA9PGS45RQM4WA2YP6YSQ 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 11 de 11

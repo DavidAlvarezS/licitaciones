@@ -1,45 +1,77 @@
-== Prueba de conexión 2026-12-13T21:44:45Z ==
+== Prueba de conexión 2026-12-15T01:55:26Z ==
 HTTP/1.1 200 OK
 Connection: Keep-Alive
-Date: Sun, 13 Dec 2026 21:44:46 GMT
-Last-Modified: Sun, 13 Dec 2026 19:03:40 GMT
-ETag: "68b15a-6628895569674"
+Date: Tue, 15 Dec 2026 01:55:27 GMT
+Last-Modified: Mon, 14 Dec 2026 19:18:32 GMT
+ETag: "82b22c-6629ce84f5a7e"
 Vary: Accept-Encoding
 Content-Type: application/atom+xml
-Set-Cookie: TS0177f194=015c41afc0557d71e7d0e8a116b3e5a578ea4a4cda53be65f992afb6bf75e0c55be46432a5e7d515c87bcfc5b65b9eaaa993b25a85; Path=/; Domain=.contrataciondelestado.es
+Set-Cookie: TS0177f194=015c41afc071b8aa0d903d9b8dd8ddb34ebc89f4de948526e47f6574544f3fabdf7ddf5f1145cbd3364712d9a28631c123811fbc36; Path=/; Domain=.contrataciondelestado.es
 Transfer-Encoding: chunked
 
-Historial previo: 2677 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-11 19:59.
+Historial previo: 2686 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-12 19:58.
 Descargando página 1 ...
-  página 1: 6700 KB en 6.4s, 209 entradas, fecha más antigua 2026-12-12 04:16
+  página 1: 8364 KB en 9.3s, 294 entradas, fecha más antigua 2026-12-14 15:00
 Descargando página 2 ...
-  página 2: 14471 KB en 13.7s, 706 entradas, fecha más antigua 2026-12-11 14:01
+  página 2: 15049 KB en 18.0s, 790 entradas, fecha más antigua 2026-12-14 13:44
+Descargando página 3 ...
+  página 3: 14768 KB en 13.1s, 1290 entradas, fecha más antigua 2026-12-14 12:33
+Descargando página 4 ...
+  página 4: 14555 KB en 18.2s, 1790 entradas, fecha más antigua 2026-12-14 11:05
+Descargando página 5 ...
+  página 5: 16551 KB en 17.8s, 2290 entradas, fecha más antigua 2026-12-14 09:48
+Descargando página 6 ...
+  página 6: 16344 KB en 13.6s, 2790 entradas, fecha más antigua 2026-12-14 08:45
+Descargando página 7 ...
+  página 7: 15278 KB en 13.3s, 3141 entradas, fecha más antigua 2026-12-12 04:16
 Se alcanzó la fecha objetivo.
-Historial guardado: 2686 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
-Entradas leídas: 706
+Historial guardado: 2732 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
+Entradas leídas: 3141
 --- Diagnóstico ---
-Fechas 'updated': de 2026-12-11T14:01:52.461+01:00 a 2026-12-13T19:58:49.911+01:00
-Por estado: {'PUB': 187, 'ADJ': 127, 'RES': 213, 'EV': 177, 'PRE': 2}
-Sin CPV: 5 | Sin NUTS: 1 | Sin importe: 0 | Sin fin de plazo: 58
-CPV ['72']: 43 | NUTS []: 0 | ambos: 0
-Ejemplos de NUTS: [('ES300', 137), ('ES523', 51), ('ES618', 37), ('ES70', 34), ('ES612', 27), ('ES', 25), ('ES243', 20), ('ES521', 17)]
-Entradas con documentos: 635 de 706; ejemplo: [{'tipo': 'Legal', 'nombre': '20261210_PCAP_SERVICIOS_ABIERTO_signed.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dUoFZz9k7CzQCpHIRQ4K8Sk8RVIMqxsEKKz0uuIaCmLIQaeXxSbcJUekEM6eZ%2B3ByJpdvmI0ew%2BbaUJNRMDpZRiy8HkxRlQvV1CnfxkncRK1aXEvq3KHa/AEHgtDrQw0'}, {'tipo': 'Technical', 'nombre': '20261210 PPT-FIO2027.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=B9La4HDVeleszJ1lSsxVVywtwYxMilnznyxCD%2BqduL19%2BJ8Mk88LSbbiU7Ak7HHw6U9ssrodFLVy7nGl1fBPT7Vlee11Flyf63Kx%2BHvlRW0C1/zDIE0Kw/PWNnLS0Z0z'}]
-Ejemplos de fin_plazo: ['2026-12-28 23:59:00', '2026-11-20 23:59:00', '2027-01-11 23:59:00', '']
-Ejemplo de entrada: {'expediente': 'PO06360', 'estado': 'PUB', 'cpv': '44212320,45223800,51000000,79956000', 'lugar_nuts': 'ES431', 'importe_sin_iva': '270000', 'fin_plazo': '2026-12-28 23:59:00'}
+Fechas 'updated': de 2026-12-12T04:16:04.010+01:00 a 2026-12-14T20:09:30.324+01:00
+Por estado: {'RES': 1091, 'PUB': 625, 'ADJ': 534, 'EV': 876, 'PRE': 12, 'ANUL': 3}
+Sin CPV: 18 | Sin NUTS: 7 | Sin importe: 0 | Sin fin de plazo: 243
+CPV ['72']: 166 | NUTS []: 0 | ambos: 0
+Ejemplos de NUTS: [('ES300', 497), ('ES523', 206), ('ES618', 138), ('ES612', 123), ('ES521', 114), ('ES', 105), ('ES617', 100), ('ES70', 97)]
+Entradas con documentos: 2842 de 3141; ejemplo: [{'tipo': 'Legal', 'nombre': 'PCAP.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2srwkf5uI35RzVsF1WrzerdBa0vRTSN8brtChFv4WD0O6JZc8up%2BAUr7gH3J1Bt7lREuGxbXL2eHOVl6Sa6e7vJiNg29mMeUm7BtZTPFW4XDdQD9RyhUmzT4jZ2In4zL'}, {'tipo': 'Technical', 'nombre': 'PPT.pdf', 'uri': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tD0hUBJhiP8eKGTk8QkQ/IT5HC5n6jmj8qqnvGXDDd0tYj/1x24b9ntvtYqaioXU14rxbf%2B2wWk6OatiV%2BkTappLCJWTTsBt8ENFHYccblmB0nvVKRzfe4rpHcnlPhSZ'}]
+Ejemplos de fin_plazo: ['2026-12-04 23:59:00', '2026-08-17 23:59:00', '2027-01-04 23:59:00', '2026-10-19 10:00:00']
+Ejemplo de entrada: {'expediente': 'EG 44/2026 (18287/2026)', 'estado': 'RES', 'cpv': '37535000', 'lugar_nuts': 'ES300', 'importe_sin_iva': '35000', 'fin_plazo': '2026-12-04 23:59:00'}
 Muestra guardada en muestra_entradas.csv
-Licitaciones que cumplen los filtros: 77 -> licitaciones_filtradas.csv
-[menores] primera página: 213 entradas
-[menores] fin: 2 páginas, 713 entradas, 22 TIC nuevas/actualizadas, enlazado=True
-[cpm] primera página: 514 entradas
-[cpm] fin: 1 páginas, 514 entradas, 64 TIC nuevas/actualizadas, enlazado=True
+Licitaciones que cumplen los filtros: 75 -> licitaciones_filtradas.csv
+[menores] primera página: 263 entradas
+[menores] fin: 3 páginas, 1263 entradas, 31 TIC nuevas/actualizadas, enlazado=True
+[cpm] primera página: 516 entradas
+[cpm] fin: 1 páginas, 516 entradas, 65 TIC nuevas/actualizadas, enlazado=True
 [agregadas] primera página: 0 entradas
 [agregadas] fin: 2 páginas, 218 entradas, 21 TIC nuevas/actualizadas, enlazado=True
-  contratos_menores_software.csv: 2520 filas
-  ranking_menores_galicia.csv: 23 filas
-  consultas_preliminares_tic.csv: 64 filas
-  licitaciones_autonomicas.csv: 24 filas
-Licitaciones a procesar: 77
+  contratos_menores_software.csv: 2542 filas
+  ranking_menores_galicia.csv: 24 filas
+  consultas_preliminares_tic.csv: 65 filas
+  licitaciones_autonomicas.csv: 23 filas
+Licitaciones a procesar: 75
 Sesión iniciada, cookies: ['JSESSIONID', 'TS0177f194']
-  ERR INV26-0087                https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifra: HTTP Error 500: Internal Server Error
-  ERR INV26-0087                https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifra: HTTP Error 500: Internal Server Error
-Documentos descargados: 0 | con error: 2 | licitaciones sin documentos en el feed: 0
+  OK  CPASS/2026/03             01_Legal_PCAP.pdf (759 KB)
+  OK  CPASS/2026/03             02_Technical_PPTT.pdf (266 KB)
+  OK  CPASS/2026/03             03_Additional_modelo_Documento_LOPD.docx (221 KB)
+  OK  CPASS/2026/03             04_Additional_OPCIONAL_Modelo_declaracion_aspectos_confidenciale.docx (20 KB)
+  OK  CPASS/2026/03             05_Additional_modelo_AUTORIZACION_ACCESO_TERCEROS.docx (31 KB)
+  OK  CPASS/2026/03             06_Additional_modelo_DECLARACIoN_CONFIDENCIALIDAD.docx (33 KB)
+  OK  CPASS/2026/03             07_Additional_ANEXO_FORMULARIO_PROPOSICION_ECONOMICA.docx (16 KB)
+  OK  CPASS/2026/03             08_Additional_modelo_Cumplimiento_normativa_PRL.pdf (104 KB)
+  OK  CPASS/2026/03             09_Additional_modelo_DECLARACION_RESPONSABLE_159-6.docx (49 KB)
+  OK  CPASS/2026/03             10_Additional_DILIGENCIA_DE_RESOLUCIoN_DUDAS_FRECUENTES.pdf (83 KB)
+  OK  Gestiona 14311/2026       01_Legal_PCAP.pdf (480 KB)
+  OK  Gestiona 14311/2026       02_Technical_PPT.pdf (435 KB)
+  OK  CSE/99/1126074973/26/PASA 01_Legal_5_PCAP_Boton_Panico_V2_F.pdf (1030 KB)
+  OK  CSE/99/1126074973/26/PASA 02_Technical_2_PPT_Mantenimiento_NIMROD_V6_F.pdf (608 KB)
+  OK  CSE/99/1126074973/26/PASA 03_Additional_4_ANEXOS_I_A_VI_Boton_Panico_V2_F.pdf (781 KB)
+  OK  CSE/99/1126074973/26/PASA 04_Additional_4_ANEXOS_I_A_VI_Boton_Panico_V2.doc (180 KB, sin texto)
+  OK  4719/2026                 01_Legal_06_Pliego_de_clausulas_administrativas_particulare.pdf (976 KB)
+  OK  4719/2026                 02_Technical_05_Pliego_de_prescripciones_tecnicas.pdf (421 KB)
+  OK  4719/2026                 03_Additional_07_Modelo_de_declaracion_responsable.pdf (179 KB)
+  OK  4719/2026                 04_Additional_08_Modelo_de_proposicion_economica.pdf (190 KB)
+  OK  CONT-2026000074           01_Legal_6_PCAP_SE40_26.pdf (476 KB)
+  OK  CONT-2026000074           02_Technical_2_Pliego_tecnico.pdf (180 KB)
+  OK  81/2026                   01_Legal_81-26_PLIEGO_CLAUSULAS_ADMINISTRATIVAS_PARTICULARE.pdf (2447 KB)
+  OK  81/2026                   02_Technical_81-26_PLIEGO_PRESCRIPCIONES_TECNICAS_18-11-26.pdf (321 KB)
+Documentos descargados: 24 | con error: 0 | licitaciones sin documentos en el feed: 0

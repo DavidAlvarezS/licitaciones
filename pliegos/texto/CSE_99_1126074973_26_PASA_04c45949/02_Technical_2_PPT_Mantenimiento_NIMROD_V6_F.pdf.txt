@@ -1,0 +1,650 @@
+
+
+--- página 1 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE LOS SERVICIOS 
+DE MANTENIMIENTO Y EVOLUCIÓN FUNCIONAL DEL SOFTWARE DE ALARMA 
+SILENCIOSA “NIMROD VITAL” DEL SERVICIO EXTREMEÑO DE SALUD 
+ 
+ 
+Contenido 
+1. OBJETO DEL CONTRATO ............................................................................................................................. 2 
+2. ALCANCE ..................................................................................................................................................... 2 
+3. SERVICIO DE MANTENIMIENTO Y ACTUALIZACIÓN DE NIMROD VITAL ..................................................... 3 
+3.1. Mantenimiento correctivo ................................................................................................................. 4 
+3.2. Actualización tecnológica y nuevas versiones ................................................................................... 4 
+3.3. Mantenimiento oficial de fabricante ................................................................................................. 5 
+4. INTEGRACIÓN CON EL DIRECTORIO ACTIVO CORPORATIVO ...................................................................... 5 
+4.1. Integración LDAP ................................................................................................................................ 5 
+4.2. Autenticación federada ...................................................................................................................... 6 
+4.3. Asignación organizativa de estaciones .............................................................................................. 6 
+4.4. Ejecución y validación ........................................................................................................................ 6 
+5. BOLSA DE HORAS ........................................................................................................................................ 7 
+6. SERVICIO DE SOPORTE TÉCNICO ................................................................................................................. 8 
+6.1. Alcance del servicio ............................................................................................................................ 8 
+6.2. Niveles de servicio .............................................................................................................................. 9 
+6.3. Gestión de incidencias y consultas .................................................................................................... 9 
+7. DOCUMENTACIÓN E INFORMES ............................................................................................................... 10 
+7.1. Informe anual de mantenimiento y actualización ........................................................................... 10 
+7.2. Informe del servicio de soporte técnico .......................................................................................... 10 
+7.3. Informe de consumo de la bolsa de horas ....................................................................................... 11 
+7.4. Documentación de la integración con el Directorio Activo ............................................................. 11 
+7.5. Actualización de documentación ..................................................................................................... 12 
+8. CONDICIONES DE EJECUCIÓN ................................................................................................................... 12 
+8.1. Modalidad de prestación ................................................................................................................. 12 
+8.2. Coordinación e interlocución ........................................................................................................... 12 
+8.3. Acceso a los sistemas del SES ........................................................................................................... 13 
+9. PROPIEDAD INTELECTUAL Y DERECHOS DE USO ...................................................................................... 13 
+10. FORMA DE FACTURACIÓN .................................................................................................................... 14 
+10.1. Mantenimiento y actualización de NIMROD Vital ........................................................................... 14 
+10.2. Integración con el Directorio Activo corporativo ............................................................................. 14 
+10.3. Bolsa de horas para evolutivos y adaptaciones ............................................................................... 14 
+10.4. Servicio de soporte técnico .............................................................................................................. 15 
+ 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 1/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 2 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+1. OBJETO DEL CONTRATO 
+El presente Pliego tiene por objeto definir las prescripciones técnicas que regirán la contratación de los 
+servicios de mantenimiento, actualización tecnológica, soporte técnico y evolución funcional de la plataforma 
+de alarma silenciosa NIMROD Vital, actualmente implantada en el Servicio Extremeño de Salud. 
+El contrato comprende el mantenimiento de los componentes NIMROD Vital Servidor y NIMROD Vital 
+Seguridad Personal, garantizando su correcto funcionamiento, compatibilidad tecnológica, actualización, 
+soporte técnico y continuidad operativa durante toda la vigencia contractual. 
+Asimismo, forman parte del objeto del contrato: 
+• La integración de la plataforma NIMROD Vital con el Directorio Activo corporativo del Servicio 
+Extremeño de Salud. 
+• La implantación de mecanismos de autenticación federada y utilización de la estructura organizativa 
+corporativa, de acuerdo con las especificaciones recogidas en este Pliego. 
+• Una bolsa de horas destinada a la realización de evolutivos, adaptaciones, parametrizaciones, 
+integraciones y demás actuaciones especializadas relacionadas con la solución. 
+El contrato no tiene por objeto la adquisición o implantación de una nueva solución tecnológica, sino 
+garantizar la continuidad operativa, el mantenimiento oficial, la actualización y la evolución de la instalación 
+actualmente existente en el Servicio Extremeño de Salud, preservando su configuración, integraciones, datos 
+y operativa. 
+La prestación de los servicios deberá realizarse garantizando la compatibilidad con la infraestructura 
+tecnológica corporativa del Servicio Extremeño de Salud, la protección de la información gestionada y el 
+mantenimiento de las funcionalidades necesarias para la protección de los profesionales frente a situaciones 
+de amenaza, violencia externa o agresión. 
+2. ALCANCE 
+El ámbito de prestación del servicio comprende la totalidad de los componentes de la plataforma de alarma 
+silenciosa NIMROD Vital implantada en el Servicio Extremeño de Salud, incluyendo tanto la infraestructura 
+central como los agentes instalados en los puestos de trabajo de los centros sanitarios. 
+El alcance del contrato incluye: 
+• El mantenimiento y actualización de la plataforma NIMROD Vital Servidor. 
+• El mantenimiento y actualización de NIMROD Vital Seguridad Personal y de los agentes instalados en 
+los puestos de trabajo. 
+• El suministro de versiones, revisiones, actualizaciones y parches liberados por el fabricante durante la 
+vigencia del contrato. 
+• La corrección de incidencias, errores y defectos imputables al producto. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 2/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 3 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+• El soporte técnico especializado para la atención de incidencias y consultas relacionadas con la 
+administración y explotación de la plataforma. 
+• La integración de NIMROD Vital con el Directorio Activo corporativo del Servicio Extremeño de Salud 
+mediante LDAP o LDAPS, incluyendo los mecanismos de autenticación corporativa que resulten 
+necesarios. 
+• La disponibilidad de una bolsa de horas para la realización de evolutivos, adaptaciones, 
+parametrizaciones, integraciones y otras actuaciones especializadas relacionadas con la solución. 
+• La elaboración de la documentación técnica y funcional necesaria para la prestación de los servicios 
+incluidos en el contrato. 
+El servicio se prestará sobre la instalación actualmente existente en el Servicio Extremeño de Salud, 
+manteniendo la compatibilidad con su infraestructura tecnológica, preservando la configuración implantada, 
+las estructuras organizativas, los datos almacenados y las integraciones existentes. 
+Quedan excluidos del alcance del contrato: 
+• La adquisición de una nueva solución tecnológica. 
+• La sustitución de NIMROD Vital por otro producto diferente. 
+• La administración ordinaria de la infraestructura tecnológica del Servicio Extremeño de Salud. 
+• El suministro de equipamiento hardware. 
+• Las actuaciones sobre productos o servicios de terceros no incluidos expresamente en este Pliego. 
+• El desarrollo de funcionalidades específicas no incluidas en el mantenimiento evolutivo o no 
+autorizadas previamente por el Servicio Extremeño de Salud. 
+Las actuaciones objeto del contrato deberán ejecutarse garantizando la continuidad operativa del sistema y la 
+compatibilidad de todas las modificaciones, actualizaciones o evolutivos con la evolución futura de la 
+plataforma NIMROD Vital. 
+3. SERVICIO DE MANTENIMIENTO Y ACTUALIZACIÓN DE NIMROD VITAL 
+El servicio de mantenimiento y actualización tiene por objeto garantizar la continuidad operativa, funcional y 
+tecnológica de la plataforma NIMROD Vital implantada en el Servicio Extremeño de Salud, manteniendo su 
+capacidad de respuesta y compatibilidad con la evolución de la infraestructura tecnológica corporativa. 
+La prestación comprenderá, como mínimo: 
+• La plataforma central NIMROD Vital. 
+• El módulo NIMROD Vital Seguridad Personal. 
+• Los agentes instalados en los puestos de trabajo. 
+• Los servicios, interfaces, librerías y componentes necesarios para el funcionamiento de la solución. 
+• Un número ilimitado de estaciones de trabajo dentro del ámbito de utilización del Servicio Extremeño 
+de Salud. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 3/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 4 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+3.1. Mantenimiento correctivo 
+El adjudicatario realizará las actuaciones necesarias para corregir los errores, defectos o anomalías imputables 
+a NIMROD Vital que sean detectados durante la vigencia del contrato. 
+El mantenimiento correctivo comprenderá: 
+• El análisis y diagnóstico de incidencias. 
+• La corrección de errores de programación. 
+• La corrección de comportamientos anómalos respecto a las funcionalidades existentes. 
+• La resolución de incompatibilidades producidas por componentes propios de NIMROD Vital. 
+• La generación y distribución de parches, revisiones o versiones correctivas. 
+• La realización de las pruebas necesarias para verificar la corrección aplicada. 
+• La documentación básica de los cambios realizados. 
+No tendrán la consideración de defectos del producto aquellas incidencias derivadas de la infraestructura 
+tecnológica del SES, productos de terceros, configuraciones ajenas a la solución o actuaciones realizadas sin 
+autorización del fabricante. 
+3.2. Actualización tecnológica y nuevas versiones 
+Durante la vigencia del contrato, el adjudicatario mantendrá actualizada la plataforma NIMROD Vital respecto 
+de la evolución tecnológica general del producto. 
+El servicio incluirá: 
+• La actualización de librerías, dependencias y componentes tecnológicos. 
+• La adaptación a nuevas versiones de sistemas operativos y entornos soportados. 
+• Las mejoras de arquitectura destinadas a incrementar la estabilidad, seguridad y rendimiento de la 
+solución. 
+• La incorporación de correcciones y mejoras de ciberseguridad. 
+• La actualización de los mecanismos de comunicación entre la plataforma central y los agentes. 
+• La adaptación de los agentes a las versiones soportadas de los puestos de trabajo del SES. 
+Asimismo, el Servicio Extremeño de Salud tendrá derecho a utilizar, sin coste adicional, todas las nuevas 
+versiones, revisiones, parches y actualizaciones que sean liberadas con carácter general por el fabricante 
+durante la vigencia del contrato. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 4/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 5 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+3.3. Mantenimiento oficial de fabricante 
+El mantenimiento objeto del contrato deberá tener carácter de mantenimiento oficial de fabricante. 
+El adjudicatario deberá ser el fabricante de NIMROD Vital o disponer de autorización expresa, suficiente y 
+vigente de éste para prestar la totalidad de los servicios contratados. 
+A estos efectos, deberá acreditar capacidad para: 
+• Acceder al código fuente y a las versiones oficiales del producto. 
+• Mantener, modificar y actualizar la solución implantada en el SES. 
+• Generar y distribuir versiones oficiales, revisiones y parches. 
+• Resolver defectos del producto. 
+• Garantizar la compatibilidad de las actuaciones realizadas con la evolución futura de NIMROD Vital. 
+• Prestar soporte técnico oficial sobre la solución. 
+La mera disponibilidad de una copia del código fuente o el conocimiento de las tecnologías utilizadas no se 
+considerarán acreditación suficiente para la prestación del mantenimiento oficial. 
+Todas las actuaciones realizadas deberán preservar la continuidad de la solución implantada, evitar la 
+generación de versiones particulares incompatibles con la evolución general del producto y garantizar la 
+posibilidad de aplicar futuras actualizaciones oficiales. 
+4. INTEGRACIÓN CON EL DIRECTORIO ACTIVO CORPORATIVO 
+El adjudicatario realizará la integración de la plataforma NIMROD Vital con el Directorio Activo corporativo y 
+los sistemas corporativos de gestión de identidad del Servicio Extremeño de Salud, con el fin de mejorar la 
+gestión de usuarios, equipos, estructuras organizativas y mecanismos de autenticación de la solución.  
+4.1. Integración LDAP 
+La integración se realizará mediante LDAP o LDAPS y permitirá el acceso a la información organizativa 
+necesaria para el funcionamiento de la plataforma. 
+La solución deberá permitir: 
+• Consultar la estructura organizativa corporativa definida en el Directorio Activo. 
+• Relacionar dicha estructura con los niveles organizativos utilizados por NIMROD Vital. 
+• Identificar el área sanitaria y centro correspondiente a cada estación o equipo. 
+• Consultar los equipos registrados en el Directorio Activo. 
+• Obtener la información necesaria para la correcta adscripción organizativa de usuarios y estaciones. 
+• Mantener una correspondencia estable entre las estructuras organizativas corporativas y las definidas 
+en NIMROD Vital. 
+La información concreta a consultar, así como las reglas de correspondencia y funcionamiento, se definirán 
+conjuntamente entre el adjudicatario y los responsables técnicos del Servicio Extremeño de Salud. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 5/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 6 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+4.2. Autenticación federada 
+La integración incluirá mecanismos de autenticación federada utilizando OpenID Connect u otro mecanismo 
+corporativo equivalente acordado con el Servicio Extremeño de Salud. 
+La autenticación deberá permitir: 
+• El acceso a la interfaz de administración y gestión utilizando la identidad corporativa del SES. 
+• El aprovechamiento de los mecanismos corporativos de autenticación ya existentes. 
+• La asociación de grupos de seguridad corporativos con perfiles funcionales de NIMROD Vital. 
+• La limitación del acceso de cada usuario a las áreas, centros y funcionalidades que le correspondan. 
+La autenticación federada se aplicará exclusivamente a los usuarios autorizados para acceder a las funciones 
+de administración y gestión de la plataforma. 
+4.3. Asignación organizativa de estaciones 
+La integración deberá permitir la utilización de la información contenida en el Directorio Activo para facilitar 
+la asignación organizativa de las estaciones de trabajo. 
+Cuando una estación se comunique con la plataforma, el sistema podrá utilizar la información corporativa 
+disponible para determinar su adscripción organizativa, asociándola al área sanitaria y centro 
+correspondiente, siempre que existan los identificadores necesarios para realizar dicha correspondencia. 
+4.4. Ejecución y validación 
+La integración con el Directorio Activo tendrá la consideración de una prestación específica dentro del 
+contrato. 
+El Servicio Extremeño de Salud facilitará los accesos, permisos e información necesarios para su ejecución, 
+incluyendo la disponibilidad de los interlocutores técnicos correspondientes. 
+La actuación se considerará finalizada cuando: 
+• Se hayan configurado las funcionalidades previstas. 
+• Se hayan realizado las pruebas técnicas necesarias. 
+• Se haya entregado la documentación correspondiente. 
+• La integración se encuentre disponible para su validación por el Servicio Extremeño de Salud. 
+• Se hayan corregido los defectos imputables a los trabajos realizados. 
+El plazo máximo para la ejecución y puesta a disposición de la integración para su validación será de tres meses 
+desde que el adjudicatario disponga de toda la información, accesos, permisos y medios necesarios para su 
+realización. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 6/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 7 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+5. BOLSA DE HORAS 
+Con el fin de atender necesidades puntuales de adaptación, integración y evolución funcional de la solución 
+NIMROD Vital que puedan surgir durante la vigencia del contrato, se incluye una bolsa de horas de trabajo 
+especializada a disposición del Servicio Extremeño de Salud. 
+La bolsa de horas tendrá una disponibilidad máxima de 50 horas por anualidad, hasta un máximo de 100 
+horas durante la vigencia inicial del contrato, sin perjuicio de las horas que puedan contemplarse en la 
+eventual prórroga. 
+Las horas podrán destinarse, entre otras actuaciones, a: 
+• Adaptaciones funcionales de la aplicación. 
+• Ajustes derivados de cambios organizativos o tecnológicos. 
+• Modificaciones necesarias para garantizar la integración con sistemas corporativos. 
+• Actuaciones evolutivas no incluidas en el mantenimiento ordinario. 
+• Otras necesidades relacionadas con la evolución funcional de la solución NIMROD Vital. 
+Las actuaciones serán solicitadas por el responsable del contrato, quien determinará su alcance y prioridad. El 
+adjudicatario deberá presentar una estimación de las horas necesarias para su ejecución, que deberá ser 
+previamente validada por el responsable del contrato. 
+Únicamente serán facturables las horas: 
+• Solicitadas por el Servicio Extremeño de Salud. 
+• Aceptadas por el responsable del contrato. 
+• Efectivamente ejecutadas. 
+• Debidamente justificadas mediante el correspondiente informe de actuación. 
+La inclusión de la bolsa de horas no obliga al Servicio Extremeño de Salud a consumir la totalidad de las horas 
+previstas ni del importe asociado a las mismas, facturándose exclusivamente las actuaciones efectivamente 
+realizadas y conformadas por el responsable del contrato. 
+La utilización de la bolsa de horas no podrá suponer una alteración del objeto del contrato ni la realización de 
+prestaciones ajenas al mismo. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 7/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 8 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+6. SERVICIO DE SOPORTE TÉCNICO 
+6.1. Alcance del servicio 
+El adjudicatario prestará un servicio de soporte técnico destinado a proporcionar asistencia funcional y técnica 
+al Servicio Extremeño de Salud en relación con el uso, administración y explotación de la plataforma NIMROD 
+Vital. 
+Este servicio tendrá carácter complementario a los servicios de mantenimiento y actualización previstos en el 
+presente Pliego y comprenderá la atención de consultas, incidencias, solicitudes de información y tareas de 
+apoyo relacionadas con la utilización y gestión de la solución. 
+El servicio estará dirigido principalmente a: 
+• Administradores de NIMROD Vital. 
+• Gestores autorizados. 
+• Responsables funcionales. 
+• Personal técnico del Servicio Extremeño de Salud. 
+El soporte no se configura como un servicio de atención directa a la totalidad de los usuarios finales, salvo que 
+las consultas sean canalizadas a través de los interlocutores autorizados por el Servicio Extremeño de Salud. 
+Las solicitudes podrán comunicarse mediante: 
+• Correo electrónico. 
+• Atención telefónica. 
+• Herramientas de gestión de incidencias, cuando se encuentren disponibles. 
+• Cualquier otro canal acordado entre las partes. 
+El servicio se prestará de lunes a viernes laborables, en horario de 8:00 a 15:00 horas, salvo los festivos 
+aplicables. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 8/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 9 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+6.2. Niveles de servicio 
+El adjudicatario deberá garantizar, como mínimo, los siguientes tiempos máximos de respuesta: 
+Prioridad Definición Tiempo máximo de 
+respuesta 
+Crítica Indisponibilidad general de NIMROD Vital o imposibilidad 
+generalizada de emitir o recibir alertas cuando la causa sea 
+atribuible al producto 
+4 horas laborables 
+Alta Degradación relevante que afecte a una funcionalidad principal, a 
+varios centros o a un número significativo de estaciones sin 
+producir indisponibilidad total 
+8 horas laborables 
+Normal Incidencia menor, consulta funcional o técnica, solicitud de 
+información o problema con impacto limitado 
+3 días laborables 
+El tiempo de respuesta se computará desde la recepción de la incidencia con información suficiente para iniciar 
+su análisis. 
+Los tiempos indicados constituyen tiempos máximos de inicio de atención y diagnóstico, no tiempos máximos 
+de resolución. 
+6.3. Gestión de incidencias y consultas 
+El servicio de soporte técnico incluirá, como mínimo: 
+• Recepción y registro de incidencias y consultas. 
+• Clasificación y priorización de solicitudes. 
+• Diagnóstico técnico inicial. 
+• Resolución de dudas relacionadas con la administración y explotación de NIMROD Vital. 
+• Asistencia funcional a los responsables designados por el Servicio Extremeño de Salud. 
+• Seguimiento de incidencias hasta su resolución o cierre. 
+• Comunicación del resultado de las actuaciones realizadas. 
+• Coordinación con los equipos técnicos del Servicio Extremeño de Salud. 
+Cuando durante la prestación del soporte se detecte un error, defecto o anomalía imputable al producto, la 
+incidencia será tratada mediante los servicios de mantenimiento previstos en el apartado 3 del presente 
+Pliego. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 9/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 10 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+7. DOCUMENTACIÓN E INFORMES 
+El adjudicatario deberá generar la documentación mínima necesaria para acreditar la correcta prestación de 
+los servicios, facilitar su seguimiento por parte del Servicio Extremeño de Salud y mantener actualizada la 
+información relevante sobre la plataforma. 
+La documentación se entregará en formato electrónico y deberá ser clara, sintética y suficiente para identificar 
+las actuaciones realizadas, sin incluir información técnica confidencial del producto que no resulte necesaria 
+para la gestión del contrato. 
+7.1. Informe anual de mantenimiento y actualización 
+El adjudicatario presentará un informe al finalizar cada anualidad del contrato, en el que se recogerá la 
+actividad correspondiente al servicio de mantenimiento y actualización de NIMROD Vital. 
+El informe incluirá, al menos: 
+• La versión de NIMROD Vital existente al inicio y al cierre de la anualidad. 
+• Las versiones, revisiones y parches puestos a disposición del SES. 
+• Las actualizaciones instaladas o pendientes de instalación. 
+• Las correcciones de errores incorporadas al producto. 
+• Las actualizaciones de librerías, dependencias y componentes tecnológicos. 
+• Las mejoras de seguridad, estabilidad, rendimiento o compatibilidad realizadas. 
+• Las nuevas funcionalidades generales del producto que resulten aplicables a la instalación del SES. 
+• Las recomendaciones técnicas relevantes para la siguiente anualidad. 
+• Las actuaciones pendientes que requieran intervención, autorización o validación del SES. 
+El informe tendrá carácter descriptivo y no requerirá aportar información relativa a repositorios internos, 
+procesos de compilación, arquitectura propietaria o componentes confidenciales del fabricante. 
+7.2. Informe del servicio de soporte técnico 
+El adjudicatario presentará un informe trimestral que incluirá, al menos: 
+• Número de incidencias y consultas recibidas. 
+• Clasificación por prioridad. 
+• Estado de las solicitudes. 
+• Tiempos de respuesta registrados. 
+• Actuaciones realizadas. 
+• Incidencias resueltas, pendientes o derivadas. 
+• Principales causas identificadas. 
+• Recomendaciones técnicas, cuando proceda. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 10/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 11 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+No será necesario identificar individualmente a los profesionales ni incorporar información que pueda afectar 
+a la confidencialidad o protección de datos. 
+7.3. Informe de consumo de la bolsa de horas 
+Cuando se hayan realizado actuaciones con cargo a la bolsa de horas, el adjudicatario presentará un informe 
+que incluirá: 
+• La solicitud realizada por el SES. 
+• La fecha de solicitud y autorización. 
+• Una descripción de la actuación. 
+• El perfil profesional participante. 
+• Las fechas de ejecución. 
+• Las horas empleadas. 
+• El resultado obtenido. 
+• Las observaciones o actuaciones pendientes. 
+• El saldo disponible tras la actuación. 
+La ausencia de consumo de la bolsa de horas no requerirá la presentación de un informe específico. 
+Las horas reflejadas deberán corresponderse con actuaciones previamente autorizadas y constituirán la base 
+para la facturación de los trabajos ejecutados. 
+7.4. Documentación de la integración con el Directorio Activo 
+Una vez finalizada la integración con el Directorio Activo corporativo, el adjudicatario entregará una 
+documentación técnica y funcional básica que incluirá: 
+• Descripción general de la integración realizada. 
+• Servicios y protocolos utilizados. 
+• Correspondencia entre la estructura organizativa corporativa y los niveles de NIMROD Vital. 
+• Funcionamiento general de la autenticación federada. 
+• Criterios aplicados para la asignación de usuarios, perfiles y estaciones. 
+• Requisitos o dependencias que deban mantenerse por parte del SES. 
+• Procedimiento básico de comprobación del funcionamiento. 
+• Resultado de las pruebas realizadas. 
+• Limitaciones o consideraciones técnicas relevantes. 
+No se incluirán en la documentación credenciales, claves, secretos, direcciones internas, configuraciones 
+sensibles ni otra información que pueda comprometer la seguridad de la infraestructura. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 11/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 12 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+7.5. Actualización de documentación 
+Cuando una actualización, actuación evolutiva o trabajo realizado con cargo a la bolsa de horas modifique 
+sustancialmente el funcionamiento de NIMROD Vital, el adjudicatario actualizará la documentación funcional 
+o técnica afectada, siempre que dicha documentación forme parte del alcance del contrato. 
+Las modificaciones menores, correcciones internas o actualizaciones que no afecten a la utilización o 
+administración de la solución podrán documentarse mediante las correspondientes notas de versión. 
+El Servicio Extremeño de Salud podrá solicitar aclaraciones sobre los informes y documentos entregados. 
+Dichas aclaraciones estarán incluidas en el servicio cuando se refieran directamente a actuaciones ejecutadas 
+en el marco del contrato. 
+8. CONDICIONES DE EJECUCIÓN 
+8.1. Modalidad de prestación 
+Los servicios objeto del contrato se prestarán, con carácter general, de forma remota, utilizando los 
+mecanismos de acceso, comunicación y soporte habilitados por el Servicio Extremeño de Salud. 
+Cuando la naturaleza de una actuación lo requiera, podrán realizarse actuaciones presenciales, previa 
+autorización del responsable del contrato y acuerdo entre las partes sobre su alcance, fecha y condiciones de 
+ejecución. 
+La modalidad de prestación no afectará al cumplimiento de los plazos, niveles de servicio y demás obligaciones 
+establecidas en el presente Pliego. 
+8.2. Coordinación e interlocución 
+El Servicio Extremeño de Salud y el adjudicatario designarán, al inicio del contrato, sus respectivos 
+interlocutores técnicos y funcionales. 
+El responsable designado por el SES será el encargado de: 
+• Canalizar las solicitudes relacionadas con el contrato. 
+• Determinar la prioridad de las actuaciones. 
+• Autorizar el consumo de la bolsa de horas. 
+• Facilitar la coordinación con las unidades técnicas o funcionales afectadas. 
+• Validar las actuaciones y entregables realizados. 
+• Comunicar las incidencias y necesidades detectadas. 
+El adjudicatario designará un responsable del servicio que actuará como interlocutor principal con el SES y 
+coordinará los recursos necesarios para la correcta ejecución de las prestaciones contratadas. 
+Las comunicaciones podrán realizarse mediante correo electrónico, herramientas de gestión de incidencias, 
+reuniones presenciales o telemáticas, o cualquier otro canal acordado entre ambas partes. 
+  
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 12/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 13 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+8.3. Acceso a los sistemas del SES 
+La ejecución de los trabajos se realizará sobre los entornos y sistemas habilitados por el Servicio Extremeño 
+de Salud, de acuerdo con sus políticas de acceso, seguridad de la información y gestión de cambios. 
+El SES facilitará los accesos, permisos e información técnica que resulten necesarios para la correcta prestación 
+de los servicios, aplicando en todo caso el principio de mínimo privilegio. 
+Cuando el adjudicatario no disponga de acceso directo a determinados entornos, especialmente aquellos 
+considerados críticos o restringidos, las actuaciones necesarias serán ejecutadas por personal autorizado del 
+SES siguiendo las instrucciones proporcionadas por el adjudicatario. 
+Las actuaciones que puedan afectar al funcionamiento de la plataforma deberán ser previamente coordinadas 
+con el SES. Con carácter general, el adjudicatario deberá: 
+• Analizar el alcance de la actuación prevista. 
+• Identificar los componentes afectados. 
+• Comunicar los requisitos o dependencias técnicas existentes. 
+• Facilitar las instrucciones necesarias para su implantación. 
+• Realizar las comprobaciones técnicas previas que resulten aplicables. 
+• Proporcionar el soporte necesario durante su ejecución. 
+Las actualizaciones, modificaciones, correcciones o evolutivos deberán implantarse conforme a los 
+procedimientos de validación y paso entre entornos establecidos por el Servicio Extremeño de Salud. 
+Asimismo, las actuaciones realizadas deberán preservar la continuidad de la instalación existente de NIMROD 
+Vital, manteniendo los datos, configuraciones, estructuras organizativas, usuarios, permisos e integraciones 
+existentes, salvo modificación expresamente solicitada y autorizada por el Servicio Extremeño de Salud. 
+9. PROPIEDAD INTELECTUAL Y DERECHOS DE USO 
+La solución NIMROD Vital constituye un software propietario desarrollado por un tercero, manteniendo su 
+titularidad y los derechos de propiedad intelectual asociados. 
+La contratación de los servicios objeto del presente pliego no implica la transmisión al Servicio Extremeño de 
+Salud de la propiedad intelectual del software, de su código fuente, de sus versiones, de sus componentes ni 
+de los elementos técnicos utilizados para su desarrollo. 
+El Servicio Extremeño de Salud dispondrá exclusivamente de los derechos de uso necesarios para la utilización 
+de la solución y de las funcionalidades objeto del contrato, en los términos establecidos por el titular del 
+software y durante el período de vigencia de las licencias correspondientes. 
+Las adaptaciones, configuraciones, mejoras evolutivas o integraciones que se desarrollen en ejecución del 
+presente contrato pasarán a formar parte de la solución NIMROD Vital, sin que ello altere la titularidad de los 
+derechos de propiedad intelectual del software, salvo pacto expreso en contrario. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 13/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 14 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+El adjudicatario garantizará que dispone de los derechos, autorizaciones y capacidades necesarias para realizar 
+las actuaciones de mantenimiento, actualización tecnológica, integración y evolución funcional previstas en el 
+contrato. 
+El Servicio Extremeño de Salud no podrá acceder, modificar, copiar, distribuir o explotar el código fuente de 
+la aplicación más allá de los derechos de uso expresamente reconocidos, sin perjuicio de las facultades de 
+utilización de la solución para los fines propios de la organización. 
+10. FORMA DE FACTURACIÓN 
+La facturación de las prestaciones objeto del contrato se realizará conforme a las siguientes reglas: 
+10.1. Mantenimiento y actualización de NIMROD Vital 
+El servicio de mantenimiento y actualización de la plataforma NIMROD Vital tendrá la consideración de 
+prestación continuada y se facturará por mensualidades, previa conformidad del responsable del contrato. 
+10.2. Integración con el Directorio Activo corporativo 
+La integración con el Directorio Activo corporativo tendrá la consideración de prestación única. 
+La actuación se considerará ejecutada cuando: 
+• Se hayan desarrollado y configurado las funcionalidades previstas. 
+• Se hayan realizado las pruebas técnicas correspondientes. 
+• Se haya entregado la documentación establecida. 
+• La integración se haya puesto a disposición del Servicio Extremeño de Salud para su validación. 
+• Se hayan corregido los defectos imputables a los trabajos realizados. 
+La facturación se realizará una vez finalizada la actuación y emitida la correspondiente conformidad por el 
+Servicio Extremeño de Salud. En todo caso dentro del plazo de los 6 meses desde la formalización del contrato. 
+10.3. Bolsa de horas para evolutivos y adaptaciones 
+Las actuaciones realizadas con cargo a la bolsa de horas se facturarán en función de las horas efectivamente 
+ejecutadas, con una disponibilidad máxima de 50 horas por anualidad, hasta un máximo de 100 horas durante 
+la vigencia inicial del contrato, sin perjuicio de las horas que puedan contemplarse en la eventual prórroga. 
+Únicamente serán facturables las horas: 
+• Solicitadas por el Servicio Extremeño de Salud. 
+• Estimadas por el adjudicatario. 
+• Autorizadas previamente por el responsable del contrato del SES 
+• Efectivamente ejecutadas. 
+• Debidamente justificadas mediante el correspondiente informe de actividad. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 14/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
+
+
+--- página 15 ---
+Es copia auténtica de documento electrónico
+ 
+ JUNTA DE EXTREMADURA 
+Consejería de Salud y Atención a la Dependencia 
+ 
+ 
+Avda. de las Américas, 2  06800 MÉRIDA Teléfono: 924 38 25 00  
+ 
+La inclusión de la bolsa de horas no supondrá obligación alguna para el Servicio Extremeño de Salud de 
+consumir la totalidad del importe disponible. 
+10.4. Servicio de soporte técnico 
+El servicio de soporte técnico se facturará con periodicidad mensual, previa conformidad del responsable del 
+contrato del SES 
+La conformidad de las prestaciones facturadas se basará en: 
+• La efectiva prestación del servicio. 
+• El cumplimiento de los niveles de servicio establecidos. 
+• La adecuada atención de las incidencias y consultas comunicadas. 
+• La documentación e informes aportados por el adjudicatario. 
+Ninguna prestación podrá ser facturada sin la correspondiente conformidad emitida por el responsable del 
+contrato o por la persona designada por el Servicio Extremeño de Salud. 
+FIRMADO POR JAVIER TEJEDA MONTESINOS - Subdtor/a. Prevención Riesgos Laborales 09/12/2026 09:47:43 PÁGINA 15/15
+VERIFICACIÓN FDSESSA5LGRSL7Z36CJWH3H3LC2P8C https://sede.gobex.es/SEDE/csv/codSeguroVerificacion.jsf
