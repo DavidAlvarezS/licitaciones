@@ -1,29 +1,30 @@
-== Prueba de conexión 2026-12-19T12:18:14Z ==
+== Prueba de conexión 2026-12-20T12:26:00Z ==
+curl: (28) Operation timed out after 30000 milliseconds with 8235711 bytes received
 HTTP/1.1 200 OK
 Connection: Keep-Alive
-Date: Sat, 19 Dec 2026 12:18:15 GMT
+Date: Sun, 20 Dec 2026 12:26:00 GMT
 Last-Modified: Mon, 14 Dec 2026 19:18:32 GMT
 ETag: "82b22c-6629ce84f5a7e"
 Vary: Accept-Encoding
 Content-Type: application/atom+xml
-Set-Cookie: TS0177f194=015c41afc0029ce0ed7220dd03672117202660b758c23de02b6f0c5bf2b311d77bd638080bdf0488ee54cc86a64a6ceec4ea5bd60b; Path=/; Domain=.contrataciondelestado.es
+Set-Cookie: TS0177f194=015c41afc0d6a3dc131033ec755d1f63b19714d3208f6a84b8562389144c31420126f7d4d333336527d0c27b5a399cb5846be9a2e2; Path=/; Domain=.contrataciondelestado.es
 Transfer-Encoding: chunked
 
 Historial previo: 2732 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-13 20:09.
 Descargando página 1 ...
-  página 1: 8364 KB en 33.3s, 294 entradas, fecha más antigua 2026-12-14 15:00
+  página 1: 8364 KB en 36.1s, 294 entradas, fecha más antigua 2026-12-14 15:00
 Descargando página 2 ...
-  página 2: 15049 KB en 35.6s, 790 entradas, fecha más antigua 2026-12-14 13:44
+  página 2: 15049 KB en 33.4s, 790 entradas, fecha más antigua 2026-12-14 13:44
 Descargando página 3 ...
-  página 3: 14768 KB en 36.3s, 1290 entradas, fecha más antigua 2026-12-14 12:33
+  página 3: 14768 KB en 59.5s, 1290 entradas, fecha más antigua 2026-12-14 12:33
 Descargando página 4 ...
-  página 4: 14555 KB en 54.7s, 1790 entradas, fecha más antigua 2026-12-14 11:05
+  página 4: 14555 KB en 76.9s, 1790 entradas, fecha más antigua 2026-12-14 11:05
 Descargando página 5 ...
-  página 5: 16551 KB en 53.9s, 2290 entradas, fecha más antigua 2026-12-14 09:48
+  página 5: 16551 KB en 95.1s, 2290 entradas, fecha más antigua 2026-12-14 09:48
 Descargando página 6 ...
-  página 6: 16344 KB en 41.7s, 2790 entradas, fecha más antigua 2026-12-14 08:45
+  página 6: 16344 KB en 59.2s, 2790 entradas, fecha más antigua 2026-12-14 08:45
 Descargando página 7 ...
-  página 7: 15278 KB en 53.3s, 3141 entradas, fecha más antigua 2026-12-12 04:16
+  página 7: 15278 KB en 63.0s, 3141 entradas, fecha más antigua 2026-12-12 04:16
 Se alcanzó la fecha objetivo.
 Historial guardado: 2732 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
 Entradas leídas: 3141
@@ -38,13 +39,13 @@ Ejemplos de fin_plazo: ['2026-12-04 23:59:00', '2026-08-17 23:59:00', '2027-01-0
 Ejemplo de entrada: {'expediente': 'EG 44/2026 (18287/2026)', 'estado': 'RES', 'cpv': '37535000', 'lugar_nuts': 'ES300', 'importe_sin_iva': '35000', 'fin_plazo': '2026-12-04 23:59:00'}
 Muestra guardada en muestra_entradas.csv
 Licitaciones que cumplen los filtros: 50 -> licitaciones_filtradas.csv
-[menores] primera página: 259 entradas
-[menores] fin: 6 páginas, 2750 entradas, 65 TIC nuevas/actualizadas, enlazado=True
+[menores] primera página: 57 entradas
+[menores] fin: 3 páginas, 1057 entradas, 27 TIC nuevas/actualizadas, enlazado=True
 [cpm] primera página: 522 entradas
 [cpm] fin: 1 páginas, 522 entradas, 66 TIC nuevas/actualizadas, enlazado=True
-[agregadas] primera página: 328 entradas
-[agregadas] fin: 9 páginas, 3683 entradas, 375 TIC nuevas/actualizadas, enlazado=True
-  contratos_menores_software.csv: 2839 filas
+[agregadas] primera página: 350 entradas
+[agregadas] fin: 1 páginas, 350 entradas, 46 TIC nuevas/actualizadas, enlazado=True
+  contratos_menores_software.csv: 2857 filas
   ranking_menores_galicia.csv: 26 filas
   consultas_preliminares_tic.csv: 66 filas
   licitaciones_autonomicas.csv: 19 filas
