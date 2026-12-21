@@ -1,30 +1,30 @@
-== Prueba de conexión 2026-12-20T12:26:00Z ==
-curl: (28) Operation timed out after 30000 milliseconds with 8235711 bytes received
+== Prueba de conexión 2026-12-21T15:31:43Z ==
+curl: (28) Operation timed out after 30001 milliseconds with 4555871 bytes received
 HTTP/1.1 200 OK
 Connection: Keep-Alive
-Date: Sun, 20 Dec 2026 12:26:00 GMT
+Date: Mon, 21 Dec 2026 15:31:44 GMT
 Last-Modified: Mon, 14 Dec 2026 19:18:32 GMT
 ETag: "82b22c-6629ce84f5a7e"
 Vary: Accept-Encoding
 Content-Type: application/atom+xml
-Set-Cookie: TS0177f194=015c41afc0d6a3dc131033ec755d1f63b19714d3208f6a84b8562389144c31420126f7d4d333336527d0c27b5a399cb5846be9a2e2; Path=/; Domain=.contrataciondelestado.es
+Set-Cookie: TS0177f194=015c41afc0eceef74863011afe3c25ab84cf6fd9b6795be43a7ec7083fefb6673cbc6337570dd9c1cd5abb96d7c2aa247282c156e6; Path=/; Domain=.contrataciondelestado.es
 Transfer-Encoding: chunked
 
 Historial previo: 2732 licitaciones. Modo incremental: se recorre el feed hasta 2026-12-13 20:09.
 Descargando página 1 ...
-  página 1: 8364 KB en 36.1s, 294 entradas, fecha más antigua 2026-12-14 15:00
+  página 1: 8364 KB en 52.1s, 294 entradas, fecha más antigua 2026-12-14 15:00
 Descargando página 2 ...
-  página 2: 15049 KB en 33.4s, 790 entradas, fecha más antigua 2026-12-14 13:44
+  página 2: 15049 KB en 89.0s, 790 entradas, fecha más antigua 2026-12-14 13:44
 Descargando página 3 ...
-  página 3: 14768 KB en 59.5s, 1290 entradas, fecha más antigua 2026-12-14 12:33
+  página 3: 14768 KB en 83.1s, 1290 entradas, fecha más antigua 2026-12-14 12:33
 Descargando página 4 ...
-  página 4: 14555 KB en 76.9s, 1790 entradas, fecha más antigua 2026-12-14 11:05
+  página 4: 14555 KB en 85.2s, 1790 entradas, fecha más antigua 2026-12-14 11:05
 Descargando página 5 ...
-  página 5: 16551 KB en 95.1s, 2290 entradas, fecha más antigua 2026-12-14 09:48
+  página 5: 16551 KB en 68.5s, 2290 entradas, fecha más antigua 2026-12-14 09:48
 Descargando página 6 ...
-  página 6: 16344 KB en 59.2s, 2790 entradas, fecha más antigua 2026-12-14 08:45
+  página 6: 16344 KB en 83.4s, 2790 entradas, fecha más antigua 2026-12-14 08:45
 Descargando página 7 ...
-  página 7: 15278 KB en 63.0s, 3141 entradas, fecha más antigua 2026-12-12 04:16
+  página 7: 15278 KB en 75.7s, 3141 entradas, fecha más antigua 2026-12-12 04:16
 Se alcanzó la fecha objetivo.
 Historial guardado: 2732 licitaciones. Cobertura desde 2026-10-21T10:33:44.716000+02:00.
 Entradas leídas: 3141
@@ -38,17 +38,17 @@ Entradas con documentos: 2842 de 3141; ejemplo: [{'tipo': 'Legal', 'nombre': 'PC
 Ejemplos de fin_plazo: ['2026-12-04 23:59:00', '2026-08-17 23:59:00', '2027-01-04 23:59:00', '2026-10-19 10:00:00']
 Ejemplo de entrada: {'expediente': 'EG 44/2026 (18287/2026)', 'estado': 'RES', 'cpv': '37535000', 'lugar_nuts': 'ES300', 'importe_sin_iva': '35000', 'fin_plazo': '2026-12-04 23:59:00'}
 Muestra guardada en muestra_entradas.csv
-Licitaciones que cumplen los filtros: 50 -> licitaciones_filtradas.csv
-[menores] primera página: 57 entradas
-[menores] fin: 3 páginas, 1057 entradas, 27 TIC nuevas/actualizadas, enlazado=True
+Licitaciones que cumplen los filtros: 43 -> licitaciones_filtradas.csv
+[menores] primera página: 237 entradas
+[menores] fin: 1 páginas, 237 entradas, 13 TIC nuevas/actualizadas, enlazado=True
 [cpm] primera página: 522 entradas
 [cpm] fin: 1 páginas, 522 entradas, 66 TIC nuevas/actualizadas, enlazado=True
-[agregadas] primera página: 350 entradas
-[agregadas] fin: 1 páginas, 350 entradas, 46 TIC nuevas/actualizadas, enlazado=True
-  contratos_menores_software.csv: 2857 filas
+[agregadas] primera página: 3 entradas
+[agregadas] fin: 2 páginas, 375 entradas, 50 TIC nuevas/actualizadas, enlazado=True
+  contratos_menores_software.csv: 2868 filas
   ranking_menores_galicia.csv: 26 filas
   consultas_preliminares_tic.csv: 66 filas
-  licitaciones_autonomicas.csv: 19 filas
-Licitaciones a procesar: 50
+  licitaciones_autonomicas.csv: 18 filas
+Licitaciones a procesar: 43
 Sesión iniciada, cookies: ['JSESSIONID', 'TS0177f194']
 Documentos descargados: 0 | con error: 0 | licitaciones sin documentos en el feed: 0
