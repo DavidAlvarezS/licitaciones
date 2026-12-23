@@ -1,0 +1,774 @@
+
+
+--- página 1 ---
+EXPTE. 34/2026 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DEL SERVICIO 
+DE MANTENIMIENTO Y ALOJAMIENTO DE LA PÁGINA WEB DE MÓSTOLES 
+DESARROLLO PROMOCIÓN ECONÓMICA S.A A ADJUDICAR MEDIANTE UN 
+PROCEDIMIENTO ABIERTO SIMPLIFICADO (ART. 159.6 LCSP) CON PLURALIDAD 
+DE CRITERIOS. 
+ÍNDICE 
+PRIMERA.- OBJETO DEL CONTRATO .................................................................................. 2 
+SEGUNDA.- ALCANCE DEL CONTRATO ............................................................................. 3 
+TERCERA.- REQUISITOS TÉCNICOS DEL ALOJAMIENTO ................................................. 11 
+CUARTA.- CUMPLIMIENTO NORMATIVO ......................................................................... 15 
+QUINTA.- NIVELES DE SERVICIO (SLA) ............................................................................ 17 
+SEXTA.- EQUIPO DE TRABAJO ......................................................................................... 20 
+SÉPTIMA.- INFORMES Y SEGUIMIENTO ........................................................................... 21 
+OCTAVA.- TRANSFERENCIA TECNOLÓGICA Y REVERSIÓN DEL SERVICIO ..................... 22 
+NOVENA.- CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS . ¡Error! Marcador no definido. 
+ANEXO I FORMULARIO DE ATENCIÓN AL CLIENTE .......................................................... 25 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+EXPTE. 34/2026 
+PRIMERA.- OBJETO DEL CONTRATO 
+Prestación del servicio de alojamiento (hosting), gestión del dominio y mantenimiento 
+integral de la página web de Móstoles Desarrollo (en adelante, MD), desarrollada 
+sobre el gestor de contenidos WordPress, garantizando su correcto funcionamiento, 
+seguridad y actualización durante toda la vigencia del contrato. El dominio, el 
+alojamiento, los contenidos y las licencias de uso permanecerán en todo momento 
+bajo titularidad de MD. 
+El objeto del contrato consiste en la prestación del servicio de alojamiento (hosting), 
+gestión del dominio y mantenimiento integral de la página web de Móstoles Desarrollo 
+(en adelante, MD), desarrollada sobre el gestor de contenidos WordPress, 
+garantizando su correcto funcionamiento, disponibilidad, seguridad y actualización 
+durante toda la vigencia del contrato. 
+El dominio deberá permanecer registrado a nombre de MD, que conservará en todo 
+momento su titularidad y los derechos de administración y gestión correspondientes. 
+Las cuentas, suscripciones y paneles de administración asociados al servicio de 
+alojamiento deberán estar contratados a nombre de MD siempre que las condiciones 
+del proveedor lo permitan. En caso contrario, el adjudicatario deberá garantizar a MD 
+el acceso, control y disponibilidad de los servicios contratados, así como la 
+posibilidad de su transferencia o migración sin pérdida de información ni 
+interrupciones evitables del servicio. 
+Los contenidos, datos y demás elementos de la página web sobre los que MD ostente 
+derechos de propiedad intelectual o de utilización permanecerán bajo su titularidad o 
+control, sin perjuicio de los derechos que correspondan a terceros. 
+Las licencias de software, complementos y demás herramientas necesarias para el 
+funcionamiento de la página web deberán contratarse a nombre de MD cuando las 
+condiciones de sus respectivos proveedores lo permitan. En los demás casos, el 
+
+--- página 3 ---
+EXPTE. 34/2026 
+adjudicatario deberá garantizar la legitimidad de su utilización durante toda la 
+vigencia del contrato y adoptar las medidas necesarias para asegurar la continuidad 
+del servicio a su finalización, mediante la transferencia de las licencias cuando sea 
+posible o mediante su sustitución por soluciones equivalentes, compatibles y 
+debidamente licenciadas, sin perjuicio de las condiciones establecidas por sus 
+respectivos titulares. 
+Los gastos de contratación, renovación y mantenimiento de las licencias necesarias 
+para la correcta prestación del servicio estarán incluidos en el precio del contrato, sin 
+que puedan repercutirse costes adicionales a MD durante su vigencia. 
+La sustitución de licencias o herramientas por soluciones equivalentes requerirá la 
+autorización previa y expresa de MD y no podrá suponer una pérdida de 
+funcionalidades, una disminución de los niveles de seguridad, accesibilidad o calidad 
+del servicio, ni un coste adicional para MD durante la vigencia del contrato. 
+Quedan excluidos del objeto del contrato los trabajos de creación, diseño y desarrollo 
+inicial integral de una nueva página web, tales como la sustitución completa del tema, 
+el rediseño general de la identidad gráfica, la elaboración de un nuevo mapa web, la 
+migración a otro gestor de contenidos o la creación de una plataforma distinta, por 
+encontrarse la web actualmente desarrollada. Esta exclusión no afectará a las 
+mejoras, adaptaciones y nuevas funcionalidades concretas que puedan ejecutarse 
+con cargo a la bolsa de mantenimiento evolutivo prevista en este pliego. 
+SEGUNDA.- ALCANCE DEL CONTRATO 
+El servicio comprenderá, como mínimo: 
+• Servicio de alojamiento (hosting) en servidores ubicados en la Unión Europea, 
+con recursos suficientes y escalables para garantizar el correcto 
+funcionamiento de la página web, incluso ante incrementos puntuales de 
+tráfico, y una disponibilidad mínima mensual del 99,9 %. 
+
+--- página 4 ---
+EXPTE. 34/2026 
+• Gestión, pago y renovación del dominio y del certificado SSL, siempre bajo 
+titularidad de MD. 
+• Mantenimiento preventivo: actualización periódica de WordPress, tema, 
+plugins y versión de PHP, verificando previamente los cambios en el entorno de 
+pruebas (cláusula tercera). 
+• Mantenimiento correctivo: resolución de incidencias conforme a los niveles de 
+servicio (SLA) establecidos en la cláusula quinta. 
+• Mantenimiento adaptativo: adaptación de la web a los cambios normativos 
+(RGPD, cookies, accesibilidad) y tecnológicos (navegadores, dispositivos). 
+• Mantenimiento evolutivo: 
+El contrato incluirá una bolsa de 70 horas anuales de mantenimiento 
+evolutivo, comprendida en el precio de adjudicación, destinada a la ejecución 
+de mejoras, adaptaciones y nuevas funcionalidades concretas solicitadas por 
+Móstoles Desarrollo que supongan una modificación o ampliación del 
+funcionamiento actualmente existente. 
+Se imputarán a esta bolsa, entre otros, los siguientes trabajos: 
+a) Creación o modificación sustancial de formularios, campos, procesos, 
+funcionalidades o flujos de trabajo. 
+b) Incorporación de nuevas secciones, módulos, filtros, informes o 
+funcionalidades de gestión. 
+c) Modificaciones de diseño o maquetación que excedan de la corrección de 
+errores o de la conservación del diseño responsive existente. 
+d) Creación de nuevos desarrollos, scripts, automatizaciones o integraciones. 
+
+--- página 5 ---
+EXPTE. 34/2026 
+e) Modificación o ampliación de la integración mediante API cuando implique 
+nuevos campos, operaciones, endpoints, reglas de negocio, estructuras de 
+datos o flujos de información. 
+f) Adaptaciones derivadas de cambios en la aplicación de MD o en sistemas de 
+terceros que impliquen modificaciones sustanciales de las funcionalidades, 
+estructuras de datos, reglas de negocio o procesos de integración existentes, 
+siempre que no tengan su causa en un error, defecto o incumplimiento 
+imputable al adjudicatario y no constituyan actuaciones de mantenimiento 
+adaptativo ordinario. 
+No se imputarán a la bolsa de horas y se considerarán incluidos en el precio fijo 
+del servicio: 
+a) El mantenimiento preventivo, correctivo y adaptativo previsto en el presente 
+pliego. 
+b) La actualización de WordPress, PHP, el tema, los plugins y demás 
+componentes instalados. 
+c) La corrección de errores, vulnerabilidades, incompatibilidades o defectos de 
+funcionamiento de la web y de sus funcionalidades existentes. 
+d) El mantenimiento ordinario de la integración mediante API, incluyendo su 
+monitorización, la resolución de incidencias y el restablecimiento de su 
+funcionamiento conforme a las especificaciones existentes. 
+e) Las actuaciones de seguridad, copias de respaldo, restauración, 
+monitorización, soporte, elaboración de informes y cumplimiento de los 
+niveles de servicio. 
+f) La corrección de defectos detectados en trabajos ejecutados por el 
+adjudicatario, tanto con cargo al precio fijo como a la bolsa de horas. 
+
+--- página 6 ---
+EXPTE. 34/2026 
+g) La elaboración de la estimación previa de los trabajos solicitados por MD. 
+Antes de iniciar cualquier actuación con cargo a la bolsa, el adjudicatario 
+deberá presentar una estimación previa, sin coste ni consumo de horas, que 
+contendrá como mínimo: 
+a) Descripción y alcance de la actuación. 
+b) Número de horas estimadas. 
+c) Personal o perfiles que intervendrán. 
+d) Plazo previsto de ejecución. 
+e) Entregables y criterios de aceptación. 
+f) Posibles repercusiones técnicas, económicas, de seguridad, accesibilidad o 
+protección de datos. 
+Los trabajos únicamente podrán iniciarse después de la autorización expresa 
+y por escrito de MD. No podrán imputarse a la bolsa actuaciones que no hayan 
+sido previamente autorizadas. 
+Las horas se computarán por el tiempo efectivamente dedicado, con una 
+unidad mínima de imputación de quince minutos. El adjudicatario deberá 
+mantener un registro de las actuaciones realizadas, indicando la fecha, 
+descripción, personal interviniente y tiempo empleado. Este registro se incluirá 
+en el informe mensual de seguimiento. 
+Las desviaciones superiores al 10 % de la estimación autorizada deberán 
+comunicarse y justificarse previamente. El adjudicatario no podrá superar el 
+número de horas autorizado sin obtener una nueva aprobación expresa de MD. 
+Las 70 horas de mantenimiento evolutivo estarán disponibles durante cada 
+anualidad del contrato, incluidas, en su caso, las correspondientes a las 
+prórrogas. 
+
+--- página 7 ---
+EXPTE. 34/2026 
+Al finalizar cada anualidad, se trasladará automáticamente a la anualidad 
+inmediatamente siguiente un máximo de 20 horas no consumidas, siempre 
+que el contrato continúe vigente. Este límite comprenderá tanto las horas 
+disponibles que no hayan sido asignadas a ninguna actuación como las horas 
+pendientes de ejecución correspondientes a trabajos previamente autorizados 
+por MD. 
+Las horas trasladadas deberán consumirse dentro de los seis primeros meses 
+de la anualidad siguiente y se utilizarán con carácter preferente respecto de las 
+correspondientes a la nueva bolsa anual. En ningún caso podrán trasladarse a 
+anualidades posteriores ni acumularse por encima del límite de 20 horas 
+establecido. 
+Cuando una actuación haya sido solicitada y autorizada dentro de una 
+anualidad, pero no pueda finalizarse antes de su vencimiento por causas 
+debidamente justificadas y no imputables al adjudicatario, las horas 
+pendientes de ejecución podrán trasladarse a la anualidad siguiente, dentro 
+del límite máximo de 20 horas anteriormente establecido. Cuando las horas 
+pendientes excedan de dicho límite, su ejecución con cargo a la nueva bolsa 
+anual requerirá la autorización previa y expresa de MD. 
+Cuando la falta de ejecución de los trabajos previamente autorizados sea 
+imputable al adjudicatario, este deberá completar las actuaciones pendientes 
+sin coste adicional para MD y sin que las horas pendientes previamente 
+autorizadas minoren la bolsa correspondiente a la siguiente anualidad, sin 
+perjuicio de las penalidades que, en su caso, procedan conforme al PCAP. 
+Las horas no consumidas que no puedan trasladarse conforme a las 
+condiciones anteriores no generarán derecho a compensación económica ni a 
+devolución de importe alguno, sin perjuicio de las responsabilidades derivadas 
+de los incumplimientos imputables al adjudicatario. 
+
+--- página 8 ---
+EXPTE. 34/2026 
+A la finalización definitiva del contrato, incluidas, en su caso, sus prórrogas, las 
+horas no consumidas quedarán extinguidas, sin que proceda su traslado ni 
+compensación económica. El adjudicatario deberá planificar la ejecución de 
+los trabajos autorizados de forma que estos queden finalizados antes del 
+vencimiento del contrato, sin perjuicio de las responsabilidades que pudieran 
+derivarse de su incumplimiento. 
+Una vez consumida la bolsa anual, el adjudicatario no estará obligado a realizar 
+nuevos trabajos evolutivos ni podrá facturar cantidades adicionales sin la 
+previa tramitación y aprobación del instrumento contractual que legalmente 
+corresponda. El mantenimiento preventivo, correctivo, adaptativo y ordinario 
+continuará prestándose con normalidad y sin coste adicional. 
+Los desarrollos se realizarán, siempre que resulte técnicamente posible, en el 
+entorno de pruebas. Antes de su puesta en producción, el adjudicatario 
+entregará a MD el código fuente, la documentación técnica, las instrucciones 
+de instalación y las pruebas realizadas. 
+MD verificará los trabajos antes de autorizar su puesta en producción. Los 
+errores o incumplimientos respecto del alcance aprobado deberán corregirse 
+sin coste adicional y sin consumo de la bolsa de horas. 
+El código, documentación y demás resultados creados específicamente para 
+MD se entregarán sin mecanismos que impidan su mantenimiento, 
+modificación o utilización por MD o por futuros adjudicatarios. Los derechos 
+de explotación sobre dichos desarrollos corresponderán a MD, sin perjuicio de 
+los derechos preexistentes y de las licencias de componentes de terceros o de 
+código abierto, que deberán ser identificados y documentados por el 
+adjudicatario. 
+ 
+
+--- página 9 ---
+EXPTE. 34/2026 
+• Mantenimiento de la integración mediante API que remite a la aplicación de MD 
+las inscripciones a los cursos de formación. El precio fijo incluirá la 
+monitorización de la integración, la corrección de errores, el establecimiento 
+del servicio, las actualizaciones de seguridad y las adaptaciones técnicas 
+ordinarias necesarias para conservar su funcionamiento conforme a las 
+especificaciones existentes. 
+Se imputarán a la bolsa de mantenimiento evolutivo, las modificaciones 
+solicitadas por MD que impliquen la incorporación de nuevos campos, 
+operaciones, endpoints, estructuras de datos, reglas de negocio, procesos o 
+sistemas integrados, así como las adaptaciones derivadas de cambios 
+realizados por la aplicación de MD o en sus servicios de terceros, siempre que 
+dichos cambios no sean imputables al adjudicatario 
+• Mantenimiento del resto de funcionalidades existentes de la web (directorio de 
+empresas y su buscador, formularios, contenidos de formación, empleo y 
+campañas, enlaces a perfiles de redes sociales, etc.), garantizando su correcto 
+funcionamiento. 
+• Seguridad: firewall de aplicaciones web (WAF) frente a ataques, escaneo de 
+malware, anti-spam y aplicación urgente de parches de seguridad. 
+• El adjudicatario realizará copias de seguridad automáticas diarias 
+(incrementales) y semanales (completas), con un período mínimo de 
+conservación de 30 días. Las copias se almacenarán en una ubicación distinta 
+del servidor principal, dentro de la Unión Europea, y deberán estar cifradas y 
+protegidas frente a accesos no autorizados, modificaciones y borrados 
+accidentales. 
+El adjudicatario verificará su correcta ejecución mediante sistemas de 
+monitorización y alertas ante posibles errores, dejando constancia de estas 
+comprobaciones en el informe mensual de seguimiento. 
+
+--- página 10 ---
+EXPTE. 34/2026 
+En caso de pérdida de información o indisponibilidad del servicio, el 
+adjudicatario restaurará la copia válida más reciente, sin coste adicional y 
+dentro de los tiempos de resolución establecidos para la incidencia. La pérdida 
+máxima de información admisible será de 24 horas. 
+Se realizarán pruebas de restauración, como mínimo, cada seis meses, que 
+deberán quedar documentadas, indicando la fecha, la copia utilizada, el 
+resultado y, en su caso, las medidas correctoras adoptadas. 
+ 
+• Red de distribución de contenidos (CDN) para una entrega más eficiente de 
+contenidos estáticos. 
+• Monitorización continua (24x7) de la web, con sistema de alertas ante 
+incidencias. 
+• SEO básico de mantenimiento: indexación, datos estructurados, generación 
+de URLs amigables y corrección de errores de rastreo. 
+• El acceso al panel de administración y a los sistemas vinculados a la página 
+web deberá realizarse mediante cuentas individuales y nominativas, quedando 
+prohibido compartir credenciales salvo causa técnica debidamente 
+justificada. Las cuentas con privilegios de administración y los accesos 
+remotos deberán utilizar autenticación multifactor. Los permisos se limitarán 
+a los necesarios para cada función, se revisarán al menos cada seis meses y 
+se retirarán inmediatamente cuando dejen de ser necesarios. 
+El adjudicatario mantendrá actualizados WordPress, PHP, el tema, los plugins 
+y los demás componentes del servicio. Realizará comprobaciones de 
+vulnerabilidades, como mínimo, una vez al mes y después de cambios 
+relevantes. Las vulnerabilidades críticas o que estén siendo explotadas 
+deberán corregirse en un máximo de 48 horas; las de nivel alto, en un máximo 
+de siete días naturales; y las restantes, en un máximo de treinta días naturales. 
+
+--- página 11 ---
+EXPTE. 34/2026 
+Si una actualización no pudiera aplicarse dentro de plazo por incompatibilidad 
+técnica, el adjudicatario deberá justificarlo por escrito y aplicar medidas 
+provisionales de protección. 
+Los accesos administrativos, los cambios relevantes y los eventos de 
+seguridad deberán quedar registrados y protegidos frente a modificaciones o 
+borrados no autorizados. Los registros se conservarán durante el plazo que 
+resulte aplicable conforme al ENS y, como mínimo, durante seis meses, y 
+estarán disponibles para Móstoles Desarrollo cuando sean requeridos. El 
+informe mensual incluirá las cuentas revisadas, las vulnerabilidades 
+detectadas, las actualizaciones aplicadas y los incidentes de seguridad 
+producidos. 
+• Soporte al personal de MD y formación de actualización ante cambios en el 
+panel de gestión. 
+Al inicio del contrato, el adjudicatario realizará una revisión del estado de la página 
+web, sus componentes, integraciones y condiciones de seguridad, identificando 
+las incidencias o deficiencias existentes. El resultado se recogerá en un informe 
+inicial que permitirá determinar las actuaciones necesarias para garantizar la 
+correcta prestación del servicio, conforme a las obligaciones establecidas en el 
+presente pliego 
+TERCERA.- REQUISITOS TÉCNICOS DEL ALOJAMIENTO 
+• Infraestructura escalable, con recursos garantizados y posibilidad de 
+ampliación sin interrupción del servicio. 
+• Servidores y copias de seguridad ubicados en la Unión Europea, garantizando 
+el cumplimiento de la normativa aplicable en materia de protección de datos 
+personales. 
+
+--- página 12 ---
+EXPTE. 34/2026 
+• Entorno de pruebas (staging) equivalente al entorno de producción, para la 
+validación previa de cualquier cambio. 
+• Certificado SSL con renovación automática. 
+• La web deberá mantenerse operativa en los navegadores y dispositivos de uso 
+habitual, conservando el diseño responsive existente. 
+• El adjudicatario deberá garantizar el cumplimiento del Esquema Nacional de 
+Seguridad (ENS), regulado por el Real Decreto 311/2022, de 3 de mayo, 
+respecto de los sistemas, servicios e infraestructuras utilizados para la 
+ejecución del contrato, con un nivel de exigencia correspondiente, como 
+mínimo, a la categoría MEDIA. 
+Esta obligación comprenderá, dentro del ámbito de responsabilidad del 
+adjudicatario, el alojamiento de la página web, los entornos de producción y de 
+pruebas, las copias de seguridad, los sistemas de monitorización y seguridad, 
+la integración mediante API para la gestión de las inscripciones a los cursos de 
+formación y los formularios o funcionalidades que traten información o datos 
+personales, así como los demás sistemas y servicios utilizados para la 
+ejecución del contrato que se encuentren comprendidos en su alcance. 
+El adjudicatario deberá colaborar con Móstoles Desarrollo (MD) en los 
+procesos de categorización, análisis de riesgos, adecuación, auditoría y 
+mantenimiento de la conformidad con el ENS relacionados con los servicios 
+objeto del contrato, facilitando la información, documentación y evidencias 
+técnicas que resulten necesarias. La aprobación de la categorización de los 
+sistemas de información de MD corresponderá a los responsables 
+competentes de esta entidad. 
+El adjudicatario deberá aplicar las medidas organizativas, operativas y de 
+protección previstas en el ENS correspondientes a la categoría MEDIA que 
+resulten aplicables al servicio, incluidos los refuerzos que procedan, y 
+mantenerlas durante toda la vigencia del contrato. 
+En particular, deberá garantizar la adecuada gestión de accesos y privilegios, 
+la protección frente a código malicioso, la gestión de vulnerabilidades y 
+actualizaciones de seguridad, la generación y conservación de registros, la 
+realización de copias de seguridad, la continuidad del servicio, la gestión de 
+incidentes y la protección de las interconexiones con otros sistemas. 
+
+--- página 13 ---
+EXPTE. 34/2026 
+Antes del inicio de la prestación del servicio, el adjudicatario deberá acreditar 
+la conformidad con el ENS mediante la correspondiente Certificación de 
+Conformidad de categoría MEDIA o superior, expedida por una entidad de 
+certificación acreditada para ello. El alcance de dicha certificación deberá 
+comprender efectivamente los sistemas y servicios utilizados para la 
+prestación objeto del contrato que estén bajo la responsabilidad del 
+adjudicatario. 
+La certificación deberá mantenerse vigente durante toda la ejecución del 
+contrato, incluidas, en su caso, sus prórrogas. El adjudicatario deberá 
+comunicar a MD cualquier circunstancia que pueda afectar a su vigencia, 
+alcance o validez. 
+Cuando se utilicen servicios de alojamiento, infraestructura, nube u otros 
+servicios tecnológicos prestados por terceros, el adjudicatario deberá 
+identificar a dichos proveedores y aportar la documentación acreditativa de su 
+conformidad con el ENS de categoría MEDIA o superior, respecto de los 
+sistemas y servicios que soporten la prestación y para los que resulte exigible 
+dicha certificación. 
+La certificación de los proveedores de infraestructura o alojamiento no eximirá 
+al adjudicatario del cumplimiento de las obligaciones de seguridad que le 
+correspondan respecto de los servicios objeto del contrato. 
+El adjudicatario comunicará a Móstoles Desarrollo, sin dilación indebida y a 
+través de los canales establecidos, cualquier incidente de seguridad que 
+afecte o pueda afectar a la confidencialidad, integridad, disponibilidad, 
+autenticidad o trazabilidad de la información o de los servicios. Asimismo, 
+colaborará en su contención, análisis, resolución, documentación y, cuando 
+proceda, en su notificación a los organismos competentes. 
+El adjudicatario deberá facilitar a Móstoles Desarrollo la documentación y las 
+evidencias necesarias para comprobar el cumplimiento de estas obligaciones, 
+así como colaborar en las auditorías y actuaciones de verificación 
+relacionadas con los servicios contratados. 
+Cualquier modificación relevante de la infraestructura, los proveedores, la 
+ubicación de los datos o las condiciones de seguridad del servicio deberá 
+comunicarse previamente a MD y contar con su autorización expresa cuando 
+afecte a las condiciones técnicas o de seguridad establecidas en el presente 
+pliego. 
+
+--- página 14 ---
+EXPTE. 34/2026 
+Todas las actuaciones y medidas necesarias para garantizar y mantener el 
+cumplimiento de las obligaciones establecidas en este apartado estarán 
+incluidas en el precio del contrato y no podrán imputarse a la bolsa de horas de 
+mantenimiento evolutivo ni generar costes adicionales para MD. 
+ 
+Migración inicial y puesta en funcionamiento del servicio 
+Cuando resulte necesario efectuar la migración inicial de la página web, el 
+adjudicatario realizará, sin coste adicional para MD, todas las actuaciones 
+técnicas necesarias para su traslado al nuevo entorno de alojamiento, 
+garantizando la integridad de la información, la continuidad del servicio y el 
+correcto funcionamiento de las funcionalidades e integraciones existentes. 
+Con carácter previo a la migración, el adjudicatario deberá presentar a MD un 
+plan de actuación que incluya las tareas previstas, el calendario de ejecución, 
+las medidas de seguridad, las copias de seguridad necesarias, las pruebas de 
+funcionamiento y los procedimientos de recuperación en caso de incidencia. 
+El adjudicatario deberá presentar a MD el plan de migración en un plazo 
+máximo de diez días hábiles desde la formalización del contrato. 
+La migración inicial y la puesta en funcionamiento del servicio deberán 
+completarse en un plazo máximo de veinte días naturales desde la fecha de 
+inicio del contrato. 
+Dicho plazo únicamente podrá ampliarse previa autorización expresa de MD, 
+cuando concurran causas debidamente justificadas y no imputables al 
+adjudicatario. 
+La demora en la puesta en funcionamiento del servicio por causas imputables 
+al adjudicatario no podrá constituir motivo de exención del cumplimiento de 
+sus obligaciones contractuales, sin perjuicio de las penalidades que, en su 
+caso, procedan conforme al PCAP. 
+La migración se realizará de forma coordinada con MD y, cuando resulte 
+necesario, con el anterior proveedor, procurando evitar interrupciones del 
+servicio. Cuando resulte imprescindible establecer una ventana de 
+mantenimiento, esta deberá ser previamente comunicada y autorizada por 
+MD. 
+Una vez finalizada la migración, el adjudicatario deberá verificar el correcto 
+funcionamiento de la página web, las bases de datos, los formularios, las 
+integraciones mediante API, los certificados digitales y los demás servicios 
+asociados, formalizándose la correspondiente acta de conformidad una vez 
+realizadas las comprobaciones por MD. 
+Todas las actuaciones necesarias para la migración inicial y la puesta en 
+funcionamiento del servicio estarán incluidas en el precio del contrato y no 
+podrán imputarse a la bolsa de horas de mantenimiento evolutivo. 
+
+--- página 15 ---
+EXPTE. 34/2026 
+ 
+CUARTA.- CUMPLIMIENTO NORMATIVO 
+• Cumplimiento del Reglamento (UE) 2016/679 (RGPD) y de la Ley Orgánica 
+3/2018, de Protección de Datos Personales y garantía de los derechos 
+digitales, formalizándose el correspondiente contrato de encargado de 
+tratamiento (art. 28 RGPD). 
+• Cumplimiento de la normativa sobre cookies y tecnologías similares (LSSI-CE) 
+• El adjudicatario deberá garantizar el correcto funcionamiento y 
+mantenimiento de los mecanismos de gestión de cookies de la página web, 
+conforme al artículo 22.2 de la Ley 34/2002, de 11 de julio, al Reglamento (UE) 
+2016/679 (RGPD) y a las directrices de la Agencia Española de Protección de 
+Datos (AEPD). 
+• Para ello, deberá mantener actualizado un inventario de las cookies 
+utilizadas, incluidas las de terceros, y configurar un sistema de gestión del 
+consentimiento que impida la instalación de cookies no exceptuadas de 
+consentimiento hasta que el usuario lo haya otorgado válidamente. 
+• El sistema deberá permitir aceptar, rechazar y configurar las cookies de forma 
+sencilla, ofreciendo las opciones de aceptación y rechazo con la misma 
+visibilidad, así como modificar o retirar el consentimiento en cualquier 
+momento mediante un acceso fácilmente disponible. 
+• El adjudicatario realizará comprobaciones periódicas del correcto 
+funcionamiento de estos mecanismos y comunicará a Móstoles Desarrollo 
+las modificaciones necesarias para mantener su adecuación a la normativa 
+vigente. 
+• Móstoles Desarrollo será responsable de aprobar el contenido de la política 
+de cookies y las finalidades de tratamiento, correspondiendo al adjudicatario 
+su implementación y mantenimiento técnico. 
+• El adjudicatario deberá mantener durante toda la vigencia del contrato la 
+conformidad de la página web con los requisitos establecidos en el Real 
+Decreto 1112/2018 y en la norma UNE-EN 301549, en su versión vigente, 
+tomando como referencia los criterios de conformidad de nivel A y AA de las 
+WCAG que resulten aplicables. 
+El adjudicatario realizará una revisión completa de la accesibilidad de la página 
+web, como mínimo, una vez al año. Asimismo, después de cualquier 
+modificación sustancial del diseño, la estructura, los formularios, las 
+
+--- página 16 ---
+EXPTE. 34/2026 
+funcionalidades o los componentes tecnológicos, realizará las 
+comprobaciones de accesibilidad necesarias sobre los contenidos y 
+elementos afectados por la modificación. 
+Las revisiones incluirán comprobaciones automáticas y una revisión manual 
+experta, y su resultado quedará documentado en un informe de revisión de la 
+accesibilidad que identificará los incumplimientos detectados y las medidas 
+correctoras propuestas. 
+Los incumplimientos derivados de las actuaciones de mantenimiento, 
+actualización o desarrollo realizadas por el adjudicatario deberán corregirse 
+sin coste adicional y sin consumo de la bolsa de mantenimiento evolutivo. 
+La declaración de accesibilidad deberá revisarse y actualizarse, como mínimo, 
+una vez al año y siempre que se realice una revisión completa de accesibilidad. 
+Se mantendrá publicada y accesible desde todas las páginas del sitio web 
+mediante un enlace denominado «Accesibilidad» o equivalente. 
+A partir del 2 de enero de 2027, el adjudicatario deberá garantizar asimismo el 
+cumplimiento de las condiciones básicas de accesibilidad cognitiva previstas 
+en el Real Decreto 707/2026, de 2 de septiembre, en lo que resulte aplicable a 
+la página web y a sus servicios. En particular, deberá procurar que la 
+información, la navegación, los formularios y los trámites electrónicos sean 
+claros, comprensibles y utilizables por personas con dificultades cognitivas, 
+mediante lenguaje sencillo, instrucciones ordenadas, identificación clara de 
+los campos y errores, apoyos visuales cuando resulten necesarios y una 
+presentación coherente que facilite la comprensión y la realización de las 
+actuaciones. 
+Las deficiencias de accesibilidad existentes al inicio del contrato deberán 
+identificarse en el informe de revisión inicial del servicio. En ningún caso la 
+imputación de estas actuaciones a la bolsa de mantenimiento evolutivo podrá 
+
+--- página 17 ---
+EXPTE. 34/2026 
+justificar el incumplimiento de las obligaciones legales de accesibilidad que 
+resulten exigibles. 
+Aquellas cuya corrección requiera modificaciones sustanciales o nuevos 
+desarrollos podrán ejecutarse con cargo a la bolsa de mantenimiento 
+evolutivo, previa valoración y autorización de MD, siempre que no estén 
+comprendidas en las obligaciones de mantenimiento ordinario. 
+Móstoles Desarrollo será responsable de los contenidos que publique 
+directamente, correspondiendo al adjudicatario prestar el soporte técnico 
+necesario para mantener las condiciones de accesibilidad de la página web. 
+ 
+ Las actuaciones de mantenimiento ordinario necesarias para conservar las 
+condiciones de accesibilidad de la página web estarán incluidas en el precio 
+fijo del contrato, sin perjuicio de las actuaciones de mantenimiento evolutivo 
+que, por su naturaleza y alcance, deban ejecutarse con cargo a la bolsa de 
+horas prevista en este pliego. 
+ 
+QUINTA.- NIVELES DE SERVICIO (SLA) 
+Las incidencias se clasificarán y atenderán conforme a la siguiente tabla. El soporte 
+técnico ordinario estará disponible por teléfono y correo electrónico durante el horario 
+de atención indicado en el Anexo I, en días laborables en Móstoles. Para las 
+incidencias críticas se dispondrá de un canal de urgencias operativo las 24 horas del 
+día, todos los días del año. Los tiempos de las incidencias críticas se computarán en 
+horas naturales; los de las incidencias altas, medias y bajas, en horas laborables. A 
+efectos del cómputo de los niveles de servicio, se considerarán horas laborables las 
+comprendidas dentro del horario de atención ordinaria establecido en el Anexo I.  
+
+--- página 18 ---
+EXPTE. 34/2026 
+Severidad Descripción Tiempo de 
+respuesta 
+Tiempo de 
+resolución 
+Crítica La web está caída, un elemento esencial no 
+funciona, o existe una brecha de seguridad 
+1 hora 
+natural 
+4 horas 
+naturales 
+Alta Un elemento importante falla o existen 
+errores que afectan a los usuarios 
+4 horas 
+naturales 
+24 horas 
+naturales 
+Media Errores que no bloquean funcionalidades 
+importantes 
+8 horas 
+laborables 
+72 horas 
+naturales 
+Baja Incidencias menores: consultas, retoques 
+estéticos, peticiones de escasa entidad 
+24 horas 
+laborables 
+5 días 
+laborables 
+A efectos del presente pliego, se entenderá por tiempo de respuesta el transcurrido 
+desde la comunicación o detección de la incidencia hasta que el adjudicatario 
+confirme su recepción, asigne un técnico e informe de las primeras actuaciones. El 
+tiempo de resolución finalizará cuando el servicio o la funcionalidad afectada hayan 
+quedado restablecidos. 
+El cómputo comenzará cuando MD comunique la incidencia por los canales 
+habilitados o cuando esta sea detectada por la monitorización del adjudicatario, 
+tomándose el momento que se produzca primero. Finalizará cuando el adjudicatario 
+comunique la solución y MD pueda comprobar el restablecimiento del servicio. El 
+cómputo solo podrá suspenderse cuando sea imprescindible recibir información de 
+MD para continuar, siempre que el adjudicatario lo haya comunicado y justificado por 
+escrito y MD haya autorizado dicha suspensión. El cómputo se reanudará desde el 
+momento en que se facilite la información requerida. 
+
+--- página 19 ---
+EXPTE. 34/2026 
+Una solución provisional que permita recuperar el servicio podrá considerarse válida 
+a efectos del tiempo de resolución, siempre que no genere riesgos de seguridad ni 
+pérdida de datos. El adjudicatario deberá implantar posteriormente la solución 
+definitiva sin coste adicional. Si la incidencia reaparece por la misma causa dentro de 
+los cinco días laborables siguientes, se considerará reabierta y continuará el cómputo 
+de la incidencia original. 
+En las incidencias críticas, el adjudicatario informará a MD sobre su evolución, como 
+mínimo, cada hora. Si transcurre la mitad del tiempo máximo de resolución sin que el 
+servicio se haya restablecido, la incidencia se escalará al responsable del servicio. Si 
+se supera el plazo máximo, se comunicarán inmediatamente a MD las causas, las 
+medidas adoptadas y la previsión de resolución. 
+La disponibilidad mínima será del 99,9 % en cada mes natural y se calculará en 
+minutos mediante la siguiente fórmula: Disponibilidad (%) = [(tiempo total 
+computable del mes − tiempo de indisponibilidad computable) / tiempo total 
+computable del mes] × 100. El cumplimiento de los tiempos máximos de respuesta y 
+resolución de incidencias no eximirá al adjudicatario del cumplimiento del porcentaje 
+mínimo de disponibilidad mensual establecido en el presente pliego. 
+La medición se realizará mediante una herramienta de monitorización externa a la 
+infraestructura principal, que comprobará la página web y, cuando proceda, la API y 
+las funcionalidades esenciales. Sus registros deberán conservarse y ponerse a 
+disposición de MD. 
+No se computarán como indisponibilidad los mantenimientos programados 
+autorizados por MD y comunicados con una antelación mínima de 48 horas, los 
+supuestos de fuerza mayor debidamente acreditados ni las interrupciones causadas 
+directamente por MD o por terceros contratados directamente por esta entidad. Sí se 
+computarán las interrupciones causadas por proveedores, subcontratistas o 
+servicios seleccionados o gestionados por el adjudicatario.  
+
+--- página 20 ---
+EXPTE. 34/2026 
+Los periodos de indisponibilidad expresamente excluidos conforme al párrafo anterior 
+se descontarán del tiempo total computable del mes a efectos del cálculo de la 
+disponibilidad. 
+El informe mensual incluirá el porcentaje de disponibilidad, los periodos de 
+indisponibilidad, su duración y causa, los tiempos de respuesta y resolución, las 
+incidencias reabiertas y los incumplimientos del SLA. Estos incumplimientos darán 
+lugar, en su caso, a las penalidades previstas en el Pliego de Cláusulas 
+Administrativas Particulares. 
+SEXTA.- EQUIPO DE TRABAJO 
+El adjudicatario deberá adscribir a la ejecución del contrato los medios personales 
+necesarios para garantizar la correcta prestación del servicio y el cumplimiento de los 
+niveles de servicio establecidos. Como mínimo, deberán quedar cubiertas las 
+siguientes funciones: 
+a) Responsable del servicio, que actuará como interlocutor único con Móstoles 
+Desarrollo y asumirá la coordinación, el seguimiento y el escalado de las incidencias. 
+b) Técnico especialista en WordPress y sistemas, con conocimientos y experiencia en 
+administración de WordPress, PHP, bases de datos, alojamiento web, copias de 
+seguridad, seguridad e integraciones mediante API. 
+c) Técnico de soporte, encargado de la recepción, seguimiento y resolución de 
+incidencias y solicitudes. 
+Estas funciones podrán ser desempeñadas por una o varias personas y con 
+dedicación parcial, siempre que se garantice la disponibilidad necesaria, la 
+continuidad del servicio y el cumplimiento de los SLA. 
+Los licitadores deberán presentar una declaración responsable mediante la que se 
+comprometan a adscribir dichos medios personales a la ejecución del contrato. La 
+empresa propuesta como adjudicataria deberá, en el momento y en la forma 
+
+--- página 21 ---
+EXPTE. 34/2026 
+establecidos en el PCAP, identificar al personal asignado y aportar la documentación 
+justificativa de su cualificación y experiencia en relación con las funciones que vaya a 
+desempeñar 
+Cualquier sustitución deberá comunicarse previamente a Móstoles Desarrollo, salvo 
+en situaciones imprevistas debidamente justificadas, en cuyo caso se comunicará a 
+la mayor brevedad posible, y deberá efectuarse por personal con cualificación y 
+experiencia equivalentes o superiores. 
+ La adscripción y el mantenimiento de estos medios durante toda la ejecución tendrán 
+el carácter de obligación contractual esencial, en los términos establecidos en el 
+PCAP. 
+SÉPTIMA.- INFORMES Y SEGUIMIENTO 
+El adjudicatario remitirá mensualmente un informe de gestión que incluya, al menos: 
+disponibilidad del servicio, incidencias registradas y resueltas, tiempos de respuesta 
+y resolución e incumplimientos de los niveles de servicio, conforme a lo establecido 
+en la cláusula quinta, actualizaciones realizadas, copias de seguridad efectuadas y 
+verificadas, estado de la seguridad, estadísticas de tráfico obtenidas mediante la 
+herramienta de analítica web aprobada por MD y estado de la bolsa de mantenimiento 
+evolutivo, detallando las actuaciones realizadas, las horas consumidas y las horas 
+disponibles, a las siguientes direcciones de correo electrónico:  
+• comunicacion@mostolesdesarrollo.es 
+• sistemas@mostolesdesarrollo.es 
+El informe mensual deberá remitirse dentro de los diez primeros días hábiles del 
+mes siguiente al que corresponda.   
+Adicionalmente, se celebrará una reunión de seguimiento con periodicidad mínima 
+trimestral.  
+
+--- página 22 ---
+EXPTE. 34/2026 
+OCTAVA.- TRANSFERENCIA TECNOLÓGICA Y REVERSIÓN DEL SERVICIO 
+Durante la vigencia del contrato, el adjudicatario mantendrá actualizada la 
+documentación técnica necesaria para garantizar la gestión y continuidad del servicio 
+y facilitará a Móstoles Desarrollo (MD) la información relacionada con su prestación 
+que le sea requerida. 
+A la finalización del contrato, cualquiera que sea su causa, el adjudicatario deberá 
+facilitar a MD, sin coste adicional, los siguientes elementos: 
+• Una copia completa y actualizada de la página web, sus archivos, bases de 
+datos, contenidos y desarrollos realizados en el marco del contrato. 
+• Las credenciales de acceso y administración de los servicios y sistemas 
+correspondientes a MD, así como la información necesaria para la gestión o 
+transferencia del dominio. 
+• La configuración técnica del alojamiento, las copias de seguridad y la 
+documentación de las integraciones y servicios asociados. 
+• Una relación actualizada de los temas, plugins y demás herramientas 
+utilizadas, con indicación de sus licencias, titularidad, vigencia y condiciones 
+de uso. 
+Las licencias contratadas a nombre de MD permanecerán a su disposición. Cuando 
+las condiciones de los proveedores no permitan su transferencia, el adjudicatario 
+deberá facilitar la información y asistencia necesarias para que MD pueda gestionar 
+su renovación, contratación o sustitución, respetando los derechos de propiedad 
+intelectual y las condiciones de uso aplicables. 
+La documentación, los archivos y los desarrollos se entregarán en formatos 
+habituales y reutilizables, siempre que resulte técnicamente posible y conforme a los 
+derechos de uso correspondientes. Las credenciales se facilitarán mediante 
+procedimientos seguros. 
+
+--- página 23 ---
+EXPTE. 34/2026 
+El adjudicatario prestará asistencia técnica durante un mes, contado desde la fecha 
+de finalización del contrato, sin perjuicio de las actuaciones preparatorias que deban 
+realizarse con anterioridad, para facilitar la transición al nuevo proveedor, 
+colaborando en la entrega de información y en las tareas de migración y garantizando, 
+dentro de su ámbito de responsabilidad, la continuidad del servicio. 
+En relación con los datos personales tratados por cuenta de MD, el adjudicatario 
+deberá proceder a su devolución o supresión, según las instrucciones de MD y de 
+conformidad con el artículo 28.3.g) del Reglamento (UE) 2016/679, eliminando las 
+copias existentes, salvo obligación legal de conservación. La supresión de los datos 
+se realizará una vez completada y verificada su entrega, cuando proceda, y conforme 
+a las instrucciones de MD, evitando comprometer la continuidad del servicio. El 
+cumplimiento de esta obligación deberá acreditarse por escrito. 
+Una vez verificada la entrega de la información, documentación y accesos 
+correspondientes, así como el cumplimiento de las obligaciones de reversión 
+imputables al adjudicatario, se formalizará la correspondiente acta de conformidad. 
+ 
+ 
+NOVENA.- CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS 
+El adjudicatario garantizará la confidencialidad de la información a la que tenga 
+acceso, así como el cumplimiento del RGPD y de la Ley Orgánica 3/2018, debiendo 
+formalizarse el correspondiente contrato de encargado del tratamiento (art. 28 
+RGPD). 
+El deber de confidencialidad subsistirá una vez finalizado el contrato, cualquiera que 
+sea la causa de su terminación. 
+No podrán realizarse transferencias internacionales de datos personales sin la 
+autorización previa de MD y sin el cumplimiento de los requisitos y garantías exigidos 
+
+--- página 24 ---
+EXPTE. 34/2026 
+por la normativa aplicable, respetando en todo caso las condiciones de ubicación de 
+los servidores y copias de seguridad establecidas en la cláusula tercera del presente 
+pliego. 
+En Móstoles, a fecha de firma. 
+ 
+ 
+Carlos Galdón Pons 
+Jefe de Informática 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 25 ---
+EXPTE. 34/2026 
+ANEXO I FORMULARIO DE ATENCIÓN AL CLIENTE 
+ 
+El presente formulario será presentado exclusivamente por el adjudicatario, con 
+carácter previo a la firma del contrato, debidamente cumplimentado, fechado y 
+firmado por persona con poder bastante. 
+Número de teléfono para la atención ordinaria del servicio (de 9:00 a 14:00 
+horas, en días laborables conforme al calendario laboral de Móstoles). 
+ 
+Canal de comunicación y atención de incidencias criticas (disponible 24 horas 
+al día, 365 días al año) 
+Cuenta de correo electrónico para la comunicación de solicitudes de servicio, 
+cambios e incidencias. 
+ 
+ 
+Persona interlocutora con Móstoles Desarrollo 
+ (cumplimentar únicamente datos profesionales de contacto) 
+Nombre y Apellidos: Cargo: Teléfono 
+profesional:  
+Correo electrónico 
+profesional: 
+  
+ 
+ 
+  
+ 
+ 

@@ -1,0 +1,892 @@
+
+
+--- página 1 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+1 
+ 
+ACUERDO MARCO MIXTO DE SUMINISTRO Y 
+SERVICIOS, CON UN ÚNICO ADJUDICATARIO 
+Y CON PRESTACIÓN PRINCIPAL DE 
+SUMINISTRO 
+Procedimiento Abierto Genérico según 
+Instrucciones Internas de Contratación 
+Procedimiento número CANALINK-2026-26 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS QUE 
+HA DE REGIR EL ACUERDO MARCO MIXTO 
+CON UN ÚNICO ADJUDICATARIO PARA EL 
+SUMINISTRO DE LICENCIAS Y 
+SUSCRIPCIONES DE SOFTWARE MICROSOFT, 
+LA CONTRATACIÓN DE CAPACIDAD DE 
+ALMACENAMIENTO Y COPIA DE SEGURIDAD 
+EN LA NUBE Y LA PRESTACIÓN DE 
+SERVICIOS PROFESIONALES 
+ESPECIALIZADOS PARA CANALINK 
+ 
+1 OBJETO 
+El presente Pliego de Prescripciones Técnicas tiene por objeto establecer las condiciones técnicas que 
+regirán el Acuerdo Marco para el suministro, la renovación, la ampliación y la reducción de licencias y 
+suscripciones de Microsoft requeridas por Canarias Submarine Link, S.L.U., en adelante CANALINK, incluidas 
+en el catálogo de productos definido en este pliego, así como para la contratación de las prestaciones 
+complementarias de almacenamiento y copia de seguridad en la nube y de los servicios profesionales 
+especializados directamente vinculados con la implantación, configuración, integración, migración, puesta en 
+funcionamiento, utilización y protección de dichos productos. 
+El ámbito objetivo del Acuerdo Marco comprende, en primer lugar, el suministro de licencias y suscripciones 
+de Microsoft, incluyendo su adquisición inicial, renovación, ampliación, reducción y adaptación a las 
+necesidades que se determinen durante la vigencia del Acuerdo Marco. Comprende, asimismo, el suministro 
+de una suscripción basada en Microsoft Azure para el almacenamiento, conservación y recuperación de 
+copias de seguridad de la información alojada en OneDrive, SharePoint Online y Exchange Online, de 
+acuerdo con las capacidades, condiciones de protección y unidades de consumo establecidas en este pliego 
+y en los correspondientes contratos basados. 
+El Acuerdo Marco comprende también la prestación, bajo demanda, de servicios profesionales especializados 
+para la instalación, configuración avanzada, integración, migración y puesta en funcionamiento de las 
+licencias, suscripciones y productos incluidos en su ámbito. Estas actuaciones se solicitarán en función de 
+las necesidades efectivas de CANALINK, se medirán por las horas previamente autorizadas y efectivamente 
+ejecutadas y deberán quedar directamente vinculadas a los productos Microsoft objeto del correspondiente 
+contrato basado, sin que la estimación de horas genere obligación de consumo para CANALINK. 
+El Acuerdo Marco tiene naturaleza mixta al comprender prestaciones de suministro y de servicios. 
+Constituyen prestaciones de suministro la puesta a disposición, renovación y gestión de las licencias y 
+suscripciones de Microsoft, así como la suscripción de recursos informáticos en la nube destinados al 
+almacenamiento y copia de seguridad. Constituyen prestaciones de servicios las actuaciones profesionales 
+especializadas solicitadas bajo demanda. Todas las prestaciones se encuentran directamente vinculadas al 
+entorno Microsoft de CANALINK y mantienen una relación de complementariedad funcional dirigida a 
+garantizar la adquisición, implantación, configuración, protección y utilización de los productos comprendidos 
+en el Acuerdo Marco. 
+El Acuerdo Marco se adjudicará a un único empresario, que será el adjudicatario de los contratos basados 
+que CANALINK celebre a su amparo. Estos contratos se adjudicarán con arreglo a los términos establecidos 
+en el Acuerdo Marco y conforme al procedimiento previsto en el pliego de cláusulas administrativas. Cuando 
+resulte necesario, CANALINK podrá consultar por escrito al adjudicatario para que complete su oferta, sin 
+alterar sustancialmente las condiciones del Acuerdo Marco. Su adjudicación no implicará un compromiso de 
+adquisición ni garantizará un volumen mínimo de contratación. 
+2 ANTECEDENTES 
+Canarias Submarine Link, S.L.U., en adelante CANALINK, es una sociedad mercantil del sector público del 
+Cabildo Insular de Tenerife cuya actividad comprende la comercialización, distribución, instalación, 
+
+--- página 2 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+2 
+ 
+mantenimiento y prestación de servicios de telecomunicaciones a operadores mediante infraestructuras de 
+comunicaciones, incluidos cables submarinos. 
+Para el desarrollo de su actividad, CANALINK utiliza diferentes productos, aplicaciones y servicios 
+empresariales de Microsoft como parte de su entorno tecnológico corporativo. Estos productos proporcionan 
+funcionalidades necesarias para la productividad, la comunicación, la colaboración, la gestión de identidades, 
+la protección de los sistemas, la administración de dispositivos y el tratamiento de la información. 
+Las necesidades de licenciamiento de CANALINK pueden variar durante la vigencia del Acuerdo Marco como 
+consecuencia de la incorporación o baja de personas usuarias, la evolución de los sistemas de información, 
+la modificación de las condiciones de licenciamiento establecidas por el fabricante, la implantación de nuevas 
+funcionalidades o la sustitución de unos productos por otros. Por este motivo, resulta necesario disponer de 
+un instrumento contractual que permita adquirir, renovar, ampliar, reducir y adaptar las licencias y 
+suscripciones de Microsoft en función de las necesidades efectivas que se produzcan. 
+La utilización de OneDrive, SharePoint Online y Exchange Online genera y conserva información necesaria 
+para la actividad de CANALINK. La continuidad de las operaciones requiere disponer de mecanismos 
+adicionales de almacenamiento y copia de seguridad que permitan proteger dicha información frente a su 
+eliminación accidental, modificación indebida, corrupción, pérdida o indisponibilidad, así como facilitar su 
+recuperación cuando resulte necesario. 
+Para atender esta necesidad se prevé la contratación de una suscripción basada en recursos informáticos de 
+Microsoft Azure destinada al almacenamiento, conservación y recuperación de copias de seguridad de la 
+información alojada en OneDrive, SharePoint Online y Exchange Online. La capacidad y las condiciones 
+concretas de protección se determinarán en función de las necesidades de CANALINK y de las unidades de 
+consumo establecidas en el presente pliego y en los correspondientes contratos basados. 
+La adquisición de licencias y suscripciones no garantiza por sí sola la correcta implantación de todos los 
+productos. Determinadas necesidades pueden requerir actuaciones técnicas especializadas para la 
+instalación, configuración avanzada, integración con los sistemas corporativos, migración de información, 
+aplicación de políticas de seguridad, realización de pruebas y puesta en funcionamiento. 
+Estas actuaciones no presentan necesariamente un carácter periódico ni pueden determinarse de forma 
+completa antes de que se produzca la necesidad concreta. Por ello, el Acuerdo Marco incluye servicios 
+profesionales especializados bajo demanda, medidos por horas previamente autorizadas y efectivamente 
+ejecutadas, sin que la estimación de horas implique para CANALINK la obligación de consumirlas en su 
+totalidad. 
+Las prestaciones de licenciamiento, almacenamiento y copia de seguridad y asistencia técnica especializada 
+constituyen una unidad funcional vinculada al entorno Microsoft de CANALINK. El suministro de las licencias 
+y suscripciones proporciona los derechos de uso necesarios; la solución de almacenamiento y copia de 
+seguridad protege la información tratada mediante dichos productos; y los servicios profesionales permiten 
+realizar las actuaciones avanzadas necesarias para su implantación, configuración, integración, migración y 
+puesta en funcionamiento. 
+La contratación conjunta permite mantener la coherencia técnica entre las prestaciones, facilitar su 
+integración con la arquitectura tecnológica existente, asegurar una delimitación homogénea de 
+responsabilidades y disponer de un modelo coordinado de aprovisionamiento, protección e implantación de 
+los productos Microsoft. Todas las prestaciones se encuentran directamente vinculadas entre sí y mantienen 
+una relación de complementariedad dirigida a satisfacer una necesidad común de CANALINK. 
+La configuración propuesta da lugar a un Acuerdo Marco mixto de suministro y servicios. Las licencias, las 
+suscripciones y la puesta a disposición de recursos informáticos en la nube constituyen prestaciones de 
+suministro, mientras que las actuaciones profesionales especializadas bajo demanda constituyen 
+prestaciones de servicios. La prestación principal será el suministro, siempre que esta calificación quede 
+respaldada por la distribución definitiva del valor estimado entre las distintas prestaciones del Acuerdo Marco. 
+
+--- página 3 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+3 
+ 
+3 DURACIÓN DEL ACUERDO MARCO Y DE LOS CONTRATOS BASADOS 
+La duración del Acuerdo Marco será de tres años, contados desde la fecha que se determine en el documento 
+de formalización. Durante este periodo podrán adjudicarse contratos basados para cualquiera de las 
+prestaciones comprendidas en su objeto. La finalización de la vigencia del Acuerdo Marco no extinguirá los 
+contratos basados adjudicados durante su vigencia, que continuarán ejecutándose hasta la finalización del 
+plazo establecido en cada uno de ellos. 
+Cada contrato basado determinará expresamente su duración, la fecha de inicio de las prestaciones, los 
+periodos de compromiso aplicables y, cuando proceda, los plazos parciales de ejecución. Su duración se 
+fijará atendiendo a la naturaleza y alcance de las prestaciones contratadas y podrá ser distinta de la duración 
+restante del Acuerdo Marco. 
+Las licencias y suscripciones de Microsoft tendrán la vigencia indicada en el correspondiente contrato basado. 
+En función de las modalidades de contratación disponibles para cada producto, podrán establecerse 
+compromisos mensuales o anuales, con facturación mensual o anual. La modalidad aplicable deberá 
+identificarse antes de la adjudicación del contrato basado y no podrá modificarse durante el periodo de 
+compromiso, salvo que las condiciones del fabricante lo permitan y la modificación haya sido previamente 
+autorizada por CANALINK. 
+La capacidad de almacenamiento y copia de seguridad para OneDrive, SharePoint Online y Exchange Online 
+se contratará por el periodo definido en cada contrato basado. Dicho periodo podrá articularse mediante 
+compromiso mensual o anual, de acuerdo con la modalidad disponible y seleccionada, y comprenderá la 
+continuidad de la protección, conservación y recuperación de la información durante toda su vigencia. El 
+contrato basado establecerá la fecha de activación, las unidades de consumo, la capacidad inicialmente 
+prevista, el régimen de ampliación o reducción y la fecha de finalización. 
+Los servicios profesionales especializados se ejecutarán mediante encargos bajo demanda incluidos en el 
+correspondiente contrato basado. Cada encargo deberá definir, antes de su inicio, las actuaciones requeridas, 
+el número máximo de horas autorizado, la fecha de inicio, el plazo de ejecución, los entregables y, cuando 
+proceda, los hitos parciales. El plazo se fijará en función de la complejidad y alcance de los trabajos y podrá 
+ampliarse únicamente mediante autorización previa de CANALINK, siempre que concurran causas 
+justificadas y la ampliación resulte compatible con la duración del contrato basado. 
+4 DESCRIPCIÓN Y DELIMITACIÓN DE LAS PRESTACIONES 
+El Acuerdo Marco comprende prestaciones de suministro y de servicios directamente vinculadas al entorno 
+Microsoft de CANALINK. Las prestaciones concretas, sus cantidades, modalidades de compromiso, unidades 
+de consumo, plazos y condiciones particulares se precisarán en la documentación de cada contrato basado, 
+mediante la aplicación de los términos, límites y reglas establecidos en el Acuerdo Marco. Cuando resulte 
+necesario completar la oferta del adjudicatario, se procederá conforme a lo previsto en el pliego de cláusulas 
+administrativas. 
+4.1 Prestación de suministro de licencias y suscripciones Microsoft 
+Esta prestación comprende la adquisición inicial, renovación, ampliación, reducción y adaptación de las 
+licencias y suscripciones de Microsoft que precise CANALINK durante la vigencia del Acuerdo Marco. Su 
+alcance no queda limitado a las suscripciones base utilizadas para comparar las ofertas, sino que comprende 
+las referencias incluidas en el Anexo I (apartado 8) y los productos, aplicaciones y servicios comprendidos en 
+el catálogo de Microsoft 365 accesible el siguiente enlace: Productos, aplicaciones y servicios de Microsoft 
+365, siempre que guarden relación con el objeto del Acuerdo Marco y sean objeto de una necesidad definida 
+en el correspondiente contrato basado. 
+El Acuerdo Marco establecerá las condiciones técnicas y las reglas de determinación de precios aplicables a 
+los contratos basados. La documentación de cada contrato basado concretará las referencias requeridas, las 
+cantidades, la unidad de licenciamiento, la modalidad de compromiso y facturación, el plazo de vigencia y las 
+condiciones de alta y baja, dentro de las opciones y límites previamente establecidos. Cuando sea necesario, 
+CANALINK podrá solicitar por escrito al adjudicatario que complete su oferta para la necesidad concreta, sin 
+introducir condiciones que alteren sustancialmente el Acuerdo Marco. 
+
+--- página 4 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+4 
+ 
+A los exclusivos efectos de aplicar el criterio de adjudicación evaluable mediante fórmula relativo al precio de 
+las licencias y suscripciones, las empresas licitadoras presentarán oferta para la siguiente relación de 
+suscripciones base. Esta relación constituye una cesta representativa para comparar las ofertas y no limita 
+los productos que podrán ser objeto de los contratos basados: 
+Microsoft 365 Business Basic 
+Microsoft 365 Business Premium 
+Microsoft 365 Copilot for Business 
+Planner Plan 1 
+Microsoft Intune Remote Help 
+Microsoft Intune Endpoint Privilege Management 
+4.2 Prestación de suministro de almacenamiento y copia de seguridad en 
+la nube 
+Esta prestación comprende la puesta a disposición de una suscripción basada en recursos informáticos de 
+Microsoft Azure para almacenar, conservar y recuperar copias de seguridad de la información alojada en 
+OneDrive, SharePoint Online y Exchange Online. Cada contrato basado determinará los servicios protegidos, 
+el volumen inicial o estimado, el porcentaje de información sujeto a protección, las unidades de consumo, el 
+periodo de conservación, la modalidad de compromiso, la frecuencia de las copias, las condiciones de 
+recuperación y el límite máximo de gasto. 
+Las empresas licitadoras presentarán una oferta económica para esta prestación, que será objeto de 
+valoración mediante fórmula conforme a las unidades de consumo, el escenario representativo y el modelo 
+de oferta económica definidos en el apartado o anexo correspondiente del pliego de cláusulas administrativas. 
+Las magnitudes empleadas para comparar las ofertas tendrán carácter estimativo y no generarán para 
+CANALINK obligación de alcanzar un consumo mínimo. 
+4.3 Prestación de servicios profesionales especializados bajo demanda 
+CANALINK podrá solicitar servicios profesionales especializados para la instalación, configuración avanzada, 
+integración, migración, automatización, realización de pruebas y puesta en funcionamiento de los productos 
+comprendidos en el Acuerdo Marco. Estas actuaciones se prestarán bajo demanda y deberán estar 
+directamente vinculadas a licencias, suscripciones o recursos Microsoft incluidos en el correspondiente 
+contrato basado. 
+A efectos de dimensionamiento y valoración económica se establece una bolsa máxima estimada de 
+cincuenta horas por cada anualidad del Acuerdo Marco. Esta previsión no implica obligación de consumo ni 
+garantiza al adjudicatario un número mínimo de horas. La documentación de los contratos basados que 
+incluyan servicios profesionales determinará las horas asignadas a cada uno, dentro del límite anual 
+establecido. Únicamente podrán facturarse las horas previamente solicitadas o autorizadas por CANALINK, 
+efectivamente ejecutadas, documentadas mediante parte de trabajo y aceptadas por la persona responsable 
+del correspondiente contrato basado. Las empresas licitadoras ofertarán un precio unitario por hora, que será 
+objeto de valoración mediante fórmula. 
+Antes de iniciar cada encargo, la empresa contratista del correspondiente contrato basado presentará una 
+estimación de esfuerzo que identifique las actuaciones, los perfiles asignados, el número máximo de horas, 
+el plazo de ejecución y los entregables. La ejecución requerirá autorización previa de CANALINK. Cualquier 
+desviación que pueda incrementar las horas autorizadas deberá comunicarse, justificarse y aprobarse antes 
+de continuar los trabajos. 
+
+--- página 5 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+5 
+ 
+4.4 Soporte asociado a las licencias y suscripciones 
+El precio de las licencias, suscripciones y recursos en la nube incluirá, como nivel mínimo de soporte, las 
+actuaciones necesarias para su aprovisionamiento y gestión comercial. Este nivel comprenderá la tramitación 
+de altas, bajas, renovaciones y ajustes autorizados; la información sobre el estado de las suscripciones; la 
+gestión de incidencias de facturación o aprovisionamiento; la recepción, registro, clasificación y diagnóstico 
+inicial de incidencias relacionadas con el funcionamiento estándar del producto; y, cuando resulte necesario, 
+su escalado y seguimiento ante Microsoft hasta el cierre. Las empresas licitadoras podrán proponer en su 
+Memoria Técnica procedimientos, canales, mecanismos de seguimiento y compromisos de atención 
+adicionales que mejoren la calidad de este soporte, siempre que no impliquen la facturación de prestaciones 
+incluidas en el precio del suministro. 
+El soporte incluido abarcará también la intermediación con Microsoft para facilitar el ejercicio de los derechos 
+inherentes a las suscripciones y la comunicación a CANALINK de avisos relevantes del fabricante relativos a 
+continuidad, seguridad, cambios de condiciones o retirada de productos. Estas obligaciones se mantendrán 
+durante la vigencia de las licencias, suscripciones o recursos contratados y no darán lugar a facturación 
+adicional. 
+4.5 Límites entre el soporte incluido y los servicios facturables por horas 
+No serán facturables con cargo a la bolsa de horas las actuaciones necesarias para el suministro y 
+aprovisionamiento ordinario, la gestión administrativa de las suscripciones, la corrección de errores 
+imputables a la empresa contratista, la apertura, escalado y seguimiento de incidencias ante Microsoft, ni las 
+tareas comprendidas en el soporte estándar del fabricante o en el soporte asociado a las licencias y 
+suscripciones regulado en el apartado 4.4. 
+Podrán imputarse a la bolsa de horas, previa autorización expresa de CANALINK, las instalaciones y 
+configuraciones avanzadas, integraciones, migraciones, automatizaciones, desarrollos de scripts, cambios 
+de arquitectura, despliegues planificados, pruebas de aceptación, aplicación asistida de actualizaciones que 
+requiera una intervención específica sobre el entorno de CANALINK y restauraciones complejas que excedan 
+las funcionalidades ordinarias de autoservicio. Antes de iniciar cada actuación, la empresa contratista del 
+correspondiente contrato basado deberá clasificarla motivadamente como soporte incluido o como servicio 
+profesional facturable y comunicar su alcance, perfiles, horas estimadas, plazo y entregables. Una misma 
+actividad no podrá imputarse simultáneamente al soporte incluido y a la bolsa de horas. La ausencia de 
+autorización previa impedirá su facturación. Las mejoras de soporte asumidas por la empresa adjudicataria 
+en su oferta técnica se entenderán incluidas en los precios aplicables y resultarán exigibles en los contratos 
+basados durante toda su vigencia, aunque su ejecución se prolongue más allá de la finalización del Acuerdo 
+Marco. 
+5 CONDICIONES DE EJECUCIÓN DE LOS SUMINISTROS Y SERVICIOS 
+5.1 Condiciones generales de ejecución 
+La empresa adjudicataria del Acuerdo Marco ejecutará las prestaciones de los contratos basados que se 
+celebren a su amparo de acuerdo con su objeto, alcance, unidades, plazos, condiciones particulares y 
+documentación contractual. La adjudicación del Acuerdo Marco no supondrá por sí misma la obligación de 
+adquirir licencias, contratar capacidad de almacenamiento o copia de seguridad ni consumir horas de 
+servicios profesionales, ni otorgará al adjudicatario derecho a un volumen mínimo de contratación. 
+La empresa contratista del correspondiente contrato basado aportará, a su cargo, el personal, las 
+herramientas, los accesos, los medios técnicos y los restantes recursos necesarios para ejecutar las 
+prestaciones contratadas. Los suministros se aprovisionarán en el entorno y en las cuentas designadas por 
+CANALINK, sin crear dependencias técnicas o administrativas distintas de las inherentes a los productos del 
+fabricante. Los servicios profesionales se prestarán con carácter general por medios remotos, sin perjuicio de 
+las actuaciones presenciales que se autoricen cuando resulten necesarias. 
+
+--- página 6 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+6 
+ 
+5.2 Interlocución y responsables de la ejecución 
+La empresa adjudicataria del Acuerdo Marco designará un interlocutor contractual para las cuestiones 
+administrativas y comerciales y un responsable técnico para la coordinación de los suministros, el soporte y 
+los servicios profesionales correspondientes al Acuerdo Marco y a sus contratos basados. Ambas funciones 
+podrán recaer en una misma persona cuando su cualificación y disponibilidad resulten adecuadas. 
+CANALINK designará a la persona responsable del Acuerdo Marco o del correspondiente contrato basado y 
+podrá identificar interlocutores técnicos para actuaciones concretas. 
+5.3 Grupo de trabajo para los servicios profesionales especializados 
+La empresa adjudicataria deberá disponer de un grupo de trabajo cualificado para la ejecución de los servicios 
+profesionales especializados que se incluyan en los contratos basados del Acuerdo Marco. La obligación de 
+adscripción de este equipo se limita a las actuaciones previstas en el apartado 4.3 y se aplicará conforme al 
+procedimiento de solicitud, autorización y control de horas establecido en el apartado 5.6.2. No será exigible, 
+con el mismo alcance, para el mero suministro, renovación, ampliación, reducción o gestión comercial de 
+licencias y suscripciones. La composición efectiva del equipo asignado a cada encargo se ajustará a la 
+naturaleza, complejidad y tecnología afectada. 
+El grupo de trabajo deberá disponer, como mínimo, de los siguientes perfiles: un coordinador técnico, 
+responsable de analizar las solicitudes, planificar los trabajos, asignar los recursos, controlar las horas 
+autorizadas, supervisar los entregables y mantener la interlocución técnica con CANALINK; un especialista 
+en administración de Microsoft 365, con capacidad para intervenir en la configuración, integración, migración 
+y puesta en funcionamiento de los productos del entorno Microsoft 365; y un especialista en identidad, 
+seguridad y cumplimiento, con conocimientos adecuados en Microsoft Entra, Microsoft Defender, Microsoft 
+Intune, Microsoft Purview y las restantes tecnologías que resulten aplicables al encargo. Una misma persona 
+podrá desempeñar más de uno de estos perfiles cuando acredite la cualificación necesaria y ello no afecte a 
+la correcta ejecución de los trabajos. 
+Cuando una actuación requiera conocimientos específicos adicionales, la empresa adjudicataria incorporará 
+especialistas en las tecnologías afectadas, entre otras, Microsoft Azure, Exchange Online, SharePoint Online, 
+OneDrive, Microsoft Teams, Power Platform, Power BI, Microsoft Defender, Microsoft Intune o Microsoft 
+Entra. La estimación previa de cada encargo identificará los perfiles propuestos y justificará su adecuación a 
+las tareas previstas. 
+La pertenencia de la empresa adjudicataria al programa de partners de Microsoft, las designaciones de 
+soluciones y las certificaciones profesionales solamente se exigirán o valorarán cuando guarden una relación 
+directa con la prestación concreta que las justifique. La habilitación necesaria para comercializar o 
+aprovisionar productos Microsoft podrá exigirse respecto de las prestaciones de suministro cuando resulte 
+necesaria para su correcta ejecución. Las certificaciones del personal se vincularán exclusivamente a los 
+servicios profesionales y a las tecnologías sobre las que deba intervenir cada perfil, admitiéndose las 
+certificaciones vigentes, sus sucesoras y otras acreditaciones equivalentes que demuestren competencias 
+comparables. 
+La empresa contratista de cada contrato basado mantendrá la disponibilidad de los perfiles comprometidos 
+durante su vigencia cuando incluya servicios profesionales, de conformidad con el procedimiento de solicitud, 
+autorización y control establecido en el apartado 5.6.2 y con las condiciones de entrega y aceptación previstas 
+en el apartado 5.7. Cualquier sustitución deberá comunicarse previamente a CANALINK y realizarse por una 
+persona con cualificación y experiencia iguales o superiores a las del perfil sustituido, sin coste adicional ni 
+consumo de horas por las tareas de incorporación, transferencia de conocimiento o adaptación que sean 
+imputables a la sustitución. 
+5.4 Funciones de CANALINK 
+La persona responsable designada por CANALINK supervisará la ejecución del Acuerdo Marco y de los 
+contratos basados dentro de las facultades que le hayan sido atribuidas. En particular, podrá verificar el 
+aprovisionamiento de los suministros, controlar los consumos, solicitar aclaraciones e informes, autorizar las 
+
+--- página 7 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+7 
+ 
+horas de servicios profesionales, aceptar o rechazar motivadamente los partes de trabajo y entregables y 
+promover, cuando proceda, la aplicación de las medidas previstas en la documentación contractual. 
+5.5 Funciones de la empresa adjudicataria 
+El interlocutor contractual y el responsable técnico de la empresa adjudicataria asegurarán la correcta 
+ejecución de las prestaciones contratadas, coordinarán al personal asignado y mantendrán la comunicación 
+con CANALINK. Les corresponderá gestionar el aprovisionamiento y las modificaciones autorizadas de 
+licencias y suscripciones, supervisar la continuidad de la capacidad de almacenamiento y copia de seguridad, 
+recibir y analizar las solicitudes de actuación, presentar las estimaciones previas, asignar los perfiles 
+adecuados, controlar las horas autorizadas y comunicar sin demora cualquier incidencia, riesgo o desviación. 
+5.6 Ejecución y seguimiento de los contratos basados 
+El seguimiento será proporcional a las prestaciones activas en cada momento. No se establecen reuniones 
+periódicas obligatorias durante los periodos en los que únicamente se mantengan licencias o suscripciones 
+sin incidencias ni actuaciones pendientes. CANALINK podrá convocar reuniones de seguimiento cuando 
+existan contratos basados en ejecución, incidencias relevantes, variaciones de consumo, renovaciones 
+próximas o encargos de servicios profesionales activos. Las reuniones se celebrarán preferentemente por 
+medios telemáticos y solamente se documentarán mediante acta cuando se adopten acuerdos, se asignen 
+tareas o resulte necesario dejar constancia de decisiones que afecten a la ejecución. 
+5.6.1 Ejecución de los suministros y control de consumos 
+La empresa contratista de cada contrato basado acreditará el aprovisionamiento, renovación, ampliación, 
+reducción o baja de las licencias y suscripciones comprendidas en dicho contrato mediante la información 
+verificable proporcionada por el fabricante o por su plataforma de gestión. Para la capacidad de 
+almacenamiento y copia de seguridad facilitará los datos necesarios para comprobar el periodo de protección, 
+los recursos protegidos, la capacidad contratada y utilizada, el consumo facturable y las incidencias que 
+hayan afectado a la continuidad de las copias o a las operaciones de recuperación. 
+El control de licencias y suscripciones, el control del almacenamiento y copia de seguridad y el control de las 
+horas de servicios profesionales se realizarán de forma independiente. La información correspondiente a 
+cada concepto deberá permitir comprobar las unidades contratadas, sus fechas de vigencia, las variaciones 
+autorizadas, el consumo realizado y su correspondencia con la facturación. 
+5.6.2 Solicitudes de actuación, autorización de horas y partes de trabajo 
+Los servicios profesionales se iniciarán mediante una solicitud de actuación vinculada a un contrato basado 
+y a la bolsa de horas regulada en el apartado 4.3. Antes de comenzar los trabajos, la empresa contratista del 
+correspondiente contrato basado presentará una propuesta que identifique el alcance, las tareas, los perfiles, 
+el número máximo de horas, el plazo, los riesgos conocidos y los entregables previstos. La ejecución requerirá 
+autorización expresa de CANALINK. Las horas no autorizadas previamente no serán facturables, salvo las 
+actuaciones urgentes expresamente ordenadas por CANALINK y regularizadas documentalmente a 
+continuación. 
+Por cada actuación ejecutada, la empresa contratista presentará un parte de trabajo que incluirá, como 
+mínimo, la referencia de la solicitud y del contrato basado, las fechas de ejecución, las personas y perfiles 
+intervinientes, las tareas realizadas, las horas empleadas, las incidencias o desviaciones producidas y la 
+relación de entregables. El parte deberá permitir comprobar la correspondencia entre las horas autorizadas y 
+las efectivamente ejecutadas. Cualquier necesidad de ampliación deberá justificarse y ser autorizada antes 
+de superar el límite aprobado. 
+5.7 Entregables y aceptación 
+Los entregables se determinarán en función de la naturaleza de cada actuación y podrán comprender 
+documentos de diseño o configuración, inventarios, scripts, procedimientos, resultados de pruebas, informes 
+de migración, evidencias de puesta en funcionamiento, manuales de operación o cualquier otra 
+
+--- página 8 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+8 
+ 
+documentación necesaria para utilizar y mantener correctamente la solución implantada. Se entregarán en 
+formato digital editable cuando proceda y en formato PDF para su consulta, en castellano salvo que la 
+documentación original del fabricante solamente esté disponible en inglés. 
+CANALINK comprobará que la actuación y sus entregables se ajustan al alcance autorizado, a las 
+condiciones establecidas en el apartado 5.6.2 y a los límites entre soporte incluido y servicios facturables 
+previstos en el apartado 4.5. Podrá aceptarlos, solicitar la subsanación de deficiencias o rechazarlos 
+motivadamente cuando no cumplan las condiciones acordadas. La corrección de errores imputables a la 
+empresa contratista no consumirá horas adicionales. La aceptación del parte de trabajo y de los entregables 
+constituirá la evidencia técnica necesaria para conformar las horas ejecutadas, sin perjuicio de los restantes 
+controles administrativos y económicos. 
+6 OBLIGACIONES DE LAS EMPRESA ADJUDICATARIA DEL ACUERDO 
+MARCOY DE SUS CONTRATOS BASADOS 
+6.1 Requisitos de calidad y medio ambiente  
+La empresa adjudicataria del Acuerdo Marco deberá aplicar procedimientos de trabajo adecuados para 
+garantizar la calidad de las prestaciones que asuma. Durante la ejecución de cada contrato basado, la 
+empresa contratista y sus subcontratistas registrarán en sus sistemas las actuaciones realizadas, sus fechas 
+y las evidencias necesarias para comprobar el cumplimiento de las condiciones contractuales. 
+Asimismo, cada empresa contratista de un contrato basado deberá aplicar las sistemáticas de trabajo con 
+incidencia ambiental que resulten adecuadas para reducir o evitar los efectos negativos derivados de la 
+ejecución de los suministros y servicios contratados. 
+Será responsabilidad de la empresa contratista del correspondiente contrato basado y de sus subcontratistas 
+cumplir la legislación medioambiental aplicable y realizar, cuando proceda, la gestión de residuos relacionada 
+con la logística, el almacenamiento, los gestores autorizados y las buenas prácticas. 
+La empresa adjudicataria y sus subcontratistas deberán cumplir la normativa medioambiental que resulte 
+aplicable y ejecutar sus actividades con el mínimo impacto posible sobre el medio ambiente y la comunidad 
+local, aplicando las medidas preventivas y correctoras necesarias. 
+La empresa contratista de cada contrato basado y sus subcontratistas responderán de las infracciones o 
+sanciones que les sean imputables por vulneración de la legislación medioambiental como consecuencia de 
+las actividades ejecutadas. 
+La empresa contratista de cada contrato basado y sus subcontratistas aplicarán las medidas preventivas y 
+correctoras necesarias para minimizar y subsanar los impactos, incidencias o incumplimientos de la normativa 
+medioambiental que puedan derivarse de las prestaciones ejecutadas. 
+6.2 Confidencialidad de la información  
+La empresa adjudicataria del Acuerdo Marco, su personal y, en su caso, sus subcontratistas deberán guardar 
+estricta confidencialidad sobre toda información a la que accedan con ocasión de la adjudicación o ejecución 
+del Acuerdo Marco y de sus contratos basados. Esta obligación comprenderá, entre otros contenidos, la 
+información técnica, organizativa, económica, contractual y de seguridad de CANALINK, así como los datos 
+relativos a usuarios, identidades, configuraciones, dominios, suscripciones, inventarios de licencias, 
+incidencias, registros de actividad, credenciales y características del entorno Microsoft 365 que no tengan 
+carácter público, incluidos los datos almacenados, copiados o restaurados durante las operaciones de copia 
+de seguridad. 
+La información confidencial únicamente podrá utilizarse para cumplir las prestaciones previstas en los pliegos, 
+en el acuerdo marco y en cada contrato basado. No podrá copiarse, reproducirse, comunicarse, cederse ni 
+ponerse a disposición de terceros, total o parcialmente, salvo autorización previa y escrita de CANALINK o 
+cuando resulte imprescindible para la correcta ejecución contractual y el tercero se encuentre sujeto a 
+obligaciones de confidencialidad equivalentes. 
+
+--- página 9 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+9 
+ 
+La empresa contratista aplicará medidas organizativas y técnicas adecuadas para limitar el acceso a la 
+información al personal que necesite conocerla por razón de sus funciones. El acceso del personal técnico al 
+contenido almacenado o a las copias de seguridad tendrá carácter excepcional, deberá responder a una 
+necesidad acreditada de soporte, diagnóstico o restauración, contar con autorización previa de CANALINK 
+cuando resulte exigible y quedar registrado. La empresa contratista deberá comunicar estas obligaciones a 
+dicho personal, mantener una relación actualizada de las personas autorizadas cuando CANALINK lo solicite 
+y responder de cualquier actuación u omisión imputable a su personal o a sus subcontratistas. 
+Cualquier pérdida, revelación, acceso no autorizado o uso indebido de información deberá notificarse a 
+CANALINK sin dilación indebida, con indicación de la información afectada, las circunstancias conocidas, las 
+medidas de contención adoptadas y las actuaciones previstas para evitar su repetición. La comunicación no 
+eximirá a la empresa contratista de sus restantes responsabilidades contractuales o legales. 
+A la finalización de cada contrato basado, o cuando lo requiera CANALINK, la empresa contratista facilitará 
+la devolución o portabilidad de la información y de las copias de seguridad en un formato utilizable, cuando 
+resulte aplicable, y procederá a su eliminación segura de los sistemas sobre los que mantenga capacidad de 
+actuación, salvo aquella información que deba conservarse por obligación legal. En este último caso, la 
+información permanecerá bloqueada y protegida durante el plazo exigible. La empresa contratista acreditará 
+por escrito la devolución, portabilidad o eliminación cuando CANALINK lo solicite y colaborará en la ejecución 
+de las actuaciones que deban realizarse en la infraestructura de Microsoft. 
+El deber de confidencialidad permanecerá vigente durante la ejecución del acuerdo marco y de los contratos 
+basados y continuará después de su terminación mientras la información conserve su carácter confidencial, 
+sin perjuicio de los plazos específicos que establezcan la normativa aplicable o el pliego de cláusulas 
+administrativas. Esta obligación se entiende sin perjuicio del deber de confidencialidad previsto en el artículo 
+133 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. 
+6.3 Protección de datos  
+La empresa adjudicataria del Acuerdo Marco y, en su caso, sus subcontratistas deberán cumplir el 
+Reglamento UE 2016/679, de 27 de abril de 2016, la Ley Orgánica 3/2018, de 5 de diciembre, y las demás 
+disposiciones vigentes en materia de protección de datos personales. Cada parte será responsable de los 
+tratamientos que realice para sus propios fines y dentro de su respectivo ámbito de decisión. 
+El suministro, la activación, la renovación y la gestión comercial de las suscripciones no implicarán por sí 
+mismos el acceso de la empresa contratista a los datos personales alojados o tratados por CANALINK en 
+Microsoft 365. No obstante, las operaciones de almacenamiento y copia de seguridad, la supervisión de su 
+ejecución, la gestión de incidencias y las restauraciones podrán implicar tratamiento de datos personales por 
+cuenta de CANALINK. La empresa contratista se abstendrá de acceder al contenido de los datos cuando 
+dicho acceso no sea necesario para ejecutar el contrato basado y limitará cualquier acceso técnico 
+excepcional a la información estrictamente imprescindible. 
+Cuando una actuación de almacenamiento, copia de seguridad, restauración, soporte, diagnóstico, 
+configuración o intermediación con el fabricante requiera acceso a datos personales por cuenta de 
+CANALINK, dicho acceso deberá estar previamente autorizado y se regirá por el correspondiente acuerdo de 
+encargo del tratamiento, que concretará los extremos exigidos por el artículo 28 del Reglamento UE 2016/679 
+y por la disposición adicional vigésima quinta de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público. El acuerdo se incorporará al contrato basado, al pliego de cláusulas administrativas o al instrumento 
+jurídico que proceda antes de iniciarse el tratamiento e identificará, cuando resulte aplicable, las categorías 
+de datos, las operaciones autorizadas, los registros de actividad y los perfiles con acceso. 
+En tal supuesto, la empresa contratista únicamente tratará los datos siguiendo instrucciones documentadas 
+de CANALINK, incluida cualquier transferencia internacional; no los aplicará a fines propios ni los comunicará 
+a terceros; garantizará que las personas autorizadas hayan asumido un compromiso de confidencialidad; 
+implantará las medidas de seguridad adecuadas al riesgo; mantendrá la trazabilidad de los accesos, 
+operaciones de copia, restauraciones y actuaciones técnicas que estén bajo su control; asistirá a CANALINK 
+en la atención de derechos y en el cumplimiento de sus obligaciones; y suprimirá, devolverá o facilitará la 
+portabilidad de los datos al finalizar la prestación, salvo obligación legal de conservación. 
+
+--- página 10 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+10 
+ 
+La intervención de Microsoft o de otros subencargados que puedan almacenar datos o acceder a ellos 
+requerirá el cumplimiento de las condiciones establecidas en el acuerdo de encargo del tratamiento. La 
+empresa contratista informará de forma previa sobre los subencargados previstos y sobre sus 
+incorporaciones o sustituciones, trasladará a cada subencargado las mismas obligaciones de protección de 
+datos que le correspondan y mantendrá a disposición de CANALINK la información necesaria para 
+identificarlos y conocer la ubicación de los tratamientos, sin que ello reduzca su responsabilidad frente a 
+CANALINK en el ámbito de las prestaciones que tenga encomendadas. 
+Si se produce una violación de la seguridad de los datos personales vinculada a una actuación de la empresa 
+contratista o de sus subencargados, esta la comunicará a CANALINK sin dilación indebida y aportará la 
+información disponible que permita valorar su naturaleza, alcance, consecuencias y medidas correctoras. 
+Asimismo, conservará las evidencias necesarias y colaborará en la investigación, contención y 
+documentación del incidente. 
+La utilización de infraestructura y servicios de Microsoft no trasladará a la empresa contratista obligaciones 
+que correspondan directamente al fabricante, pero tampoco la eximirá de las responsabilidades asumidas en 
+el Acuerdo Marco y en cada contrato basado. Microsoft responderá de la seguridad y disponibilidad de su 
+infraestructura en los términos aplicables a sus servicios. La empresa contratista responderá de la correcta 
+contratación, configuración, operación y supervisión de las prestaciones que tenga encomendadas, de la 
+gestión de accesos de su personal y subencargados, del escalado y seguimiento de incidencias y de la 
+ejecución de las instrucciones de CANALINK. Esta separación de responsabilidades deberá mantenerse 
+documentada y actualizarse cuando cambie la arquitectura o el alcance de las prestaciones. 
+6.4 Seguridad y salud 
+La empresa adjudicataria del Acuerdo Marco y sus subcontratistas serán responsables de la seguridad y 
+salud de su personal y cumplirán la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, 
+su normativa de desarrollo y las restantes disposiciones aplicables. Deberán disponer de la organización 
+preventiva, la evaluación de riesgos, la planificación preventiva, la formación, la información y los medios de 
+protección exigibles para las tareas vinculadas al suministro, gestión y soporte de las suscripciones. 
+Dado que las prestaciones se realizarán con carácter general por medios remotos, la empresa contratista 
+organizará el trabajo de forma segura y adoptará las medidas preventivas que correspondan al uso de equipos 
+informáticos, puestos con pantallas de visualización, condiciones ergonómicas, pausas y demás riesgos 
+asociados a la actividad desarrollada por su personal. 
+Cuando resulte necesaria una intervención presencial en centros de CANALINK, la empresa contratista 
+cumplirá las instrucciones de acceso, emergencia, seguridad y coordinación que le sean comunicadas. Antes 
+del inicio de los trabajos intercambiará la información preventiva necesaria y aplicará los medios de 
+coordinación de actividades empresariales que correspondan conforme al artículo 24 de la Ley 31/1995, de 
+8 de noviembre, y al Real Decreto 171/2004, de 30 de enero. 
+La empresa contratista facilitará a CANALINK, cuando resulte necesario para la coordinación preventiva, la 
+acreditación del cumplimiento de sus obligaciones, la identificación del personal que vaya a acceder a las 
+instalaciones y la información sobre los riesgos que sus actividades puedan proyectar sobre otras personas. 
+Todo el personal deberá estar debidamente formado e informado y utilizar los equipos de trabajo y de 
+protección que resulten exigibles. 
+Cualquier accidente, incidente relevante o situación de riesgo detectada durante una intervención presencial 
+deberá comunicarse de inmediato al responsable del contrato de CANALINK, sin perjuicio de las 
+comunicaciones que correspondan a la autoridad laboral o a otros organismos competentes. CANALINK 
+podrá ordenar la suspensión de una actuación cuando aprecie un riesgo grave o el incumplimiento de las 
+instrucciones preventivas, hasta que se adopten las medidas necesarias. 
+
+--- página 11 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+11 
+ 
+7 OFERTA TÉCNICA 
+7.1 Aspectos generales 
+A la hora de preparar la Oferta técnica, las empresas licitadoras deberán tener en cuenta lo siguiente: 
+• La estructura y contenido de la Oferta técnica en general y de la Memoria Técnica en particular debe 
+ajustarse estrictamente a lo establecido en sus respectivos apartados. 
+• La estructura y el contenido de la Memoria Técnica se corresponden, apartado por apartado, con los 
+aspectos que serán objeto de valoración mediante juicio de valor. Cada empresa licitadora deberá 
+incluir en cada apartado únicamente la información técnica necesaria para valorar el criterio 
+correspondiente, conforme a la metodología establecida en el pliego de cláusulas administrativas. 
+• La oferta técnica no deberá incluir datos o valores correspondientes a los criterios evaluables 
+mediante fórmulas ni información que permita deducirlos. La inclusión de esta información producirá 
+los efectos establecidos en el pliego de cláusulas administrativas y en la normativa aplicable. 
+Sobre la Memoria Técnica: 
+• En el caso de establecerse limitaciones de extensión de la Memoria Técnica, el contenido de las 
+páginas que excedan dicha extensión no será tenido en cuenta a la hora de la valoración de los 
+criterios sujetos a un juicio de valor y, en consecuencia, los ‘Aspectos a valorar’ afectados se 
+puntuarán con 0 puntos. 
+• La mesa de contratación podrá exigir a los licitadores documentación justificativa que acredite 
+cualquier aspecto incluido en la Oferta técnica, así como precisiones o aclaraciones sobre las ofertas 
+presentadas o información complementaria relativa a ellas, si bien las respuestas no podrán suponer 
+una modificación de los elementos fundamentales de la oferta. 
+7.2 Contenido de la oferta técnica  
+La oferta técnica estará formada por un único documento y constará obligatoriamente de los apartados 
+indicados a continuación. La Memoria Técnica deberá responder de manera separada, ordenada y trazable 
+a cada criterio sujeto a juicio de valor, diferenciando las obligaciones mínimas del pliego de las mejoras 
+ofrecidas. No podrá incluir precios, descuentos, tarifas por hora, importes de consumo ni ningún otro dato 
+correspondiente a criterios evaluables mediante fórmulas. 
+• Portada en la que se identifique claramente el título y el número de expediente al que corresponde 
+la oferta. 
+• Índice de la oferta técnica indicando el número de página de cada apartado. 
+• Acatamiento de los pliegos e identificación de la empresa licitadora en una página con la siguiente 
+información: 
+o Párrafo en el que la empresa licitadora exprese el acatamiento de la totalidad de lo 
+establecido en los pliegos y en el que se declare la veracidad de la información incluida en 
+la oferta técnica. 
+o Cuadro en el que se incluyan los datos de licitador y los de la persona de contacto. 
+• Resumen Ejecutivo dónde se explique de forma concisa y sencilla la solución propuesta y los 
+aspectos relevantes a destacar de la oferta. El Resumen Ejecutivo no será objeto de valoración (no 
+se puntuará), si bien ayudará a la comprensión global de la oferta.  
+• Memoria Técnica, que contiene de forma ordenada todos los criterios cuya valoración está sujeta a 
+un juicio de valor. 
+7.3 Memoria Técnica 
+La Memoria Técnica, de conformidad con los criterios de adjudicación sujetos a juicio de valor recogidos en 
+el Anexo IV del pliego de cláusulas administrativas, se estructurará en los cinco apartados indicados a 
+continuación: 
+1. Modelo de soporte y gestión de incidencias. 
+2. Gestión del ciclo de vida de las licencias y suscripciones. 
+3. Modelo técnico para el almacenamiento y la copia de seguridad. 
+
+--- página 12 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+12 
+ 
+4. Organización de los servicios profesionales especializados bajo demanda. 
+5. Delimitación entre el soporte incluido y las actuaciones facturables. 
+Cada apartado deberá diferenciar claramente: 
+− Las obligaciones mínimas asumidas conforme al Pliego de Prescripciones Técnicas. 
+− Las mejoras adicionales ofrecidas. 
+− Los procedimientos y medios propuestos. 
+− Los mecanismos de seguimiento y control. 
+− Las evidencias que permitirán comprobar su cumplimiento. 
+− Los entregables o informes comprometidos. 
+La Memoria Técnica permitirá valorar la calidad de las prestaciones adicionales o mejoradas respecto de las 
+obligaciones mínimas establecidas en los apartados 4.4 y 4.5, de las condiciones de ejecución previstas en 
+los apartados 5.5 y 5.7 y de las obligaciones aplicables recogidas en el apartado en el apartado 6. Su 
+contenido no podrá alterar la delimitación entre el soporte incluido en el precio de las licencias y suscripciones 
+y las actuaciones facturables con cargo a la bolsa de horas. 
+Criterio Contenido obligatorio de la Memoria Técnica 
+1. Modelo de soporte y 
+gestión de incidencias 
+Canales de atención, registro, clasificación y priorización de solicitudes; 
+procedimiento de diagnóstico, escalado, seguimiento y cierre; 
+coordinación con Microsoft; trazabilidad de las actuaciones; información y 
+comunicaciones facilitadas a CANALINK; y compromisos adicionales 
+respecto del nivel mínimo exigido. 
+2. Gestión del ciclo de 
+vida de licencias y 
+suscripciones 
+Procedimientos de alta, baja, renovación, ampliación y reducción; control 
+de compromisos mensuales o anuales; seguimiento del consumo y de la 
+asignación; comunicación de cambios, obsolescencias o retirada de 
+productos; y medidas para evitar interrupciones o adquisiciones 
+innecesarias. 
+3. Modelo técnico para el 
+almacenamiento y la copia 
+de seguridad 
+Metodología de puesta en marcha y configuración; supervisión de copias; 
+gestión de alertas y fallos; recuperación de información; control de 
+capacidad y consumo; informes; continuidad de la protección de 
+OneDrive, SharePoint Online y Exchange Online; y coordinación ante 
+incidencias. 
+4. Organización de los 
+servicios profesionales 
+bajo demanda 
+Recepción y análisis de encargos; estimación previa del esfuerzo; 
+asignación de perfiles; planificación; control de horas; gestión de 
+desviaciones; comunicación con CANALINK; documentación de trabajos; 
+control de calidad; aceptación de entregables; y transferencia de 
+conocimiento. 
+5. Delimitación entre el 
+soporte incluido y las 
+actuaciones facturables 
+Mecanismos para clasificar cada solicitud antes de su ejecución; 
+justificación de su tratamiento como soporte incluido o servicio 
+profesional; autorización previa; prevención de la doble facturación; y 
+trazabilidad entre solicitud, estimación, horas autorizadas, parte de 
+trabajo, entregables y conformidad final. 
+No se valorará la mera reproducción de las obligaciones mínimas del pliego. La valoración atenderá al grado 
+de detalle, adecuación al entorno de CANALINK, coherencia interna, viabilidad operativa, trazabilidad, calidad 
+técnica y utilidad efectiva de las medidas propuestas. Las mejoras asumidas por la empresa adjudicataria en 
+su Memoria Técnica tendrán carácter contractual y resultarán exigibles en los contratos basados durante toda 
+su vigencia. Cuando se refieran al soporte asociado a las licencias y suscripciones, se entenderán incluidas 
+en los precios aplicables y no podrán generar facturación adicional ni consumo de la bolsa de horas. 
+La Memoria Técnica no podrá incluir precios, descuentos, tarifas por hora, importes de consumo, costes de 
+almacenamiento ni ninguna información correspondiente a criterios evaluables mediante fórmulas. 
+
+--- página 13 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+13 
+ 
+7.4 Limitaciones de extensión de la Oferta técnica  
+Se establecen las siguientes limitaciones en la extensión de la Oferta técnica: 
+• Resumen Ejecutivo: 4 páginas 
+• Memoria Técnica: 20 páginas (anexos no incluidos) 
+MUY IMPORTANTE: El sobre electrónico número 2 no deberá incluir información relacionada con los 
+criterios de adjudicación evaluables mediante fórmulas correspondientes al sobre electrónico número 
+3. En particular, no podrá incorporar información económica ni datos que permitan conocer o deducir 
+la oferta formulada respecto de dichos criterios. La inclusión de esta información producirá los 
+efectos establecidos en el pliego de cláusulas administrativas y en la normativa aplicable.  
+
+--- página 14 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+14 
+ 
+8 ANEXO I. CATÁLOGO DE LICENCIAS Y SUSCRIPCIONES MICROSOFT 
+El presente anexo identifica los productos de Microsoft comprendidos en el alcance del Acuerdo Marco. Se 
+consideran incluidos tanto las licencias y suscripciones relacionadas en la tabla que figura a continuación 
+como los productos, aplicaciones y servicios de Microsoft 365 disponibles en el catálogo oficial del fabricante, 
+accesible mediante el siguiente enlace: Productos, aplicaciones y servicios de Microsoft 365.. 
+Las denominaciones y referencias de la tabla deberán comprobarse frente al catálogo vigente de Microsoft 
+antes de adjudicar cada contrato basado. La inclusión de un producto en este anexo o en el catálogo oficial 
+enlazado no obliga a CANALINK a adquirirlo ni garantiza un volumen mínimo de contratación. Los productos 
+que se soliciten deberán guardar relación directa con el objeto del Acuerdo Marco, y sus referencias, 
+cantidades, modalidades de licenciamiento, periodos de compromiso y unidades de medida se concretarán 
+en la documentación del correspondiente contrato basado, aplicando las condiciones técnicas y las reglas de 
+determinación de precios establecidas en el Acuerdo Marco. 
+Referencia Denominación 
+CFQ7TTC0LH1G:0001 Microsoft 365 Apps for business 
+CFQ7TTC0LGZT:0001 Microsoft 365 Apps for enterprise 
+CFQ7TTC0LH18:0001 Microsoft 365 Business Basic 
+CFQ7TTC0LCHC:0002 Microsoft 365 Business Premium 
+CFQ7TTC0LDPB:0001 Microsoft 365 Business Standard 
+CFQ7TTC0LH16:0001 Exchange Online Plan 1 
+CFQ7TTC0LH1P:0001 Exchange Online Plan 2 
+CFQ7TTC0LH0L:0001 Exchange Online Kiosk 
+CFQ7TTC0LF8Q:0001 Office 365 E1 
+CFQ7TTC0LF8R:0001 Office 365 E3 
+CFQ7TTC0LF8S:0002 Office 365 E5 
+CFQ7TTC0LHS9:0001 Office 365 Extra File Storage 
+CFQ7TTC0LGZW:0001 Office 365 F3 
+CFQ7TTC0LFLX:0002 Microsoft 365 E3 
+CFQ7TTC0LFLZ:0002 Microsoft 365 E5 
+CFQ7TTC0MM8R:0002 Microsoft 365 Copilot 
+CFQ7TTC0MM8R:001P Microsoft 365 Copilot for Business 
+CFQ7TTC0LH1F:000P Microsoft Copilot Studio 
+CFQ7TTC0HDB0:0002 Planner and Project Plan 3 
+CFQ7TTC0HD9Z:0002 Planner and Project Plan 5 
+CFQ7TTC0HDB1:0002 Planner Plan 1 
+CFQ7TTC0HD33:0003 Visio Plan 1 
+CFQ7TTC0HD32:0002 Visio Plan 2 
+CFQ7TTC0HL8W:0001 Power BI Premium Per User 
+CFQ7TTC0HL8T:0001 Power BI Premium Per User Add-On 
+CFQ7TTC0LHSF:0001 Power BI Pro 
+CFQ7TTC0Q17R:0001 Microsoft Intune Remote Help 
+CFQ7TTC0NGGX:0004 Microsoft Intune Advanced Analytics 
+CFQ7TTC0NGGX:0002 Microsoft Intune Advanced Analytics for FLW 
+CFQ7TTC0RP6S:0001 Microsoft Intune Endpoint Privilege Management 
+CFQ7TTC0RP6S:000D Microsoft Intune Endpoint Privilege Management for FLW 
+CFQ7TTC0N400:0005 Microsoft Intune Enterprise Application Management FLW 
+
+--- página 15 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+15 
+ 
+Referencia Denominación 
+CFQ7TTC0N400:0001 Microsoft Intune Enterprise Application Management 
+CFQ7TTC0LCH4:0006 Microsoft Intune Plan 1 Storage Add-On 
+CFQ7TTC0LCH4:0009 Microsoft Intune Plan 1 
+CFQ7TTC0LCH4:0004 Microsoft Intune Plan 1 Device 
+CFQ7TTC0RP76:0002 Microsoft Intune Plan 2 
+CFQ7TTC0RP76:000D Microsoft Intune Plan 2 for FLW 
+CFQ7TTC0RHGC:0001 Microsoft Intune Remote Help for FLW 
+CFQ7TTC0RZFJ:0001 Microsoft Intune Suite 
+CFQ7TTC0RZFJ:000D Microsoft Intune Suite for FLW 
+CFQ7TTC0LCHC:001G Microsoft Defender and Purview Suites for Microsoft 365 Business Premium 
+CFQ7TTC0LCHC:001H Microsoft Purview Suite for Microsoft 365 Business Premium 
+CFQ7TTC0MBMD:0007 Microsoft Defender and Purview Suite Add-on for FLW 
+CFQ7TTC0MBMD:0005 Microsoft Purview Suite Add-on FLW 
+CFQ7TTC0LHR4:0001 Microsoft Purview Suite 
+CFQ7TTC0LCHC:001J Microsoft Defender Suite for Microsoft 365 Business Premium 
+CFQ7TTC0MBMD:0006 Microsoft Defender Suite Add-on FLW 
+CFQ7TTC0HX56:0002 Microsoft Defender for Business 
+CFQ7TTC0QKW2:0005 Microsoft Defender for Business servers 
+CFQ7TTC0LHRR:000P Microsoft Defender for Cloud Apps F1 
+CFQ7TTC0LHRR:0001 Microsoft Defender for Cloud Apps 
+CFQ7TTC0J1GB:0003 Microsoft Defender for Endpoint P1 
+CFQ7TTC0J1GB:0005 Microsoft Defender for Endpoint F1 
+CFQ7TTC0LGV0:0001 Microsoft Defender for Endpoint P2 
+CFQ7TTC0LGV0:0003 Microsoft Defender for Endpoint Server 
+CFQ7TTC0LGV0:000V Microsoft Defender for Endpoint F2 
+CFQ7TTC0LH0D:000M Microsoft Defender for Identity F1 
+CFQ7TTC0LH0D:0001 Microsoft Defender for Identity 
+CFQ7TTC0MZH6:0002 Microsoft Defender for IoT - EIoT Device License - add-on 
+CFQ7TTC0MLTF:0001 Microsoft Defender for IoT - OT site license - S 
+CFQ7TTC0MLTF:0004 Microsoft Defender for IoT - OT site license - XS 
+CFQ7TTC0MLTF:0005 Microsoft Defender for IoT - OT site license - L 
+CFQ7TTC0MLTF:0003 Microsoft Defender for IoT - OT site license - M 
+CFQ7TTC0MLTF:0002 Microsoft Defender for IoT - OT site license - XL 
+CFQ7TTC0LH04:000R Microsoft Defender for Office 365 F1 
+CFQ7TTC0LH04:0001 Microsoft Defender for Office 365 Plan 1 
+CFQ7TTC0LHXH:000M Microsoft Defender for Office 365 F2 
+CFQ7TTC0LHXH:0001 Microsoft Defender for Office 365 Plan 2 
+CFQ7TTC0LHQB:0001 Microsoft Defender Suite 
+CFQ7TTC0JPGV:0016 Microsoft Defender Vulnerability Management for FLW 
+CFQ7TTC0JPGV:0005 Microsoft Defender Vulnerability Management Add-On Server 
+CFQ7TTC0MFT1:0001 Microsoft Entra ID Governance 
+CFQ7TTC0MFT1:000J Microsoft Entra ID Governance for FLW 
+CFQ7TTC0MFT1:0004 Microsoft Entra ID Governance Add-on for Microsoft Entra ID P2 
+
+--- página 16 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+16 
+ 
+Referencia Denominación 
+CFQ7TTC0MFT1:000H Microsoft Entra ID Governance Add-on for Microsoft Entra ID F2 for FLW 
+CFQ7TTC0LFLS:0002 Microsoft Entra ID P1 
+CFQ7TTC0LFK5:0017 Microsoft Entra ID F2 
+CFQ7TTC0LFK5:0001 Microsoft Entra ID P2 
+CFQ7TTC0NZT8:000C Microsoft Entra Suite Add-on for Microsoft Entra ID F2 for FLW 
+CFQ7TTC0NZT8:000H Microsoft Entra Suite Add-on for Microsoft Entra ID P2 
+CFQ7TTC0LH18:001L Microsoft 365 Business Basic No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LH18:001J Microsoft 365 Business Basic EEA No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LH18:000D Microsoft 365 Business Basic EEA no Teams 
+CFQ7TTC0LCHC:001R Microsoft 365 Business Premium No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LCHC:001P Microsoft 365 Business Premium EEA No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LCHC:000C Microsoft 365 Business Premium EEA no Teams 
+CFQ7TTC0LDPB:001Z Microsoft 365 Business Standard EEA No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LDPB:000F Microsoft 365 Business Standard EEA no Teams 
+CFQ7TTC0LDPB:001W Microsoft 365 Business Standard No Teams and Microsoft 365 Copilot Business 
+CFQ7TTC0LFLX:0010 Microsoft 365 E3 EEA no Teams 
+CFQ7TTC0LFLX:0013 Microsoft 365 E3 EEA no Teams - Unattended License 
+CFQ7TTC0LFLZ:000Z Microsoft 365 E5 EEA no Teams 
+CFQ7TTC0MBMD:001P Microsoft 365 F1 EEA no Teams 
+CFQ7TTC0LH05:000M Microsoft 365 F3 EEA no Teams 
+CFQ7TTC0JXCZ:0009 Microsoft Teams Audio Conferencing with dial-out to USA and Canada for India-based 
+users 
+CFQ7TTC0JXCZ:0004 Microsoft Teams Audio Conferencing includes dial-out to USA and Canada only 
+CFQ7TTC0QR79:0004 Microsoft Teams Calling Plan pay-as-you-go country zone 2 
+CFQ7TTC0QR79:0002 Microsoft Teams Calling Plan pay-as-you-go country zone 1 
+CFQ7TTC0LHXT:0001 Microsoft Teams Domestic and International Calling Plan 
+CFQ7TTC0LHXJ:0001 Microsoft Teams Domestic Calling Plan customers outside US, UK and Canada 
+CFQ7TTC0LHXJ:0003 Microsoft Teams Domestic Calling Plan 120 min 
+CFQ7TTC0MZJF:0004 Microsoft Teams EEA 
+CFQ7TTC0MZJF:000H Microsoft Teams EEA - Unattended License 
+CFQ7TTC0JN4R:0002 Microsoft Teams Essentials 
+CFQ7TTC0MJ3G:0001 Teams Essentials and Teams Phone with domestic calling 
+CFQ7TTC0MJ2C:0001 Teams Essentials and Teams Phone with pay-as-you-go calling country zone 2 
+CFQ7TTC0RC5R:0005 Microsoft Teams Essential with Phone 
+CFQ7TTC0RM8K:0002 Microsoft Teams Premium 
+  
+
+--- página 17 ---
+ 
+ 
+Canarias Submarine Link, S.L.U. Polígono Industrial de Granadilla, s/n, 38600, Granadilla de Abona, Tenerife, España 
+ TEL: 922-747-777 · FAX: 922-747-701 - E-MAIL: canalink@canalink.es  
+ 
+17 
+ 
+ 
+ 
+ 
+En Granadilla de Abona, a 11 de diciembre de 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+___________________________________ 
+ÁNAGEL AARÓN CASTRO VEGA 
+RESPONSABLE DE TI Y TECNICO N2 
+______________________________________ 
+RUBÉN MOLOWNY LOPEZ-PEÑALVER 
+ÓRGANO DE CONTRATACIÓN 
+ 

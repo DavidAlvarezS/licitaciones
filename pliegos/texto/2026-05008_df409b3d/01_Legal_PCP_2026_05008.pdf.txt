@@ -1,0 +1,2041 @@
+
+
+--- página 1 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES DEL PROCEDIMIENTO ABIERTO PARA EL 
+MANTENIMIENTO Y SOPORTE DE SOFTWARE JFROG ARTIFACTORY PROX SELF-HOST 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EXPTE. Nº 2026-05008 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+  
+ 
+0. CUADRO DE CARACTERÍSTICAS 
+ 
+1 Número de expediente 2026-05008 
+ 
+2 Objeto y alcance 
+El objeto de la presente licitación es el servicio mantenimiento y soporte de JFrog 
+Artifactory Enterprise X Self-Hosted con el alcance se describe en las Especificaciones 
+Técnicas, ANEXO I del PCP. 
+ 
+3 Entidad contratante 
+Nombre oficial: Entidad Pública Empresarial RENFE-Operadora (en adelante se denominará 
+RENFE-Operadora).  Esta entidad no ostenta la condición de poder adjudicador. 
+ 
+Contratación conjunta esporádica:  
+☒No 
+☐Sí: la entidad contratante licita en nombre propio y en el de las siguientes entidades: 
+ 
+4 Unidad encargada del seguimiento y ejecución del contrato 
+Gerencia de Producción, Operación y Administración de Sistemas. Representante/gestor del 
+contrato: Joaquín Ayllón Moreno. 
+ 
+5 Acceso al Perfil del Contratante 
+La entidad contratante difunde su Perfil del Contratante en la Plataforma de Contratación 
+del Sector Público (en adelante “PCSP”). Se puede acceder al Perfil del Contratante en la 
+siguiente dirección de internet:  
+ 
+https://contrataciondelestado.es/wps/poc?uri=deeplink%3AperfilContratante&idBp=TsK3P
+KG7wqQ%3D 
+ 
+ 
+6 Procedimiento de adjudicación 
+Abierto. 
+ 
+7 Tipo de contrato y nomenclatura 
+Tipo de contrato: Servicio 
+ 
+Códigos CPV:72267000-4 
+ 
+8 Lotes 
+División en lotes:  
+☒No   ☐Sí 
+ 
+Número de lotes:  
+Los licitadores pueden presentar oferta para:  
+Número máximo de lotes que se pueden adjudicar al mismo licitador:  
+Se admiten ofertas integradoras: 
+ 
+
+--- página 3 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+9 Opciones 
+☒No    
+☐Sí 
+ 
+10 Prórrogas 
+☒No 
+☐Sí, a instancia de la entidad contratante, por: 
+ 
+11 Variantes 
+☒No se admiten 
+☐Sí se admiten: 
+ 
+12 Vigencia / Duración 
+La prestación de los servicios contratados comenzará su vigencia en la fecha que se indique 
+en la comunicación de adjudicación y tendrá una duración de doce meses. 
+ 
+13 Presupuesto Base de licitación  
+☐ No procede, por tratarse de un acuerdo marco. 
+☒ Sí procede. 
+ 
+Importe máximo, IVA excluido: 60.000,00 € (sesenta mil euros). 
+ 
+Importe, IVA incluido (21 %): 72.600,00 € (setenta y dos mil seiscientos euros). 
+ 
+Estos importes son máximos; cualquier oferta que supere el presupuesto base de licitación, IVA 
+excluido, será desestimada. 
+ 
+14 Valor estimado 
+Importe, IVA excluido: 60.000,00 € (sesenta mil euros). 
+ 
+Método de cálculo del valor estimado: RENFE-Operadora ha tenido en cuenta, entre otros 
+aspectos para su determinación, los precios adjudicados en procedimientos similares y los 
+precios habituales de mercado. 
+No se prevén prórrogas ni opciones en la documentación aportada. 
+ 
+15 Documentación aplicable  
+ 
+Para todo aquello no establecido en el presente PCP, se aplicará lo establecido en las 
+“Instrucciones a por las que se regulan los procedimientos de Contratación de RENFE-
+Operadora”, de fecha 27 de junio de 2018” en adelante “Instrucción”. 
+ 
+Asimismo, y en todo lo que no esté en contradicción con lo anterior, serán de aplicación las 
+prescripciones contenidas en los documentos señalados, con el orden en que aparecen: 
+ 
+ 
+ 
+ 
+ 
+
+--- página 4 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ ☒ PLIEGO DE CONDICIONES GENERALES PARA LOS CONTRATOS DE SUMINISTRO, DCC-CG-CC-
+05, REV. 04, DE JULIO DE 2003. 
+ 
+☒ PLIEGO DE CONDICIONES GENERALES PARA LOS CONTRATOS DE PRESTACIÓN DE 
+SERVICIOS, DCC-CG-CC-07, Rev. 03, de julio de 2003. 
+ 
+☐ PLIEGO DE CONDICIONES GENERALES PARA LOS CONTRATOS DE OBRAS E INSTALACIONES, 
+DCC-CG-CC-03, Rev. 04, de julio de 2003. 
+ 
+Todos los documentos citados están a disposición de los licitadores en el Perfil de Contratante 
+de RENFE-Operadora y forman parte integrante del presente PCP. 
+ 
+ 
+16 Condiciones especiales de compatibilidad 
+ ☒No procede. 
+☐Sí procede:  
+ 
+17 Habilitaciones requeridas 
+☒No procede.  
+☐Sí procede: todas las necesarias para la realización del objeto del contrato. Sin carácter 
+limitativo, las siguientes: 
+ 
+18 Requisitos exigidos a los licitadores 
+Se incluyen en la Condición Particular 2 del Pliego de Condiciones Particulares 
+ 
+19 Garantías  
+Sera de aplicación lo establecido en la Condición Particular 12 del PCP. 
+ 
+• Garantía provisional. 
+☒No se exige.  
+☐Sí se exige. 
+Importe: 
+Formas admitidas:  
+ 
+• Garantía definitiva. 
+☐No se exige  
+☒Sí se exige: Importe: 5% del importe adjudicado. 
+Formas admitidas: retención de la facturación , aval bancario, seguro de caución. 
+ 
+• Garantías complementarias. 
+☒No se exigen. 
+☐Sí se exigen: 
+ 
+ 
+ 
+ 
+20 Precio 
+
+--- página 5 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+Será de aplicación lo establecido en la Condición Particular 9 del PCP. 
+ 
+☐ El contrato se rige por el sistema de precios unitarios en función de las necesidades de la 
+entidad contratante. En consecuencia, la entidad contratante abonará al contratista el importe 
+que resulte de aplicar los precios unitarios ofertados a los servicios y suministros, si procede, 
+efectivamente solicitados y ejecutados por el contratista. 
+ 
+☒ El precio del contrato se considera un precio cerrado para el conjunto de los servicios 
+contratados, no pudiendo trasladar a la entidad contratante gastos adicionales de ninguna 
+naturaleza. 
+ 
+21 Validez de la oferta 
+Las ofertas tendrán un periodo de validez de: 4 meses. 
+ 
+22 Contenido de las ofertas   
+ 
+SOBRE A. DOCUMENTACIÓN ADMINISTRATIVA En el sobre “A” se incluirá la documentación 
+recogida en la Condición Particular 3.6.3 del PCP. 
+ 
+SOBRE B. OFERTA ECONÓMICA, conforme a lo recogido en la Condición Particular 3.6.4 del 
+PCP. 
+ 
+ 
+23 Fases de la apertura de ofertas 
+ 
+Las fases de apertura de ofertas se describen en la Condición Particular 4 del PCP. 
+ 
+ 
+24 Criterios de adjudicación 
+ 
+Los criterios de adjudicación ponderarán con arreglo a los siguientes porcentajes: 
+ 
+• Criterios relativos a la calidad   
+☒ No aplica. 
+☐ Sí aplica: Será de aplicación lo establecido a continuación: 
+ 
+• Criterio económico – Precio: 100%. Se adjudicará a la oferta válida presentada de 
+menor importe. 
+☐ No aplica. 
+☒ Sí aplica 
+ 
+25 Valoración de las ofertas técnicas 
+No procede 
+ 
+26 Umbral mínimo de calidad 
+No procede 
+ 
+27 Valoración ofertas económicas 
+
+--- página 6 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+No se asignará puntuación. 
+ 
+28 Valoración total 
+ No procede 
+ 
+29 Consideración de ofertas anormalmente bajas 
+☐No procede  
+☒Sí procede, conforme a los criterios indicados en la Condición Particular 5.3. del PCP.  
+ 
+ 
+30 Acreditación Requisitos Administrativos 
+Antes de proceder a la adjudicación, RENFE-Operadora requerirá al licitador propuesto para 
+acreditar los requisitos exigidos en la Condición Particular 2 y en la Condición Particular 6.1 
+del PCP. Sera de aplicación lo establecido en la Condición Particular 6.1 del PCP, con la 
+excepción de la SOVENCIA TÉCNICA Y ECONÓMICO-FINANCIERA: 
+ 
+ 
+SOLVENCIA TÉCNICA: Será de aplicación lo establecido en el Título II, Capítulo II, apartado 
+4 de las "Instrucciones". Si el licitador se basa en la solvencia o medios de otras entidades, 
+deberá aportar la documentación correspondiente en la que justifique que cuenta con los 
+medios que terceras empresas van a poner a su disposición para realizar el objeto del 
+contrato.  
+En lo que respecta a la solvencia técnica de las agrupaciones de empresarios con 
+compromiso de constitución en UTE será de aplicación lo establecido al respecto en la 
+normativa estatal aplicable.  
+ 
+El licitador acreditará disponer de suficiente solvencia técnica mediante la presentación de 
+los siguientes documentos: 
+ 
+1.- El licitador deberá acreditar poseer la condición de partner de la empresa fabricante de 
+la solución propuesta o bien acreditar la condición de fabricante de la solución. Esta 
+condición se acreditará aportando: 
+ 
+-Una declaración responsable del licitador donde se manifieste que en la actualidad y 
+durante toda la vigencia del contrato mantendrá la condición mencionada de la 
+herramienta presentada. 
+ 
+-La certificación correspondiente emitida por el fabricante 
+ 
+SOLVENCIA ECONÓMICO-FINANCIERA: Será de aplicación lo establecido en el Título II, 
+Capítulo II, apartado 4 de la "Instrucción". Si el licitador se basa en la solvencia y medios 
+de otras entidades, deberá aportar escrito legitimado notarialmente de manifestación de 
+voluntad y compromiso según se indica en la Instrucción, conforme al modelo "Puesta a 
+disposición de medios" que a tal efecto se encuentra en el "Perfil del contratante". 
+ 
+En lo que respecta a la solvencia económico-financiera de las agrupaciones de empresarios 
+con compromiso de constitución en UTE será de aplicación lo establecido al respecto en la 
+normativa estatal aplicable. 
+ 
+
+--- página 7 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+La solvencia económico-financiera se acreditará aportando declaración responsable, 
+firmada por persona con capacidad y poder suficiente, sobre el volumen global de negocios 
+del licitador que, referido al año de mayor volumen de negocio de los tres últimos años 
+concluidos, disponibles en función de las fechas de constitución o de inicio de actividades 
+del empresario y de presentación de las ofertas, deberá ser al menos una vez y media el 
+valor anual del valor estimado del contrato.  
+ 
+Renfe-Operadora se reserva la facultad de verificar los datos aportados, mediante la solicitud 
+a los licitadores para que aporten las cuentas a los que aquellos se refieran.  
+ 
+En el supuesto de que los datos aportados no concuerden con los figurados en las mismas, 
+se podría incurrir en la causa e. de prohibición para contratar con RENFE-Operadora. 
+ 
+ 
+31 Importe adjudicación 
+ 
+La adjudicación se hará por el importe señalado a continuación:  
+☐El Presupuesto Base de Licitación.  
+☐ El importe correspondiente a la duración inicial en el Valor Estimado.  
+☒ El importe ofertado para la duración inicial 
+ 
+Si estuviese prevista alguna prórroga, en el caso de que la entidad contratante la ejerza, el 
+importe adjudicado se incrementará del siguiente modo:  
+☐ El importe correspondiente a la prórroga en el Valor estimado  
+☐ El importe ofertado para la prórroga  
+☒ No aplica 
+ 
+ 
+32  Recepción 
+ 
+Provisional: 
+ 
+La recepción provisional tendrá lugar: 
+ 
+☐ Con la formalización del Acta de Recepción Provisional: La recepción provisional de cada 
+uno de los servicios tendrá lugar mediante el Acta de Recepción Provisional correspondiente, 
+tras realizar las oportunas comprobaciones. La recepción provisional se realizará una vez 
+obtenida resolución satisfactoria de la unidad encargada del seguimiento y control del 
+contrato. La no conformidad o aceptación de los documentos indicados y consiguientemente, 
+de las facturas, llevará aparejada la corrección de los supuestos incumplimientos y en su caso 
+la aplicación de las penalizaciones que correspondan. 
+ 
+☒ Con la presentación por medios electrónicos de las facturas y su posterior aceptación por 
+la Entidad Contratante, cuando resulten conformes las comprobaciones que realice esta 
+entidad, y habiendo entregado el contratista, en su caso, la documentación asociada 
+necesaria. 
+ 
+Definitiva: 
+ 
+La recepción definitiva tendrá lugar con la formalización del Acta de Recepción Definitiva. 
+ 
+
+--- página 8 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+Una vez conformada por Renfe-Operadora la última factura y superado el período de garantía 
+si lo hubiere, se procederá a la recepción definitiva, tras la liquidación de las penalizaciones 
+y de los daños y perjuicios que eventualmente se hubieran podido producir en el contrato.   
+ 
+El establecimiento del Acta de Recepción Definitiva dará lugar, previa solicitud del 
+contratista, a la liberación de la garantía definitiva establecida en el apartado 19 del presente 
+cuadro de características. 
+ 
+33  Facturación 
+ 
+Para la percepción del importe adjudicado, y de conformidad con lo indicado en la Condición 
+Particular 10 de este PCP, el adjudicatario presentará las facturas, según se indica a 
+continuación: 
+ 
+Se emitirá cuatro facturas, por trimestre vencido, cada una de ellas por una cuarta parte del 
+importe adjudicado. 
+ 
+ 
+34 Pago de facturas 
+ 
+RENFE-Operadora abonará las facturas a los 30 días desde la aceptación o recepción efectiva 
+de los trabajos realizados, siempre que el contratista presente la factura en la Plataforma de 
+Facturación Electrónica del Grupo Renfe en el plazo de 15 días. En caso contrario, el plazo se 
+contará desde la fecha de presentación de la factura en la Plataforma de Facturación Electrónica 
+del Grupo Renfe. 
+ 
+RENFE-Operadora abonará la factura el primer día de pago posterior a su vencimiento.  
+ 
+Los días de pago son el 5, 15 y 25 de cada mes, o días hábil inmediatamente posterior. 
+ 
+35 Seguros 
+☐ No aplica. 
+☒ Sí aplica: Póliza de Responsabilidad Civil, con los requisitos que se indican en la Condición 
+Particular 17 del PCP 
+ 
+36 Período de garantía 
+☒ No aplica. 
+☐ Sí aplica, duración: 
+ 
+ 
+37 Penalizaciones 
+Será de aplicación lo establecido en la Condición Particular 22 del PCP. Respecto a las 
+penalizaciones por incumplimiento de nivel de servicio, se establecen a continuación: 
+ 
+▪ Por incumplimiento de los plazos comprometidos por causas imputables al adjudicatario 
+y salvo causas de fuerza mayor comunicadas formalmente como tal por el mismo, dará 
+lugar a la siguiente penalidad económica: 
+ 
+-DOS POR CIENTO (10 %) del importe total del contrato por cada día o fracción de 
+retraso, con un límite máximo acumulado del DIEZ POR CIENTO (20 %) del importe 
+total del contrato (dos semanas de retraso), en cuyo caso, RENFE-Operadora, si lo 
+
+--- página 9 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+estima oportuno, puede iniciar un proceso que culmine con la resolución del contrato. 
+Esta penalización es independiente de la obligación del contratista de subsanar la falta 
+de entrega de licencias establecida en el ANEXO I.  
+ 
+▪ El incumplimiento de la obligación de mantener las licencias actualizadas, incluyendo 
+nuevas versiones, parches, documentación o mantenimiento necesario para garantizar su 
+plena funcionalidad, podrá dar lugar a una penalización de hasta el CINCO POR CIENTO 
+(5 %) del importe total del contrato por cada incumplimiento, atendiendo a su gravedad 
+y duración. 
+▪  
+ 
+▪ Por incumplimientos obligaciones SEGURIDAD Y PRIVACIDAD 
+1. El incumplimiento por parte del adjudicatario en la entrega de la documentación de 
+ciberseguridad recogida en la PARTE II del ANEXO I de la Especificación Técnica 
+“REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN”, tiene carácter grave. La no entrega por parte del adjudicatario de 
+documentación tal como el Análisis de Riesgos, los Acuerdos de Confidencialidad o 
+los Informes de Seguridad de los equipos, entre otros, podrá dar lugar a una 
+penalización de hasta el 10% del contrato. 
+2. El incumplimiento por parte del adjudicatario en la aplicación de la obligación 
+recogida en el punto 1.9 de la PARTE II del ANEXO I de la Especificación Técnica 
+“REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN”, tiene carácter grave. La no realización por parte del adjudicatario 
+del Cuestionario de Evaluación de Seguridad de la Cadena de Suministro indicado en 
+dicho apartado podrá dar lugar a una penalización de 1000€ si no se completa 
+dentro del plazo de 1 mes, de 2000€ si la demora es de 2 meses o de 3000€ si la 
+demora es de 3 meses desde la fecha de recepción del mismo 
+3. El incumplimiento por parte del adjudicatario en la aplicación de la obligación 
+recogida en el apartado 9.1 de la PARTE II del Anexo I de la Especificación Técnica 
+“REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN”, tiene carácter grave. La falta de certificación del adjudicatario en el 
+ENS, en el nivel exigido, podrá dar lugar a una penalización de hasta el 10% del 
+contrato. 
+4. El incumplimiento por parte del adjudicatario en la aplicación de la obligación 
+recogida en el punto 1.4 de la PARTE II del ANEXO I de la Especificación Técnica 
+“REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN”, tiene carácter grave. La no notificación formal del Punto de 
+Contacto de Seguridad una vez iniciado el contrato, podrá dar lugar a una 
+penalización de 1000€ si dicha notificación no se realiza en el plazo de un mes desde 
+la fecha de inicio del contrato. Asimismo, por cada mes adicional en el que no se 
+aporte dicha información, se aplicará una penalización adicional de 1000€. Por otro 
+lado, la falta de respuesta por parte del POC de Seguridad en un plazo máximo de 
+48 horas conllevará la aplicación de una penalización de 1.000 €, incrementándose 
+en 1.000 € adicionales por cada periodo adicional de 24 horas sin respuesta, sin 
+perjuicio de la responsabilidad del contratista por las consecuencias que para RENFE 
+pudieran derivarse de no haber atendido en plazo dicho requerimiento. 
+ 
+38 Resolución 
+
+--- página 10 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+Será de aplicación lo establecido en la Condición Particular 29 del PCP y, respecto a las 
+causas de resolución por incumplimiento de las obligaciones derivadas del Pliego de 
+Condiciones Particulares y sus Anexos, las relacionadas a continuación: 
+ 
+✓ Por incumplimiento de la/s Condición/es Particular/es de CONFIDENCIALIDAD, 
+PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL y PROPIEDAD INTELECTUAL. 
+✓ Haber rebasado el 20% del importe total del contrato en aplicación de las 
+penalizaciones, bien de forma acumulativa o individualizada.  
+✓ Si se produjera un incumplimiento de las obligaciones recogidas en los apartados 
+apartados 1.4, 1.8, 9.1 o en la entrega de la Documentación de Ciberseguridad de 
+la PARTE II del ANEXO I de la ET “REQUISITOS DE SEGURIDAD EN MATERIA DE 
+CONFIDENCIALIDAD DE LA INFORMACIÓN”, independientemente de la 
+penalización en la que hubiera incurrido, RENFE quedará facultada para resolver el 
+contrato. 
+ 
+ 
+ 
+ 
+ 
+
+--- página 11 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+Í N D I C E 
+ 
+0. CUADRO DE CARACTERÍSTICAS ............................................................................................. 2 
+Í N D I C E .............................................................................................................................. 11 
+1.ASPECTOS GENERALES .......................................................................................................... 1 
+1.-OBJETO Y CARACTERÍSTICAS GENERALES .............................................................................. 1 
+2.- REQUISITOS QUE DEBEN CUMPLIR LOS LICITADORES .......................................................... 1 
+3.-PRESENTACIÓN DE OFERTAS ................................................................................................ 2 
+4.-APERTURA DE OFERTAS........................................................................................................ 7 
+5.-ADJUDICACIÓN .................................................................................................................... 7 
+6. CONSIDERACIONES SOBRE LA ADJUDICACIÓN, ACREDITACIÓN DE REQUISITOS 
+ADMINISTRATIVOS Y FORMALIZACIÓN DEL CONTRATO .............................................................. 8 
+7.VALIDEZ DE LA OFERTA ....................................................................................................... 12 
+8. PLAZO DE ENTREGA Y DURACIÓN. ...................................................................................... 12 
+9.- PRECIOS ........................................................................................................................... 13 
+10.- FACTURACIÓN ................................................................................................................ 13 
+11.-CONDICIONES DE PAGO .................................................................................................. 13 
+12- GARANTÍAS PROVISIONAL , DEFINITIVA Y COMPLEMENTARIA ............................................ 13 
+14.-RECEPCIÓN PROVISIONAL Y RECEPCIÓN DEFINITIVA ........................................................ 15 
+15.- GARANTÍA ...................................................................................................................... 16 
+16.- COMUNICACIONES ......................................................................................................... 16 
+17.- SEGUROS ....................................................................................................................... 16 
+18.-CONFIDENCIALIDAD ........................................................................................................ 16 
+19.- PROPIEDAD INTELECTUAL ............................................................................................... 17 
+20.- PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL ........................................................... 17 
+21.- ÉTICA Y CUMPLIMIENTO .................................................................................................. 20 
+22.-INCUMPLIMIENTOS Y PENALIZACIONES ............................................................................ 21 
+23.-PREVENCIÓN DE RIESGOS LABORALES Y SEGURIDAD ....................................................... 22 
+24.-OBLIGACIONES LABORALES Y SOCIALES. .......................................................................... 22 
+25.- OBLIGACIONES EN MATERIA DE IGUALDAD ..................................................................... 23 
+26.- FORMACIÓN TRABAJADORES DEL CONTRATISTA .............................................................. 23 
+27. USO DE PLATAFORMA DE GESTIÓN Y VALIDACIÓN DOCUMENTAL ...................................... 23 
+28. CESIÓN Y SUBCONTRATACIÓN ......................................................................................... 24 
+29.- RESOLUCIÓN DEL CONTRATO .......................................................................................... 24 
+30.-REGIMEN JURÍDICO DE LOS CONTRATOS .......................................................................... 24 
+31.-SOMETIMIENTO A FUERO ................................................................................................. 24 
+
+--- página 12 ---
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+ 
+ 
+ 
+ 
+ ANEXOS  
+ 
+ANEXO I.-   ESPECIFICACIONES TÉCNICAS 
+ANEXO II.-  MODELO DECLARACIÓN RESPONABLE (SOBRE A) 
+ANEXO III.- MODELO DE OFERTA ECONÓMICA  
+ANEXO IV:  MODELOS GARANTIAS DEFINITIVAS 
+ 
+ 
+ 
+
+--- página 13 ---
+Página 1 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+1. ASPECTOS GENERALES  
+1.-OBJETO Y CARACTERÍSTICAS GENERALES 
+ 
+1.1.-OBJETO 
+ 
+Se indica en el cuadro de características.  
+ 
+1.2.CPV 
+ 
+Se indica en el cuadro de características 
+ 
+1.3. ACCESO AL PERFIL DE CONTRATANTE 
+ 
+Se indica en el Cuadro de Características.  
+ 
+1.4. DOCUMENTACIÓN APLICABLE 
+ 
+Se indica en el Cuadro de Características.  
+ 
+1.5. UNIDAD ENCARGADA DEL SEGUIMIENTO Y EJECUCIÓN DEL CONTRATO  
+ 
+Se indica en el cuadro de características.  
+ 
+1.6. PROCEDIMIENTO 
+ 
+Se indica en el cuadro de características.  
+ 
+1.7.- PRESUPUESTO MÁXIMO  
+Se indica en el cuadro de características.  
+ 
+1.8. NOTIFICACIONES Y PRESENTACIÓN DE DOCUMENTOS (ver CP de COMUNICACIONES) 
+ 
+En esta licitación, todas las notificaciones y presentación de documentos por parte de los 
+licitadores, incluida la presentación de ofertas, se harán por medios electrónicos.   
+ 
+A estos efectos, el licitador, incluirá en el ANEXO II su oferta una dirección de correo electrónico 
+en la que se realizarán todas las notificaciones relacionadas con el presente procedimiento. Tal 
+designación implicará el reconocimiento de que dicha dirección electrónica está bajo control del 
+interesado, y que éste acepta que las comunicaciones le sean remitidas a la dirección electrónica 
+así designada. 
+ 
+2.- REQUISITOS QUE DEBEN CUMPLIR LOS LICITADORES 
+ 
+2.1. Tener personalidad jurídica y capacidad de obrar en relación con el objeto de este 
+procedimiento de contratación. 
+ 
+2.2. No hallarse incurso en ninguna de las causas establecidas en el artículo 71 de la Ley 
+9/2017, de 8 de noviembre, de Contratos del Sector Público. 
+
+--- página 14 ---
+Página 2 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+2.3.  Aceptar expresamente todas las condiciones de esta licitación. 
+ 
+2.4. Sometimiento expreso a las leyes españolas y a los Juzgados y tribunales de Madrid 
+Capital. 
+ 
+2.5. Estar al corriente en el cumplimiento de sus obligaciones tributarias. 
+ 
+2.6. Estar al corriente en el cumplimiento de sus obligaciones con la Seguridad Social. 
+ 
+2.7. Acreditar suficiente solvencia técnica en relación con los trabajos objeto de la presente 
+licitación. 
+ 
+2.8. Acreditar suficiente solvencia económica y financiera. 
+ 
+2.9. Disponer de una Póliza de Seguro de Responsabilidad Civil de acuerdo con lo indicado 
+en la condición particular nº 17 de este PCP o compromiso de suscribirlas en caso de 
+resultar adjudicatario, vigentes durante todo el periodo del contrato. 
+ 
+2.10. Informar sobre si el licitador puede ser calificado como microempresa, pequeña 
+empresa o mediana empresa. 
+ 
+2.11 Declaración responsable sobre el grupo empresarial al que, en su caso, pertenece   el 
+licitador, con indicación de las empresas que lo componen. 
+ 
+2.12. Declarar el cumplimiento de los Requisitos de Seguridad relacionados en la Parte I del 
+apartado “REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN” incluidos en el Anexo I “Especificaciones Técnicas. 
+ 
+La acreditación de estos requisitos se aportará en el Sobre “A” del a oferta, en las condiciones 
+que se especifican en la condición particular nº 3.6. sin perjuicio de lo previsto en la 
+condición particular nº 6 respecto del licitador cuya oferta resulte ser la económicamente 
+más ventajosa. 
+ 
+3.-PRESENTACIÓN DE OFERTAS 
+ 
+El licitador es el único responsable de la veracidad de los datos suministrados y de la información 
+facilitada a RENFE-Operadora a lo largo del proceso de licitación. En el supuesto de que los datos 
+aportados no resulten ser veraces, el licitador podría incurrir en causa de prohibición de contratar. 
+ 
+Los licitadores podrán presentar ofertas tanto a título individual como en forma de Agrupación 
+de Empresas. 
+ 
+En caso de presentación en forma de Agrupación de Empresas, éstas sólo serán admitidas si 
+presentan un compromiso de que, caso de resultar adjudicatarias, se constituirán en U.T.E. Los 
+licitadores que se presenten agrupadamente, de acuerdo con lo indicado anteriormente, estarán 
+a lo dispuesto en el apartado 2 del Capítulo II del Título II de las Instrucciones. 
+ 
+Cada licitador no podrá figurar en más de una agrupación ni presentarse individualmente y de 
+forma agrupada a la vez, el incumplimiento de esta prohibición llevará aparejada la nulidad de 
+todas las ofertas en las que concurra. 
+
+--- página 15 ---
+Página 3 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+Los licitadores que concurran agrupados quedarán obligados solidariamente frente a RENFE-
+Operadora y deberán nombrar un representante o apoderado único de la unión, con poderes 
+suficientes para ejercitar los derechos y cumplir las obligaciones que del Contrato se deriven hasta 
+la extinción del mismo. 
+ 
+La duración de la Unión Temporal de Empresas será coincidente con la duración del contrato 
+hasta su extinción. 
+ 
+3.1. IDIOMA 
+ 
+Todos los documentos deberán estar redactados en castellano. En caso de estar redactados en otra 
+lengua deberá adjuntarse una traducción jurada al castellano, prevaleciendo ésta última en caso 
+de duda o discrepancia. 
+ 
+3.2. OPCIONES Y VARIANTES 
+ 
+Se indican, en su caso, en el cuadro de características 
+ 
+3.3. INADMISIBILIDAD DE OFERTAS PARCIALES 
+ 
+No se admitirán ofertas parciales. En el caso de que la oferta no contemple todas las prestaciones 
+objeto de la licitación o lote, en su caso, quedará excluida. 
+ 
+3.4. OFERTA ÚNICA  
+ 
+Cada licitador sólo puede presentar una oferta, ya sea individualmente o formando parte de una 
+agrupación de empresas. Cuando hay lotes, cada licitador solo puede presentar una oferta por 
+lote, ya sea individualmente o formando parte de una agrupación.  
+ 
+El incumplimiento de esta norma dará lugar a la exclusión de todas las ofertas presentadas por el 
+licitador que la incumpla, ya las haya presentado individualmente o formando parte de una 
+agrupación. 
+ 
+3.5. FORMA DE PRESENTACIÓN 
+ 
+Los licitadores deberán presentar sus ofertas de forma telemática a través de la Plataforma de 
+Contratación del Sector Público https://contrataciondelestado.es  utilizando la Herramienta de 
+Preparación y Presentación de Ofertas. En este procedimiento de licitación únicamente se 
+admitirán ofertas presentadas utilizando dicha herramienta. Las ofertas que no se presenten por 
+dicho medio no serán admitidas. 
+ 
+Para utilizar la Herramienta de Preparación y Presentación de Ofertas es necesario que el licitador 
+sea un usuario registrado de la Plataforma de Contratación del Sector Público y haya 
+cumplimentado tanto los datos básicos de registro como los datos adicionales.  
+ 
+Para más información, se puede consultar la Guía de Utilización de la Plataforma de Contratación 
+del Sector Público para Empresas (Guía del Operador Económico), que está publicada en el 
+siguiente enlace: 
+ 
+https://contrataciondelestado.es/wps/portal/guiasAyuda 
+ 
+
+--- página 16 ---
+Página 4 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Asimismo, en el mismo enlace está disponible la Guía de los Servicios de Licitación Electrónica 
+para Empresas, en la que se explica la utilización de la Herramienta de Preparación y Presentación 
+de Ofertas. 
+ 
+Las ofertas deberán presentarse dentro del plazo establecido al efecto y, por tanto, antes de la 
+fecha y hora límites indicadas en el anuncio de licitación. Las ofertas que se presenten una vez 
+transcurrido dicho plazo quedarán excluidas. A todos los efectos, las ofertas se entenderán 
+presentadas en la fecha y hora que figure en el Justificante de Presentación emitido por la 
+Herramienta de Preparación y Presentación de Ofertas. 
+ 
+3.6.-CONTENIDO 
+Para presentar oferta los licitadores deben introducir en la Herramienta de Preparación y 
+Presentación de Ofertas los datos y documentos que se indican en este apartado, 
+ 
+Todos los documentos estarán firmados electrónicamente, utilizando certificados emitidos por 
+proveedores de servicios de certificación reconocidos por la plataforma @firma. 
+ 
+Los documentos se incluirán en los sobres correspondientes (A y B), tal como se indica a 
+continuación, teniendo en cuenta que la inclusión de importes ofertados en el sobre A determinará 
+la exclusión automática del licitador.  
+ 
+3.6.1. DATOS DEL LICITADOR 
+ 
+El licitador debe indicar en la Herramienta de Preparación y Presentación de Ofertas si 
+presenta oferta individualmente o en Agrupación de Empresas con compromiso de 
+constitución en Unión Temporal de Empresas. En el segundo caso, del mismo modo debe 
+indicar quiénes integran la agrupación, su porcentaje de participación y sus 
+representantes. 
+ 
+En cualquier caso, el licitador debe introducir los datos relativos al apoderado o 
+apoderados y el tipo de poder (solidario o mancomunado). El licitador debe tener en 
+cuenta que los apoderados que se indiquen de este modo deben ser los que firmen los 
+documentos y sobres de la oferta.  
+ 
+Asimismo, cuando el objeto de la licitación se haya dividido en lotes, el licitador debe 
+indicar en la Herramienta de Preparación y Presentación de Ofertas a qué lote o lotes 
+presenta la oferta. 
+ 
+3.6.2 AUTORIZACIONES 
+ 
+El licitador debe introducir en la Herramienta de Preparación y Presentación de Ofertas 
+una dirección de correo electrónico, que deberá ser la incluida en el ANEXO II de su 
+Oferta, a efectos de notificaciones y prestar su consentimiento para que todas las 
+comunicaciones se hagan por medios electrónicos. 
+ 
+3.6.3. SOBRE A.- DOCUMENTACIÓN ADMINISTRATIVA 
+ 
+A los solos efectos de presentación de ofertas, todos los requisitos exigidos en la condición 
+particular nº 2 este PCP, se acreditarán mediante una declaración responsable, firmada 
+por persona con poder suficiente para ello, que deberá ajustarse al “Modelo de 
+
+--- página 17 ---
+Página 5 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Declaración Responsable de acreditación de la documentación administrativa” que se 
+incluye en el ANEXO II de este PCP.  
+ 
+RENFE-Operadora podrá exigir la acreditación de dichos requisitos en la forma prevista 
+en la condición particular nº 6. de este PCP siempre que lo considere necesario para el 
+buen fin del procedimiento, y, en todo caso, al licitador que , bien presente la oferta de 
+mejor calidad/precio, bien la oferta con el menor importe, de conformidad con lo 
+establecido en el presente PCP y en el cuadro de características, como trámite previo a la 
+adjudicación. 
+ 
+Adicionalmente, los empresarios que concurran en Agrupación de Empresas con 
+compromiso de constituirse en una unión temporal incluirán una declaración 
+responsable, suscrita por persona con poder suficiente para ello de cada uno de los 
+miembros de agrupación de empresas, indicando los nombres y circunstancias de los que 
+la constituyan y la participación de cada uno, así como que asumen el compromiso de 
+constituirse formalmente en unión temporal de empresas en el caso de resultar 
+adjudicatarios. 
+ 
+En el caso de presentar oferta una Agrupación de Empresas, deberá aportarse el 
+Compromiso de constitución en U.T.E. así como el “Modelo de declaración responsable de 
+acreditación de la documentación administrativa” cumplimentado por cada una de las 
+empresas que formen parte de la mencionada Agrupación. 
+ 
+ Todas las declaraciones antedichas deberán haber sido emitidas con posterioridad a la 
+publicación de la convocatoria de licitación. 
+ 
+3.6.4 SOBRE B: OFERTA ECONÓMICA 
+ 
+Contendrá la oferta económica, que se presentará, obligatoriamente, rellenando el 
+impreso que se adjunta en ANEXO III, sin introducir cambios ni modificaciones en el 
+mismo, y debidamente fechado y firmado por representante acreditado del licitador.   
+ 
+El importe total de la oferta no podrá superar el presupuesto base de licitación, IVA 
+excluido, indicado en el Cuadro de Características del presente PCP. Las ofertas que 
+excedan dicho importe serán excluidas del procedimiento de contratación.  
+ 
+Los precios ofertados deberán ser ciertos y determinados, y deberán ser expresados en 
+euros, con un máximo de dos (2) decimales. 
+ 
+El licitador introducirá en la Herramienta de Preparación y Presentación de Ofertas el 
+importe total ofertado (sin IVA y con IVA). En caso de discrepancia entre el importe 
+introducido en la Herramienta de Preparación y Presentación de Ofertas y el reflejado 
+en la oferta económica, prevalecerá este último. 
+ 
+3.7 CONSULTAS Y ACLARACIONES 
+ 
+El licitador antes de la presentación de ofertas podrá: 
+ 
+3.7.1.- Solicitar aclaración sobre cuantas dudas surjan en la interpretación de las 
+condiciones exigidas en el presente PCP y en el resto de la documentación aplicable a esta 
+contratación. 
+ 
+
+--- página 18 ---
+Página 6 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Las consultas sobre la licitación se realizarán exclusivamente a través de la Plataforma de 
+Contratación del Sector Público, accediendo como usuario registrado y utilizando la opción 
+“Solicitar información”. Para obtener más información sobre esta herramienta se puede 
+consultar la Guía de Utilización de la Plataforma de Contratación del Sector Público para 
+Empresas (Guía del Operador Económico), que está publicada en el siguiente enlace: 
+ 
+https://contrataciondelestado.es/wps/portal/guiasAyuda 
+ 
+RENFE-Operadora contestará las consultas por el mismo medio, siempre que se hayan 
+formulado con una antelación mínima de seis (6) días naturales respecto de la fecha límite 
+de presentación de ofertas. Las consultas que no se realicen a través de la Plataforma de 
+Contratación del Sector Público no serán contestadas. 
+ 
+RENFE-Operadora, a su criterio, mediante la publicación de documentos asociados a la 
+licitación como aclaraciones colectivas, podrá incluso divulgar aquellas cuestiones 
+suscitadas que, sin desvelar asuntos de carácter reservado relativos al consultante, permitan 
+a todos los posibles licitadores interesados tomar en consideración dichas aclaraciones 
+colectivas, todo ello dentro de la más absoluta transparencia del proceso. 
+ 
+3.7.2.- Cualquier otra comunicación relativa a la presente licitación deberá realizarse a 
+través de los siguientes correos electrónicos: jrodriguezm@renfe.es ;  
+mtfernandez@renfe.es   y contratacion.dsi@renfe.es .  
+ 
+ 
+3.8. PLAZO DE PRESENTACIÓN DE OFERTAS 
+ 
+El plazo de presentación finaliza en la fecha y hora que se indica en el anuncio de licitación 
+publicado en el Perfil de Contratante. 
+ 
+Las ofertas que se presenten una vez transcurrido dicho plazo quedarán excluidas. A todos los 
+efectos, las ofertas se entenderán presentadas en la fecha y hora que figure en el Justificante de 
+Presentación emitido por la Herramienta de Preparación y Presentación de Ofertas. 
+ 
+ 
+3.9. INCIDENCIAS EN LA PREPARACIÓN Y PRESENTACIÓN DE LA OFERTA  
+ 
+Los licitadores pueden consultar las incidencias y posible resolución de las mismas, que surjan en 
+la preparación o en el envío de la oferta en las Guías de Ayuda publicadas en la Plataforma de 
+Contratación del Sector Público. Así mismo, pueden contactar con el servicio de soporte de la 
+Plataforma de Contratación del Sector Público, con la debida antelación, a la dirección de correo 
+electrónico habilitada al efecto, cuyos datos se encuentran en la mencionada Guía de Utilización 
+de la Plataforma de Contratación del Sector Público para Empresas (Guía del Operador 
+Económico.) 
+ 
+Los datos de contacto actualizados se encuentran en la pestaña “Contacto” de la Plataforma de 
+Contratación del Sector Público.  
+ 
+Renfe-Operadora no se responsabiliza de las incidencias e inconvenientes que puedan surgir al 
+licitador al presentar su oferta a través de la Plataforma de Contratación del Sector Público, siendo 
+responsabilidad del licitador actuar con la debida diligencia en la presentación de su oferta para 
+evitar posibles problemas técnicos que pudieran surgir. 
+ 
+
+--- página 19 ---
+Página 7 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+En cualquier caso, se recomienda a los licitadores que verifiquen con suficiente antelación el 
+cumplimiento de los requisitos tecnológicos exigidos y la adecuada compatibilidad de sus equipos 
+y sistemas con la plataforma. 
+ 
+4.-APERTURA DE OFERTAS 
+ 
+La apertura de las ofertas recibidas se llevará a cabo en dos sesiones: 
+ 
+• 1ª SESIÓN: Se procederá a la apertura de los sobres A, y al análisis de la 
+documentación contenida en ellos. 
+ 
+• 2ª SESIÓN: Se procederá a la apertura de los sobres B de aquellas ofertas que hubieran 
+superado la fase anterior, y al análisis de la documentación contenida en ellos. 
+En atención al carácter electrónico del procedimiento, ninguna de las aperturas tendrá carácter 
+público. 
+5.-ADJUDICACIÓN 
+ 
+5.1.-CRITERIOS DE ADJUDICACIÓN 
+ 
+Se indican en el Cuadro de Características de este PCP. 
+ 
+5.2 CRITERIOS DE DESEMPATE 
+ 
+En el caso de que dos o más licitadores presenten la oferta por el mismo precio, u  obtengan 
+la misma puntuación total, produciéndose empate entre ellos, dicho empate se resolverá a 
+favor de la proposición del licitador que a la fecha límite de presentación de ofertas incluya 
+medidas de carácter social y laboral mediante la aplicación por orden de los siguientes 
+criterios sociales: 
+  
+1. Mayor porcentaje del género subrepresentado en la plantilla de cada una de las 
+empresas. 
+ 
+2. Mayor porcentaje de contratos indefinidos en la plantilla de cada una de las 
+empresas. 
+ 
+3. Mayor porcentaje de trabajadores con discapacidad o en situación de exclusión social 
+en la plantilla de cada una de las empresas, primando en caso de igualdad, el mayor 
+número de trabajadores fijos con discapacidad en plantilla, o el mayor número de 
+personas trabajadoras en inclusión en la plantilla. 
+ 
+ 
+La documentación acreditativa de estos criterios de desempate será aportada por los 
+licitadores en el momento en que se produzca el empate a solicitud de RENFE-Operadora 
+y no con carácter previo. RENFE-Operadora indicará el plazo pertinente a tal efecto. De no 
+aportar dicha documentación en el plazo establecido se considerará que el licitador no 
+reúne el requisito de disponer de un porcentaje superior al que le imponga la normativa.  
+ 
+En caso de que de la aplicación de dichos criterios no dé lugar al desempate éste se realizará 
+por sorteo, mediante insaculación. 
+
+--- página 20 ---
+Página 8 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+5.3. OFERTAS ANORMALMENTE BAJAS 
+ 
+La oferta que resulte ser la económicamente más ventajosa, o sea, la oferta que, bien 
+presente la mejor calidad/precio, bien el menor importe ofertado, de conformidad con lo 
+establecido en el presente PCP y en el cuadro de características, será considerada “oferta 
+anormalmente baja” en relación con los trabajos que se han de ejecutar, conforme a los 
+siguientes supuestos:  
+ 
+• Cuando concurriendo dos licitadores el IMPORTE TOTAL OFERTADO resultado de 
+la oferta de uno de ellos, sea inferior en 20 unidades porcentuales o más a la 
+otra oferta.  
+ 
+• Cuando concurriendo tres licitadores, el IMPORTE TOTAL OFERTADO resultado de 
+su oferta, sea inferior en 10 unidades porcentuales o más a la media aritmética 
+de los importes. No obstante, se excluirá para el cómputo de dicha media la oferta 
+de cuantía más elevada cuando sea superior en más de 10 unidades porcentuales 
+a dicha media. En cualquier caso, se considerará desproporcionada la baja 
+superior a 25 unidades porcentuales.  
+ 
+• Cuando concurran cuatro o más licitadores, el IMPORTE TOTAL OFERTADO 
+resultado de su oferta, sea inferior en 10 unidades porcentuales o más a la media 
+aritmética de los importes. No obstante, si entre ellas existen ofertas que sean 
+superiores a dicha media en 10 unidades porcentuales o más, se procederá al 
+cálculo de una nueva media sólo con las ofertas que no se encuentren en el 
+supuesto indicado. En todo caso, si el número de las restantes ofertas es inferior 
+a tres, la nueva media se calculará sobre las tres ofertas de menor cuantía.  
+ 
+Cuando hubieren presentado ofertas empresas que pertenezcan a un mismo grupo, en el 
+sentido del artículo 42.1 del Código de Comercio, se tomará únicamente, para aplicar el 
+régimen de identificación de las ofertas incursas en presunción de anormalidad, aquélla que 
+fuere más baja, y ello con independencia de que presenten su oferta en solitario o 
+conjuntamente con otra empresa o empresas ajenas al grupo y con las cuales concurran en 
+unión temporal.  
+ 
+Si alguna oferta resultase anormalmente baja, de acuerdo con lo indicado anteriormente, 
+RENFE-Operadora procederá de acuerdo con lo establecido en el Titulo V, Capitulo único, 
+Apartado 5, de la “Instrucción”. 
+ 
+Solo se calificarán ofertas como anormalmente bajas cuando así esté previsto en el Cuadro de 
+Características de este PCP. Si una oferta resultase anormalmente baja de acuerdo con lo 
+indicado anteriormente, RENFE-Operadora procederá conforme a lo establecido en el Título V, 
+Capitulo único, Apartado 5, de la Instrucción. 
+6. CONSIDERACIONES SOBRE LA ADJUDICACIÓN, ACREDITACIÓN DE REQUISITOS 
+ADMINISTRATIVOS Y FORMALIZACIÓN DEL CONTRATO 
+ 
+6.1. ACREDITACIÓN DE LOS REQUISITOS ADMINISTRATIVOS 
+ 
+Antes de proceder a la adjudicación del contrato, RENFE-Operadora requerirá al licitador 
+que vaya a ser propuesto como adjudicatario para que acredite los requisitos exigidos en las 
+condiciones particulares nº 2 de este PCP, mediante la presentación de los siguientes 
+
+--- página 21 ---
+Página 9 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+documentos, indicándosele el plazo pertinente a tal efecto, que en ningún caso será inferior 
+a 3 días hábiles: 
+ 
+• Acreditación del requisito 2.1. Tener personalidad jurídica y capacidad de obrar.1 
+ 
+Este requisito se acreditará mediante la aportación del certificado emitido por el 
+Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE), de acuerdo 
+con lo estipulado al efecto por la normativa vigente, siempre y cuando en él consten 
+los datos relativos a la acreditación de personalidad jurídica y capacidad de obrar del 
+licitador, así como su objeto social, caso de que el licitador sea una empresa.  
+ 
+El Certificado del ROLECE irá acompañado de una declaración responsable, 
+debidamente sellada, firmada y cumplimentada por persona con poder bastante para 
+representar al licitador, certificando que los datos que figuran en dicho Certificado no 
+han sufrido ninguna modificación respecto a lo acreditado, conforme al modelo 
+denominado “Declaración Responsable Empresas Inscritas en el ROLECE” que puede 
+consultarse en el “perfil de contratante” de RENFE-Operadora.  
+ 
+En caso de que el licitador no esté inscrito en el Registro Oficial de Licitadores y 
+Empresas Clasificadas del Estado, este requisito se acreditará conforme se indica en el 
+Título II, Capítulo II, apartados 2 a 4 de las “Instrucciones”, mediante la escritura o 
+documento de constitución, los estatutos o el acta fundacional, en los que consten las 
+normas por las que se regula su actividad, debidamente inscritos, en su caso, en el 
+Registro público que corresponda, según el tipo de persona jurídica de que se trate. 
+Las prestaciones objeto de este contrato deberán estar comprendidas dentro de los 
+fines, objeto o ámbito de actividad. 
+ 
+La capacidad de obrar de las personas físicas se acreditará mediante aportación del 
+DNI o documento oficial de identificación equivalente. 
+ 
+• Acreditación del requisito 2.5 (estar al corriente en el cumplimiento de sus 
+obligaciones tributarias). 
+ 
+Se deberá acreditar este requisito mediante la aportación de los siguientes 
+documentos: 
+➢ Empresarios españoles: 
+Certificación administrativa vigente de hallarse al corriente de sus obligaciones 
+tributarias a los efectos de lo establecido en el artículo 71.1, letra d) de la Ley 9/2017, 
+de Contratos del Sector Público.  
+ 
+➢ Empresarios extranjeros: 
+ 
+ 
+1 1 En el caso de las empresas a las que RENFE-Operadora haya comunicado el usuario y contraseña de acceso al Espacio de 
+Licitadores, no resultará necesario que aporten la documentación que ya está incluida en Espacio de Licitadores siempre que ésta 
+se encuentre debidamente actualizada y vigente (caso contrario, deberán aportar la documentación correspondiente, de acuerdo 
+con lo que se indica en cada apartado). No obstante, deberán aportar declaración responsable firmada por persona con capacidad 
+y poder suficiente donde manifiesten que las circunstancias reflejadas en la documentación que obra en el Espacio de Licitadores 
+no han experimentado variación, conforme al modelo de declaración responsable expresa: Documentación Registro Proveedores. 
+Dicho modelo se encuentra disponible en el Perfil de Contratante En todo caso, será responsabilidad de los licitadores el 
+comprobar, antes de preparar la documentación para presentarse a la presente licitación, los documentos que figuran en dicho 
+Espacio de Licitadores, y la vigencia de los mismos. 
+ 
+
+--- página 22 ---
+Página 10 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Se podrá acreditar por cualquiera de los siguientes medios: 
+o Certificado de hallarse al corriente de sus obligaciones tributarias, expedido por 
+la autoridad competente del Estado miembro de la Unión Europea de que se trate. 
+o Declaración jurada por parte de persona con poder suficiente para representar al 
+licitador, indicando que éste se encuentra al corriente de las obligaciones 
+tributarias. 
+o Declaración solemne que el interesado efectúe ante la autoridad judicial o 
+administrativa competente (notario u organismo profesional cualificado del país 
+de origen o de procedencia) de que el licitador se encuentra al corriente de sus 
+obligaciones tributarias. 
+En cualquiera de los casos, la documentación presentada habrá de ir acompañada de 
+su correspondiente traducción jurada al idioma castellano. 
+ 
+• Acreditación del requisito 2.6. (estar al corriente en el cumplimiento de las 
+obligaciones con la Seguridad Social). 
+ 
+Se deberá acreditar este requisito mediante la aportación de los siguientes 
+documentos: 
+ 
+➢ Empresarios españoles: 
+Certificación administrativa expedida por el Órgano competente a los efectos del 
+artículo 71.1, letra d) de la Ley 9/2017, de Contratos del Sector Público, de que la 
+empresa está al corriente en el cumplimiento de sus obligaciones con la Seguridad 
+Social. Para su admisión, dicha certificación deberá haber sido emitida dentro de los 
+30 días anteriores desde su requerimiento por parte de RENFE-Operadora. 
+  
+ 
+➢ Empresarios extranjeros: 
+Se podrá acreditar por cualquiera de los siguientes medios: 
+o Certificado de que la empresa está al corriente en el cumplimiento de sus 
+obligaciones con la Seguridad Social, expedido por la autoridad competente del 
+Estado miembro de la Unión Europea de que se trate. 
+o Declaración jurada por parte de persona con poder suficiente para representar al 
+licitador, indicando que éste se encuentra al corriente de las obligaciones de la 
+Seguridad Social. 
+o Declaración solemne que el interesado efectúe ante la autoridad judicial o 
+administrativa competente (notario u organismo profesional cualificado del país 
+de origen o de procedencia) de que el licitador se encuentra al corriente de sus 
+obligaciones de Seguridad Social. 
+En cualquiera de los casos, la documentación presentada habrá de ir acompañada de 
+su correspondiente traducción oficial al idioma castellano. 
+ 
+De acuerdo con lo previsto en el Real Decreto 209/2003, de 21 de febrero, las 
+certificaciones referidas en los requisitos 2.5 y 2.6, podrán ser sustituidas por certificados 
+telemáticos o por transmisión de datos, siguiéndose en ambos casos para su expedición y 
+tratamiento lo dispuesto en el artículo 3 del citado Real Decreto 209/2003 que modifica 
+el artículo 14 y siguientes del Real Decreto 772/1999. 
+
+--- página 23 ---
+Página 11 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+• Acreditación del requisito 2.7. (Solvencia Técnica). 
+ 
+Los licitadores deberán cumplir los requisitos que se exigen en el Cuadro de 
+Características de este PCP. 
+ 
+ 
+•  Acreditación del requisito 2.8. (Solvencia económico-financiera). 
+ 
+Los licitadores deberán cumplir los requisitos que se exigen en el Cuadro de 
+Características de este PCP. 
+ 
+En el supuesto de que los datos aportados no resulten ser veraces, se podría incurrir en la 
+causa e) del apartado 1.1. de prohibición para contratar con RENFE-Operadora del Título 
+II, Capítulo II de la “Instrucción. 
+ 
+Todas las declaraciones antedichas deberán estar suscritas por los representantes del 
+licitador, y haber sido emitidas con posterioridad a la fecha de solicitud de las mismas. 
+ 
+Además de la documentación acreditativa del cumplimiento de los requisitos exigidos en 
+esta licitación, relacionados anteriormente, el licitador deberá aportar los siguientes 
+documentos que se detallan a continuación: 
+• Documento que acredite la capacidad de representación de los firmantes de la 
+oferta y resto de documentación requerida. 
+• En los casos en que se haya incluido algún documento firmado que no permita 
+acreditar la identidad del firmante el licitador deberá aportar el D.N.I. o 
+documento oficial de identificación equivalente vigente del o de los firmantes  
+• Copia de la Tarjeta de Identificación Fiscal emitida por la Agencia Tributaria. 
+• Certificado de Situación Censal emitido por la Agencia Tributaria o documento 
+que acredite suficientemente el alta en el Impuesto. 
+ 
+Será obligación del licitador facilitar la documentación requerida, en tiempo y forma. En 
+caso de no presentar la documentación requerida en tiempo y forma RENFE-Operadora 
+podrá considerar que se ha producido una retirada injustificada de la oferta del licitador, 
+en cuyo caso se recabará la documentación pertinente al licitador siguiente, por el orden 
+en que hayan quedado clasificadas las ofertas (todo ello sin perjuicio de las consecuencias 
+jurídicas correspondientes que se produzcan en relación con el licitador cuya oferta se 
+entienda retirada, de acuerdo con lo  previsto en el presente PCP y en la normativa vigente 
+aplicable, entre las cuales se encuentra la posibilidad de que la empresa quede incursa 
+en prohibición para contratar con el sector público).  
+ 
+6.2. CONSIDERACIONES SOBRE LA ADJUDICACIÓN 
+ 
+Analizadas y valoradas las ofertas recibidas, la adjudicación recaerá en la oferta válida que 
+presente la proposición económica de menor importe 
+ 
+Una vez acreditados los requisitos exigidos en la condición particular nº 2 de este PCP en la 
+forma prevista en el apartado anterior, se elevará la propuesta de adjudicación al órgano de 
+contratación. 
+
+--- página 24 ---
+Página 12 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+RENFE-Operadora se reserva el derecho de adjudicar total o parcialmente, o incluso anular o 
+declarar desierto el presente procedimiento. 
+  
+RENFE-Operadora se reserva, asimismo, el derecho de efectuar cuantas comprobaciones 
+considere necesarias antes de la adjudicación, así como, caso de resultar incompleta o no 
+válida la información facilitada, desestimar la oferta presentada. 
+ 
+No serán aplicables las cláusulas y condiciones introducidas por los licitadores que 
+contravengan lo establecido al respecto en el presente PCP y sus anexos, cualquiera que sea 
+su naturaleza. RENFE-Operadora no aceptará ofertas condicionadas. 
+ 
+El importe adjudicado se determinará conforme a lo indicado en el cuadro de características.  
+ 
+La adjudicación se publicará en el Perfil de Contratante. 
+ 
+6.3. FORMALIZACIÓN DEL CONTRATO 
+ 
+RENFE-Operadora notificará al adjudicatario correspondiente la adjudicación por medio de 
+la correspondiente carta de adjudicación, en la que se le requerirá, asimismo, para presentar 
+la documentación exigible adicional que resulte pertinente de acuerdo con lo establecido en 
+el presente PCP (como, por ejemplo, constitución de la Agrupación Conjunta y Solidaria de 
+Compromiso de Constitución en UTE, en su caso).  
+ 
+Así mismo, en los casos en los que el licitador haya presentado una declaración responsable 
+ante Notario de puesta a disposición de medios ha de tener en cuenta que, si su oferta resulta 
+ser la oferta económicamente más ventajosa, es decir, la de mejor relación calidad precio, 
+teniendo en cuenta sus aspectos técnicos y económicos, o la de menor importe en el caso de 
+que el criterio de adjudicación sea únicamente el precio, se le requerirá que aporte a RENFE-
+Operadora los documentos contractuales en los que se justifique que cuenta con los medios 
+que en fase de solvencia se ha comprometido con terceras empresas a poner a disposición 
+para realizar el objeto del contrato. 
+ 
+Con posterioridad, el adjudicatario será requerido para formalizar el contrato 
+correspondiente a la citada adjudicación, indicándosele el plazo pertinente a tal efecto. De 
+no cumplimentarse adecuadamente el requerimiento en dicho plazo, en atención a las 
+circunstancias concurrentes, se podrá entender por parte de RENFE-Operadora que el 
+licitador ha retirado su oferta, en cuyo caso se recabará la misma documentación al licitador 
+siguiente, por el orden en que hayan quedado clasificadas las ofertas, todo ello sin perjuicio 
+de las consecuencias jurídicas correspondientes que se produzcan en relación con el licitador 
+cuya oferta se entienda retirada, de acuerdo con lo previsto en el presente pliego y en la 
+normativa vigente aplicable. 
+ 
+7.VALIDEZ DE LA OFERTA 
+ 
+La oferta tendrá el periodo de validez indicado en el Cuadro de Características de este PCP, 
+contado desde la fecha límite de presentación de ofertas. 
+8. PLAZO DE ENTREGA Y DURACIÓN.  
+ 
+El contrato tendrá la duración indicada en el cuadro de características, contada desde la fecha 
+
+--- página 25 ---
+Página 13 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+indicada en el Cuadro de Características. 
+ 
+Para todo lo no establecido expresamente en los párrafos precedentes respecto a la duración 
+del contrato, será de aplicación lo establecido al respecto en el Título I, Capítulo I, apartado 7 
+de las “Instrucciones”. 
+ 
+9.- PRECIOS  
+ 
+El precio de los contratos se regirá por el sistema indicado en el cuadro de características del PCP.  
+ 
+En el precio estarán incluidos todos los gastos o costes de cualquier tipo para llevar a cabo el 
+servicio en las condiciones exigidas, a excepción del Impuesto sobre el Valor Añadido.  
+ 
+10.- FACTURACIÓN 
+ 
+10.1.- EMISIÓN DE FACTURAS 
+ 
+El CONTRATISTA emitirá las facturas según lo indicado en el cuadro de características del PCP.  
+ 
+10.2.-PRESENTACIÓN DE LAS FACTURAS  
+ 
+Para la emisión de facturas en formato electrónico RENFE-Operadora pone a disposición de los 
+adjudicatarios su Plataforma de Facturación Electrónica. En la página web de RENFE-Operadora, 
+en el enlace siguiente encontrarán la información necesaria para emitir su factura en formato 
+electrónico: 
+ 
+http://www.renfe.com/empresa/FacturacionElectronica/index.html 
+ 
+En la factura se especificarán, de forma detallada, los datos fiscales de la Entidad Pública 
+Empresarial RENFE-Operadora y del prestador del servicio, los datos del departamento gestor de 
+RENFE-Operadora, el número del contrato, la descripción completa de los trabajos que se 
+facturan, datos económicos, número y fecha de emisión de la factura y fecha de realización, 
+número de código del Departamento de Proveedor ( DP10007010), base imponible, cuota y tipo 
+impositivo del IVA, y, en general, cualquier otro dato requerido en virtud de lo dispuesto en el 
+Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real Decreto 
+1619/2012 de 30 de noviembre, y demás normativa legal aplicable vigente en cada momento, o 
+que resulte conveniente o necesario para un adecuado registro y tramitación de la factura. 
+ 
+Cada factura deberá ir acompañada del detalle de los servicios y los documentos que justifiquen 
+los servicios realizados  
+11.-CONDICIONES DE PAGO 
+ 
+Las facturas se abonarán de acuerdo con lo establecido en el cuadro de características.  
+ 
+12- GARANTÍAS PROVISIONAL , DEFINITIVA Y COMPLEMENTARIA 
+ 
+En esta licitación se exigen las garantías indicadas en el cuadro de características. El régimen de 
+garantías es el establecido en los Capítulos I y II del Título III de las “Instrucciones”. 
+
+--- página 26 ---
+Página 14 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+ 
+No se admitirá la garantía definitiva cuando el licitador la presente en un formato distinto de los 
+previstos en los párrafos anteriores. En tal caso, la anulación y/o cancelación de la garantía no 
+admitida corresponderá exclusivamente al licitador, sin que RENFE-Operadora asuma 
+responsabilidad alguna ni intervenga en una tramitación que le es ajena. 
+ 
+12.1. GARANTÍA PROVISIONAL 
+ 
+Cuando así se determine en el cuadro de características, el licitador deberá establecer una 
+garantía provisional para participar en la presente licitación por el importe indicado en el cuadro 
+de características, formalizada en uno de los modelos que se adjuntan en los anexos de este PCP, 
+en documento firmado electrónicamente por representante con poder suficiente de la entidad 
+que los emite.  
+ 
+En el caso de que se presenten agrupaciones de empresas (con compromiso de constitución en 
+UTE), dicha garantía podrá ser constituida por una o varias de las empresas que constituyan la 
+agrupación, siempre y cuando quede claro que se ha constituido por el total requerido y en 
+garantía de la oferta presentada por dicha agrupación (con compromiso de constitución en UTE), 
+y por tanto suponga una garantía que cubra la responsabilidad conjunta y solidaria de todas y 
+cada una de las empresas integrantes de dicha agrupación (con compromiso de constitución en 
+UTE), de acuerdo con lo estipulado al efecto en el apartado 1, del Capítulo I, del Título III, de las 
+“Instrucciones”.  
+ 
+12.2. GARANTÍA DEFINITIVA 
+ 
+Cuando así se determine en el cuadro de características, el adjudicatario deberá constituir una 
+garantía definitiva en la forma y por el importe indicados en el cuadro de características, antes 
+de la firma del contrato. Para su constitución mediante aval o seguro de caución deberán utilizarse 
+los modelos que se adjuntan a este PCP, en documento firmado electrónicamente por 
+representante con poder suficiente de la entidad garante. Si se constituyese en efectivo, el 
+depósito se realizará en la dirección indicada por RENFE-Operadora.  
+ 
+En el caso de que resulte adjudicataria una agrupación de empresas (con compromiso de 
+constitución en UTE), dicha garantía podrá ser constituida por una o varias de las empresas que 
+constituyan la agrupación, siempre y cuando quede claro que se haya constituido por el total 
+requerido y en garantía de la oferta presentada por dicha agrupación (con compromiso de 
+constitución en UTE), y por tanto suponga una garantía que cubra la responsabilidad conjunta y 
+solidaria de todas y cada una de las empresas integrantes de dicha agrupación (con compromiso 
+de constitución en UTE), de acuerdo con lo estipulado al efecto en el apartado 1, del Capítulo I, 
+del Título III, de las “Instrucciones”.  
+ 
+Si por circunstancias excepcionales el adjudicatario no hubiera constituido la garantía definitiva 
+antes de la firma del contrato, deberá hacerlo dentro de los 15 días naturales siguientes a la 
+firma. En caso de no constituir la garantía en dicho plazo, Renfe podrá resolver el contrato o 
+constituir la garantía por retención 1. En el segundo caso, el adjudicatario acepta expresamente 
+que el Grupo Renfe detraiga de cualquier factura que presente al cobro el importe correspondiente 
+a la garantía definitiva. Si con posterioridad a la retención, durante la vigencia del contrato, el 
+contratista deposita una garantía en cualquier forma admitida en el PCP, Renfe cancelará la 
+retención.  
+ 
+
+--- página 27 ---
+Página 15 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Una vez finalizado el contrato y, tras las verificaciones y comprobación oportunas y la liquidación 
+de las penalizaciones, daños y perjuicios que eventualmente se hubieran podido producir, se 
+devolverá la garantía definitiva establecida. 
+ 
+ 
+12.3 GARANTÍA COMPLEMENTARIA  
+ 
+Cuando así se determine en el cuadro de características, el adjudicatario deberá constituir una 
+garantía complementaria en la forma y por el importe indicados en el cuadro de características, 
+antes de la firma del contrato. Para su constitución mediante aval o seguro de caución deberán 
+utilizarse los modelos que se adjuntan a este PCP, en documento firmado electrónicamente por 
+representante con poder suficiente de la entidad garante. Si se constituyese en efectivo, el 
+depósito se realizará en la dirección indicada por RENFE-Operadora.  
+ 
+En el caso de que resulte adjudicataria una agrupación de empresas (con compromiso de 
+constitución en UTE), dicha garantía podrá ser constituida por una o varias de las empresas que 
+constituyan la agrupación, siempre y cuando quede claro que se ha constituido por el total 
+requerido y por tanto suponga una garantía que cubra la responsabilidad conjunta y solidaria 
+de todas y cada una de las empresas integrantes de dicha agrupación (con compromiso de 
+constitución en UTE), de acuerdo con lo estipulado al efecto en el apartado 3, del Capítulo I, del 
+Título III, de las “Instrucciones”.  
+ 
+Si por circunstancias excepcionales el adjudicatario no hubiera constituido la garantía 
+complementaria antes de la firma del contrato, deberá hacerlo dentro de los 15 días naturales 
+siguientes a la firma. En caso de no constituir la garantía en dicho plazo, Renfe podrá resolver 
+el contrato o constituir la garantía por retención 2. En el segundo caso, el adjudicatario acepta 
+expresamente que el Grupo Renfe detraiga de cualquier factura que presente al cobro el importe 
+correspondiente a la garantía definitiva. Si con posterioridad a la retención, durante la vigencia 
+del contrato, el contratista deposita una garantía en cualquier forma admitida en el PCP, Renfe 
+cancelará la retención. 
+ 
+ 
+13. INDEPENDENCIA DE LAS PARTES  
+ 
+El adjudicatario debe designar un interlocutor ante el Grupo RENFE. El adjudicatario debe 
+ejercer en todo momento la cualidad de empresario respecto del personal que se destine a la 
+ejecución del contrato, con todos los derechos y obligaciones inherentes a dicha condición, 
+quedando obligado al cumplimiento de cuantas disposiciones de carácter normativo o pactado, 
+presentes y futuras, en materia laboral, seguridad social, fiscal, de seguridad e higiene en el 
+trabajo y seguro de accidentes, resulten de aplicación.  
+ 
+En este sentido, el adjudicatario se obligará a mantener indemne al Grupo Renfe ante cualquier 
+tipo de reclamación, resolución o condena. En el supuesto de que el Grupo Renfe debiera asumir 
+alguna responsabilidad, estará autorizado por el adjudicatario a resarcirse mediante imputación 
+a fianza o a factura de la totalidad de la cuantía económica soportada y de los daños y perjuicios 
+ocasionados.  
+ 
+14.-RECEPCIÓN PROVISIONAL y RECEPCIÓN DEFINITIVA 
+ 
+De acuerdo con lo indicado en el cuadro de características.  
+
+--- página 28 ---
+Página 16 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+15.- GARANTÍA  
+ 
+La corrección de errores o defectos del producto corresponde a JFrog conforme al soporte oficial 
+incluido en la suscripción; el contratista deberá canalizar y seguir las incidencias según las 
+Especificaciones Técnicas. 
+ 
+No se prevén desplazamientos ni actuaciones presenciales del contratista en el alcance del servicio 
+descrito en las Especificaciones Técnicas.   
+ 
+ 
+16.- COMUNICACIONES 
+ 
+Todas las comunicaciones que las partes se dirijan entre sí, deberán realizarse por escrito y de 
+forma tal que el remitente tenga la certeza que ha llegado a su destino. 
+ 
+A estos efectos, el licitador incluirá en su oferta una dirección de correo electrónico en la que se 
+realizarán todas las notificaciones relacionadas con el presente procedimiento. Tal designación 
+implicará el reconocimiento de que dicha dirección electrónica está bajo control del interesado, y 
+que éste acepta que las comunicaciones le sean remitidas a la dirección electrónica así designada. 
+ 
+Las cartas y escritos que se crucen entre las partes contratantes carecerán de fuerza novatoria o 
+modificativa de las obligaciones que se deriven del Contrato si no han sido suscritas o autorizadas 
+por los representantes de ambas partes con facultades suficientes para ello. 
+ 
+17.- SEGUROS 
+ 
+El Adjudicatario deberá acreditar que tiene cubiertas las responsabilidades de los eventuales 
+daños y perjuicios ocasionados a RENFE-Operadora o a terceros con ocasión de la ejecución del 
+contrato.  
+ 
+ Para garantizar esta obligación, el adjudicatario deberá contar con un Seguro de Responsabilidad 
+Civil General, cubrirá su responsabilidad civil por daños personales y materiales, derivados de la 
+ejecución del contrato mediante póliza de seguro vigente durante el periodo de vigencia del 
+contrato derivado de esta licitación, y recibo justificativo del pago de la prima correspondiente.
+  
+ 
+ Dicha póliza de Responsabilidad Civil cubrirá las posibles responsabilidades de todo tipo, y las 
+que, como consecuencia de la ejecución del contrato, hubiese incurrido el Contratista, incluyendo, 
+asimismo, la Responsabilidad Civil General por daños causados a terceros garantizando el pago 
+de las indemnizaciones por cualquier daño causado a RENFE-Operadora y a terceros derivado del 
+desarrollo del contrato. Dicha póliza de Responsabilidad Civil deberá considerar a RENFE-
+Operadora como tercero en relación con el Contratista, además el seguro de Responsabilidad Civil 
+del Contratista será considerado primario en relación con cualquier otro seguro de 
+Responsabilidad Civil contratado por RENFE-Operadora. 
+ 
+El incumplimiento de este apartado facultará a RENFE-Operadora para poder resolver el contrato. 
+ 
+18.-CONFIDENCIALIDAD 
+ 
+
+--- página 29 ---
+Página 17 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+En el caso de que los licitadores presenten información o documentación que éstos designen como 
+confidencial (en particular, secretos técnicos o comerciales y aspectos confidenciales de las 
+ofertas), RENFE-Operadora tratará dicha documentación y/o información bajo criterios de 
+confidencialidad.  
+Asimismo, toda la documentación o información facilitada por RENFE-Operadora a los licitadores 
+tiene carácter confidencial, debiendo ser tratada por éstos como tal. 
+Una vez adjudicado el contrato objeto de la licitación, si RENFE-Operadora facilitara al 
+adjudicatario información adicional necesaria para la realización de los trabajos que tuviera 
+carácter confidencial, el adjudicatario deberá tratarla como tal, tanto él como cualquiera de sus 
+trabajadores, estén o no relacionados con la ejecución del contrato, debiendo devolverla a RENFE-
+Operadora en el momento de finalización del contrato. El adjudicatario no podrá utilizar la 
+información confidencial relacionada con RENFE-Operadora con otros fines distintos a los 
+indicados, excepto si previamente hubiera obtenido la correspondiente autorización expresa y por 
+escrito del gestor del contrato, en RENFE-Operadora. 
+  
+Quedará excluida de la condición de “confidencial” toda aquella información o documentación: 
+ 
+a) Que haya sido conocida por el adjudicatario antes de serle suministrada por 
+RENFE- Operadora. 
+b) Que haya sido suministrada al adjudicatario por terceros de forma lícita y sin 
+incumplir ningún acuerdo de confidencialidad. 
+c) Que sea o devenga de dominio público. 
+d) Que sea requerida por las Autoridades competentes en materia de protección de 
+datos, así como por Autoridades fiscales y judiciales. 
+ 
+19.- PROPIEDAD INTELECTUAL 
+ 
+El licitador garantiza que, de conformidad con la legislación vigente( propiedad intelectual, 
+industrial (patentes y marcas), y la que fuere de aplicación para poder comercializar los productos 
+y/o servicios objeto del contrato), es titular o tiene cedidos los derechos necesarios para poner a 
+disposición de RENFE-Operadora el software, hardware, o los servicios  necesarios, con plena 
+capacidad para poder cumplir con las obligaciones dimanantes de la presente licitación, 
+garantizando así que ésta puede utilizar dicho software, hardware o servicios prestados,  sin 
+infringir derechos de tercero. 
+ 
+En tal sentido el adjudicatario será responsable de cualquier reclamación que terceros puedan 
+dirigir a RENFE-Operadora sobre eventuales vulneraciones de derechos de propiedad intelectual 
+y/o industrial que se deriven del uso del referido software, hardware o de los servicios prestados, 
+exonerándose explícitamente a RENFE-Operadora de cualquier responsabilidad al respecto. 
+Consecuentemente, RENFE-Operadora se compromete a informar al adjudicatario de cualquier 
+reclamación que pudiera recibir por estos motivos, colaborando con él en defensa de sus derechos 
+ 
+20.- PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL 
+ 
+En relación con los datos de carácter personal a los que acceda el contratista (en adelante, el 
+encargado del tratamiento o el encargado) como consecuencia de la prestación de los servicios 
+objeto de la presente licitación (en adelante, el responsable del tratamiento o el responsable), se 
+
+--- página 30 ---
+Página 18 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+hace constar expresamente, en aplicación de la normativa de protección de datos de carácter 
+personal, que el encargado del tratamiento tratará los datos cumpliendo con las siguientes 
+obligaciones:   
+ 
+a) Tratará los datos personales únicamente siguiendo instrucciones documentadas del 
+responsable. 
+ 
+Dicho compromiso será extensivo a las transferencias de datos personales a un tercer país 
+o una organización internacional, salvo que esté obligado a ello en virtud del Derecho de 
+la Unión o de los Estados miembros que se aplique al encargado; en tal caso, el encargado 
+informará al responsable de esa exigencia legal previa al tratamiento, salvo que tal 
+Derecho lo prohíba por razones importantes de interés público. 
+ 
+El encargado del tratamiento no podrá utilizar los datos accedidos ni para fines propios 
+ni para una finalidad distinta de la ejecución del contrato.  
+ 
+El encargado del tratamiento no podrá comunicar los datos a terceros sin la previa 
+autorización por escrito del responsable. 
+ 
+En el caso de que el encargado del tratamiento utilice los datos para otra finalidad, los 
+comunique a un tercero o los utilice infringiendo las instrucciones facilitadas por el 
+responsable, se considerará responsable del tratamiento.  
+ 
+b) Garantizará que las personas autorizadas para tratar datos personales se hayan 
+comprometido a respetar la confidencialidad de dichos datos. 
+ 
+A este respecto, el encargado se compromete a que sus empleados y colaboradores 
+mantengan el secreto y la confidencialidad respecto de los datos a los que accedan, y que 
+dicha obligación persistirá incluso después de finalizada la relación contractual entre el 
+Grupo RENFE y el encargado del tratamiento.  
+ 
+Asimismo, el encargado se obliga a que sus empleados y colaboradores sean debidamente 
+informados de dicho deber de secreto y confidencialidad, comprometiéndose a suscribir 
+con ellos las cláusulas o documentos que fueran precisos para asegurar el cumplimiento 
+de dichas obligaciones.   
+ 
+c) Tomará todas las medidas de seguridad que sean necesarias para garantizar la seguridad 
+de los datos.  
+ 
+Las medidas de seguridad que implante el encargado del tratamiento tendrán en cuenta 
+el estado de la técnica, los costes de aplicación, y la naturaleza, el alcance, el contexto y 
+los fines del tratamiento, así como riesgos de probabilidad y gravedad variables para los 
+derechos y libertades de las personas físicas.  
+ 
+El encargado del tratamiento aplicará las medidas técnicas y organizativas apropiadas 
+para garantizar un nivel de seguridad adecuado al riesgo.  
+ 
+A este respecto, el encargado del tratamiento se compromete a facilitar al Grupo RENFE 
+la información derivada del análisis de riesgo realizado por el encargado y, en el caso que 
+sea preciso, la información derivada de la evaluación de impacto que haya llevado a cabo.  
+ 
+
+--- página 31 ---
+Página 19 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+A tal fin, el encargado implantará las medidas de seguridad que se relacionan en las 
+Especificaciones Técnicas.  
+ 
+d) Respetará las siguientes obligaciones en el caso de que recurra a otro encargado del 
+tratamiento: 
+ 
+- El encargado del tratamiento no recurrirá a otro encargado sin la autorización previa 
+por escrito, específica o general, del responsable. En este último caso, el encargado 
+informará al responsable de cualquier cambio previsto en la incorporación o 
+sustitución de otros encargados, dando así al responsable la oportunidad de oponerse 
+a dichos cambios. 
+ 
+- Cuando el encargado del tratamiento recurra a otro encargado para llevar a cabo 
+determinadas actividades de tratamiento por cuenta del Grupo Renfe, se impondrán 
+a este otro encargado, mediante contrato u otro acto jurídico establecido con arreglo 
+al Derecho de la Unión o de los Estados miembros, las mismas obligaciones de 
+protección de datos que las estipuladas en este contrato suscrito entre el responsable 
+y el encargado. En particular, se garantizará la prestación de garantías suficientes de 
+aplicación de medidas técnicas y organizativas apropiadas de manera que el 
+tratamiento sea conforme con la legislación vigente. Si ese otro encargado incumple 
+sus obligaciones de protección de datos, el encargado inicial seguirá siendo 
+plenamente responsable ante el responsable del tratamiento por lo que respecta al 
+cumplimiento de las obligaciones del otro encargado. 
+ 
+e) Asistirá al responsable, teniendo cuenta la naturaleza del tratamiento, a través de 
+medidas técnicas y organizativas apropiadas, siempre que sea posible, para que este 
+pueda cumplir con su obligación de responder a las solicitudes que tengan por objeto el 
+ejercicio de los derechos de acceso, rectificación, cancelación, oposición, olvido, 
+portabilidad, limitación del tratamiento, así como el derecho a no ser objeto de una 
+decisión individual automatizada, incluyendo la elaboración de perfiles.   
+ 
+A este respecto, el encargado del tratamiento se obliga a comunicar al Grupo Renfe de 
+inmediato, a la dirección dpd@renfe.es, cuantas solicitudes de derechos reciba por parte 
+de los interesados.  
+ 
+f) Ayudará activamente al responsable a fin de garantizar el cumplimiento de las siguientes 
+obligaciones, teniendo en cuenta la naturaleza del tratamiento y la información a 
+disposición del encargado: 
+ 
+- Implantación de las medidas de seguridad.  
+- En los términos previstos en la legislación vigente, notificación a la autoridad de 
+control de las violaciones de la seguridad de los datos personales que, en su caso, 
+tengan lugar.   
+- En los términos previstos en la legislación vigente, comunicación al interesado de las 
+violaciones de la seguridad de los datos personales.  
+- Evaluación de impacto relativa a la protección de datos.  
+- Realización de la consulta previa a la autoridad de control antes de proceder al 
+tratamiento cuando una evaluación de impacto relativa a la protección de los datos 
+muestre que el tratamiento entrañaría un alto riesgo. 
+ 
+g) En el caso de que el tratamiento que realice el encargado pueda entrañar un riesgo 
+para los derechos y libertades de los interesados, no sea ocasional, o incluya categorías 
+
+--- página 32 ---
+Página 20 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+especiales de datos personales o datos personales relativos a condenas e infracciones 
+penales, el encargado llevará un registro de las actividades de tratamiento efectuadas 
+por cuenta del responsable. Dicho registro contendrá:  
+ 
+- El nombre y los datos de contacto del encargado y del responsable por cuenta del 
+cual actúa, y, en su caso, del representante del responsable o del encargado, y del 
+delegado de protección de datos. 
+- Las categorías de tratamientos efectuados por cuenta del responsable. 
+- En su caso, las transferencias de datos personales a un tercer país u organización 
+internacional, incluida la identificación de dicho tercer país u organización 
+internacional, la documentación de garantías adecuadas.  
+- Cuando sea posible, una descripción general de las medidas técnicas y organizativas 
+de seguridad.  
+ 
+h) A elección del responsable, suprimirá o devolverá todos los datos personales una vez 
+finalice la prestación de los servicios de tratamiento, y suprimirá las copias existentes a 
+menos que se requiera la conservación de los datos personales en virtud del Derecho de 
+la Unión o de los Estados miembros. 
+ 
+i) Pondrá a disposición del responsable toda la información necesaria para demostrar el 
+cumplimiento de las obligaciones establecidas en el presente artículo, así como para 
+permitir y contribuir a la realización de auditorías, incluidas inspecciones, por parte del 
+responsable o de otro auditor autorizado por dicho responsable. 
+ 
+A este respecto, el encargado informará inmediatamente al responsable si, en su 
+opinión, una instrucción de dicho responsable infringe la normativa de protección de 
+datos. 
+ 
+j) Cumplirá sus obligaciones como encargado del tratamiento con sujeción y respeto a los 
+principios de protección de datos por diseño y protección de datos por defecto según lo 
+establecido en la legislación vigente.  
+ 
+21.- ÉTICA Y CUMPLIMIENTO 
+ 
+La participación en la presente licitación implica la aceptación del presente pliego de condiciones 
+particulares y, además, la asunción por parte de los licitadores -y del ulterior adjudicatario del 
+contrato- de las siguientes obligaciones:  
+ 
+i. Obligación de no tener conflicto de intereses con la entidad contratante. 
+ 
+ii. Obligación de respetar los principios rectores de la licitación, y en particular, los 
+principios de libre mercado y de concurrencia competitiva, absteniéndose de realizar 
+conducta alguna que tenga por objeto o pueda producir el efecto de impedir, restringir 
+o falsear la competencia, como por ejemplo los comportamientos colusorios o de 
+competencia fraudulenta (ofertas de resguardo, eliminación de ofertas, asignación de 
+mercados, rotación de ofertas, etc.).  
+ 
+iii. Obligación de abstenerse de solicitar -directa o indirectamente- a empleado alguno de 
+la entidad contratante su influencia en la adjudicación del contrato, absteniéndose 
+asimismo de ofrecer o facilitar ventaja personal o material alguna tanto a los 
+empleados de la entidad contratante como a sus cónyuges, personas vinculadas con 
+análoga relación de convivencia afectiva, ascendientes y descendientes (así como a 
+
+--- página 33 ---
+Página 21 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+parientes en segundo grado por consanguineidad o afinidad de las personas a que se 
+refieren los párrafos anteriores). Estas obligaciones son extensibles a cualquier 
+subcontratista que esté relacionado con cada uno de los licitadores, y especialmente 
+con el licitador que resulte adjudicatario.  
+ 
+iv. Cumplir con los más altos estándares nacionales e internacionales en materia de ética 
+empresarial, contenidos en los códigos éticos o sistemas de ética propios de las 
+empresas licitadoras y de la adjudicataria. En caso de no disponer las anteriores de un 
+Código Ético o sistema de ética propio, las empresas licitadoras y la adjudicataria se 
+comprometen a cumplir con los más altos estándares en materia ética empresarial, 
+adhiriéndose a los principios y valores de actuación definidos en el Código Ético y en 
+la Política de Derechos Humanos de RENFE/Grupo RENFE/ (cuyo contenido puede 
+consultarse en la página web de RENFE: http:www.renfe.com).  
+ 
+v. Garantizar el principio de indemnidad y la confidencialidad a las personas que 
+notifiquen irregularidades.  
+ 
+vi. Ejecutar el contrato cumpliendo de manera estricta la legislación tributaria 
+ 
+ 
+Las obligaciones citadas en los párrafos precedentes serán exigibles tanto al licitador como 
+al personal del licitador que gestione su participación en la presente licitación, al 
+adjudicatario, al personal del adjudicatario que contribuya al cumplimiento del contrato 
+adjudicado, así como a cualquier subcontratista que participe en el desarrollo y cumplimiento 
+del contrato adjudicado, y al personal empleado al efecto. 
+ 
+22.-INCUMPLIMIENTOS Y PENALIZACIONES 
+ 
+Sin perjuicio de lo dispuesto en los pliegos de condiciones generales, Renfe podrá aplicar las 
+penalizaciones previstas a continuación y las recogidas en el Cuadro de Características de este 
+pliego: 
+ 
+ 
+22.1.- Por incumplimiento de cualquiera de las obligaciones indicadas en las Condiciones 
+Particulares de CONFIDENCIALIDAD, PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL y 
+PROPIEDAD INTELECTUAL, RENFE-Operadora podrá aplicar una penalización de hasta el 
+20 % del importe total del contrato en función de la gravedad del incumplimiento 
+ 
+22.2- En relación con la empresa adjudicataria, las reglas de conducta definidas en la 
+condición particular ÉTICA Y CUMPLIMIENTO tienen la consideración de obligaciones 
+esenciales, y su infracción se califica como un incumplimiento muy grave, quedando 
+facultada la Entidad Contratante para, en función de las circunstancias que concurran, 
+bien imponer una penalidad de hasta el 10% del precio del Contrato (IVA no incluido) 
+por cada incumplimiento (sin que el total de las mismas pueda superar el 20% del precio 
+del Contrato), bien por resolver el Contrato por causa imputable al contratista, con los 
+efectos correspondientes. Las anteriores penalidades son independientes del deber de 
+resarcimiento de los daños y perjuicios que las conductas contrarias a lo establecido en 
+dicha cláusula hayan ocasionado a la Entidad Contratante. 
+ 
+
+--- página 34 ---
+Página 22 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Las penalizaciones que se impongan en caso de incumplimiento por el contratista de cualquiera 
+de las obligaciones que le incumben con arreglo al correspondiente contrato, se regirán por lo 
+establecido en el Título IV, Capítulo I, Apartado 6 de la citada “Instrucción: 
+ 
+- RENFE comunicará por escrito al contratista la propuesta de penalización con la 
+enumeración de los hechos que lo motiven. 
+ - El contratista dispondrá de un plazo de 10 días naturales a partir del recibo de la 
+comunicación anterior, para presentar las alegaciones que estime oportunas.  
+ 
+- Una vez recibidas las alegaciones del Contratista o expirado el plazo sin que se hayan 
+recibido, RENFE resolverá lo que estime procedente, ratificando, anulando o 
+modificando la penalización, que deberá notificarse en el plazo de quince días naturales 
+a contar desde el día en que se adopte la citada resolución. 
+ 
+Las penalizaciones impuestas conforme el procedimiento anterior podrán ser abonadas por el 
+Contratista en las mismas condiciones de pago indicadas en el contrato firmado con RENFE-
+Operadora, o mediante compensación de cualquier cantidad que resulte a su favor como 
+consecuencia de sus relaciones comerciales con RENFE-Operadora. En el plazo de diez días 
+naturales a contar desde que RENFE-Operadora comunique al Contratista la penalización 
+impuesta, éste podrá comunicar por escrito a RENFE-Operadora el modo de abono elegido. Si 
+pasado dicho plazo RENFE-Operadora no ha recibido ninguna comunicación al respecto, 
+procederá de acuerdo con el orden anteriormente indicado. 
+ 
+La imposición de penalizaciones es en cada caso plenamente independiente del resarcimiento de 
+daños y perjuicios que hayan podido ocasionar a RENFE-Operadora o a terceros. 
+ 
+En caso de que con motivo de la penalización impuesta se haya procedido a la incautación total 
+o parcial de la garantía definitiva, el contratista, vendrá obligado a la reposición de esta en sus 
+propios términos en el plazo de 15 días naturales desde la ejecución. En defecto de dicha 
+reposición en plazo, RENFE tendrá derecho a retener cualquier pago pendiente al Contratista – 
+por el mismo importe – a tal fin. Se procederá a su incautación total, para el supuesto de incurrir 
+en causa de resolución de contrato a él imputable. 
+ 
+23.-PREVENCIÓN DE RIESGOS LABORALES y SEGURIDAD 
+ 
+Al objeto de promover y cooperar en la eliminación o disminución de los riesgos laborales que 
+pueden existir en la realización de la prestación, en el supuesto de que la ejecución el contrato 
+suponga la prestación de servicios en centros de trabajo del Grupo Renfe, el Contratista el 
+adjudicatario estará directamente obligado a cumplir las disposiciones contenidas en las 
+“OBLIGACIONES PREVENTIVAS DE LAS EMPRESAS CONTRATISTAS” (POP 12), y será el responsable 
+de impartir a sus trabajadores la formación necesaria en materia de Prevención Riesgos Laborales, 
+y en particular la relativa a los riesgos del trabajo a realizar, transmitiendo a los mismos las 
+DIRECTRICES GENERALES APLICABLES A EMPRESAS QUE PRESTAN SERVICIOS EN CENTROS DE 
+TRABAJO DEL GRUPO RENFE PREVENTIVAS (POP 16).  
+ 
+Los documentos indicados están a disposición de los licitadores en el Perfil de Contratante de 
+RENFE-Operadora y forman parte integrante del presente PCP 
+ 
+24.-OBLIGACIONES LABORALES Y SOCIALES. 
+ 
+
+--- página 35 ---
+Página 23 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+El contratista está obligado al cumplimiento de las disposiciones, presentes y futuras, que 
+estuvieran vigentes en materia laboral, de seguridad social, de seguridad y salud en el trabajo. 
+ 
+RENFE-Operadora en cualquier momento, y para velar por el cumplimiento de las disposiciones 
+legales de aplicación en la materia, podrá exigir al contratista que le exhiba cualquier documento 
+justificativo de hallarse al corriente del pago de los salarios, primas y cuotas correspondientes a 
+la Seguridad Social.  
+ 
+En el caso de falta de acreditación o impago, RENFE-Operadora podrá acordar respectivamente, 
+bien que no se le hagan efectivas las facturas pendientes de abono, hasta la presentación de los 
+documentos solicitados y no en la fecha que se determine, o bien, hasta la cuantía que por tal 
+concepto el contratista adeudare a sus trabajadores o a la Seguridad Social, y hasta tanto no se 
+acredite su abono. 
+ 
+ 
+25.- OBLIGACIONES EN MATERIA DE IGUALDAD 
+ 
+La empresa adjudicataria deberá establecer medidas que garanticen la igualdad en el acceso al 
+empleo, la retribución, promoción, formación y permanencia, así como la prevención del acoso 
+sexual en el trabajo, y a establecer las medidas que favorezcan la conciliación de la vida personal, 
+familiar y laboral de las personas trabajadoras adscritas a la ejecución del contrato, de 
+conformidad con la legislación vigente. 
+ 
+En toda la documentación, publicidad, imagen o material que se genere con motivo de la 
+ejecución del contrato, la empresa o entidad adjudicataria la deberá emplear un uso no sexista 
+del lenguaje, evitar cualquier imagen discriminatoria y fomentar una imagen con valores de 
+igualdad, diversidad, pluralidad de roles e igualdad de género. 
+ 
+26.- FORMACIÓN TRABAJADORES DEL CONTRATISTA 
+ 
+El contratista llevará a cabo sesiones informativas y formativas específicas relacionadas tanto con 
+el objeto del contrato, como relacionadas con los derechos establecidos en las leyes de igualdad, 
+o en el convenio colectivo de aplicación, en materia de igualdad de género y de conciliación 
+familiar, personal y laboral, medidas sobre mejoras medioambientales en el entorno laboral, 
+condiciones de accesibilidad universal, destinadas cuando menos, al personal encargado de la 
+ejecución de la prestación. 
+ 
+27. USO DE PLATAFORMA DE GESTIÓN Y VALIDACIÓN DOCUMENTAL 
+En el caso de que RENFE-Operadora utilizara a lo largo de la vigencia de este contrato, 
+directamente o a través de un tercero que ésta designe, una plataforma de gestión y validación 
+documental, con el objetivo de garantizar el cumplimiento por parte del contratista de sus 
+obligaciones en materia jurídico-laboral o de seguridad y salud, o relacionadas con las 
+obligaciones derivadas de este PCP, el adjudicatario estará obligado a incorporar en tiempo y 
+forma, a la plataforma que RENFE-Operadora le indique, la documentación justificativa del 
+cumplimiento de sus obligaciones. 
+ 
+
+--- página 36 ---
+Página 24 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+28. CESIÓN Y SUBCONTRATACIÓN 
+ 
+28.1. CESIÓN 
+ 
+En esta materia será de aplicación lo establecido en el Título VI, Capítulo II de la “Instrucción”. 
+ 
+28.2. SUBCONTRATACIÓN 
+ 
+En esta materia será de aplicación lo establecido en el Título VI, Capítulo II de la “Instrucción”.  
+ 
+29.- RESOLUCIÓN DEL CONTRATO 
+ 
+El contrato podrá resolverse por las causas previstas con carácter general en la legislación y 
+documentación aplicable, así como por las causas específicas previstas en el Cuadro de 
+Características de este PCP. 
+ 
+En caso de RENFE-Operadora inste la resolución del contrato, se seguirá el siguiente 
+procedimiento:  
+-   RENFE-Operadora comunicará por escrito al contratista la propuesta de resolución 
+con la enumeración de los hechos que lo motiven. 
+ 
+-   El contratista dispondrá de un plazo de 10 días naturales a partir del recibo de la 
+comunicación anterior, para presentar las alegaciones que estime oportunas. 
+ 
+- Una vez recibidas las alegaciones del Contratista o expirado el plazo sin que se 
+hayan recibido, RENFE-Operadora decidirá lo que estime procedente, ratificando 
+o anulando la decisión correspondiente en relación con la resolución del contrato, 
+decisión que será notificada al contratista en el plazo de quince días naturales a 
+contar desde el día en que se adopte la citada decisión.  
+ 
+La resolución del contrato producirá los efectos que se recogen en el Capítulo I del Título 
+IV, punto 5, de la “Instrucción” 
+ 
+La resolución del contrato por incumplimiento culpable del contratista, debiendo además 
+el Contratista resarcir a RENFE-Operadora de los daños y perjuicios que por tal resolución 
+se le hubieren causado. 
+ 
+30.-REGIMEN JURÍDICO DE LOS CONTRATOS 
+ 
+El contrato objeto adjudicación mediante el presente PCP se regirá en cuanto a su preparación y 
+adjudicación por lo dispuesto en la Instrucciones a por las que se regulan los procedimientos de 
+Contratación de RENFE-Operadora”, de fecha 27 de junio de 2018, por la que se regulan los 
+procedimientos de contratación de RENFE-Operadora que recoge las normas pertinentes de la Ley 
+de Contratos del Sector Público y, en cuanto a su cumplimientos, efectos y extinción, por 
+ordenamiento jurídico privado que resulte de aplicación. 
+ 
+31.-SOMETIMIENTO A FUERO 
+ 
+
+--- página 37 ---
+Página 25 de 25 
+ 
+  
+Pliego de Condiciones Particulares                                              Expediente 2026-05008 
+ Dirección General de Innovación, Sostenibilidad y 
+Transformación Digital 
+Gerencia de Área de Administración y Gastón 
+Con renuncia al fuero jurisdiccional que pudiera corresponderles, los licitadores se someten 
+expresamente al Derecho español y a la jurisdicción de los Juzgados y Tribunales de Madrid capital 
+de cualquier orden para todas las incidencias que, de modo directo o indirecto, pudiesen derivar 
+de la presente licitación o del correspondiente contrato que, caso de resultar adjudicatarios, sea 
+formalizado. 
+ 

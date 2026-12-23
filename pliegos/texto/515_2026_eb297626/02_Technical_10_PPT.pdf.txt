@@ -1,0 +1,2179 @@
+
+
+--- página 1 ---
+ 
+ 
+Expediente n.º 515/2026 
+Pliego de Prescripciones Técnicas  
+Procedimiento: Contrato de Servicio Desarrollo de Pueblos Inteligentes  
+Documento firmado por: el Alcalde 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE SERVICIOS PARA EL 
+DESARROLLO DE PUEBLOS INTELIGENTES 
+ 
+CLÁUSULA 1ª. OBJETO 
+ El objeto del presente Pliego de Prescripción Técnicas (PPT), es establecer las condiciones técnicas 
+particulares para la contratación del servicio para el Desarrollo de Pueblos Inteligentes según proyecto 
+aprobado por Resolución de la Dirección General de Digitalización Regional de la Consejería de 
+Economía, Empleo y Transformación Digital (Junta de Extremadura) relativa a las Ayudas para entidades 
+locales de menos de 20.000 habitantes destinadas al desarrollo de pueblos inteligentes.  
+CLÁUSULA 2ª. CARACTERÍSTICAS TÉCNICAS Y PROCEDIMIENTO  
+ El procedimiento de adjudicación será por procedimiento abierto simplificado sumario conforme a 
+los criterios de adjudicación contenidos en el pliego de cláusulas administrativas particulares y todo 
+ello de conformidad con el presente pliego y el resto de documentación correspondiente al expediente 
+de contratación. 
+Mediante la ejecución del correspondiente contrato se deberá llevar a cabo la ejecución de las 
+siguientes actuaciones:  
+- Actuación 1: Sistemas digitales asistenciales para dependientes y personas con discapacidad 
+en el ámbito domiciliario. Piloto asistencial dirigido a 10 usuarios seleccionados por los 
+Servicios Sociales municipales. 
+- Actuación 2: Streaming municipal y sistema digital de bandos y comunicaciones municipales. 
+Implantación de sistema de streaming en el Salón de Plenos y Casa de Cultura municipal, con 
+publicación web accesible y archivo de sesiones. 
+- Actuación 3: Sistemas de gestión de instalaciones deportivas municipales. Implantación de 
+sistema de gestión y reservas en instalaciones deportivas municipales, con pago electrónico y 
+control de acceso digital. 
+Objetivo general 
+Implantar soluciones digitales inteligentes, adaptadas a la realidad del municipio, que mejoren la 
+calidad de los servicios públicos municipales y refuercen la relación entre el Ayuntamiento y la 
+ciudadanía. 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 37 
+
+--- página 2 ---
+ 
+ 
+Objetivos específicos 
+- Mejorar la autonomía, la seguridad y el acompañamiento de personas dependientes y con 
+discapacidad mediante sistemas digitales asistenciales en el ámbito domiciliario. 
+- Incrementar la transparencia municipal y facilitar el acceso a la información pública mediante 
+la retransmisión en streaming de los plenos municipales, actos culturales y un canal digital 
+de bandos y avisos. 
+- Modernizar la gestión de las instalaciones deportivas municipales, facilitando reservas y 
+pagos online, así como el control de accesos y aforos. 
+ 
+MEMORIA TÉCNICA 
+ 
+Justificación de la solución tecnológica adoptada 
+Las soluciones se han diseñado siguiendo principios de neutralidad tecnológica, 
+interoperabilidad, escalabilidad y seguridad. Se evitan referencias a fabricantes o modelos 
+concretos, definiendo requisitos funcionales y técnicos verificables. Se priorizan soluciones 
+operables por un municipio de tamaño medio-pequeño, con soporte y mantenimiento 
+incluidos. 
+Criterios transversales: 
+- Seguridad: comunicaciones cifradas, control de accesos, gestión de 
+credenciales y trazabilidad de operaciones. 
+- Accesibilidad: interfaces comprensibles, contenidos accesibles y buenas 
+prácticas (WCAG 2.1 AA en contenidos web cuando aplique). 
+- Protección de datos: cumplimiento RGPD/LOPDGDD, especialmente en la 
+actuación asistencial (consentimientos, minimización de datos y control de 
+accesos). 
+- Medición: indicadores por actuación para seguimiento, mejora continua y 
+rendición de cuentas. 
+ 
+1. SISTEMAS DIGITALES ASISTENCIALES (Actuación 1) 
+1.1  Descripción funcional y casos de uso 
+Esta actuación dota a un grupo de vecinos/as (piloto inicial) de un sistema sencillo de apoyo 
+en casa. Permite pedir ayuda con un botón SOS y, además, detectar situaciones anómalas 
+(por ejemplo, ausencia prolongada de movimiento o aperturas en horarios inusuales) para 
+que el Ayuntamiento pueda actuar con mayor rapidez y seguimiento. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 37 
+
+--- página 3 ---
+ 
+ 
+El sistema combina dispositivos en el domicilio (tablet de uso muy simple, pulsador SOS y 
+sensores básicos) con una plataforma de gestión para el personal municipal autorizado. Las 
+alertas se registran, se clasifican y se gestionan con trazabilidad (quién la atiende y cómo se 
+cierra), respetando la protección de datos. 
+- Caso de uso 1 – Emergencia: el usuario pulsa el SOS y se genera una alerta crítica 
+con notificación al personal definido. 
+- Caso de uso 2 – Seguimiento de rutina: detección de inactividad prolongada 
+según horarios configurados, generando aviso/verificación. 
+- Caso de uso 3 – Apertura fuera de horario: apertura de puerta en franja no 
+habitual, generando alerta según regla configurada. 
+- Caso de uso 4 – Supervisión técnica: aviso por batería baja o pérdida de 
+comunicación de un dispositivo, para intervención preventiva. 
+- Caso de uso 5 – Informes: extracción de histórico de eventos/alertas para seguimiento 
+del piloto y mejora continua. 
+ 
+ 1.2. Arquitectura y componentes 
+En este apartado se explica, de forma sencilla, cómo se conectan y trabajan entre sí los distintos 
+elementos de la solución asistencial. Se describen requisitos mínimos verificables (o equivalentes), sin 
+obligar a marcas o modelos concretos, cumpliendo el criterio de neutralidad tecnológica en 
+contratación pública. 
+Arquitectura adoptada: sensores en el domicilio + pasarela doméstica (gateway). 
+La solución se apoya en sensores de bajo consumo instalados en la vivienda (movimiento y apertura) y 
+un pulsador SOS. Estos dispositivos se comunican con una pasarela doméstica (también llamada 
+gateway), que actúa como “concentrador”: recoge los avisos de los sensores, comprueba que están 
+operativos y envía la información a la plataforma de gestión asistencial de forma segura. Desde esa 
+plataforma, el personal municipal autorizado puede configurar reglas, recibir alertas y consultar 
+históricos cuando sea necesario. 
+A continuación, se detallan las características mínimas de los equipos y del software que componen la 
+solución. 
+- Tablet de interacción simplificada (uso domiciliario): pantalla 10”–11” (mín. FHD); brillo 
+recomendado ≥ 350 nits; Wi-Fi 5/6 + Bluetooth; RAM ≥ 4 GB; almacenamiento ≥ 64 GB; 
+altavoces estéreo y micrófono con reducción de ruido; cámara frontal (opcional); 
+autonomía ≥ 8 h; base/soporte. Configuración en modo de uso restringido (solo funciones 
+necesarias) y administración remota básica para actualizaciones y bloqueo de instalación 
+de apps no autorizadas. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 37 
+
+--- página 4 ---
+ 
+ 
+- Accesibilidad en tablet: iconos grandes, alto contraste, textos claros/lectura fácil, control 
+de volumen simplificado y acceso directo a ayuda. 
+- Pulsador SOS: activación sencilla; confirmación de pulsación (LED/tono/vibración); 
+resistencia a golpes y salpicaduras (IP54 o superior recomendado); autonomía ≥ 12 
+meses; aviso de batería baja; test periódico de conectividad; comunicación inalámbrica 
+de bajo consumo (BLE/Zigbee o equivalente). 
+- Sensor de movimiento (PIR): alcance 6–10 m; ángulo 90–120°; aviso por batería baja y 
+pérdida de comunicación; autonomía ≥ 12–24 meses; comunicación inalámbrica de bajo 
+consumo (Zigbee/BLE/Z-Wave o equivalente). 
+- Sensor de apertura magnético (reed): detección apertura/cierre; aviso por batería baja y 
+pérdida de comunicación; autonomía ≥ 12–24 meses; comunicación inalámbrica de bajo 
+consumo (Zigbee/BLE/Z-Wave o equivalente). 
+- Pasarela doméstica (gateway): equipo local que actúa como concentrador de sensores y 
+pulsador; compatible con el estándar elegido; Ethernet y/o Wi-Fi; capacidad ≥ 20 
+dispositivos; supervisión de estado; actualizaciones; autenticación y envío seguro de 
+eventos a la plataforma. 
+- Plataforma software asistencial: gestión de usuarios y roles; motor de alertas 
+configurable; registro de eventos e histórico; panel web; notificaciones (correo/SMS/app 
+según servicio); exportación (CSV/PDF); controles RGPD/LOPDGDD (registro de accesos, 
+minimización de datos y política de conservación/retención). 
+Las comunicaciones se realizarán de forma segura, siguiendo buenas prácticas y configuración del 
+sistema implantado. 
+El acceso al panel de gestión estará limitado por perfiles y credenciales, manteniendo un registro de 
+actividad para seguimiento y soporte. 
+Se establecen requisitos mínimos verificables (o equivalente) para asegurar fiabilidad, accesibilidad y 
+cumplimiento normativo: 
+- Tablets (gestión y seguridad): gestión centralizada de dispositivos (MDM) ligero o 
+equivalente; modo de uso restringido (modo kiosco) con lista blanca; bloqueo y borrado 
+remoto; cifrado del dispositivo; actualizaciones; deshabilitar instalación de apps por el 
+usuario; reconexión Wi‑Fi automática. 
+- Tablets (usabilidad): soporte sobremesa; iconografía grande; alto contraste; lectura fácil; 
+volumen máximo limitado; avisos sonoros/visuales configurables; guía de uso en lectura 
+fácil. 
+- Pulsador SOS: confirmación de activación (LED/tono/vibración); repetición de envío hasta 
+acuse cuando aplique; prueba automática periódica; aviso de batería baja; opción 
+colgante/muñeca; registro de activaciones en plataforma. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 37 
+
+--- página 5 ---
+ 
+ 
+- Sensores (PIR/apertura): supervisión de enlace (heartbeats); aviso de batería baja; 
+sensibilidad PIR configurable; fijación adecuada; detección de manipulación (tamper) si 
+el modelo lo soporta. 
+- Gateway: cifrado cifrado en las comunicaciones (TLS) y autenticación; capacidad ≥ 20 
+dispositivos; actualización remota; registros de estado (online/offline); buffer local 
+temporal ante microcortes de red; reinicio seguro. 
+- Plataforma asistencial: alojamiento preferente en UE; control de accesos por roles; 
+auditoría de accesos y cambios; MFA opcional; exportación (CSV/PDF); copias de 
+seguridad; política de retención; acuerdos RGPD (encargo de tratamiento). 
+- Alertas y procedimiento: tipificación (SOS, inactividad, apertura en horario inusual); 
+niveles de severidad y escalado; circuito de verificación y cierre de incidencia con registro. 
+1.3. Procedimiento de instalación, puesta en marcha y configuración 
+El despliegue del piloto asistencial se realizará de forma controlada y progresiva, asegurando 
+trazabilidad, protección de datos y facilidad de uso para las personas usuarias. El procedimiento se 
+estructura en seis fases, con entregables verificables al cierre de cada una: 
+- Fase 1. Preparación y coordinación: reunión de arranque con el Ayuntamiento (Servicios 
+Sociales), definición de responsables, selección de personas usuarias, obtención de 
+consentimientos informados y alta inicial de usuarios/roles en la plataforma. 
+- Fase 2. Preconfiguración técnica: preparación de tablets (modo de uso restringido), 
+registro/etiquetado de dispositivos, configuración de roles/permisos, parametrización 
+inicial de reglas de alerta y contactos de escalado. 
+- Fase 3. Instalación en domicilios: instalación de pasarela/gateway (si aplica), colocación 
+de sensores (movimiento y apertura) y pulsador SOS, verificación de conectividad y 
+cobertura, y documentación de ubicaciones (croquis/fotos cuando proceda). 
+- Fase 4. Configuración por usuario: ajuste individualizado de horarios habituales, 
+umbrales de inactividad, reglas de apertura fuera de horario y preferencias de avisos; 
+pruebas funcionales de SOS y sensórica por vivienda. 
+- Fase 5. Pruebas de aceptación y puesta en servicio: ejecución de casos de prueba con 
+personal municipal (recepción, verificación y cierre de alertas), generación de evidencias 
+(capturas/logs) y firma de acta de puesta en servicio del piloto. 
+- Fase 6. Ajuste y estabilización del piloto: seguimiento inicial, reducción de falsas alarmas, 
+ajustes de sensibilidad/umbrales, y recomendaciones de mejora a partir de incidencias y 
+uso real. 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 37 
+
+--- página 6 ---
+ 
+ 
+1.4. Planificación de la Actuación 1: Sistemas digitales asistenciales. 
+La planificación se alinea con las seis fases anteriores, permitiendo su ejecución en paralelo a otras 
+actuaciones del proyecto. La duración es orientativa y se ajustará tras la toma de datos inicial (visitas y 
+entrevistas): 
+▪ Semanas 1–2 (Fase 1): coordinación con Servicios Sociales, selección de usuarios 
+y consentimientos, alta inicial en plataforma. 
+▪ Semanas 2–3 (Fase 2): preconfiguración de dispositivos y plataforma; 
+parametrización inicial de reglas y contactos. 
+▪ Semanas 3–5 (Fase 3): instalación en domicilios y verificación de conectividad; 
+documentación de implantación. 
+▪ Semanas 5–6 (Fase 4): configuración individual por usuario y pruebas funcionales 
+de SOS y sensores. 
+▪ Semana 7 (Fase 5 – Hito): pruebas de aceptación con el Ayuntamiento y acta de 
+puesta en servicio del piloto. 
+- Semanas 8–9 (Fase 6): estabilización, ajuste de umbrales y reducción de falsas alarmas; 
+entrega de recomendaciones. 
+Criterios de aceptación y pruebas (Actuación 1): 
+ 
+ID Caso de prueba Pasos Resultado 
+esperado 
+Evidencia 
+A1-01 Alta de usuario y 
+dispositivo 
+1) Crear usuario en 
+plataforma. 
+2) Asignar tablet y 
+pulsador. 
+3) Asociar sensores al 
+gateway. 
+4) Verificar estado 
+online. 
+Usuario creado 
+con permisos 
+correctos; 
+dispositivos 
+vinculados; 
+sensores 
+reportan 
+eventos; estado 
+'Operativo'. 
+Captura de panel 
+(usuario y 
+dispositivos) + log de 
+eventos. 
+A1-02 Activación de 
+SOS 
+1) Pulsar botón SOS. 
+2) Comprobar 
+recepción de alerta. 
+3) Registrar cierre de 
+alerta. 
+Alerta crítica 
+generada en <1 
+min; 
+notificación 
+enviada; queda 
+registrada y se 
+puede cerrar 
+con comentario. 
+Registro de alerta + 
+correo/push de 
+notificación. 
+A1-03 Detección de 
+movimiento PIR 
+1) Provocar 
+movimiento. 
+2) Revisar evento. 
+3) Validar que no 
+Evento de 
+movimiento 
+registrado; 
+reglas de alerta 
+respetadas (solo 
+Log de eventos + 
+configuración de 
+umbral. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 37 
+
+--- página 7 ---
+ 
+ 
+genera falsa alarma 
+fuera de reglas. 
+si procede por 
+configuración). 
+A1-04 Apertura en 
+horario inusual 
+1) Configurar horario 
+de alerta. 
+2) Abrir puerta en 
+horario definido. 
+3) Verificar alertado. 
+Alerta de 
+'apertura fuera 
+de horario' 
+generada y 
+registrada. 
+Captura de regla + 
+registro de alerta. 
+A1-05 Pérdida de 
+conectividad 
+sensor/gateway 
+1) Retirar batería o 
+aislar sensor. 
+2) Esperar ciclo de 
+supervisión. 
+3) Revisar aviso. 
+Aviso de 
+pérdida de 
+comunicación o 
+batería baja; 
+queda 
+registrado. 
+Log de supervisión + 
+alerta/aviso. 
+A1-06 Accesibilidad en 
+tablet (perfil 
+simplificado) 
+1) Activar modo de uso 
+restringido (modo 
+kiosco). 
+2) Revisar tamaños, 
+contraste y rutas. 
+3) Probar 
+volumen/ayuda. 
+Interfaz de 
+lectura fácil; 
+iconos grandes; 
+accesos directos 
+disponibles; sin 
+salidas no 
+autorizadas. 
+Capturas de pantalla 
++ checklist firmado. 
+A1-07 Seguridad y roles 1) Crear rol Servicios 
+Sociales. 
+2) Intentar acceder a 
+datos no permitidos. 
+3) Revisar auditoría. 
+Acceso 
+restringido por 
+rol; accesos 
+registrados en 
+auditoría. 
+Exportación de 
+auditoría + 
+configuración de 
+roles. 
+ 
+Las pruebas anteriores se documentarán mediante checklist y evidencias (capturas/registros) y 
+quedarán reflejadas en el acta de puesta en servicio del piloto.” 
+ 
+Gestión de riesgos (Actuación 1): 
+Matriz de riesgos (probabilidad/impacto) y medidas de mitigación: 
+ID Riesgo Probab
+ilidad 
+Impact
+o 
+Nivel Medidas 
+preventivas 
+Plan de 
+contingencia 
+Responsable 
+R1
+-
+A1 
+Corte o 
+degradació
+n de 
+conectivida
+d en 
+domicilio 
+Media Alta Alto Pruebas previas; 
+gateway con 
+reconexión 
+automática; 
+monitorización 
+de estado; 
+recomendacion
+es de cobertura 
+Wi‑Fi. 
+Operación en 
+modo 
+degradado; 
+reintentos; 
+notificación al 
+técnico; visita in 
+situ si persiste; 
+reubicación de 
+gateway. 
+Serv Informat. 
+/ Servicios 
+Sociales 
+R2
+-
+A1 
+Fallo de 
+batería en 
+sensores/S
+OS 
+Media Media Medio Supervisión de 
+batería baja; 
+plan de revisión 
+mensual; stock 
+mínimo de 
+Sustitución en ≤ 
+48–72 h (no 
+crítico) o 
+prioritaria si 
+afecta a SOS; 
+Serv 
+Informáticos 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 37 
+
+--- página 8 ---
+ 
+ 
+pilas/dispositivo
+s. 
+registro de 
+intervención. 
+R3
+-
+A1 
+Falsas 
+alarmas o 
+umbrales 
+mal 
+configurado
+s 
+Media Media Medio Parametrización 
+inicial por perfil; 
+fase piloto; 
+ajuste de 
+sensibilidad y 
+horarios; 
+validación con 
+usuario. 
+Recalibración 
+remota; revisión 
+de reglas; 
+formación 
+adicional al 
+usuario/cuidado
+r. 
+Serv 
+Informáticos / 
+Servicios 
+Sociales 
+R4
+-
+A1 
+Brecha 
+digital o 
+rechazo al 
+uso 
+Media Media Medio Interfaz lectura 
+fácil; formación 
+adaptada; guía 
+impresa; 
+implicación de 
+cuidador/entor
+no. 
+Refuerzo 
+formativo; 
+simplificación 
+adicional (modo 
+de uso 
+restringido 
+(modo kiosco)); 
+sustitución por 
+alternativa 
+(pulsador 
+predominante). 
+Servicios 
+Sociales 
+R5
+-
+A1 
+Incidente 
+de 
+protección 
+de datos 
+Baja Alta Alto Roles; cifrado 
+cifrado en las 
+comunicaciones 
+(TLS)/acceso 
+seguro a la web 
+(HTTPS); MFA 
+opcional; 
+auditoría; 
+alojamiento UE; 
+minimización de 
+datos. 
+Procedimiento 
+de notificación y 
+gestión de 
+brechas; 
+revocación 
+credenciales; 
+análisis forense 
+básico; 
+comunicación a 
+DPD si aplica. 
+Serv 
+Informáticos / 
+Ayuntamiento 
+R6
+-
+A1 
+Fallo del 
+gateway/av
+ería 
+hardware 
+Baja Alta Medio Hardware 
+homologable; 
+alimentación 
+estable; 
+registros (logs); 
+garantía; 
+configuración 
+documentada. 
+Sustitución por 
+unidad de 
+repuesto; 
+restauración de 
+configuración; 
+verificación de 
+sensores 
+asociados. 
+Serv 
+Informáticos 
+ 
+Acuerdos de nivel de servicio (SLA) y soporte (Actuación 1): En la práctica, esto significa que el 
+Ayuntamiento tendrá un canal claro para avisar al servicio y unos tiempos de respuesta 
+comprometidos según la gravedad. 
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 37 
+
+--- página 9 ---
+ 
+ 
+Plan de contingencia y continuidad de servicio (escenarios frecuentes): 
+Escenario Detección Acción inmediata Recuperación Comunicación/Registro 
+Pérdida de 
+conectividad 
+hogar 
+Gateway 
+offline / sin 
+eventos 
+Reintentos 
+automáticos; aviso al 
+técnico 
+Visita si persiste; 
+reubicar o 
+cambiar 
+gateway 
+Ticket + informe 
+SOS sin acuse No llega alerta Verificar 
+batería/conectividad; 
+prueba manual 
+Sustituir 
+pulsador; ajustar 
+reglas 
+Registro de prueba y 
+sustitución 
+Falsas alarmas Alertas 
+repetidas 
+Bajar 
+sensibilidad/umbral 
+Revisión de 
+reglas; piloto 
+con usuario 
+Registro de ajuste 
+ 
+1.5. Accesibilidad 
+- Interfaz de usuario con lectura fácil, iconos grandes, contraste adecuado y navegación simple. 
+- Guía de uso breve y comprensible; apoyo telefónico para incidencias básicas. 
+- En contenidos web asociados, cumplimiento de pautas WCAG 2.1 AA cuando aplique. 
+1.6. Plan de mantenimiento 
+El mantenimiento y soporte del sistema asistencial se prestará desde la puesta en servicio del piloto 
+garantizando la continuidad del servicio, la resolución de incidencias y el ajuste progresivo de reglas 
+para mejorar la utilidad y reducir falsas alarmas. 
+El servicio combina soporte remoto y actuaciones presenciales, in situ, cuando sea necesario, con 
+registro de incidencias y seguimiento hasta su cierre. 
+- Soporte correctivo: incidencias de plataforma, conectividad, dispositivos y alertas; canal de 
+contacto/ticket; registro y trazabilidad. 
+- Mantenimiento preventivo mensual: revisión de estado online/offline, baterías, 
+sensores/pulsadores y detección de patrones anómalos recurrentes. 
+- Ajuste de reglas (Fase 6 – estabilización): refinado de umbrales de inactividad, horarios y 
+sensibilidad, en coordinación con Servicios Sociales. 
+- Gestión de sustituciones: procedimiento de reemplazo de sensores/pulsadores/tablet en caso 
+de fallo, con restauración de configuración y verificación. 
+- Cambio de ubicación del sistema suministrado (max 4 unidades), por cambio de residencia del 
+usuario, cambio de la persona destinataria del servicio o cualquier otro motivo.  
+- Informes periódicos al Ayuntamiento: resumen de incidencias, tiempos de respuesta y 
+recomendaciones de mejora. 
+1.7. Indicadores 
+- Usuarios activos y continuidad del servicio. 
+- Número de alertas generadas y atendidas; tiempo medio de respuesta. 
+- Satisfacción de usuarios y de personal municipal (encuesta breve). 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 37 
+
+--- página 10 ---
+ 
+ 
+1.8. Planos 
+La arquitectura de comunicaciones y conexiones prevista para cada vivienda particular responderá al 
+modelo tipológico mostrado a continuación. La implantación definitiva y la ubicación exacta de los 
+dispositivos asociados se determinarán durante la fase de desarrollo técnico y ejecución del proyecto, 
+atendiendo a las características específicas de cada inmueble. 
+ 
+ 
+ 
+2. STREAMING MUNICIPAL Y SISTEMA DIGITAL DE BANDOS (Actuación2) 
+2.1. Descripción funcional 
+Esta actuación mejora la transparencia y la comunicación municipal. Permite retransmitir los plenos y 
+eventos culturales/recreativos en directo y dejarlos archivados para consulta posterior, además de 
+disponer de un canal digital de bandos y avisos para informar a la ciudadanía de forma ordenada y 
+accesible. 
+La solución se implantará en el Salón de Plenos de la Casa Consistorial y en el Salón de Actos de la Casa 
+de Cultura. La arquitectura se plantea de forma modular, permitiendo operar ambas ubicaciones con 
+procedimientos homogéneos y reutilizando la misma plataforma de emisión/archivado y el mismo 
+canal institucional.  
+- Emisión en directo y grabación/archivo de plenos y eventos culturales /recreativos. 
+- Publicación accesible en la web municipal: página de ‘directo’ y videoteca de sesiones por 
+fecha. 
+- Gestión del canal institucional: roles, privacidad y metadatos. 
+- Canal de bandos y avisos con histórico, segmentación por categorías y opción de 
+suscripción/baja. 
+- Formación al personal municipal: operación básica, publicación y resolución de incidencias 
+habituales. 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 37 
+
+--- página 11 ---
+ 
+ 
+2.2. Arquitectura y componentes 
+Se plantea una arquitectura multiubicación con un núcleo de realización/codificación común (software 
+y canal institucional) y equipamiento audiovisual específico en cada sala. De este modo, el 
+Ayuntamiento dispone de un esquema homogéneo de operación (mismo procedimiento de emisión y 
+archivado) y de una implantación adaptada a las necesidades de cada espacio municipal. 
+- Salón de Plenos (ubicación principal): captación de vídeo mediante cámaras PTZ + 
+captación de audio de mesa/sala + realización, emisión en directo y archivado en 
+plataforma cloud, con publicación accesible desde la web municipal. 
+- Salón de Actos-Casa de Cultura (ubicación secundaria): captación de vídeo mediante 
+cámara PTZ (o equivalente) según aforo y disposición) + captación de audio (línea de 
+mesa/microfonía de escenario) + emisión y archivado, reutilizando el mismo software de 
+realización y el canal institucional definido para el Ayuntamiento. 
+Se definen las características técnicas mínimas (o equivalentes) del equipamiento y software 
+necesarios para una operación fiable de streaming municipal, con integración en web y archivado de 
+sesiones, así como la herramienta de bando digital. 
+- Cámaras HD con PTZ: resolución mínima 1080p; 4K opcional; zoom óptico ≥ 10x 
+(recomendado 12x–20x); salidas HDMI/USB/IP (preferible IP RTSP/NDI o equivalente); 
+control remoto y presets; buen rendimiento interior (sensor 1/2.8” o equivalente 
+recomendado); montaje estable y cableado ordenado. 
+- Sistema de audio: micrófonos de mesa o inalámbricos; mezclador/interfaz con entradas 
+múltiples; ecualización básica; salida line‑out; control mínimo de acoples; cableado y 
+accesorios adecuados. 
+- Equipo de codificación/captura y realización: PC de realización con capturadora o encoder 
+dedicado; emisión en directo y grabación local. Si es PC: CPU i5/Ryzen5 o superior; RAM ≥ 16 
+GB; SSD ≥ 500 GB; USB 3.0; red estable. Capturadora 1080p60, baja latencia. 
+- Software de streaming tipo OBS Studio (o equivalente): escenas, transiciones, 
+rótulos/sobreimpresiones; control de audio (mezcla/limitador); salida RTMP/emisión segura 
+cifrada (RTMPS); grabación local H.264/H.265. 
+- Plataforma de emisión/archivo (tipo YouTube, Vimeo o equivalente): emisión en directo y 
+almacenamiento; embebido en web; control de privacidad; estadísticas; opciones de 
+accesibilidad (subtitulado o integración cuando proceda). 
+- Bando digital: publicación con histórico; notificaciones push/app y/o email; segmentación 
+por categorías; panel con roles; integración web (widget/embebido); RGPD (consentimiento 
+y baja). 
+Detalle ampliado de requisitos (Actuación 2). Requisitos mínimos verificables (o equivalente) para 
+streaming municipal y bando digital: 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 37 
+
+--- página 12 ---
+ 
+ 
+- Cámaras PTZ: preferible alimentación por cable de red (PoE); control por red; presets (mín. 
+6–10); salida IP (RTSP/NDI o equivalente); balance de blancos y exposición estables en 
+interior; velocidad PTZ configurable; enfoque automático estable. 
+- Audio: microfonía adecuada a sala; mezcla dedicada al streaming; compresor/limitador 
+básico para evitar picos; medidas antiacoples; cableado y conectores de calidad. 
+- Codificación/realización: grabación local simultánea; perfiles de emisión configurables; 
+monitorización básica; sistema de alimentación ininterrumpida (SAI)/sistema de 
+alimentación ininterrumpida (UPS/SAI) recomendado; reinicio rápido ante incidencia. 
+- Emisión: emisión segura cifrada (RTMPS) como mínimo; soporte protocolo de emisión más 
+robusto ante mala red (SRT) opcional si la plataforma/encoder lo permite para mejorar 
+resiliencia en redes con variación de caudal. 
+- Software (OBS o equivalente): escenas (plano general/presidencia); rótulos institucionales; 
+checklist de operación; grabación con nomenclatura por fecha; control de audio 
+(mezcla/limitador). 
+- Plataforma cloud (YouTube/Vimeo o equivalente): roles y control de canal; privacidad; 
+archivado con metadatos; embebido web; analítica; opciones de subtitulado cuando proceda. 
+- Bando digital: segmentación por categorías; suscripción voluntaria y baja; histórico 
+consultable; panel con roles; registro de envíos; integración web (widget/embebido). 
+ 
+2.3. Procedimiento de implantación 
+Se realiza una visita técnica por sala, se instala el equipo, se configuran escenas y sonido, y se hace una 
+emisión piloto. Después se integra en la web y se forma al personal municipal. 
+Se ejecutará con pruebas previas de conectividad y un checklist operativo para que el personal 
+municipal pueda emitir con seguridad. 
+- Fase 1 – Visita técnica (Plenos y Casa de Cultura): definición de ubicaciones de cámaras, 
+audio, cableado, tomas eléctricas y red. 
+- Fase 2 – Instalación física: montaje de cámaras, microfonía y equipo de realización; 
+ordenación de cableado; verificación de señal de vídeo y audio. 
+- Fase 3 – Configuración: perfiles de emisión (bitrate/resolución); escenas (plano 
+general/presidencia); rótulos institucionales; grabación local. 
+- Fase 4 – Pruebas piloto: emisión de prueba con verificación en la web; sincronía audio/vídeo; 
+estabilidad de red; plan B (grabación local si la red falla). 
+- Fase 5 – Archivado y publicación: configuración de canal/roles; metadatos (fecha/título); 
+creación de la página ‘Directo’ y ‘Videoteca’ en la web municipal. 
+- Fase 6 – Bando digital: parametrización de categorías; roles; plantilla de comunicación; 
+prueba de publicación y notificación. 
+- Fase 7 – Formación y entrega: formación a Secretaría/Comunicación; entrega de checklist y 
+guía rápida; acta de puesta en servicio. 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 37 
+
+--- página 13 ---
+ 
+ 
+ 
+Criterios de aceptación y pruebas 
+ID Caso de prueba Pasos Resultado esperado Evidencia 
+A2-01 Emisión en 
+directo desde 
+Salón de Plenos 
+1) Configurar 
+escena 'Pleno'. 
+2) Iniciar emisión 
+emisión segura 
+cifrada (RTMPS). 
+3) Verificar 
+reproducción en 
+web. 
+Emisión estable en 
+directo; audio/vídeo 
+sincronizados; acceso 
+desde web municipal. 
+Enlace emitido + 
+captura web + log 
+plataforma. 
+A2-02 Grabación local 
+simultánea 
+1) Iniciar directo. 
+2) Activar 
+grabación local. 
+3) Finalizar y 
+localizar archivo. 
+Archivo generado con 
+nomenclatura por 
+fecha; reproducción 
+correcta. 
+Archivo guardado + 
+captura de 
+propiedades. 
+A2-03 Cambio de 
+presets PTZ 
+1) Definir presets. 
+2) Cambiar entre 3 
+presets durante 
+prueba. 
+Transiciones estables; 
+encuadres correctos; 
+sin pérdida de señal. 
+Vídeo de prueba + 
+configuración de 
+presets. 
+A2-04 Inteligibilidad de 
+audio 
+1) Probar 
+microfonía (varios 
+puntos). 
+2) Ajustar 
+mezcla/limitador. 
+3) Verificar nivel 
+final. 
+Voz inteligible; sin 
+acoples; niveles 
+dentro de rango. 
+Checklist audio + 
+captura mezcla. 
+A2-05 Archivado en 
+plataforma cloud 
+1) Finalizar emisión. 
+2) Verificar vídeo 
+en canal. 
+3) 
+Publicar/embeder 
+en web. 
+Vídeo disponible en 
+diferido; metadatos 
+(fecha/título); 
+embebido en web. 
+Enlace vídeo + captura 
+web. 
+A2-06 Casa de Cultura 
+prueba de 
+captación 
+1) Conectar equipo 
+a sala de actos. 
+2) Probar entrada 
+de audio 
+(línea/escenario). 
+3) Emitir piloto. 
+Emisión piloto 
+correcta; reutiliza 
+canal/software; queda 
+documentado. 
+Captura emisión 
+piloto + checklist sala. 
+A2-07 Bando digital: 
+publicación y 
+notificación 
+1) Crear bando. 
+2) Segmentar 
+categoría. 
+3) Enviar. 
+4) Ver histórico. 
+Bando publicado; 
+notificación enviada; 
+queda en histórico; 
+opción de baja. 
+Captura panel + 
+notificación + 
+histórico. 
+ 
+Las pruebas anteriores se documentarán mediante checklist y evidencias (capturas/registros) y 
+quedarán reflejadas en el acta de puesta en servicio. 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 37 
+
+--- página 14 ---
+ 
+ 
+Gestión de riesgos 
+Matriz de riesgos (probabilidad/impacto) y medidas de mitigación: 
+ID Riesgo Probabili dad Impa cto Nivel Medidas preventivas Plan de contingencia Responsable 
+R2-
+1 
+Corte o 
+degradación 
+de Internet en 
+la sala 
+durante 
+emisión 
+Media Alta Alto Pruebas previas 
+de red; 
+cableado 
+Ethernet; 
+bitrate 
+adaptativo; 
+checklist de 
+sala. 
+Plan B: emisión 
+con 4G/5G 
+(router backup) 
+o grabación 
+local para 
+publicación 
+diferida. 
+Serv 
+Informáticos/ 
+Ayuntamiento 
+R2-
+2 
+Audio con 
+baja 
+inteligibilidad 
+(acoples, 
+niveles, 
+microfonía) 
+Media Alta Alto Diseño de 
+microfonía; 
+ajuste de 
+ganancia/EQ; 
+pruebas piloto; 
+limitador/compr
+esor. 
+Cambio a micro 
+de reserva; 
+reconfiguración 
+rápida de 
+escena/mezcla; 
+grabación local. 
+Serv 
+Informáticos 
+R2-
+3 
+Fallo de 
+cámara/PTZ o 
+pérdida de 
+control/prese
+ts 
+Baja Medi
+a 
+Medi
+o 
+Cámaras con 
+presets; 
+alimentación 
+protegida; 
+cableado 
+ordenado; 
+mantenimiento 
+preventivo. 
+Conmutar a 
+cámara 
+secundaria/enc
+uadre fijo; 
+reposición/susti
+tución del 
+equipo. 
+Serv 
+Informáticos 
+R2-
+4 
+Error de 
+configuración 
+en software 
+de realización 
+(escenas/RTM
+P) 
+Media Medi
+a 
+Medi
+o 
+Plantillas 
+preconfiguradas
+; perfiles 
+guardados; 
+control de 
+cambios; 
+formación y 
+guía rápida. 
+Restaurar 
+configuración; 
+cargar perfil 
+“reserva”; 
+asistencia 
+remota durante 
+sesión. 
+Serv 
+Informáticos / 
+Ayuntamiento 
+R2-
+5 
+Incidencia en 
+plataforma de 
+emisión/archi
+vado (caída, 
+límites, 
+permisos) 
+Baja Medi
+a 
+Medi
+o 
+Canal 
+institucional 
+configurado; 
+roles; pruebas 
+de publicación; 
+alternativa de 
+plataforma. 
+Subida diferida 
+desde grabación 
+local; 
+publicación en 
+canal 
+alternativo 
+temporal. 
+Ayuntamiento 
+R2-
+6 
+Riesgo RGPD: 
+publicación 
+de datos 
+personales no 
+pertinentes 
+Baja Medi
+a 
+Medi
+o 
+Política de 
+publicación; 
+revisión previa 
+de contenidos; 
+aviso 
+informativo 
+cuando aplique. 
+Edición/ocultaci
+ón en diferido; 
+retirada 
+temporal; 
+registro de 
+incidencia. 
+Ayuntamiento 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 37 
+
+--- página 15 ---
+ 
+ 
+Plan de contingencia y continuidad de servicio (escenarios frecuentes): 
+Escenario Detección Acción inmediata Recuperación Comunicación/Registro 
+Corte de 
+Internet 
+durante 
+pleno 
+Pérdida 
+RTMP/alerta 
+en software 
+Continuar 
+grabación local; 
+reducir bitrate; 
+activar backup 
+4G/5G si 
+disponible 
+Publicar sesión en 
+diferido desde 
+grabación 
+Anotar hora; ticket; 
+informe a Secretaría 
+Audio con 
+acoples o 
+cortes 
+Aviso del 
+operador / 
+nivel 
+saturado 
+Bajar ganancia; 
+silenciar canal 
+conflictivo; 
+activar micro 
+alternativo 
+Reajuste EQ; 
+prueba rápida; 
+validación de 
+inteligibilidad 
+Registro de cambios; 
+acta de incidencia 
+Plataforma 
+cloud no 
+disponible 
+Error al 
+iniciar 
+directo / 
+subida 
+Emitir en 
+plataforma 
+alternativa o 
+mantener 
+grabación local 
+Subir diferido y 
+enlazar en web 
+municipal 
+Comunicación si 
+procede; registro 
+Fallo de 
+cámara 
+principal 
+Sin señal / 
+PTZ no 
+responde 
+Conmutar a 
+cámara 
+secundaria o 
+plano fijo de 
+reserva 
+Revisión y 
+sustitución/ajuste 
+cableado 
+Registro; coordinación 
+mantenimiento 
+ 
+2.4. Planificación de la Actuación  
+La implantación del sistema de streaming y bando digital se desarrollará conforme a las siguientes 
+fases: 
+Fase 1. Diseño técnico y planificación (Semanas 1–2) 
+▪ Visita técnica a Salón de Plenos municipal y casa de Cultura  
+▪ Definición de la solución audiovisual (ubicación de cámaras, captación de audio y 
+cableado). 
+▪ Planificación de la integración con la web municipal. 
+Fase 2. Instalación de equipamiento y configuración (Semanas 3–5) 
+▪ Instalación de cámaras, sistema de audio y equipo de codificación. 
+▪ Configuración del software de streaming y grabación. 
+▪ Alta y configuración de la plataforma de bando digital. 
+Fase 3. Integración web y pruebas (Semanas 6–7) 
+▪ Integración del sistema de streaming en la web municipal. 
+▪ Configuración del archivo de sesiones grabadas. 
+▪ Pruebas de emisión en directo y en diferido. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 37 
+
+--- página 16 ---
+ 
+ 
+Fase 4. Formación y puesta en servicio (Semanas 8–9) 
+▪ Formación al personal municipal encargado de la operación del sistema. 
+▪ Emisión de una sesión piloto. 
+▪ Puesta en servicio definitiva del streaming y del canal de bandos. 
+ 
+2.5. Accesibilidad 
+- Publicación web con buenas prácticas de accesibilidad (WCAG 2.1 AA cuando aplique). 
+- Guía de buenas prácticas de publicación y, cuando proceda, medidas de apoyo (por 
+ejemplo, subtitulado básico o texto de apoyo). 
+- Diseño responsivo para visualización en móvil y tablet. 
+ 
+2.6. Plan de mantenimiento 
+Se garantizará que el streaming y el bando digital funcionen con normalidad, asisitiendo al personal 
+municipal fe forma presencial antes y después de las emisiones. 
+Detalle del mantenimiento: soporte remoto para incidencias, ajustes de configuración y revisiones 
+periódicas de audio/vídeo, con registro de actuaciones. 
+- Soporte en emisiones: asistencia Presencial/remota en incidencias de directo/archivado; 
+revisión de configuración si hay cambios en sala o red.  
+- Soporte en emisiones: asistencia remota en incidencias de directo/archivado; revisión de 
+configuración si hay cambios en sala o red. 
+- Mantenimiento preventivo: revisión de cámaras, presets, estado de audio, niveles y 
+grabación local; actualización planificada de software. 
+- Gestión de canal y archivado: ordenación de vídeos, metadatos, listas de reproducción y 
+embebido en web. 
+- Bando digital: soporte a usuarios, plantillas, categorías y segmentación; resolución de 
+incidencias de notificación. 
+- Informe mensual al Ayuntamiento: incidencias, acciones realizadas y mejoras recomendadas. 
+2.7. Indicadores 
+- Número de emisiones realizadas y sesiones archivadas. 
+- Visualizaciones y tiempo medio de reproducción (directo/diferido). 
+- Usuarios suscritos al canal de bandos y alcance de comunicados. 
+2.8. Planos 
+La distribución de los elementos que integran la instalación audiovisual del Salón de Plenos del 
+Ayuntamiento  y del Salón de Actos de la Casa de Cultura y sus esquemas generales de conexión se 
+representan a continuación.  
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 37 
+
+--- página 17 ---
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 37 
+
+--- página 18 ---
+ 
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 37 
+
+--- página 19 ---
+ 
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 37 
+
+--- página 20 ---
+ 
+ 
+3. GESTIÓN DE INSTALACIONES DEPORTIVAS MUNICIPALES (Actuación 3) 
+3.1. Descripción funcional 
+Esta actuación moderniza la gestión deportiva del municipio. La ciudadanía podrá consultar 
+disponibilidad, reservar y pagar online, y acceder de forma ordenada a las instalaciones. Para el 
+Ayuntamiento, reduce tareas manuales y mejora el control de uso, aforos y recaudación. 
+El sistema se diseña para múltiples instalaciones y recursos: Ciudad Deportiva ‘Emiliano Pedrazo’,  
+Multiusos ‘Toni Pedrera’, Pabellón Municipal ‘José Luís González’ y Piscina Municipal para un número 
+de usuarios sin límite prefijado a nivel de plataforma (dimensionado por concurrencia). Incluye un 
+portal de autoservicio (tipo ‘intranet/portal de reservas’) y la integración con el control de accesos 
+específico  para las Pistas de Pádel, integradas en la Ciudad Deportiva Emiliano Pedrazo. 
+- Gestión de instalaciones y recursos: calendarios, horarios, tarifas, reglas de reserva y aforos. 
+- Alta y gestión de usuarios, bonos/abonos y, si aplica, actividades. 
+- Reserva online y pago electrónico mediante pasarela segura (sin custodiar datos de tarjeta 
+por el Ayuntamiento). 
+- Control de accesos Pistas de Pádel: validación de reserva/credencial (por ejemplo QR 
+temporal o RFID/NFC) en la franja reservada. 
+- Informes de ocupación, uso por franjas, incidencias y recaudación. 
+ 
+3.2. Arquitectura y componentes 
+Se establecen los requisitos técnicos mínimos (o equivalentes) para el control de accesos, la plataforma 
+de reservas y pagos y la capa web de publicación e integración, asegurando trazabilidad, seguridad y 
+facilidad de operación. 
+- Control de accesos (lector + controlador): QR/Barcode y/o RFID/NFC y/o PIN temporal; 
+registro de eventos (registros (logs)) y exportación; gestión horaria; validación de reservas 
+activas; conectividad Ethernet/Wi‑Fi; funcionamiento degradado ante caída temporal. 
+- Actuador de cerradura: cerradero eléctrico o electroimán compatible; fuente de 
+alimentación y protecciones; modo seguro (fail‑safe/fail‑secure según criterio municipal); 
+botón de salida/seguridad si procede; instalación y ajuste. Incluye la instalación de corriente 
+de las cerraduras inteligentes. 
+- Plataforma de reservas y pagos: reservas online; reglas de disponibilidad y aforo; TPV 
+virtual/pasarela; gestión de usuarios/abonos; informes (ocupación, ingresos, franjas); 
+exportación y trazabilidad; roles. 
+- Capa web / publicación: CMS tipo WordPress (o equivalente), maquetador tipo Elementor 
+Pro (o equivalente), tema tipo Astra Pro (o equivalente) y módulos CPT y reservas tipo 
+Crocoblock JetEngine (o equivalente), integrable mediante API/embebido/enlaces seguros. 
+- Requisitos web mínimos: responsiva; accesibilidad WCAG 2.1 AA en contenidos cuando 
+aplique; gestión de roles; copias automáticas; SSL/acceso seguro a la web (HTTPS); 
+actualizaciones y hardening básico. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 37 
+
+--- página 21 ---
+ 
+ 
+- Plataforma web (12 meses) con módulo de reservas, pagos e informes. 
+- Punto de control de acceso (lector + controlador) y actuador/cerradura electrónica. 
+- Señales informativas accesibles para uso de la ciudadanía. 
+Detalle ampliado de requisitos (Actuación 3). Requisitos mínimos verificables (o equivalente) para 
+control de accesos, reservas/pagos e integración web: 
+- Lectores/credenciales: soporte QR (credencial temporal) y/o RFID/NFC; indicadores 
+LED/sonoros; aptos para interior/exterior (IP65 recomendado si exterior); lectura rápida; 
+credenciales revocables. 
+- Controlador: relés de control; registros (logs) exportables; gestión horaria; sincronización con 
+plataforma; modo offline limitado con lista de reservas/credenciales válidas para continuidad 
+ante caída de red. 
+- Actuador/cerradura: compatibilidad con puerta existente; fuente y protecciones; modo de 
+apertura segura ante fallo eléctrico (fail-safe)/modo de cierre seguro ante fallo eléctrico (fail-
+secure) según criterio municipal y normativa; liberación de emergencia; botón de salida si 
+procede; ajuste final. 
+- Plataforma reservas/pagos: reglas de reserva; aforos; tarifas; bonos/abonos; pasarela/TPV; 
+justificantes; informes; roles; estándar de seguridad de pagos (PCI-DSS) vía pasarela (sin 
+almacenar tarjetas). 
+- Integración reserva→acceso: validación automática de reserva pagada/activa; habilitación 
+de credencial durante franja; registro de accesos cuando sea posible. 
+- Web (WordPress/Elementor/Astra/JetEngine o equivalente): acceso seguro a la web 
+(HTTPS); roles; copias automáticas; actualizaciones; hardening (doble factor de autenticación 
+(2FA) admin, limitación de intentos, cortafuegos de aplicaciones web (WAF) si procede); 
+rendimiento (caché) y diseño responsivo; accesibilidad WCAG 2.1 AA en contenidos. 
+Requisitos adicionales para operación multi-instalación (mínimos, o equivalente): 
+- Gestión multi-sede y multi-recurso: alta de múltiples instalaciones, espacios y 
+recursos; calendarios independientes; reglas por recurso (duración, anticipación, 
+cancelación). 
+- Portal de reservas tipo ‘intranet’: área de usuario con registro/identificación, consulta 
+de disponibilidad, reservas, pagos, justificantes e histórico. 
+- Escalabilidad: dimensionado por concurrencia; soporte de picos de demanda (por 
+ejemplo, apertura de reservas semanales); arquitectura preparada para ampliación de 
+recursos.7 
+- Interoperabilidad: APIs o mecanismos de integración (avisos automáticos entre 
+sistemas (webhooks)/embebido) para enlazar reservas con control de accesos y con la 
+web municipal. 
+- Seguridad: control de roles; registro de operaciones; copias de seguridad; 
+cumplimiento RGPD; pasarela de pago conforme a estándar de seguridad de pagos 
+(PCI-DSS) (sin custodia de tarjetas por el Ayuntamiento). 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 21 de 37 
+
+--- página 22 ---
+ 
+ 
+ 
+3.3. Procedimiento de implantación 
+Se cargan instalaciones y tarifas, se instala el control de accesos, se activa el portal de reservas y pagos 
+y se prueba el circuito completo (reservar → pagar → acceder). Se forma al personal de Deportes. 
+Despliegue por fases para minimizar incidencias, empezando por una instalación piloto y ampliando al 
+resto. 
+- Fase 1 – Preparación: inventario de instalaciones/recursos; definición de reglas 
+(horarios, aforos, tarifas, cancelaciones) y perfiles de usuarios. 
+- Fase 2 – Parametrización en plataforma: alta de instalaciones y recursos; 
+calendarios; creación de bonos/abonos; configuración de pasarela de pago. 
+- Fase 3 – Control de accesos: instalación de lector, controlador y actuador; pruebas 
+eléctricas y de seguridad; configuración de franjas y permisos. 
+- Fase 4 – Integración reserva→acceso: credenciales temporales (QR) o habilitación 
+RFID/NFC; validación de reserva activa; registro de accesos. 
+- Fase 5 – Pruebas end-to-end: pruebas de principio a fin con casos reales; pruebas 
+de aforo; prueba de modo degradado (si procede). 
+- Fase 6 – Puesta en producción gradual: arranque en una instalación; seguimiento; 
+extensión al resto de recursos. 
+- Fase 7 – Formación y entrega: formación a Deportes; guías rápidas; acta de puesta 
+en servicio. 
+ 
+Criterios de aceptación y pruebas 
+ID Caso de prueba Pasos Resultado 
+esperado 
+Evidencia 
+A3-01 Alta de 
+instalaciones y 
+recursos 
+1) Crear instalación 1 
+y 2. 
+2) Crear recursos 
+(pistas/salas). 
+3) Configurar 
+horarios y tarifas. 
+Recursos visibles 
+con reglas 
+independientes; 
+tarifas aplican 
+correctamente. 
+Captura del panel + 
+listado público. 
+A3-02 Reserva y pago 
+online 
+1) Usuario se 
+registra. 
+2) Reserva franja. 
+3) Paga por pasarela. 
+4) Obtiene 
+justificante. 
+Pago confirmado; 
+reserva activa; 
+justificante 
+emitido; registro 
+contable. 
+Correo/justificante + 
+registro reserva. 
+A3-03 Integración 
+reserva→acceso 
+(QR) 
+1) Generar 
+credencial temporal. 
+2) Presentar QR en 
+lector. 
+3) Validar apertura. 
+Acceso permitido 
+solo en franja 
+reservada; evento 
+registrado. 
+Log acceso + captura 
+credencial. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 22 de 37 
+
+--- página 23 ---
+ 
+ 
+A3-04 Modo offline 
+limitado 
+(continuidad) 
+1) Simular caída de 
+red. 
+2) Probar acceso con 
+credenciales válidas 
+cacheadas. 
+3) Restablecer red. 
+Sistema permite 
+operación limitada; 
+sincroniza eventos 
+al recuperar red. 
+Log offline + log 
+sincronización. 
+A3-05 Control de aforo 1) Configurar aforo 
+por recurso. 
+2) Intentar sobre-
+reserva. 
+3) Verificar bloqueo. 
+No permite 
+reservas que 
+excedan aforo; 
+mensaje claro al 
+usuario. 
+Captura regla + 
+mensaje bloqueo. 
+A3-06 Administración y 
+roles 
+1) Crear rol 
+Deportes. 
+2) Restringir 
+funciones 
+avanzadas. 
+3) Auditoría de 
+cambios. 
+Acceso por rol; 
+cambios 
+registrados; 
+exportación 
+posible. 
+Exportación 
+auditoría + 
+configuración roles. 
+A3-07 Accesibilidad del 
+portal (página de 
+autoservicio) 
+1) Revisar portal 
+(página de 
+autoservicio) en 
+móvil. 
+2) Navegación por 
+teclado. 
+3) Contraste y textos 
+alternativos. 
+Portal responsivo; 
+navegación viable; 
+cumplimiento 
+buenas prácticas 
+WCAG en 
+contenidos. 
+Checklist 
+accesibilidad + 
+capturas. 
+ 
+Las pruebas anteriores se documentarán mediante checklist y evidencias (capturas/registros) y 
+quedarán reflejadas en el acta de puesta en servicio. 
+Gestión de riesgos: 
+Matriz de riesgos (probabilidad/impacto) y medidas de mitigación: 
+ 
+ID Riesgo Probabilid ad Impac to Nivel Medidas preventivas Plan de contingencia Responsab le 
+R3
+-1 
+Caída del portal de 
+reservas/hosting o 
+degradación del 
+rendimiento 
+Media Alta Alto Hosting 
+gestionado; 
+copias; 
+monitorizaci
+ón básica; 
+optimización 
+y caché. 
+Modo degradado: 
+reservas 
+manuales 
+temporalmente; 
+restauración 
+desde backup. 
+Serv. 
+Informátic
+os 
+R3
+-2 
+Incidencia en pasarela 
+de pago (TPV virtual) 
+Baja Alta Medi
+o 
+Integración 
+certificada; 
+pruebas en 
+entorno real; 
+conciliación. 
+Pago alternativo 
+temporal; 
+reintento; soporte 
+del proveedor 
+TPV. 
+Ayuntamie
+nto / 
+Proveedor 
+TPV 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 23 de 37 
+
+--- página 24 ---
+ 
+ 
+R3
+-3 
+Fallo de 
+lector/controlador/act
+uador de acceso 
+Media Media Medi
+o 
+Instalación 
+con 
+protecciones
+; 
+mantenimie
+nto 
+preventivo; 
+logs; 
+repuestos 
+críticos. 
+Apertura manual 
+autorizada; 
+sustitución; modo 
+credencial 
+alternativo. 
+Serv. 
+Informátic
+os 
+R3
+-4 
+Uso indebido de 
+credenciales (QR 
+reenviado / 
+suplantación) 
+Media Media Medi
+o 
+QR temporal 
+y de un solo 
+uso; 
+validación 
+online; 
+límites por 
+reserva/usua
+rio. 
+Bloqueo de 
+usuario; auditoría 
+de logs; ajuste de 
+reglas. 
+Serv. 
+Informátic
+os 
+R3
+-5 
+Errores en 
+parametrización 
+(tarifas, horarios, 
+aforos, reglas) 
+Media Media Medi
+o 
+Revisión con 
+Deportes; 
+doble 
+validación; 
+pruebas end-
+to-end; 
+control de 
+cambios. 
+Corrección 
+inmediata; 
+regularización 
+según 
+procedimiento 
+municipal. 
+Ayuntamie
+nto / Serv. 
+Informátic
+os 
+R3
+-6 
+Riesgo RGPD en datos 
+de usuarios 
+Baja Alta Medi
+o 
+Mínimos 
+datos; 
+permisos por 
+rol; cifrado 
+TLS/HTTPS; 
+retención 
+definida. 
+Notificación 
+interna; 
+corrección; 
+medidas 
+técnicas/organizat
+ivas. 
+Ayuntamie
+nto 
+ 
+Plan de contingencia y continuidad de servicio (escenarios frecuentes) 
+Escenario Detección Acción inmediata Recuperación Comunicación/Registro 
+Portal no 
+accesible / 
+caída 
+Monitorización / 
+aviso usuarios 
+Activar canal 
+alternativo 
+(teléfono/presencial) 
+para reservas 
+Restaurar 
+servicio/backup; 
+validar operación 
+Registro de incidencia; 
+aviso web/bando 
+Pago no 
+confirmado 
+Aviso TPV / 
+usuario 
+Verificar conciliación; 
+no habilitar acceso si 
+no hay pago 
+confirmado 
+Regularizar 
+transacción o 
+devolución según 
+procedimiento 
+Ticket y seguimiento 
+Lector no 
+valida 
+QR/RFID 
+Operador detecta 
+fallos 
+Permitir acceso 
+asistido; validar 
+reserva en panel 
+Reiniciar 
+controlador; 
+revisar red; 
+sustitución si 
+procede 
+Registro + log 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 24 de 37 
+
+--- página 25 ---
+ 
+ 
+Aforo supera 
+límite por 
+error 
+Alertas/ocupación Bloquear nuevas 
+reservas; avisar en 
+portal 
+Ajustar reglas y 
+replanificar 
+reservas 
+Registro y medidas 
+correctoras 
+ 
+3.4. Planificación de la Actuación 
+La ejecución de la actuación de gestión de instalaciones deportivas se organiza en las 
+siguientes fases: 
+Fase 1. Análisis y parametrización (Semanas 1–2) 
+▪ Reunión con el área de Deportes del Ayuntamiento. 
+▪ Definición de instalaciones, horarios, tarifas y tipos de usuario. 
+▪ Parametrización inicial de la plataforma de gestión deportiva. 
+Fase 2. Implantación técnica (Semanas 3–5) 
+▪ Instalación de corriente de las cerraduras inteligentes 
+▪ Instalación del sistema de control de accesos en la instalación deportiva. 
+▪ Configuración de la pasarela de pago electrónico. 
+▪ Integración del sistema de reservas con el control de accesos. 
+Fase 3. Pruebas integrales y formación (Semanas 6–7) 
+▪ Pruebas completas del circuito reserva pago acceso. 
+▪ Formación al personal municipal encargado de la gestión diaria. 
+▪ Ajustes finales derivados de las pruebas. 
+Fase 4. Puesta en marcha y seguimiento inicial (Semanas 8–9) 
+▪ Activación del sistema para la ciudadanía. 
+▪ Seguimiento inicial del funcionamiento y atención a incidencias tempranas. 
+▪ Optimización de parámetros de uso y control. 
+ 
+3.5. Accesibilidad 
+- Portal de reservas con diseño responsivo, contraste adecuado y lenguaje claro. 
+- Cartelería con instrucciones sencillas y apoyo visual cuando proceda. 
+- Canal alternativo de atención (presencial/telefónica) para personas con brecha digital. 
+ 
+3.6. Plan de mantenimiento 
+Se mantiene el portal de reservas/pagos y el control de accesos, resolviendo incidencias y ajustando 
+reglas (aforos, horarios, tarifas) conforme a la operativa real. 
+Detalle del mantenimiento: soporte correctivo y preventivo, con especial atención a la continuidad del 
+servicio y a la trazabilidad de reservas y accesos. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 25 de 37 
+
+--- página 26 ---
+ 
+ 
+- Soporte correctivo: incidencias de reservas, pagos, acceso y web; registro de ticket y 
+seguimiento hasta cierre. 
+- Mantenimiento preventivo mensual: revisión de logs, estado de dispositivos de acceso, copias 
+de seguridad y actualizaciones planificadas. 
+- Continuidad: verificación del modo degradado/offline cuando aplique; procedimiento de 
+operación manual autorizada en incidencias. 
+- Ajuste de reglas: modificaciones de horarios, tarifas, aforos y reglas de cancelación; 
+incorporación progresiva de nuevas instalaciones. 
+- Informe mensual al Ayuntamiento: incidencias, estadísticas básicas y recomendaciones de 
+mejora. 
+3.7. Indicadores 
+- Número de reservas online y porcentaje sobre el total. 
+- Reducción de tareas manuales de gestión. 
+- Ocupación de instalaciones, recaudación y satisfacción de usuarios. 
+- Incidencias registradas y tiempo medio de resolución. 
+ 
+4.7. Planos 
+A continuación, se muestra la distribución prevista de los elementos que componen el sistema de 
+control de accesos de las pistas, así como su esquema general de conexión. 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 26 de 37 
+
+--- página 27 ---
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 27 de 37 
+
+--- página 28 ---
+ 
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 28 de 37 
+
+--- página 29 ---
+ 
+ 
+ 
+4. CONSIDERACIONES COMUNES:  mantenimiento, ejecución y características técnicas  
+Características técnicas y neutralidad tecnológica:  
+Nota común (publicación web): Para todas las actuaciones que requieran publicación de información 
+o integración de servicios en la web municipal (streaming/archivo, bandos, reservas deportivas y, en 
+su caso, paneles informativos), se utilizará un CMS tipo WordPress (o equivalente) como front‑end, 
+con integración mediante inserción en la web (embed)/inserción en la web (iframe), widgets o API 
+según el servicio. Se garantizará acceso seguro a la web (HTTPS), gestión de usuarios y copias de 
+seguridad, así como buenas prácticas de accesibilidad (estructura semántica, contraste, navegación 
+por teclado y textos alternativos). 
+Medidas técnicas recomendadas para la web municipal (aplicables cuando proceda): 
+- Hosting gestionado con copias automáticas y restauración; separación de entornos 
+(producción/pruebas) cuando sea viable. 
+- SSL/acceso seguro a la web (HTTPS), contraseñas robustas y doble factor de autenticación 
+(2FA) para cuentas administradoras; inventario de plugins/temas instalados. 
+- Actualizaciones periódicas del CMS y componentes; monitorización básica de disponibilidad. 
+- Mitigación de abuso: limitación de intentos de acceso, firewall/cortafuegos de aplicaciones 
+web (WAF) básico y registro de eventos de seguridad. 
+- Accesibilidad: estructura semántica, contraste, navegación por teclado, textos alternativos y 
+formularios accesibles; contenidos en lenguaje claro. 
+Los requisitos se han definido sin referencias a marcas y con compatibilidad con estándares  habituales 
+del mercado. 
+Los sistemas deberán permitir actualizaciones, copias de seguridad de configuración cuando proceda 
+y operación segura 
+Capacitación del personal de la administración 
+Se impartirá formación adaptada a cada área municipal, con documentación y soporte durante el 
+arranque: 
+- Servicios Sociales (Actuación 1): puesta en marcha del servicio, uso del panel, posibles 
+incidencias y gestión de alertas y procedimientos de verificación. 
+- Área de Comunicación (Actuación 2): operación básica de streaming, publicación web y uso de 
+la plataforma de bandos. 
+- Sección de Deportes (Actuación 3): altas, reservas, cobros, operación de accesos y gestión de 
+incidencias. 
+Labores de difusión 
+Se realizarán acciones de difusión sencillas y efectivas para fomentar el uso de los servicios: 
+- Publicación informativa en la web municipal por cada actuación. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 29 de 37 
+
+--- página 30 ---
+ 
+ 
+- Cartelería en dependencias municipales y en la instalación deportiva. 
+- Guías de uso en lenguaje claro y, cuando proceda, lectura fácil. 
+ 
+5. MEMORIA ECONÓMICA 
+Criterio de mediciones y justificación 
+Las mediciones (unidades) se basan en la dimensión real del municipio y el alcance definido en el 
+proyecto: 
+- Actuación 1. Sistemas digitales asistenciales para dependientes y personas con 
+discapacidad en el ámbito domiciliario. (piloto asistencial): 10 usuarios/domicilios. 
+- Actuación 2. Streaming municipal y sistema digital de bandos y comunicaciones 
+municipales: implantación en el Salón de Plenos (ubicación principal) y en la Casa de 
+Cultura (ubicación secundaria) para emisiones de eventos municipales, manteniendo un 
+único canal institucional de emisión y archivo. 
+- Actuación 3.  Sistemas de gestión de instalaciones deportivas municipales: enfoque 
+multiinstalación (varios accesos/lectores y portal con usuarios ilimitados), con reservas y 
+control de accesos. 
+ 
+Formación, asistencia y mantenimiento (incluidos en partidas) 
+En cada actuación se incluyen partidas específicas para: 
+- Formación del personal municipal  (manual/guía breve + sesión práctica). 
+- Soporte y mantenimiento,  incluyendo: 
+ 
+▪ soporte correctivo (incidencias), 
+▪ preventivo (revisiones periódicas), 
+▪ ajustes de configuración, 
+▪ registro y cierre de tickets, 
+▪ asistencia remota e in situ cuando proceda. 
+ 
+5.1. Actuación 1 –Sistemas digitales asistenciales para dependientes y personas con discapacidad en 
+el ámbito domiciliario. 
+ 
+Código Partida / descripción Un Cantidad Precio unit. € Importe € 
+I.1.1 Tablet de interacción simplificada 
+(10–11'') con modo de uso 
+restringido (o equivalente) 
+ud 10,00 270,00 € 2.700,00 € 
+I.1.2 Pulsador SOS físico (BLE/Zigbee o 
+equivalente) con supervisión de 
+batería 
+ud 10,00 80,00 € 800,00 € 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 30 de 37 
+
+--- página 31 ---
+ 
+ 
+I.1.3 Sensor de movimiento PIR interior 
+(Zigbee/BLE/Z-Wave o 
+equivalente) 
+ud 10,00 40,00 € 400,00 € 
+I.1.4 Sensor de apertura magnético 
+(reed) (Zigbee/BLE/Z-Wave o 
+equivalente) 
+ud 10,00 35,00 € 350,00 € 
+I.1.5 Pasarela/Gateway doméstico para 
+integración de sensores (si aplica) ud 10,00 120,00 € 1.200,00 € 
+I.2.1 Plataforma asistencial (panel 
+SS.SS., alertas, histórico, 
+exportación) – suscripción 
+mes 10,00 250,00 € 2.500,00 € 
+I.2.2 Gestión centralizada básica de 
+dispositivos (MDM) / modo kiosco 
+(o equivalente) 
+mes 10,00 35,00 € 350,00 € 
+I.3.1 Preparación, etiquetado y 
+preconfiguración de tablets y 
+dispositivos (por usuario) 
+ud 10,00 15,41 € 154,08 € 
+I.3.2 Instalación y verificación en 
+domicilio (gateway + sensores + 
+SOS) (por domicilio) 
+ud 10,00 28,89 € 288,90 € 
+I.3.3 Parametrización de 
+reglas/umbrales y pruebas 
+funcionales (por usuario) 
+ud 10,00 13,90 € 138,95 € 
+I.3.4 Pruebas de aceptación con 
+Ayuntamiento + acta de puesta en 
+servicio (hito) 
+h 8 19,85 € 158,80 € 
+I.4.1 Formación Servicios Sociales 
+(panel, alertas, verificación) h 8,00 19,85 € 158,80 € 
+I.4.2 Materiales de difusión y guías de 
+uso (cartelería, lectura fácil, 
+dípticos) 
+lote 1,00 250,00 € 250,00 € 
+I.5.1 Soporte remoto mensual  mes 10,00 115,56 € 1.155,60 € 
+I.5.2 Mantenimiento preventivo 
+mensual  mes 10,00 59,55 € 595,50 € 
+I.5.3 Bolsa de horas in situ / incidencias 
+(durante ejecución) h 10,00 19,26 € 192,60 € 
+ 
+5.2. Actuación 2 – Streaming municipal y sistema digital de bandos y comunicaciones municipales.
+  
+Código Partida / descripción U Cantidad Precio unit. € Importe € 
+II.1.1 Cámara PTZ Full HD/4K opcional 
+(10x–20x), salida IP/HDMI/USB (o 
+equivalente) 
+ud 2,00 1.000,00 € 2.000,00 € 
+II.1.2 Soportes, cableado y accesorios de 
+instalación para cámaras ud 2,00 100,00 € 200,00 € 
+II.1.3 Sistema de audio: microfonía + 
+mezclador/interfaz (o equivalente) lote 1,00 1.800,00 € 1.800,00 € 
+II.1.4 Equipo de realización/codificación 
+(PC + capturadora 1080p60) ud 1,00 1.800,00 € 1.800,00 € 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 31 de 37 
+
+--- página 32 ---
+ 
+ 
+II.1.5 Encoder hardware dedicado 
+(recomendado) (o equivalente) ud 1,00 1.200,00 € 1.200,00 € 
+II.1.6 SAI/UPS para continuidad de 
+emisión (o equivalente). ud 1,00 250,00 € 250,00 € 
+II.2.1 Software de realización/streaming 
+(OBS o equivalente) – 
+configuración 
+Ud 1 115,56 € 115,56 € 
+II.2.2 Plataforma de emisión y archivado 
+(YouTube/Vimeo o equivalente) – 
+plan. 
+mes 10,00 115,00 € 1.150,00 € 
+II.2.3 Plataforma de bando digital 
+(app/web, notificaciones, histórico) 
+– suscripción 
+mes 10,00 200,00 € 2.000,00 € 
+II.2.4 Integración web municipal (CMS 
+tipo WordPress o equivalente): 
+Directo + Videoteca + widget 
+bandos 
+h 24,00 19,85 € 476,40 € 
+II.3.1 Visita técnica y diseño audiovisual 
+(ubicación equipos, cableado) h 8,00 19,85 € 158,80 € 
+II.3.2 Instalación y configuración en 
+Salón de Plenos (cámaras, audio, 
+escenas, perfiles) 
+h 24,00 19,26 € 462,24 € 
+II.3.3 Emisión piloto + pruebas de 
+aceptación + acta puesta en 
+servicio 
+h 10,00 19,85 € 198,50 € 
+II.3.4 Formación a 
+Secretaría/Comunicación 
+(operación básica y publicación) 
+h 6,00 19,85 € 119,10 € 
+II.3.5 Materiales de difusión (guía acceso 
+a plenos, cartelería y comunicación 
+web) 
+lote 1,00 225,00 € 225,00 € 
+II.4.1 Cámara PTZ (o equivalente) – Casa 
+de Cultura ud 1,00 1.200,00 € 1.200,00 € 
+II.4.2 Sistema de audio básico Casa de 
+Cultura (línea/escenario) – lote lote 1,00 800,00 € 800,00 € 
+II.4.3 Instalación/configuración Casa de 
+Cultura h 10,00 19,26 € 192,60 € 
+II.5.1 Soporte remoto/presencial para 
+emisiones/publicación (bolsa de 
+horas mensual) 
+mes 10,00 57,78 € 577,80 € 
+II.5.2 Revisión mensual de audio/vídeo y 
+ajustes de configuración mes 10,00 39,70 € 397,00 € 
+ 
+5.3. Actuación 3 – Sistemas de gestión de instalaciones deportivas municipales 
+Código Partida / descripción U Cantidad Precio unit. € Importe € 
+III.1.1 Lector de acceso (QR/RFID/NFC o 
+equivalente) + controlador con 
+registro de eventos 
+ud 3,00 1.050,00 € 3.150,00 € 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 32 de 37 
+
+--- página 33 ---
+ 
+ 
+III.1.2 Actuador de cerradura 
+(cerradero/electroimán) + fuente + 
+herrajes 
+ud 3,00 520,00 € 1.560,00 € 
+III.1.3 Elementos de seguridad y 
+señalización (botón salida, cartel 
+accesible, canaleta) 
+ud 3,00 150,00 € 450,00 € 
+III.1.4 Instalación eléctrica y de corriente 
+y montaje del sistema de acceso 
+(por punto) 
+h 21,00 19,26 € 404,46 € 
+III.2.1 Plataforma web de reservas/pagos 
+e informes (multi-instalación) – 
+suscripción 
+mes 10,00 280,00 € 2.800,00 € 
+III.2.2 Pasarela de pago / TPV virtual 
+(coste fijo de servicio; comisiones 
+aparte) 
+mes 10,00 30,00 € 300,00 € 
+III.3.1 Hosting gestionado + SSL + copias 
+(o equivalente) mes 10,00 40,00 € 400,00 € 
+III.3.2 Licencias profesionales 
+(Elementor/Astra/JetEngine o 
+equivalente) – prorrateo 
+mes 10,00 75,00 € 750,00 € 
+III.3.3 Integración web: portal de 
+reservas, formularios, diseño 
+accesible y publicación 
+h 40,00 19,85 € 794,00 € 
+III.4.1 Inventario de recursos 
+(instalaciones, espacios, tarifas, 
+aforos) y parametrización inicial 
+h 14,00 19,85 € 277,90 € 
+III.4.2 Carga de datos y configuración 
+multi-instalación (calendarios, 
+reglas, bonos) 
+h 24,00 19,85 € 476,40 € 
+III.4.3 Formación área Deportes (altas, 
+reservas, cobros, incidencias) ud 1,00 700,00 € 700,00 € 
+III.4.4 Manual breve y procedimiento 
+operativo h 12,00 19,85 € 238,20 € 
+III.5.1 Formación a personal de Deportes 
+(altas, reservas, cobros, 
+incidencias) 
+h 10,00 19,85 € 198,50 € 
+III.5.2 Materiales de difusión 
+(instrucciones de reserva/acceso, 
+cartelería en instalaciones) 
+lote 1,00 300,00 € 300,00 € 
+III.6.1 Soporte remoto (bolsa de horas 
+mensual) para portal, 
+reservas/pagos y accesos 
+mes 10,00 99,25 € 992,50 € 
+III.6.2 Revisión preventiva (logs, copias, 
+actualizaciones planificadas) mes 10,00 38,52 € 385,20 € 
+ 
+ 
+ 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 33 de 37 
+
+--- página 34 ---
+ 
+ 
+ 
+RESUMEN DEL PRESUPUESTO 
+Capítulo Descripción Importe   
+I Actuación 1 – Sistemas digitales asistenciales para 
+dependientes y personas con discapacidad en el ámbito 
+domiciliario. 
+11.393,23 
+II Actuación 2 – Streaming municipal y sistema digital de 
+bandos y comunicaciones municipales.    
+15.323,00 
+III Actuación 3 – Sistemas de gestión de instalaciones 
+deportivas municipales  
+ 
+14.177,16 
+                                                              SUBTOTAL 40.893,39 
+                                                             IVA 21% 8.587,61 
+                        TOTAL EJECUCIÓN MATERIAL DEL PROYECTO  49.481,00 
+ 
+ 
+CLÁUSULA 3ª. PLAZO DE EJECUCIÓN.  
+3.1. Plazo 
+El proyecto tendrá un plazo de ejecución desde la adjudicación del contrato hasta el 10 de agosto de 
+2027, dividido en las siguientes  fases:  
+- Fase I: máximo tres meses de ejecución de las actuaciones:  toma de datos (visitas 
+técnicas/mediciones), preconfiguración e implantación técnica (despliegue paralelizable entre 
+actuaciones, parametrización de plataforma, integración web, ajustes, puesta en servicio). 
+- Fase II: hasta final del período de ejecución:  explotación con mantenimiento y soporte, según 
+planes de mantenimiento descritos en la memoria técnica (soporte correctivo (incidencias), 
+preventivo (revisiones periódicas), ajustes de configuración, gestión de sustituciones, soportes 
+a usuarios,  asistencia remota y asistencia in situ). 
+ 
+CLÁUSULA 4ª. CONDICIONES GENERALES DE LA PRESTACIÓN DEL SERVICIO  
+4.1. Mantenimiento  
+Todas las actuaciones incluyen un periodo de mantenimiento y soporte, descrito de forma específica 
+en cada actuación, garantizando la continuidad del servicio y la resolución de incidencias durante la 
+fase de explotación. 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 34 de 37 
+
+--- página 35 ---
+ 
+ 
+En el caso de incidencias, se podrán resolver en remoto o de forma presencial, según sea necesario. La 
+atención técnica se requiere en un tiempo inferior al estimado en la siguiente tabla:  
+Actuación 1. Sistemas digitales asistenciales para dependientes y personas con discapacidad en el 
+ámbito domiciliario. 
+SEDE ALTA MEDIA BAJA 
+Domicilios de 
+usuarios 
+Inmediata  4h 8h 
+ 
+Actuación 2. – Streaming municipal y sistema digital de bandos y comunicaciones municipales.  
+SEDE ALTA MEDIA BAJA 
+Salón de Plenos  Inmediata en 
+emisiones en 
+streaming 
+8h 24h 
+Casa de Cultura Inmediata en 
+emisiones en 
+streaming 
+8h 24h 
+ 
+Actuación 3 – Sistemas de gestión de instalaciones deportivas municipales  
+SEDE ALTA MEDIA BAJA 
+Ciudad Deportiva 
+“Emiliano Pedrazo” 
+4h 8h 24h 
+Multiusos “Toni 
+Pedrera” 
+4h 8h 24h 
+Pabellón Municipal 
+“José Luis González” 
+4h 8h 24h 
+Piscina Municipal 2h 4h 24h 
+ 
+Detalle del nivel de incidencia: 
+- Alta.- Serán aquellas consideradas como tal por el personal de la entidad local y que supongan 
+pérdida o grave degradación del servicio. Entran en esta categoría de forma específica TODAS 
+las incidencias que supongan desconexión en los domicilios de los usuarios dependientes, 
+interrupción de las emisiones en streaming y las incidencias en los accesos, reservas y pagos 
+online de las instalaciones deportivas. 
+- Media.- Serán aquellas que degraden el servicio pero que permitan su uso con funcionalidades 
+alteradas o restringidas. 
+- Baja.- Incidencia poco importantes que afecten al servicio, pero no lo degraden ni influyan en 
+las capacidades y funcionalidades esenciales.  
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 35 de 37 
+
+--- página 36 ---
+ 
+ 
+4.2. Plan de formación  
+En el caso de las tres actuaciones se impartirá formación personalizada y presencial, adaptada al 
+personal de las distintas secciones de la administración responsable del servicio, incluida la edición de 
+documentación y soporte durante el arranque, el uso del panel, gestión de alertas y procedimientos 
+de verificación. 
+CLÁUSULA 5ª. GESTIÓN DEL SERVICIO 
+5.1. La empresa adjudicataria dispondrá de los medios materiales y humanos necesarios para la 
+adecuada prestación de los servicios objeto del contrato. 
+5.2. No afectará al Ayuntamiento de Malpartida de Cáceres la relación laboral existente entre la 
+entidad adjudicataria y sus trabajadores, sin que en ningún caso tengan la condición de personal al 
+servicio del Ayuntamiento de Malpartida de Cáceres. 
+5.3. La entidad adjudicataria tendrá que designar a una persona de contacto/responsable que ejercerá 
+como interlocutor directo con el Ayuntamiento de Malpartida de Cáceres, para hacer frente a todas las 
+comunicaciones y posibles incidencias que puedan surgir durante la ejecución del contrato. 
+ 
+CLAUSULA 6ª. RECEPCIÓN Y PLAZO DE GARANTÍA 
+5.1. Garantía 
+El Adjudicatario queda comprometido a conservar a su costa y hasta que sean recibidas todos los 
+servicios objeto del contrato. No se han previsto partidas alzadas para conservación de las 
+instalaciones durante los plazos de ejecución y garantía por estar incluido este concepto en los precios 
+de las distintas Unidades. 
+El período garantía mínimo será el exigido de 2 años, período que se prolongará en los suministros, 
+software o instalaciones que hayan sufrido reposiciones o reparaciones en ese período, según 
+legislación aplicable.  
+Durante el plazo de garantía se deberán realizar cuantos trabajos sean necesarios para mantener las 
+actuaciones ejecutadas en perfecto estado a juicio de la Dirección Técnica designada por la entidad 
+contratante. Los gastos que ocasionen estos trabajos, incluyendo los de reposición de las piezas 
+deterioradas o robadas y la vigilancia de las obras correrán siempre por cuenta del Contratista. 
+No se han previsto partidas alzadas para conservación de las obras durante los plazos de ejecución y 
+garantía por estar incluido este concepto en los precios de las distintas Unidades de Obra. 
+ 
+CLAUSULA 7ª. CONTROL DE CALIDAD Y RECEPCIÓN DEL SERVICIO 
+6.1. El Ayuntamiento de Malpartida de Cáceres extenderá el control y la inspección a todos los 
+aspectos relativos al contenido del servicio y al cumplimiento de las cláusulas y prescripciones de los 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 36 de 37 
+
+--- página 37 ---
+ 
+ 
+correspondientes pliegos administrativos y técnicos, comprendiendo, entre otras, las siguientes 
+facultades: 
+- Comprobar la efectiva prestación del servicio por la empresa adjudicataria, estableciendo los 
+sistemas de control que estime oportunos para verificar que el servicio se ha prestado en las 
+condiciones establecidas. 
+- Recibir puntualmente el resumen de las actividades realizadas, así como cualquier otra 
+información que le sea solicitada. 
+- Requerir de la adjudicataria los informes o documentos que considere necesarios relacionados 
+con la prestación del servicio. 
+- Efectuar comprobaciones sobre calidad del trabajo: dispositivos, componente e instalaciones.  
+6.2. Una vez finalizado el servicio, técnicos de la administración verificarán la ejecución de todas las 
+partidas recogidas en el proyecto técnico, según las condiciones establecidas, y el cumplimiento de los 
+objetivos marcados, pasando a formalizarse el Acta de Recepción del servicio.   
+ 
+ 
+ 
+En Malpartida de Cáceres, a fecha de la firma electrónica 
+ 
+El Alcalde-Presidente 
+Fdo: Alfredo Aguilera Alcántara 
+ 
+Cód. Validación: YASHYYPXC396LK6MKG6Q9FE5L 
+Verificación: https://malpartidadecaceres.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 37 de 37 

@@ -1,0 +1,781 @@
+
+
+--- página 1 ---
+ 
+1 
+  
+Expediente: 180/2026 
+PLIEGO DE CONDICIONES TÉCNICAS PARA SOLUCIÓN DE TARJETA CIUDAD PARA APOYO AL 
+COMERCIO EN EL MUNICIPIO DE GETAFE 
+ 
+1. ANTECEDENTES ............................................................................................................ 2 
+2. OBJETO ........................................................................................................................ 2 
+3. REQUISITOS TECNOLÓGICOS Y FUNCIONALES DE LA SOLUCIÓN ..................................... 3 
+3.1 Requisitos generales de la solución .............................................................................. 3 
+3.2 Interoperabilidad e integraciones ................................................................................. 4 
+3.3 Alojamiento de la solución ............................................................................................ 4 
+3.3.1 Declaración de ubicación ...................................................................................... 5 
+3.4 Seguridad ....................................................................................................................... 6 
+3.4.1 Backup y contingencias ......................................................................................... 8 
+3.4.2 Gestión de recuperación ante desastres ............................................................... 8 
+3.5 Detalle de funcionalidades ............................................................................................ 8 
+3.6 Requisitos del Back-End (administración interna de la solución) ............................... 10 
+3.7 Requisitos del Front-End (acceso público por parte del Ciudadano y Comercios) ..... 13 
+3.8 Requisitos de la aplicación móvil para el ciudadano ................................................... 14 
+3.9 Requisitos de la aplicación móvil para los comercios ................................................. 15 
+3.10 Tarjetas físicas ............................................................................................................. 15 
+4. MANTENIMIENTO ...................................................................................................... 16 
+5. GESTIÓN DE CAMBIOS Y EVOLUTIVOS ......................................................................... 17 
+6. CONTENIDO MEMORIA TÉCNICA................................................................................. 18 
+7. TRANSFERENCIA TECNOLÓGICA .................................................................................. 18 
+ 
+ 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 18 
+
+--- página 2 ---
+ 
+2 
+  
+1. ANTECEDENTES 
+ 
+El sector comercial y hostelero de Getafe, en especial el comercio de proximidad es uno de los 
+principales sectores de la economía del municipio, tanto por su importancia en la generación de 
+empleo como por su papel de vertebrador y creador de tejido social y comunitario. 
+Es por ello por lo que, desde Getafe Iniciativas, S.A. (en adelante GISA), se desarrollan diferentes 
+acciones y proyectos cuyo objetivo es colaborar en la mejora y el apoyo continuo a este sector, 
+tan importante para nosotros. 
+Dentro de estos proyectos se encuentran: 
+• Cheques comercios: GISA, en colaboración con el Área de Bienestar Social del 
+Ayuntamiento de Getafe, mantienen su colaboración en el desarrollo y ampliación del 
+proyecto de “Cheques Sociales”. Este proyecto tiene un doble objetivo; por un lado, 
+apoyar a las familias más desfavorecidas y por otro, promover el consumo en los 
+comercios de proximidad de los barrios mediante la entrega de cheques en formato 
+físico a estas familias que deben ser gastados en comercios de proximidad de los 
+diferentes barrios de Getafe, adheridos a este proyecto.   
+ 
+• Jóvenes con Getafe: Con esta iniciativa, se busca acercar a los jóvenes a los pequeños 
+comercios y fomentar el ocio saludable, la cultura y el deporte. Para ello, se otorgan 
+cada año a aquellos jóvenes que hayan cumplido los 18 años, 50 euros, que podrán ser 
+canjeados por productos y servicios en los comercios de la ciudad adheridos a este 
+proyecto. 
+ 
+• GBecas: Ayudas para familias de Getafe para la adquisición de material escolar en 
+comercios del municipio. 
+GISA actualmente desarrollo estos proyectos mediante la Tarjeta Ciudad de Getafe, un sistema 
+de identificación y pago. 
+ 
+2. OBJETO 
+ 
+El objeto de este contrato es el mantenimiento del servicio integral de Tarjeta Ciudad, en modo 
+SaaS (Software as a Service), destinada inicialmente al apoyo del comercio de proximidad del 
+municipio de Getafe, de acuerdo con los requisitos y funcionalidades en el presente pliego. 
+Se entenderá por Tarjeta Ciudad (en lo sucesivo, Tarjeta) tanto la tarjeta física convencional 
+como la tarjeta virtual o aplicación móvil. El objeto del contrato incluye ambas modalidades, y a 
+ellas se refieren las prestaciones y servicios que recoge el presente pliego. 
+ 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 18 
+
+--- página 3 ---
+ 
+3 
+  
+Actualmente este servicio viene siendo prestado por la empresa Web Dreams, S.L. (CIF: 
+B22237846) de forma satisfactoria. 
+ 
+3. REQUISITOS TECNOLÓGICOS Y FUNCIONALES DE LA SOLUCIÓN 
+ 
+3.1  Requisitos generales de la solución 
+ 
+La solución de tarjeta ciudad se ofrecerá en modo SaaS (Software as a Service) siendo el 
+adjudicatario el responsable de su alojamiento, monitorización, soporte y mantenimiento de 
+esta durante la duración del contrato. 
+La solución será única, gestionará ambos tipos de tarjeta: física y virtual, y estará abierta a la 
+incorporación futura de nuevas funcionalidades y servicios, incluso puntuales, itinerantes o 
+esporádicos (turismo, congresos, otros eventos específicos, etc). 
+La integración de los distintos componentes se realizará utilizando técnicas estándar, como 
+interfaces Web Services o APIs de alto nivel que independicen la operación de la implementación 
+específica para cada caso particular. Esto permitirá que el sistema siga funcionando con 
+pequeñas adaptaciones en el caso de que las aplicaciones externas sufran modificaciones, 
+actualizaciones o sean sustituidas. 
+Los conectores permitirán integraciones futuras desde el sistema de gestión existente, y todas 
+las comunicaciones se realizarán de forma segura y garantizando su privacidad. 
+El sistema permitirá la generación de información, con posibilidad de filtros, con exportaciones 
+a ficheros en formato abierto (mínimo CSV). Permitirá también la configuración de alertas. 
+El entorno tendrá un diseño web responsive (adaptativo) y hará uso de lenguajes de desarrollo 
+estándar, de fácil mantenimiento, ampliamente distribuidos y multiplataforma. 
+La plataforma deberá facilitar una navegación amigable e intuitiva, en base a una estética 
+agradable y un manejo sencillo. 
+Se cumplirán todos los requisitos establecidos en la legislación vigente, así como las 
+recomendaciones internacionales y estándares de usabilidad y accesibilidad, tanto en la parte 
+de uso ciudadano y comercio como en la de gestión.  
+Se deberá realizar, al menos, una auditoría de accesibilidad. Para ello se podrán utilizar 
+herramientas como OAW (Rastreador Observatorio de Accesibilidad Web del Observatorio de 
+Accesibilidad del Ministerio de Política Territorial y Función Pública) o similares. 
+ 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 18 
+
+--- página 4 ---
+ 
+4 
+  
+3.2 Interoperabilidad e integraciones 
+ 
+La solución estará construida sobre la premisa de la interoperabilidad con aplicaciones externas. 
+Para ello, deberá disponer de sistemas de integración mediante APIs o servicios web que 
+permita la integración de futuros servicios y funcionalidades garantizando la evolución 
+tecnológica de la solución de manera que esta sea escalable, modular y adaptable a las 
+necesidades futuras. 
+Las integraciones que actualmente están realizadas y que se tienen que mantener durante la 
+ejecución del contrato son: 
+• Integración con el padrón municipal de habitantes del Ayuntamiento de Getafe a efectos 
+de validación y carga de información personal de los usuarios de la Tarjeta.  
+• Integración con solución de email marketing para mejorar la seguridad tanto en el alta 
+como en el proceso de compra de los ciudadanos en los comercios con la tarjeta física 
+mediante el envío de SMS. De esta manera se mejora la seguridad del proceso y se 
+asegura la identidad del usuario. 
+• Integración con la solución de firma digital manuscrita para facilitar la firma de los 
+contratos necesarios al realizar el alta de ciudadanos. 
+• Integración con el sistema de contabilidad para facilitar la contabilización de las remesas 
+bancarias, relativas a las compras realizadas en las campañas de comercio, generando 
+de forma automática los asientos contables en formato compatible con el software 
+contable. 
+• Integración con Plataforma Inteligente de Destino (PID) 
+ 
+3.3  Alojamiento de la solución 
+ 
+Como ya se ha comentado, el adjudicatario proporcionará el servicio en modo “software como 
+servicio” (Software as a Service, SaaS), incluyendo toda la infraestructura hardware y software 
+necesaria para proporcionar el servicio, así como la administración, operación y mantenimiento 
+de este.  
+El adjudicatario deberá elegir el correcto dimensionado de este alojamiento para conseguir los 
+siguientes principios básicos: 
+• Seguridad. La solución propuesta garantizará que las funciones básicas de 
+confidencialidad, integridad, disponibilidad, trazabilidad y autenticidad se cumplan en 
+un entorno de autenticación, autorización y auditoría, siendo por lo tanto un requisito 
+ineludible el cumplimiento del Esquema Nacional de Seguridad en su CATEGORÍA ALTA, 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 18 
+
+--- página 5 ---
+ 
+5 
+  
+debido a la naturaleza de los datos personales que van a tratarse, para lo cual el 
+adjudicatario aportará el correspondiente certificado de conformidad. 
+• Fiabilidad. El sitio debe estar disponible para los usuarios tanto tiempo como sea 
+posible, y su diseño debe permitir la integridad de los datos involucrados en el caso de 
+producirse un fallo en el funcionamiento de los sistemas, de forma que siempre exista 
+un estado recuperable. 
+• Rendimiento. La respuesta a los usuarios debe ser tan rápida como sea técnicamente 
+posible conseguir con los condicionamientos impuestos, y debe mantenerse esta 
+característica a medida que el sitio y el número de usuarios crezcan. 
+• Tolerancia a fallos. El sitio debe ser tan fácil de mantener como sea posible, por lo que 
+la simplicidad en el diseño es un principio importante. Además, deben implantarse 
+diferentes mecanismos de tolerancia a fallos, quedando garantizado su funcionamiento 
+ante anomalías hardware y software. 
+• Escalabilidad. El equipamiento debe ser altamente escalable garantizando de este 
+modo el crecimiento de la solución en función del desarrollo de los contenidos y el 
+incremento de usuarios  
+El adjudicatario realizará una gestión integral de todo el sistema físico y lógico. En concreto: 
+• Gestión de todos los activos informáticos 
+• Gestión de los sistemas y elementos de red de forma proactiva durante los 365 días del 
+año 24 horas al día. 
+• Monitorización continua de los sistemas y servicios 24/7 para detectar cualquier 
+actividad sospechosa o intento de acceso no autorizados a los datos respaldados. 
+• Soporte de incidencias y mantenimiento según las indicaciones de este pliego técnico, 
+incluyendo copias de seguridad y sistemas de seguridad/firewall en alta disponibilidad. 
+• Soporte, realización y gestión de todas las implantaciones, y cambios necesarios, tanto 
+de Hardware como de Software. 
+• En cuanto a las actualizaciones, durante todo el periodo de ejecución del contrato, la 
+empresa adjudicataria se encargará de suministrar y realizar todas las actualizaciones 
+de nuevas versiones y funcionalidades que vayan apareciendo. Estas actualizaciones 
+serán automatizadas y sin paradas de servicio (o si fuera imprescindible una parada 
+programada sería acordada con GISA), de tal manera que el usuario final no vea 
+interrumpido en ningún momento el servicio. 
+ 
+3.3.1 Declaración de ubicación 
+ 
+Tal y como se establece en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, 
+considerando la naturaleza del servicio, el adjudicatario deberá facilitar la identificación de la 
+ubicación de los sistemas de información vinculados con los servicios objeto del contrato, 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 18 
+
+--- página 6 ---
+ 
+6 
+  
+incluyendo todas las ubicaciones asociadas al almacenamiento y prestación del servicio, 
+contemplando todas las actividades implicadas, tales como recogida, almacenamiento, 
+procesamiento y gestión. Es necesario que identifique a todas las entidades subcontratadas que 
+participarán en la ejecución de los servicios objeto de la licitación, tanto en la oferta presentada 
+como durante la vigencia del contrato, debiendo identificar la ubicación y los servicios concretos 
+prestados por cada una de ellas. La subcontratación quedará en todo caso sometida a las 
+disposiciones contenidas en la normativa de protección de datos, sin excepción. Se 
+considerarán, a todos los efectos, las limitaciones establecidas en la normativa de protección de 
+datos relativas a transferencias internacionales de datos, siendo condición esencial el 
+cumplimiento de tales previsiones, que se extenderán a las entidades subcontratadas. Esta 
+obligación se considera esencial al contrato y se mantendrá durante toda la vigencia de este. 
+Cualquier modificación a lo largo del contrato relativa a las exigencias establecidas en el 
+presente apartado, deberá ser comunicada sin dilación a GISA. 
+ 
+3.4  Seguridad 
+ 
+En general, deberá cumplir con los requisitos especificados en el Esquema Nacional de 
+Seguridad. 
+Considerando lo dispuesto en el artículo 30 del Real Decreto 311/2022, de 3 de mayo, por el que 
+se regula el Esquema Nacional de Seguridad en el ámbito de la Administración Electrónica, y la 
+Resolución de 13 de octubre de 2016, de la Secretaría de Estado de Administraciones Públicas, 
+por la que se aprueba la Instrucción Técnica de Seguridad de conformidad con el Esquema 
+Nacional de Seguridad, donde se describe la obligación de exigir a los operadores del sector 
+privado que presten servicios o provean soluciones a las entidades públicas, de conformidad con 
+el Esquema Nacional de Seguridad, GISA, debido a la naturaleza de los datos personales que van 
+a tratarse, considera necesario que el licitador propuesto como adjudicatario esté en 
+condiciones de presentar la correspondiente Certificación de Conformidad con el Esquema 
+Nacional de Seguridad en categoría ALTA. Así pues, en base a lo anterior, y al análisis de los 
+riesgos a los que están expuestos los servicios objeto de la licitación, GISA, establece como 
+necesario que el adjudicatario deberá estar en condiciones de exhibir la correspondiente 
+Certificación de Conformidad con el Esquema Nacional de Seguridad, para la categoría de 
+seguridad de que se trate, de los sistemas que intervengan en la prestación de los servicios 
+indicados, así como mantener la conformidad vigente durante la vigencia del contrato.  
+En el supuesto de que el adjudicatario no pudiera mantener la conformidad con el ENS -por 
+pérdida, retirada o suspensión de la Certificación de Conformidad o imposibilidad de mantener 
+la Declaración de Conformidad-, deberá comunicar esta circunstancia, de forma inmediata y sin 
+dilación indebida, quien considerará el impacto en la prestación objeto del contrato de dicha 
+circunstancia.  
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 18 
+
+--- página 7 ---
+ 
+7 
+  
+El adjudicatario asume su obligación de cumplir plenamente con el Esquema Nacional de 
+Seguridad, y con la necesidad de que los sistemas de información de aquellos proveedores que 
+resulten esenciales para la prestación del servicio objeto del contrato sean así mismo conformes 
+con el Real Decreto 311/2022, de 3 de mayo. 
+En particular la solución desarrollada deberá cumplir los siguientes requisitos de seguridad 
+mínimos: 
+• Restricción de utilización del sistema y de acceso a los datos e informaciones a las 
+personas autorizadas mediante mecanismos que permitan la identificación, la 
+autenticación, la gestión de derechos de acceso y, en su caso, la gestión de privilegios. 
+El responsable del sistema podrá configurar y administrar en cualquier momento los 
+citados mecanismos. 
+• Además, incluirá un componente específico que genere y almacene las trazas y/o logs 
+de las incidencias y/o errores que se produzcan. El adjudicatario especificará las 
+instrucciones para el acceso, control y gestión de esta información. 
+• Protección del sistema frente a manipulaciones no autorizadas y mecanismos de 
+prevención de ataques de denegación de servicio. 
+• Herramientas de detección y prevención de la intrusión. 
+• Mecanismos que garanticen la prevención de la pérdida de datos e información, es 
+decir, garantía de integridad, mediante copias de seguridad.  
+• En relación con el desarrollo, se aplicará una metodología de desarrollo que tome en 
+consideración la seguridad y privacidad como requisito. 
+• Plan de hacking ético. El adjudicatario deberá incluir en su propuesta la definición de un 
+plan de hacking ético y realización de las acciones definidas en el mismo para identificar 
+las posibles vulnerabilidades tanto a nivel de sistemas como de la solución web, el 
+alcance del plan, los recursos utilizados, su planificación y el uso de herramientas y 
+pruebas extendidas de mercado. Al menos se debe realizar de forma anual un 
+pentesting completo y se emitirá un informe de vulnerabilidades detectadas e informe 
+de correcciones realizadas para resolver dichas vulnerabilidades. 
+• Ha de cumplir en todo momento con la normativa vigente en materia de protección de 
+datos: Reglamento UE 2016/679 del Parlamento y del Consejo de 27 de abril de 2016, 
+relativo a la protección de las personas físicas por lo que se refiere al tratamiento de 
+datos personales y a la libre circulación de estos datos y con la Ley Orgánica de 
+Protección de Datos de carácter personal: Ley Orgánica 3/2018, de 5 de diciembre, de 
+protección de Datos Personales y garantía de los derechos digitales. El adjudicatario 
+entregará un documento que se referenciará como PROTECCIÓN DE DATOS donde se 
+recogerán todas las medidas de seguridad que garanticen el cumplimiento efectivo de 
+la normativa proporcionada. 
+• Se atenderá, cuando corresponda, a lo establecido en el Real Decreto-ley 14/2019, de 
+31 de octubre, por el que se adoptan medidas urgentes por razones de seguridad pública 
+en materia de administración digital, contratación del sector público y 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 18 
+
+--- página 8 ---
+ 
+8 
+  
+telecomunicaciones, que resultarán de aplicación al adjudicatario y a sus posibles 
+subcontrataciones, durante toda la vigencia del contrato, independientemente de la 
+ubicación de los sistemas implicados en la prestación de los servicios. 
+ 
+3.4.1 Backup y contingencias 
+ 
+Los datos serán respaldados diariamente, con la posibilidad de respaldos más frecuentes. La 
+frecuencia de las copias de seguridad se decidirán previo consenso y aprobación con GISA.  
+Se implementará una combinación de métodos de respaldo, incluyendo copias de seguridad en 
+la nube y copias de seguridad en un storage box totalmente securizado. A petición de GISA se 
+entregarán copias de seguridad en un dispositivo externo.  
+Los datos respaldados se almacenarán en ubicaciones seguras y fuera del sitio, garantizando la 
+protección contra desastres naturales y otros eventos catastróficos. 
+ 
+3.4.2 Gestión de recuperación ante desastres 
+ 
+Para garantizar la continuidad de los servicios objeto del contrato, el adjudicatario, deberá 
+disponer y presentar un plan de recuperación ante cualquier contingencia. Este plan se activará 
+ante la indisponibilidad total o parcial de los recursos principales, que por cualquier motivo 
+provoque la indisponibilidad de los servicios objeto del contrato. 
+ 
+3.5 Detalle de funcionalidades  
+ 
+En este apartado se definen las funcionalidades mínimas que permite la Tarjeta, teniendo en 
+cuenta el objetivo principal de cubrir los proyectos de GISA destinados al comercio de 
+proximidad, en especial, los Cheques Comercio, Jóvenes con Getafe y GBeca. 
+La solución permite crear varias campañas simultáneas destinados al comercio de proximidad. 
+Estas campañas podrán destinarse al uso de la Tarjeta en todos los comercios dados de alta en 
+la solución o únicamente a comercios específicos adheridos a estos. 
+Existe la posibilidad de que un comercio este adherido a varias campañas y/o que un ciudadano 
+puede ser beneficiario de varias campañas de forma simultánea. Esto supone, a la hora de 
+utilizar la Tarjeta por parte de un ciudadano en el comercio, tener que decidir de que campaña 
+se trata a la hora de realizar la compra. 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 18 
+
+--- página 9 ---
+ 
+9 
+  
+Las campañas creadas pueden tener asociada una carga de dinero virtual a ciudadanos del 
+municipio datos de alta para realizar compras en los comercios adheridos. Esta carga de dinero 
+no tiene por qué ser igual para todos los ciudadanos participantes, por ejemplo, en los Cheques 
+Comercio hay ciudadanos que dispondrán de una carga de dinero mayor que otros. 
+La solución facilita la carga de dinero en las Tarjetas, pudiendo hacerse de forma manual, de 
+forma masiva mediante la aplicación de filtros o mediante fichero Excel que permita seleccionar 
+que ciudadanos deben recibir dicha carga. 
+Habrá otros tipos de campañas que no impliquen vincular dinero virtual a los ciudadanos, sino 
+que estén enfocadas exclusivamente en recompensar compras realizadas en comercios 
+participantes. Por ejemplo, GISA podría organizar un sorteo entre quienes compren con la 
+Tarjeta en comercios adheridos durante ciertas fechas. También podrían implementarse 
+campañas en las que se recargue dinero virtual según un porcentaje de las compras hechas en 
+estos establecimientos, permitiendo posteriormente gastar ese saldo en comercios incluidos en 
+la campaña. 
+La asignación de los comercios adheridos a las campañas se podrá hacer de forma manual o de 
+forma masiva utilizando filtros sobre los comercios datos de alta (por ejemplo, comercios de un 
+cierto barrio o comercios de una actividad determinada). Como hemos comentado 
+anteriormente, pueden existir campañas que permitan utilizar la tarjeta en todos los comercios 
+datos de alta en la solución. 
+La solución permitirá tener una trazabilidad total sobre los usos realizados de las Tarjetas en los 
+comercios y sobre qué campañas. 
+En las campañas que se asocie un dinero virtual a las tarjetas, la solución debe facilitar al 
+departamento económico-financiero de GISA el convertir ese dinero virtual en dinero real e 
+ingresarlo en las cuentas corrientes de los comercios que corresponda. Para ello, la solución 
+deberá ver que transacciones quedan pendientes de abonar a los comercios y crear una remesa 
+para enviar al banco que corresponda. Este departamento debe poder determinar si enviar a 
+pagar todo lo que quede pendiente, elegir manualmente cuales abonar o elegir mediante algún 
+tipo de filtro (por fechas, por comercio, etc.). 
+El envío de remesas al banco se podrá realizar de forma automática y/o permitir al 
+departamento económico-financiero crear una remesa para enviar de forma manual al banco. 
+En el caso de realizar el envío de remesas de forma automática por el sistema se podrá decidir 
+la frecuencia con la que debe hacerse. 
+La interacción de los comercios con la Tarjeta se realiza mediante aplicación móvil, sobre 
+Android e IOS, que mediante NFC o código QR permite registrar la transacción y descontar el 
+dinero gastado si la Tarjeta lo tiene asociado. 
+Aunque inicialmente se trabaja con dinero virtual como saldo en las Tarjetas, la solución debe 
+estar preparada para permitir utilizar saldos con dinero real (ya sea mediante recargas de 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 18 
+
+--- página 10 ---
+ 
+10 
+  
+monedero o vinculado a una cuenta bancaria del titular) para de esta manera poder realizar 
+pagos directos con la Tarjeta, en los servicios disponibles, sin necesidad de que GISA intervenga 
+en la transacción. 
+El registro de ciudadanos, ya sean empadronados, turistas o empleados municipales no 
+empadronados, así como de comercios, puede realizarse desde el Back-End o a través de 
+formularios en la parte pública del Front-End. Esta solución está conectada con el Padrón 
+Municipal de Habitantes del Ayuntamiento de Getafe, lo que permite verificar los datos de los 
+ciudadanos empadronados durante su inscripción. 
+ 
+3.6 Requisitos del Back-End (administración interna de la solución) 
+ 
+Se trata de un entorno web que gestiona internamente la administración de la tarjeta y de los 
+usuarios de esta, con todos sus dispositivos, objetos y servicios asociados. 
+Sus funcionalidades mínimas son las siguientes: 
+Gestión de usuarios: 
+• El sistema gestionará las altas y bajas de usuarios, con todos sus datos, así como los 
+permisos y servicios habilitados a los mismos en función de los perfiles que se 
+determinen, incluyendo la posibilidad de bloqueo/desbloqueo de los permisos. 
+• Sistema de autenticación de usuarios donde se establece como medida necesaria la 
+posibilidad de acceso mediante autenticación de doble factor (2FA).  
+• La solución debe admitir la inclusión de usuarios con distintos perfiles. Por ejemplo, es 
+posible registrar en la Tarjeta a ciudadanos empadronados, turistas, empleados 
+municipales no empadronados, entre otros. 
+• La solución conecta con el Padrón Municipal de Habitantes para las comprobaciones 
+necesarias al dar de alta un ciudadano empadronado. 
+• Alta de ciudadanos y/o comercios por parte de los operadores autorizados, además de 
+la aprobación del alta realizada por estos a través del Front-End.  
+Gestión de campañas destinados al comercio: 
+• El sistema permitirá crear campañas destinadas al comercio de proximidad. Estas 
+campañas podrán: 
+o Estar destinadas a todos los comercios dados de alta en la herramienta o solo a 
+un conjunto de ellos. 
+o Permitir que los ciudadanos participantes en estas campañas pueden disponer 
+de un dinero virtual asociado para gastar en los comercios adheridos. También 
+habrá campañas que no tengan por qué tener asignado dinero virtual para 
+comprar en los comercios y solo interese saber que se ha realizado una compra. 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 18 
+
+--- página 11 ---
+ 
+11 
+  
+• Permitir asociar comercios a las campañas de forma manual o de forma masiva 
+utilizando filtros sobre los comercios datos de alta (por ejemplo, comercios de un cierto 
+barrio o comercios de una actividad determinada). Debe existir la posibilidad de que los 
+comercios participen en varias campañas de forma simultánea. 
+• Permitir asociar ciudadanos a campañas para poder utilizar su Tarjeta en los comercios 
+adheridos. Los ciudadanos pueden tener la posibilidad de participar en varias campañas 
+de forma simultánea. Como pasa con los comercios, la asociación de ciudadanos a las 
+campañas se podrá realizar de forma manual o de forma masiva mediante el uso de 
+filtros (por ejemplo, fecha de nacimiento para el caso de Jóvenes con Getafe) 
+Gestión de tarjetas: 
+• Cada tarjeta pertenecerá a un único interesado y será personal e intransferible. 
+• La plataforma permitirá realizar todos los trámites que pueda requerir un ciudadano 
+relativo a la tarjeta: solicitud, duplicado, baja, etc. 
+• Incluirá el proceso de alta de las tarjetas, su impresión o renovación, la activación de los 
+permisos y servicios asignados, así como una gestión de recargas. 
+• Estarán previstas las opciones de renovación por robo o pérdida, caducidad, deterioro 
+y otras similares, así como la posibilidad de bloqueo. 
+• Cada tarjeta permitirá obtener un histórico que reflejará todos los estados por los que 
+ha ido pasando a lo largo de su ciclo de vida, así como las transacciones efectuadas con 
+la misma (usos, cargas, renovaciones, compras en comercios, etc.) 
+• El sistema permitirá gestionar las claves de las tarjetas con máxima seguridad, 
+garantizando la confidencialidad de los datos, con los controles antifraude existentes de 
+última generación. 
+• En el proceso de emisión de tarjetas físicas, debe permitir un sistema de doble factor de 
+autenticación que utilice el envío de mensajes SMS para validar el número telefónico 
+proporcionado por el ciudadano. 
+Gestión de dispositivos conectados al sistema: 
+• La plataforma gestionará todos los procesos vinculados a los dispositivos que forman el 
+sistema (impresoras, dispositivos de validación y recarga, tarjetas, lectores, etc.). 
+Gestión de incidencias: 
+• Permitirá gestionar las incidencias reportadas por los ciudadanos, comercios y/o 
+detectadas en el sistema, ofreciendo trazabilidad de estas, para asegurar la calidad del 
+servicio. 
+• Las incidencias reportadas por los ciudadanos y/o comercios serán resueltas en primer 
+nivel por personal de GISA y en caso de no poder ser resueltas se podrán escalar al 
+siguiente nivel gestionado por la empresa adjudicataria dentro del plan de 
+mantenimiento. 
+• Permitirá adjuntar archivos en formato PNG, JPG y/o PDF 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 18 
+
+--- página 12 ---
+ 
+12 
+  
+Módulo de configuración:  
+• Incluye los procesos de configuración de los diferentes módulos del sistema: tarjetas, 
+seguridad y permisos de acceso, bloqueo/desbloqueo de tarjetas, etc. 
+Módulo de contabilidad:  
+• Gestión de monedero (físico y virtual). La solución debe facilitar la carga de dinero en 
+las Tarjetas, pudiendo hacerse de forma manual, de forma masiva mediante la 
+aplicación de filtros o mediante fichero Excel que permita seleccionar que ciudadanos 
+deben recibir dicha carga. 
+• Gestión de pagos a comercios mediante creación de las remesas para bancos. 
+• Creación de certificaciones y liquidaciones. 
+• Integración con el programa de contabilidad Contanet 
+Módulo de control/auditoría:  
+• La plataforma registrará todas las operaciones realizadas por los usuarios con un 
+período de vigencia o almacenamiento de la información según lo estipulado en el 
+Esquema Nacional de Seguridad. 
+• El sistema deberá albergar la trazabilidad de uso de las tarjetas a lo largo del tiempo, las 
+visitas realizadas y cualquier otra actividad sobre el sistema. 
+Módulo de notificaciones: 
+• Permitirá enviar notificaciones a los ciudadanos usuarios de las tarjetas permitiendo 
+filtrar a que grupo de ellos se quiere enviar (por campaña, sexo, barrio, etc) o a todos 
+los dados de alta en el sistema. Estas notificaciones se deben poder ver tanto en la parte 
+privada de la web como en la aplicación móvil de la tarjeta virtual del ciudadano. 
+• Permitirá enviar notificaciones a los comercios dados de alta en el sistema permitiendo 
+filtrar a que grupo de ellos se quiere enviar (por proyecto, barrio, actividad, etc) o a 
+todos los dados de alta. 
+Gestión de la información: 
+• Gestión de la información relativa al uso de los servicios, la actividad de los ciudadanos 
+y el estado de las tarjetas. 
+• Permitirá la exportación de la información generada por el sistema a formato abierto 
+(mínimo CSV), para su posterior análisis con el objetivo de su mejora, la identificación 
+de los servicios más demandados, los movimientos y transacciones de una determinada 
+tarjeta, el número de altas y bajas a lo largo del tiempo, etc. 
+• Los datos de la plataforma han de estar plenamente disponibles para GISA, 
+preferentemente online a través de conectores (APIs, servicios web, etc). 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 18 
+
+--- página 13 ---
+ 
+13 
+  
+• Trazabilidad de los servicios, de manera que se obtengan información, estadísticas y 
+cuadros de mando que permitan tomar decisiones y realizar mejoras basadas en el uso 
+de la Tarjeta por parte de los ciudadanos. 
+• Control de acceso a la información en función de perfiles de usuario. 
+ 
+3.7 Requisitos del Front-End (acceso público por parte del Ciudadano y 
+Comercios) 
+ 
+Contará con un área pública, con información general sobre la Tarjeta, sus servicios y 
+funcionalidades, y un área privada, con información personalizada para cada usuario una vez 
+autenticado. 
+Existirá información sobre las campañas activas destinadas al comercio de proximidad, donde 
+entre otras cosas se explicarán las normas de la campaña a cumplir tanto por parte del 
+ciudadano como del comercio adherido. 
+Ciudadanos: 
+Incluye un formulario de solicitud de la Tarjeta en el que los ciudadanos interesados en 
+obtenerla grabarán todos los datos necesarios. 
+El titular de la Tarjeta podrá visualizar todos los datos de esta y de los servicios disponibles, del 
+histórico de usos, las modificaciones y recargas realizadas, etc. 
+Aunque inicialmente no se contempla, la solución debe permitir efectuar cargas de dinero y 
+actualizaciones de saldo y/o vinculación con la cuenta bancaria o tarjeta del titular desde el área 
+privada si GISA decidiese incorporar esta modalidad para pasar de dinero virtual a dinero real y 
+por tanto poder realizar pagos directos con la Tarjeta, en los servicios disponibles, sin necesidad 
+de que GISA intervenga en la transacción. 
+Módulo de gestión de incidencias, reclamaciones y consultas, incluso casos de perdida, robo, 
+renovación, etc., a través del cual el titular de la Tarjeta podrá comunicar aquéllas y consultar el 
+estado en que se encuentra su tramitación. 
+Comercios: 
+Incluye un formulario de solicitud de adhesión a posibles campañas abiertas destinadas al 
+comercio del municipio de Getafe donde los comercios interesados grabarán todos los datos 
+necesarios, entre otros la aceptación de normas y la cuenta corriente donde realizar los pagos 
+de transacciones realizadas en su comercio con la tarjeta si el proyecto lo necesitara. 
+El alta del comercio no será definitiva hasta que no haya una aprobación por parte de un técnico 
+a través del Back-End de la solución. 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 18 
+
+--- página 14 ---
+ 
+14 
+  
+El comercio podrá visualizar todos sus datos, en que proyectos está participando, histórico de 
+operaciones, etc. 
+Módulo de gestión de incidencias, reclamaciones y consultas, a través del cual el comercio podrá 
+comunicarlas y consultar el estado en que se encuentra su tramitación. 
+ 
+3.8 Requisitos de la aplicación móvil para el ciudadano 
+ 
+El contrato incluye una APP móvil para el uso de la Tarjeta, compatible al menos con sistemas 
+operativos Android e iOS, y que interoperará con la plataforma de gestión. 
+Permitirá consultar los datos del titular, así como acceder a los movimientos de la tarjeta y el 
+saldo de esta. 
+La APP podrá interoperar con cualquier dispositivo sin necesidad de que sea NFC, y en concreto 
+con códigos QR. 
+Incorporará una sección de últimas noticias, donde GISA podrá publicar información de interés 
+para los ciudadanos usuarios de la Tarjeta. 
+Incluirá un directorio de comercios adheridos a la Tarjeta Ciudad, que podrá visualizarse en 
+formato lista o en formato mapa, y que dispondrá de filtros como campañas activas, actividad, 
+nombre del comercio, etc. 
+Permitirá al ciudadano realizar pagos contra el saldo de la tarjeta ciudad en los servicios 
+integrados, así como participar en otras campañas del comercio que no supongan gasto de saldo 
+(por ejemplo, campañas de recompensa por compras o sorteos). 
+Dará acceso al módulo de incidencias, permitiendo al ciudadano registrar una incidencia y 
+consultar su estado y la resolución de la misma. 
+La APP podrá visualizarse sin necesidad de iniciar sesión, permitiendo en ese caso acceder 
+únicamente a las funcionalidades habilitadas para el acceso sin autenticar. Asimismo, en función 
+de que el perfil del usuario sea visitante o emprendedor, la APP permitirá acceder únicamente 
+a las funcionalidades específicas de dicho perfil. 
+Deberá permitir realizar recargas, estando incluida la integración con una pasarela de pago 
+facilitada por GISA si en un futuro se desea añadir esta funcionalidad. 
+La APP será personalizable, de forma que durante la duración del proyecto puedan añadirse 
+nuevos botones de acceso relativos a nuevas funcionalidades. 
+ 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 18 
+
+--- página 15 ---
+ 
+15 
+  
+3.9 Requisitos de la aplicación móvil para los comercios 
+ 
+El contrato incluye una APP móvil para permitir a los comercios el pago mediante la Tarjeta, 
+compatible al menos con sistemas operativos Android e iOS, y que interoperará con la 
+plataforma de gestión. 
+Los comercios podrán adherirse a las campañas activas y consultar la actividad realizada en las 
+campañas en las que participan, así como el estado de las remesas que GISA debe efectuar para 
+abonarles el dinero utilizado por los ciudadanos a través de dichas campañas. 
+Permitirá que los ciudadanos puedan realizar pagos mediante la Tarjeta, tanto física mediante 
+NFC, como virtual mediante la lectura de código QR o NFC, en los comercios adheridos a los 
+proyectos existentes en la solución. Permitirá también que el ciudadano pueda participar en 
+otras campañas del comercio que no supongan gasto de saldo. 
+Cuando se efectúe el pago en un establecimiento, mediante esta aplicación, el comerciante 
+deberá elegir la campaña correspondiente al ciudadano en caso de que existan varias opciones, 
+ingresar el importe total de la compra y adjuntar una fotografía del ticket generado. 
+Esta aplicación debe permitir comprobar la validez de la tarjeta del ciudadano antes de realizar 
+una transacción con ella y poder consultar todas las transacciones realizadas por el comercio. 
+En el caso de compras realizadas con tarjeta física se debe realizar una validación del usuario de 
+la tarjeta mediante el envío de un SMS. 
+ 
+3.10 Tarjetas físicas 
+ 
+Las tarjetas utilizadas actualmente disponen de tecnología Mifare Plus EV1, conforme al 
+estándar ISO 14443, que asegure la mayor seguridad e interoperabilidad existente en la 
+actualidad en el mercado. 
+Las tarjetas deberán permitir la identificación exacta y unívoca de sus titulares, y el servicio de 
+pago seguro a través de estas en los comercios tal como se plantea en este pliego técnico. 
+Estas tarjetas también deben poder establecer en evoluciones de la solución el pago seguro a 
+través de estás, ya sea mediante carga de monedero o a través de pasarelas de pago (tarjetas 
+de crédito, cuentas bancarias...), recargas del monedero que se deberán poder realizar vía 
+página web, terminal móvil o dispositivo de validación y recarga. 
+También se permitirá la emisión de tarjetas anónimas (por ejemplo, para turistas o asistentes a 
+congresos). 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 18 
+
+--- página 16 ---
+ 
+16 
+  
+ 
+4. MANTENIMIENTO 
+ 
+El mantenimiento de la solución comprende las siguientes actuaciones: 
+• Mantenimiento preventivo. Acciones que el adjudicatario ha de llevar a cabo para 
+garantizar el funcionamiento de las soluciones de acuerdo con las prestaciones 
+solicitadas y en cuanto a seguridad y fiabilidad del sistema.  
+• Mantenimiento correctivo. Cambios precisos para corregir errores que se detecten en 
+el funcionamiento del sistema. El adjudicatario deberá resolver durante el periodo de 
+contrato los errores y defectos que afecten a la utilización y correcto funcionamiento de 
+las soluciones implantadas. 
+El adjudicatario deberá cumplir con el Acuerdo de Nivel de Servicio (ANS) para la gestión de 
+incidencias, establecido en este aparato en función de la prioridad asignada. El tiempo de 
+resolución de una incidencia, se define como el comprendido entre el momento en que el 
+usuario solicite la apertura y el momento de su resolución, y se computarán en horario de lunes 
+a viernes mínimo de 8:00 a 18:00, salvo para las incidencias críticas que tendrán un SLA de 24x7 
+y deberán de atenderse y resolverse de inmediato siempre que la técnica lo permita. 
+Las incidencias no críticas se clasifican en tres tipos, en función de su nivel de gravedad: 
+ 
+Nivel de gravedad Tiempo de respuesta Tiempo de resolución 
+Alto El incidente impide el funcionamiento 
+del sistema, se debe atender a la mayor 
+brevedad posible 
+Antes de 24 horas 
+Medio El incidente afecta al funcionamiento 
+del servicio, pero no impide el 
+funcionamiento global del sistema 
+Antes de 48 horas 
+Bajo El incidente afecta al servicio, pero 
+pudiendo el sistema funcionar, aunque 
+con algunas disfunciones menores, no 
+existiendo una urgencia formal para 
+atender la incidencia y el trabajo 
+normal se puede desarrollar hasta su 
+resolución 
+Antes de 72 horas 
+ 
+Como se ha comentado, para las incidencias críticas el acuerdo de nivel de servicio será de 24x7, 
+teniendo que ser la incidencia atendida de forma inmediata y resuelta de la misma forma 
+siempre que la técnica lo permita. Las incidencias críticas suponen la caída total o parcial de la 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 18 
+
+--- página 17 ---
+ 
+17 
+  
+solución, no permitiendo el correcto desarrollo del servicio. Para el tratamiento de las 
+incidencias críticas 24x7, el adjudicatario pondrá un contacto directo de su recepción y atención. 
+Con respecto a la garantía de disponibilidad de los servidores y servicios el adjudicatario 
+garantizará una disponibilidad de, por lo menos, un 99,5 %. Los mantenimientos programados 
+no se incluirán en los cálculos de disponibilidad. 
+ 
+5. GESTIÓN DE CAMBIOS Y EVOLUTIVOS 
+ 
+El adjudicatario deberá disponer de un procedimiento de gestión de cambios y evolutivos que 
+garantice que cualquier modificación de la solución, ya sea de carácter técnico, funcional o de 
+seguridad, se realiza de forma controlada, planificada y documentada, minimizando el impacto 
+sobre la disponibilidad, el rendimiento y la seguridad del servicio. 
+Todos los cambios y evolutivos deberán ser analizados previamente, valorando su impacto en la 
+operación del servicio y en el cumplimiento del Esquema Nacional de Seguridad (ENS). Aquellos 
+cambios que puedan afectar de forma significativa a la seguridad, a la arquitectura de la solución 
+o al tratamiento de la información deberán ser comunicados y, cuando proceda, autorizados 
+previamente por la entidad contratante. 
+El adjudicatario deberá garantizar que los cambios se prueban en entornos controlados antes 
+de su puesta en producción y que su implantación no degrade las funcionalidades existentes ni 
+los niveles de servicio comprometidos. Una vez aplicados, los cambios deberán quedar 
+debidamente registrados, manteniendo la trazabilidad necesaria a efectos de supervisión y 
+auditoría. 
+Los cambios de carácter evolutivo deberán planificarse de forma coordinada con la entidad 
+contratante, asegurando su compatibilidad con la arquitectura existente y con los requisitos de 
+seguridad establecidos en el presente pliego, manteniéndose en todo caso la conformidad del 
+servicio con el ENS durante toda la vigencia del contrato. 
+Se establecerá una bolsa de horas para mantenimientos evolutivos para poder utilizar durante 
+la duración del contrato de 80 horas 
+Esta bolsa de horas se articulará mediante Órdenes de Trabajo que seguirán el siguiente 
+protocolo: 
+• GISA transmitirá la definición del subproyecto. 
+• El adjudicatario proporcionará una estimación del número de horas previstas para su 
+realización. La entrega de esta estimación no podrá superar los 7 días hábiles, pudiendo 
+extenderse, previo acuerdo, por necesidades técnicas. 
+• Esta estimación y las horas de consultoría previas necesarias no supondrán ningún coste 
+para GISA que decidirá la aceptación o no del número de horas propuesto. 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 18 
+
+--- página 18 ---
+ 
+18 
+  
+• En caso de aceptación de la propuesta, las horas adicionales no pactadas ni atribuibles 
+a GISA, serán asumidas por el adjudicatario. Si finalmente los técnicos dedicasen al 
+subproyecto menos horas de las estimadas inicialmente, se ajustará la estimación inicial 
+al número real de horas dedicado. 
+• La recepción de un subproyecto o tarea requerirá la aceptación explícita de la solución 
+desarrollada y probada. Asimismo, una vez implantado y recibido la conformidad del 
+trabajo realizado, comenzará su garantía con un periodo de validez mínimo de un año a 
+partir de su fecha de recepción por parte de GISA. 
+• El abono de las horas así recepcionadas en cada subproyecto o tarea solicitada, se hará 
+una vez recibida la conformidad de este y presentada la factura por parte del 
+adjudicatario. 
+ 
+6.  CONTENIDO MEMORIA TÉCNICA 
+ 
+El licitador deberá presentar una memoria técnica atendiendo al siguiente esquema: 
+• Descripción de la arquitectura Técnica del Sistema 
+• Propuesta de Plan de Seguridad: 
+o Descripción del plan de seguridad 
+o Backup y contingencias 
+o Plan de recuperación 
+o Declaración de ubicación 
+o Plan de hacking ético 
+• Propuesta de Plan de Mantenimiento 
+La misma no será objeto de valoración únicamente de verificación del cumplimiento de los 
+requisitos técnicos.  
+7.  TRANSFERENCIA TECNOLÓGICA 
+ 
+El adjudicatario/s estará obligado a facilitar a las personas designadas por GISA la información y 
+documentación necesaria para disponer de un pleno conocimiento técnico de las circunstancias 
+en que se desarrollarán los trabajos, así como de los eventuales problemas que puedan 
+plantearse y de las tecnologías, métodos y herramientas utilizados para resolverlos. 
+Asimismo, el personal del proyecto podrá realizar cuantas consultas estimen oportunas para el 
+mejor seguimiento y control de los trabajos. También, recibirán cuanta información sea precisa 
+para conocer y comprender el funcionamiento de la aplicación a su entrega y el mejor 
+aprovechamiento de esta. 
+DOCUMENTO FIRMADO ELECTRÓNICAMENTE 
+Cód. Validación: AZEWA9NYJYP7YZSTHZ7ZW4HDE 
+Verificación: https://getafeiniciativas.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 18 

@@ -1,0 +1,401 @@
+
+
+--- página 1 ---
+1
+PLIEGO DE CONDICIONES TÉCNICAS QUE HAN DE REGIR EL CONTRATO PARA EL SERVICIO DE 
+GESTIÓN DE VENTA DE ENTRADAS DEL TEATRO AUDITORIO DE ROQUETAS DE MAR
+Índice 
+1. Objeto del contrato. 
+2. Alcance del proyecto.
+3. Especificaciones técnicas.
+3.1 Requisitos generales.
+3.2 Plataforma tecnológica.
+3.3 Gestión usuarios.
+3.4 Gestión de taquilla.
+3.5 Pago en efectivo.
+3.6 Gestión de reservas y venta por internet. 
+3.7 Gestión de informes y estadísticas.
+3.8 Suministro de material para la explotación del sistema.
+3.9 Otros requerimientos de carácter técnico/funcional.
+3.10 Implantación y puesta en marcha. 
+3.11 Formación, soporte y mantenimiento. 
+3.12 Documentación.
+4. Facultad de inspección y seguimiento del contrato
+5.- Duración del contrato.
+6.- Garantía.
+1.- OBJETO DEL CONTRATO.
+RICARDO ROLDAN INFANTES (1 de 1)
+RESPONSABLE CULTURA
+Fecha de firma: 18/11/2026 13:41:10
+Hash: B503AD41C5E14F72D9394CB62604E71A6D22E69C
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 1/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 2 ---
+2
+El objeto del contrato es la prestación de los servicios de gestión, así como la instalación de los 
+equipos, dispositivos y software necesarios, su mantenimiento y actualización para garantizar el 
+sistema de venta de entradas, tanto en taquilla como por internet, del Teatro-Auditorio de 
+Roquetas de Mar (Almería). Con carácter ocasional, para determinados eventos, el objeto del 
+contrato podrá referirse también a la venta de entradas de espectáculos que se desarrollen en 
+otros espacios públicos, manteniéndose como punto de venta la taquilla del Auditorio y como 
+sistema de venta on-line el que se determine en función del resultado de la presente licitación. 
+2.- ALCANCE DEL PROYECTO.
+El proyecto consistirá en el desarrollo de, al menos, las siguientes actuaciones:
+ Software y licencias de uso para la gestión de ventas de entradas y actualización.
+ Implantación y puesta en marcha.
+ Formación, soporte y mantenimiento.
+ Documentación.
+ Equipamiento técnico (Hardware). Suministro de consumibles.
+Estos puntos se desarrollarán y precisarán con más detalle en el siguiente apartado de 
+especificaciones técnicas.
+No estarán incluidos en el alcance del contrato:
+- La gestión de entradas de aquellos espectáculos negociados y contratados con anterioridad al 
+mismo y cuya venta haya comenzado antes de poner en funcionamiento el nuevo sistema de 
+venta de entradas, así como los grandes espectáculos que tengan plataforma propia de venta 
+de entradas y por contrato atribuyan a la Taquilla del Teatro Auditorio el papel de ser solo un 
+punto más de venta dentro de su plataforma.
+- Los espectáculos de carácter solidario, cuya recaudación vaya destinada a la obra social de 
+alguna ONG u otra institución de carácter social y/o humanitario. En este caso, la institución 
+beneficiaria deberá encargarse de la gestión y venta de las entradas de forma autónoma, 
+quedando dichos procedimientos bajo la exclusiva responsabilidad de la misma.
+- Si tras finalizar el procedimiento de licitación pública hubiera cambio de adjudicatario, la 
+dirección del teatro auditorio tendrá la opción de decidir – durante los tres primeros meses 
+posteriores a la entrada en vigor del contrato- qué espectáculos quedan técnicamente fuera del 
+alcance del mismo, con el objeto de evitar cualquier deficiencia en la prestación del servicio 
+mientras se produce el traspaso del mismo de una empresa a otra.
+3.- ESPECIFICACIONES TÉCNICAS.
+Las condiciones descritas en este apartado constituyen el marco que se considera más adecuado 
+para la consecución de los objetivos del proyecto y, en consecuencia, la correcta prestación del 
+servicio. Sin embargo, si durante la ejecución del contrato el adjudicatario cree conveniente la 
+introducción de variaciones en alguna de ellas, siempre y cuando puedan justificarse en aras a 
+la consecución de un mejor resultado, entendido como un mantenimiento evolutivo, tiene 
+capacidad para hacerlo previo informe motivado y aceptado por el responsable del contrato. En 
+este caso será necesario hacer constar explícitamente aquellas especificaciones que sean 
+cubiertas con soluciones distintas a las requeridas, justificando razonadamente el cambio 
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 2/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 3 ---
+3
+introducido y proporcionando información detallada sobre las ventajas de la utilización de la 
+solución que se propone.
+3.1 Requisitos generales.
+El sistema a implantar debe ser modular y escalable de forma que pueda ser fácilmente 
+evolucionado a las necesidades del servicio. La descripción de módulos o subsistemas realizada 
+en este pliego es una propuesta que, tal y como se describe en la introducción de este apartado, 
+puede ser modificada siempre y cuando todas las funcionalidades descritas queden cubiertas. Se 
+deberá garantizar la seguridad de la información desde el punto de vista de integridad, 
+confidencialidad y disponibilidad y el cumplimiento de la legislación vigente en cada momento 
+durante el plazo de ejecución del contrato relativa a la protección de datos de carácter personal.
+3.2 Plataforma tecnológica.
+La solución servida en este proyecto deberá cumplir las siguientes características:
+1.- La oferta del licitador deberá incluir una descripción de la plataforma de software y hardware 
+para la prestación del servicio de acuerdo con las necesidades que a continuación se indican.
+2.- El acceso a la aplicación se podrá realizar desde accesos tipo LAN y VPN sobre redes ADSL y 
+FIBRA. Los mecanismos de seguridad y eficiencia de la aplicación deberán optimizar y asegurar 
+la comunicación entre clientes y servidores teniendo en cuenta estos tipos de acceso, o en todo 
+caso la arquitectura del software que emplee el licitador, deberá ser cliente servidor, requiriendo 
+la instalación de un cliente ligero o bien conexión directa al servidor mediante navegador web 
+o software equivalente.
+3.- La conexión del software cliente deberá hacerse directamente sobre un servidor Cloud 
+mediante conexión segura, usando la última versión del protocolo de cifrado TLS.
+4.- Los servicios informáticos necesarios en hosting, para la gestión, emisión y venta de entradas 
+por canales interactivos y control de las mismas, ajustándose a las características necesarias para 
+un buen servicio, y donde incluirán todos los dispositivos que el sistema requiera para la gestión 
+y venta (Equipos de impresión, recogida de entradas, etc…), para el control de entradas y acceso 
+a los espacios (pistolas, pda’s, lectores de códigos de barra, etc…) y para efectuar el pago 
+(lectores de tarjetas de crédito).
+5.- El adjudicatario deberá migrar los datos en vigor en el momento de comienzo de su contrato, 
+realizando las modificaciones oportunas en su formato para garantizar la continuidad del 
+servicio, sin que ello, o la puesta en marcha del servicio en producción, implique coste alguno 
+para el Ayuntamiento de Roquetas de Mar.
+El contratista deberá disponer de todas las herramientas de software necesarias para que la 
+migración de datos llegue a buen término, pudiendo realizar el Ayuntamiento de Roquetas de 
+Mar, antes de la puesta en marcha, las pruebas y comprobaciones necesarias para poder 
+certificar la totalidad del traspaso de datos al nuevo sistema.
+Los plazos de ejecución, en caso de realizar la migración, serán los de implantación y puesta en 
+marcha del apartado 3.10, y en todo caso, antes del inicio del periodo de programación 
+correspondiente.
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 3/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 4 ---
+4
+6.- Los equipos de venta al público en la taquilla, licencias de los sistemas operativos, licencias 
+del paquete ofimático Microsoft Office o equivalente, endpoints, impresora por cada uno de los 
+puestos de venta necesarios en las taquillas físicas dispuestas por el Teatro Auditorio de 
+Roquetas, serán proporcionados por el adjudicatario.
+7.- El adjudicatario garantizará que estos equipos no interfieran en cualesquiera otros equipos 
+electrónicos que pudiera instalar el Ayuntamiento de Roquetas de Mar, sin capacidad de venta 
+de entradas, pero de carácter administrativo y/o informático de gestión interna. 
+3.3 Gestión de usuarios.
+Incorporará un modelo de definición de roles con objeto de establecer permisos, los cuales se 
+podrán aplicar a nivel de usuario o de rol. Se debe implementar un control de permisos con una 
+alta granularidad de forma que puedan ser aplicados a nivel de cualquier entidad lógica del 
+sistema. Es necesario poder definir entornos de gestión particulares, mediante la aplicación de 
+permisos, garantizando que sólo se pueda acceder a las funcionalidades asignadas para la 
+prestación de los servicios contratados.
+3.4 Gestión de taquilla.
+- Permitirá realizar todas las operaciones relativas a la venta de entradas (devoluciones en caso 
+de cancelación del espectáculo, gestión de abonos (cartera de clientes que compran un abono 
+de temporada), facturación, impresión de justificantes, etiquetas de grupo, efectuar reservas 
+individualmente o por bloques, venta de reservas en bloque o fraccionado, etc.).
+- El sistema no limitará en número de puestos de venta a instalar.
+- Deberá funcionar de forma autónoma en caso de registrarse un fallo en las comunicaciones 
+que impidan la conectividad con el sistema central.
+- Permitirá controlar el aforo de cada recinto y conocimiento del mismo en tiempo real. Se harán 
+cuantas plantillas de venta sean demandadas en función de la especificidad de cada 
+espectáculo.
+- Permitirá el pago con tarjeta de crédito, mediante datáfono vinculado a una cuenta bancaria 
+del adjudicatario, desde la que se efectuará la oportuna transferencia bruta del taquillaje al 
+promotor del espectáculo, ya sea el Ayuntamiento o un promotor privado, en un plazo máximo 
+de 10 días naturales, facturando las comisiones correspondientes por separado al Ayuntamiento.
+- Se le facilitará, de cualquier modo, número de cuenta corriente donde realizar el ingreso en 
+cada caso.
+- En caso de devolución, mediante cualquier medio de pago, por motivo previamente justificado 
+por el promotor y aceptado por el Ayuntamiento, el licitador estará obligado a la devolución 
+completa del precio de la entrada, incluyendo todos los costes derivados. 
+- En las actividades cuyo promotor es el Ayuntamiento y que tienen fin benéfico o de importe 
+cero para ayuda a entidades sin ánimo de lucro, la comisión por gastos de gestión será de cero 
+euros por entrada, es decir, no existe comisión por tales eventos. 
+- Realizará arqueos con desglose por turno, taquilla o usuario, así como por medios de pago 
+(efectivo, tarjeta, aplazado, transferencia, pago múltiple, etc.). Deberá emitir hoja de taquilla 
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 4/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 5 ---
+5
+general de cada espectáculo, indicando en la misma venta por zona y recaudación total con y 
+sin abonados según indicaciones de la Dirección del Teatro Auditorio de Roquetas de Mar.
+- Anulación de la última venta realizada en caso de error.
+- Renovar abonos y su venta, tanto antes como después de poner el resto de entradas a la venta, 
+reservando los sitios de abono y posibilitando su liberación para la venta individual una vez 
+concluido el plazo de tiempo dispuesto de las butacas que no se hayan cubierto.
+3.5 Pago en efectivo
+Al objeto de cumplir con el artículo 47.1.ñ) del Texto Refundido de la Ley General para la Defensa 
+de los Consumidores y Usuarios (modificado por el Real Decreto-ley 24/2021), el adjudicatario 
+se compromete a instalar una máquina automática de pago en efectivo con moneda de curso 
+legal en España, que deberá cumplir con las siguientes condiciones:
+1.- Tendrá una dotación inicial, a cargo del licitador, a modo de remanente de cambio y 
+funcionamiento inicial de 2.000 € en todos los formatos aceptados que serán: monedas de 10, 
+20, y 50 céntimos de euro.  Monedas de 1 y 2 euros. Billetes de 5, 10 20 y 50 euros.  
+2. Al amparo de la Ley 11/2021 de medidas de prevención y lucha contra el fraude fiscal, se 
+establece un límite máximo de los billetes que se pueden usar, de cuantía igual a 50 euros. 
+3- Estará conectada al sistema de ventas electrónico de tal forma que, en todo caso, los pagos 
+efectuados en efectivo se recogerán en el sistema de entradas general establecido para el Teatro 
+Auditorio de Roquetas en tiempo real al objeto de evitar duplicidades y fallos en las ventas.  
+4.- La instalación, la integración con el sistema de ventas on line, el mantenimiento y la 
+sustitución en su caso corresponderá al licitador. Del mismo modo se compromete, si fuera 
+necesario, a la formación del personal municipal para su uso diario. 
+5.- El Ayuntamiento de Roquetas, designará al funcionario encargado de realizar el conteo y 
+cotejo de caja, de entre los empleados del Área de Recaudación y Tesorería, que actuarán 
+conforme al reglamento de pago en efectivo.  
+6.- El coste para el Ayuntamiento será el mismo que cualquier venta on line. 
+7.- El coste para el comprador será el mismo que cualquier venta on line. 
+8.- A tal fin, el Ayuntamiento elaborará un Reglamento de Pago en efectivo para el Teatro 
+Auditorio de Roquetas, que recogerá todas las casuísticas del servicio. 
+3.6 Gestión de reservas y venta por Internet.
+Esta aplicación se integrará en el portal del Ayuntamiento de Roquetas de Mar 
+(http://www.teatroauditorioroquetas.org) respetando la imagen corporativa del mismo.
+La aplicación permitirá realizar reservas, buscar reservas existentes, cancelar y modificar las 
+mismas, fecha límite para ejecutar la confirmación y el pago, estado de todas sus 
+preinscripciones (pagado, en curso, cancelada, etc.), etc.
+La empresa adjudicataria podrá cobrar a los compradores del servicio de venta online una 
+comisión por gastos de gestión que no podrá superar 1,00 euro, IVA incluido, por cada entrada 
+vendida. Esta cantidad incluirá todos los gastos bancarios y financieros, TPV, cotejos, impuestos 
+y demás costes asociados, que serán asumidos por la empresa, sin que pueda repercutirse ningún 
+cargo adicional al comprador.
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 5/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 6 ---
+6
+En caso de cancelación del espectáculo o de devolución admitida, la empresa reintegrará al 
+comprador el importe íntegro abonado, incluida la comisión de gestión y todos los gastos 
+asociados.
+Al cliquear sobre una butaca concreta podrá obtenerse toda la información disponible sobre ella, 
+el historial de venta y canal por el cual ha sido comprada.
+3.7 Gestión de informes y estadísticas.
+El sistema dispondrá de un módulo de generación de informes y estadísticas. El módulo deberá 
+incorporar un número determinado de informes básicos, aunque permitirá, mediante un 
+generador de consultas, extraer cualquier información de la base de datos. Todos los informes 
+generados podrán exportarse a formatos compatibles con Microsoft Office o equivalente.
+3.8 Suministro de material para la explotación del sistema.
+La empresa adjudicataria deberá suministrar y poner a disposición del contrato los medios 
+materiales suficientes y adecuados para la correcta prestación del servicio, debiendo aportar - 
+como mínimo - los siguientes:
+Todos los equipos y dispositivos permanecerán en propiedad de la empresa adjudicataria 
+durante la vigencia del contrato y una vez finalizado este, debiendo ser retirados por la empresa 
+cuando concluya la prestación. La empresa deberá mantenerlos en perfecto estado de 
+funcionamiento y reparar o sustituir, sin coste adicional para el Ayuntamiento, cualquier 
+elemento averiado durante toda la vigencia del contrato, incluidas sus prórrogas.
+ 3 Equipos de sobremesa, cada uno de los cuales con las siguientes características y 
+prestaciones:
+Procesador: Intel Core i7 11ª generación o superior / Amd Ryzen 7 3.700X o superior, o 
+equivalente.
+Memoria Ram: 16Gb DDR5 o superior.
+Disco Duro: 512 SSD o superior.
+Video: Salidas digitales HDMI y VGA.
+Tarjeta red Gigabit Ethernet (10/100/1000).
+USB´S: al menos 6 puertos USB, incluyendo USB A y USB C.
+Sistema operativo Windows 11 profesional 64 bit OEM o equivalente.
+Paquete ofimático: Microsoft Office o equivalente.
+Los equipos se piden con ese determinado software para hacerlo coincidir con los usados por 
+el Ayuntamiento de Roquetas de Mar. 
+Teclado y ratón.
+ 3 Monitores LED para taquilleros de 24 pulgadas.
+ 3 Monitores LED visor de clientes de 22 pulgadas.
+ 3 Impresora de tickets de recibo.
+ 3 Impresoras de entradas.
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 6/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 7 ---
+7
+ 1 Impresora de informes (Láser monocromo).
+ Con respecto al sistema de validación de entradas, el adjudicatario aportará 6 PDAs 
+Portables Scanner con la última versión de Android de lectura instantánea – o equivalente- 
+, así como el software necesario. 
+ Por último, el suministro de 100.000 tickets térmicos una cara, en formato zig-zag, impresos 
+a 4 + 1 tintas. El adjudicatario deberá presentar al menos 3 propuestas de diseño de los 
+tickets, siguiendo las indicaciones de los responsables municipales.
+3.9 Otros requerimientos de carácter técnico/funcional.
+La empresa adjudicataria deberá suministrar y poner a disposición del contrato las siguientes 
+prestaciones de carácter técnico/funcional: 
+ Contratación y mantenimiento de una línea de fibra óptica para establecer comunicación 
+entre los equipos y la plataforma de ventas.
+ Instalación de una conexión 5G auxiliar que pueda activarse en caso de caída de línea.
+ El licitador debe poseer una plataforma de venta propia.
+ El adjudicatario deberá habilitar la compatibilidad del sistema con el uso de cajeros y kioskos 
+de venta de entradas – susceptibles de ser instalados - para evitar el manejo de efectivo de 
+la taquilla del Auditorio.
+ Puesta a disposición del servicio de 2 datáfonos para implantar el sistema PIN Pad (pago en 
+taquilla con tarjeta bancaria), vinculados a la cuenta bancaria de la que es titular la empresa 
+adjudicataria. De estos datáfonos, al menos uno será inalámbrico.
+ El adjudicatario se obliga a cumplir los términos de la Ley Orgánica 3/2018, de 5 de 
+diciembre, de Protección de Datos Personales y garantía de los derechos digitales. 
+ Llegada la finalización del contrato el licitador entregará copia al Ayuntamiento de Roquetas 
+de Mar de cuanta información haya recabado durante la duración del mismo y eliminará 
+todos sus archivos. 
+3.10 Implantación y puesta en marcha.
+El proceso de implantación se llevará a cabo en el Teatro-Auditorio de Roquetas de Mar, de 
+forma coordinada y atendiendo a las especificaciones del personal técnico del Ayuntamiento.
+Se desarrollarán las siguientes actuaciones:
+· Preparación y realización de las pruebas del sistema, que garanticen su correcto 
+funcionamiento para los distintos escenarios en unas condiciones adecuadas de 
+rendimiento.
+· Instalación y puesta en marcha de todo el equipamiento de taquillas.
+En todo caso, la implantación y puesta en marcha del sistema incluye el material necesario para 
+llevar a cabo las distintas prestaciones, la formación básica del personal, transportes y todos los 
+trabajos auxiliares que resulten necesarios al respecto. 
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 7/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 8 ---
+8
+Para la total implantación y plena puesta en marcha del servicio se establece un plazo máximo 
+de 20 días hábiles desde el siguiente a la formalización del contrato. La reducción máxima 
+puntuable conforme al criterio de adjudicación correspondiente es de quince (15) días hábiles, 
+por lo que el plazo mínimo que podrá ofertarse es de cinco (5) días hábiles.
+Se deberá aportar al respecto, un plan detallado en el que se incluya el tiempo total de ejecución 
+de la instalación, especificado por días hábiles. Se ilustrará en forma de gráfico e incluirá una 
+descripción del proceso de implantación y puesta en marcha del servicio.
+3.11 Formación, soporte y mantenimiento.
+El adjudicatario prestará el servicio de soporte y mantenimiento durante todo el plazo de 
+ejecución del contrato, incluyendo como mínimo:
+· Mantenimiento preventivo y correctivo de todas las aplicaciones.
+· Mantenimiento preventivo y correctivo de todos los equipos y dispositivos puestos a 
+disposición del contrato, incluida su reparación o sustitución sin coste adicional para el 
+Ayuntamiento durante toda la vigencia del contrato y sus prórrogas.
+· Línea de soporte para atender cualquier tipo de duda relativa al sistema.
+· Un plan de formación que debe abarcar todos los aspectos del proyecto, cubriendo las 
+necesidades de los diferentes usuarios relacionados con el sistema.
+3.12 Documentación.
+El material a entregar por la empresa adjudicataria deberá ser aprobado previamente por el 
+responsable del contrato o, en su caso, el director de la dependencia, y constituye una condición 
+necesaria para la aceptación final de dicho material. El adjudicatario facilitará - como mínimo – 
+la siguiente documentación:
+· Manuales de instalación, usuario y administrador.
+· Modelo de datos debidamente documentado. Se entregará el modelo conceptual 
+(entidad/relación), modelo lógico normalizado (diagrama relacional) y el modelo físico 
+optimizado (tablas, disparadores, vistas, etc.)
+· Informe de seguridad del sistema.
+La documentación se entregará en soporte de almacenamiento en los formatos originales con 
+objeto de facilitar su mantenimiento.
+4.- FACULTAD DE INSPECCIÓN Y SEGUIMIENTO DEL CONTRATO
+Además del responsable del contrato, la Dirección del Teatro Auditorio tendrá facultad directa 
+de inspección y seguimiento de las distintas prestaciones incluidas en el mismo para garantizar 
+lo correcta prestación del servicio. La empresa adjudicataria está obligada a la puesta en práctica 
+y cumplimiento de las indicaciones que ambos responsables le comuniquen y, en su caso, a 
+corregir de forma inmediata los errores o alteraciones en la prestación del servicio. 
+La empresa adjudicataria deberá designar a un/a responsable de ejecución y seguimiento del 
+contrato con capacidad y poder suficiente para:
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 8/9
+012. Otros
+FIRMADO
+18/11/2026 13:41
+
+--- página 9 ---
+9
+- Ostentar la representación de la empresa cuando sea necesaria su actuación en los actos 
+derivados del cumplimiento de las obligaciones contraídas para la ejecución de las diferentes 
+prestaciones contratadas.
+- Organizar la prestación del servicio y el adecuado seguimiento del mismo.
+- Realizar las propuestas pertinentes y colaborar con el Ayuntamiento de Roquetas de Mar en la 
+resolución de cuantas incidencias se planteen durante la vigencia del contrato.
+- Deberá tener un teléfono operativo también durante los fines de semana para resolver en el 
+mismo día de la función cualquier incidencia que pudiera producirse.
+5.- DURACIÓN DEL CONTRATO.
+El contrato tendrá 2 años de duración desde la formalización del mismo y será prorrogable por 
+dos anualidades más hasta un máximo de 4 años: los 2 años del contrato inicial más 2 posibles 
+prórrogas anuales, resultando el esquema temporal del contrato el correspondiente a la fórmula 
+“2 + 1 + 1”. En virtud del Artículo 29.2 de la LCSP, “La prórroga se acordará por el órgano de 
+contratación y será obligatoria para el empresario, siempre que su preaviso se produzca al menos 
+con dos meses de antelación a la finalización del plazo de duración del contrato”.
+6.- GARANTÍA.
+Se establece un periodo de garantía de al menos dos años para todos los desarrollos y 
+suministros incluidos en el contrato, a partir de la fecha de recepción definitiva. Los equipos y 
+dispositivos permanecerán en propiedad de la empresa adjudicataria. La garantía no limita la 
+obligación de la empresa de mantener, reparar o sustituir sin coste los equipos y desarrollos 
+durante toda la vigencia del contrato, incluidas sus prórrogas. Se valorará el incremento del 
+periodo de garantía según lo establecido en el apartado de criterios de adjudicación.
+En Roquetas de Mar, a la fecha de la firma electrónica           
+RESPONSABLE DE CULTURA 
+Fdo. Ricardo Roldán Infantes
+Código para validación: WJVGP-GOL19-EV4WG
+Verificación: https://sede.aytoroquetas.org/portal/entidades.do?error=-1&ent_id=1&idioma=1
+Documento generado desde la Plataforma Firmadoc | Página 9/9
+012. Otros
+FIRMADO
+18/11/2026 13:41

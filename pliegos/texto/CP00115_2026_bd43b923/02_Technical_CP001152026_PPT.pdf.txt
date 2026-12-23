@@ -1,0 +1,1518 @@
+
+
+--- página 1 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo I - Pliego de Prescripciones Técnicas 
+ 
+Contratación del Servicio de desarrollo e implantación de solución 
+de Notas Médicas con IA para ASEPEYO, Mutua Colaboradora con 
+la Seguridad Social nº151. 
+ 
+ 
+Expte.: CP00115/2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 1 de 26 
+ 
+
+
+--- página 2 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+ 
+ 
+ÍNDICE 
+ 
+OBJETO DEL PLIEGO 3 
+1.-  DURACIÓN DEL CONTRATO 3 
+2.-  ALCANCE DEL CONTRATO 3 
+2.1.-  Prueba de Concepto (PoC) 4 
+2.2.-  Fases de Implantación 5 
+3.-  ESPECIFICACIONES FUNCIONALES 5 
+3.1.-  Prestaciones de la Inteligencia Artificial 5 
+3.2.-  Capacidades Multilingües y Gestión 5 
+4.-  ARQUITECTURA E INTEGRACIÓN 5 
+4.1.-  Situación del HIS 6 
+4.2.-  Alternativas de integración con el HIS 6 
+4.3.-  Requerimientos funcionales comunes a todas las alternativas 7 
+4.4.-  Requerimientos técnicos comunes 7 
+4.5.-  Integración con el HIS de Asepeyo 10 
+4.6.-  Modalidad a desplegar durante la PoC 10 
+5.-  INFRAESTRUCTURA 11 
+5.1.-  Modelo de despliegue y ubicación 11 
+5.2.-  Entornos exigidos 11 
+5.3.-  Capacidad y escalabilidad 11 
+5.4.-  Almacenamiento y retención de la información 12 
+5.5.-  Monitorización y observabilidad 12 
+5.6.-  Integración con la infraestructura corporativa de ASEPEYO 13 
+5.7.-  Matriz de responsabilidades 13 
+6.-  SEGURIDAD Y PROTECCIÓN DE DATOS 14 
+6.1.-  Ubicación, soberanía del dato. 14 
+6.2.-  Cumplimiento normativo y certificaciones 14 
+6.3.-  Medidas técnicas y organizativas de ciberseguridad 15 
+7.-  CUMPLIMIENTO Y ÉTICA IA 15 
+7.1.-  Gobierno de la inteligencia artificial y ética 15 
+7.2.-  Privacidad y protección de datos en IA 16 
+7.3.-  Cláusula de indemnidad por IA 16 
+8.-  GESTIÓN DE LOS SERVICIOS 17 
+8.1.-  Relación ASEPEYO-Adjudicatario. 17 
+8.2.-  Atención técnica al usuario 18 
+8.3.-  Seguimiento y control del proyecto 18 
+8.4.-  Comités de gestión 18 
+8.5.-  Equipo trabajo asignado al proyecto 20 
+9.-  NIVELES DE SERVICIO (SLAs) 21 
+9.1.-  Disponibilidad del servicio 21 
+9.2.-  Indicadores de calidad 21 
+9.3.-  Incidencias 22 
+10.-  DEVOLUCIÓN DEL SERVICIO 24 
+10.1.-  Portabilidad de los datos 25 
+10.2.-  Garantías de borrado de los datos una vez extinguido el contrato 25 
+11.-  CONDICIONES DE PAGO Y FACTURACIÓN 25 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 2 de 26 
+ 
+
+
+--- página 3 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+OBJETO DEL PLIEGO 
+ 
+El objeto del presente pliego es regular las prescripciones técnicas que regirán en la contratación 
+del “desarrollo e implantación de una solución para la transcripción de notas clínicas con IA de 
+ASEPEYO”, Mutua Colaboradora con la Seguridad Social nº151. 
+ 
+La solución debe ayudar a los médicos de ASEPEYO a redactar sus notas clínicas de forma 
+automática. El sistema escuchará la consulta, transcribirá la conversación y organizará los datos 
+importantes en el historial del paciente. 
+ 
+El contrato comprenderá, como mínimo, las siguientes prestaciones: 
+ 
+● Conexión, pruebas de funcionamiento y puesta en marcha del servicio según especificaciones. 
+● Formación de uso y manejo dirigida al personal sanitario de ASEPEYO. 
+● Servicio de asistencia técnica y mantenimiento durante la ejecución del contrato, en los 
+términos establecidos en el presente Pliego. 
+● Esta herramienta es un asistente administrativo. Su función es escribir y organizar texto, no 
+diagnosticar enfermedades ni decidir tratamientos. Por ello, según la normativa vigente 
+(AEMPS), no se considera un producto sanitario, sino una herramienta de apoyo documental. 
+ 
+ 
+1.-  DURACIÓN DEL CONTRATO 
+ 
+La duración del contrato será de 12 meses, con posibilidad de prorrogar por periodos de 12 meses, 
+hasta completar un máximo de 3 anualidades más (1+1+1), en las condiciones descritas en el 
+Pliego de Cláusulas Administrativas Particulares. 
+ 
+El contrato se estructura en las siguientes fases: 
+●  FASE 1 — Integración y Prueba de Concepto (Año 1, 12 meses): comprende los 
+trabajos de integración de la solución con el HIS de ASEPEYO (Chamán) y la ejecución de 
+la Prueba de Concepto (PoC) en los términos descritos en el apartado 2.1 del presente 
+pliego. La integración técnica con el HIS deberá quedar completada en un plazo máximo 
+de seis (6) meses desde la firma del contrato, constituyendo este hito un requisito previo e 
+indispensable para el inicio de la Prueba de Concepto. Al término de esta fase, el 
+adjudicatario presentará el Informe de Finalización de la Integración descrito en el 
+apartado 4.5. 
+●  FASE 2 — Despliegue progresivo (Años 2, 3 y 4 — hasta 3 prórrogas de 12 meses 
+cada una): comprende el despliegue escalonado de la solución al conjunto de centros 
+asistenciales de ASEPEYO, conforme a las prioridades definidas en el apartado 2.2. El 
+inicio de esta fase está condicionado a la superación satisfactoria de la FASE 1 y a la 
+aprobación por ASEPEYO del Informe de Finalización de la Integración.  
+ 
+2.-  ALCANCE DEL CONTRATO 
+ 
+● Integración en la Historia Clínica (Chamán): El adjudicatario deberá integrar la solución en 
+la interfaz de la Historia Clínica Electrónica de ASEPEYO. Se requiere un acceso directo que 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 3 de 26 
+ 
+
+
+--- página 4 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+permita el volcado inmediato de la información estructurada en los campos correspondientes 
+de la aplicación "Chamán". 
+ 
+● Principio de Supervisión Humana: El sistema actuará como un generador de borradores. La 
+responsabilidad final del contenido clínico recae exclusivamente en el profesional sanitario, 
+quien deberá validar, editar y firmar la nota clínica antes de su registro definitivo. 
+ 
+● Propiedad de la Información: La titularidad de todos los audios, transcripciones y datos 
+generados corresponde exclusivamente a ASEPEYO. El adjudicatario no podrá utilizar dicha 
+información para el entrenamiento de modelos externos ni para finalidades distintas a las del 
+contrato. 
+ 
+2.1.-  Prueba de Concepto (PoC) 
+Con carácter previo al despliegue completo de la solución, el adjudicatario deberá ejecutar una 
+Prueba de Concepto (PoC) con una duración máxima de dos (2) meses naturales, cuya finalidad 
+es validar el mecanismo de integración con el HIS de Asepeyo y, en un entorno asistencial real de 
+ASEPEYO, que la solución propuesta cumple los requisitos funcionales, técnicos y de calidad 
+establecidos en el presente pliego y resulta idónea para su implantación definitiva. 
+Durante la ejecución de la PoC: 
+• Se celebrarán reuniones de seguimiento semanales entre el Responsable de Proyecto 
+designado por ASEPEYO y el Responsable de Servicio del adjudicatario, en las que se 
+determinará el mecanismo de integración y se evaluará el grado de consecución de los 
+indicadores de calidad definidos en el apartado 9.2 (Niveles de Servicio) del presente 
+pliego. 
+• Con carácter previo a cada reunión, con dos días previos a la reunión,  el adjudicatario 
+deberá aportar: (i) informe de métricas cuantificables sobre los indicadores de calidad 
+obtenidos en el periodo, (ii) informe de incidencias detectadas con indicación de su impacto 
+y de las acciones correctivas adoptadas o previstas, y (iii) acta de la reunión anterior con los 
+acuerdos alcanzados. 
+• ASEPEYO podrá ampliar o reducir el alcance de la PoC (número de facultativos, tipología 
+de consultas o centros participantes) en función de los resultados intermedios observados. 
+Resultado de la PoC y continuidad del contrato: La superación satisfactoria de la PoC, verificada 
+mediante el cumplimiento de los umbrales mínimos establecidos para los indicadores de calidad, 
+será condición necesaria para la ejecución de las fases sucesivas de despliegue. En caso de no 
+alcanzarse dichos umbrales, ASEPEYO se reserva el derecho de: (a) resolver el contrato sin coste 
+adicional ni derecho a indemnización por parte del adjudicatario, o (b) requerir la adopción de 
+medidas correctoras y la ejecución de una nueva PoC, en un plazo razonable, antes de autorizar el 
+despliegue completo de la solución. Lo anterior no será de aplicación cuando el incumplimiento de 
+los umbrales sea consecuencia directa y acreditada de causas ajenas al control del adjudicatario, en 
+particular restricciones técnicas sobrevenidas o cambios en los sistemas informáticos de ASEPEYO 
+o de los proveedores del HIS. En tal caso, se concederá un plazo adicional de hasta cuatro (4) 
+meses, adicional al periodo inicial de dos (2) meses de la PoC, para la ejecución de una nueva PoC. 
+Dicho plazo adicional no extenderá la duración de la FASE 1 más allá de los doce (12) meses 
+previstos en el apartado 1, salvo acuerdo expreso entre las partes. 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 4 de 26 
+ 
+
+
+--- página 5 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+2.2.-  Fases de Implantación 
+El despliegue de la solución se ejecutará de manera escalonada: 
+1. Prioridad 1 (Fase Piloto): Primeras visitas y sucesivas de Contingencias Comunes (CC) y 
+Accidentes de Trabajo/Trauma (CP). 
+ 
+2. Prioridad 2: Valoraciones iniciales de Enfermería y Fisioterapia. 
+ 
+3. Prioridad 3: Cuidados de enfermería, hojas de valoración y cuidado de heridas. 
+ 
+4. Prioridad 4: Gestión asistencial, derivaciones SPS y valoraciones de coordinadores 
+médicos. 
+ 
+ 
+3.-  ESPECIFICACIONES FUNCIONALES 
+ 
+La solución deberá cumplir con altos estándares de precisión y capacidad de procesamiento 
+lingüístico. 
+ 
+3.1.-  Prestaciones de la Inteligencia Artificial 
+ 
+● Fidelidad de Transcripción y Control de Errores: Se exigirá un alto índice de precisión en 
+terminología médica. Como medida de seguridad, el sistema deberá identificar y resaltar 
+visualmente aquellos fragmentos de texto donde el nivel de confianza de la IA sea bajo, 
+alertando al profesional para su revisión prioritaria. 
+ 
+● Diarización de Locutores: Capacidad técnica para distinguir y separar automáticamente 
+las voces del facultativo y del paciente durante la consulta. 
+ 
+● Estructuración de Contenidos: Transformación de la conversación natural en bloques de 
+información estructurada (Anamnesis, Exploración física, Plan diagnóstico, etc.) basados en 
+las plantillas de ASEPEYO. 
+ 
+3.2.-  Capacidades Multilingües y Gestión 
+ 
+● Soporte Plurilingüe Integral: El sistema debe reconocer y procesar con fluidez el 
+castellano, catalán, gallego y euskera, así como sus principales variantes dialectales. 
+ 
+● Autonomía de Administración: Se valorará incluir un panel de gestión para que 
+ASEPEYO pueda, de forma autónoma, actualizar diccionarios médicos, incorporar 
+terminología específica de la Mutua y configurar nuevas plantillas de transcripción. 
+ 
+ 
+ 
+ 
+ 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 5 de 26 
+ 
+
+
+--- página 6 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+4.-  ARQUITECTURA E INTEGRACIÓN 
+ 
+4.1.-  Situación del HIS 
+El HIS de ASEPEYO es una aplicación de escritorio (desktop). Esta característica condiciona las 
+posibles vías de integración de la solución de transcripción con IA, ya que determinados modelos de 
+integración habituales en entornos web no resultan directamente aplicables. 
+4.2.-  Alternativas de integración con el HIS 
+Toda integración entre el HIS y la solución de transcripción con IA se compone, conceptualmente, 
+de dos fases diferenciadas: 
+• Fase de captura: grabación del audio, gestión de los permisos y dispositivos del micrófono, 
+encoding del audio y envío al servicio de transcripción. 
+• Fase de retorno: obtención del resultado procesado (transcripción estructurada) y volcado 
+en los campos correspondientes de los formularios del HIS. 
+El adjudicatario deberá contemplar y describir en su oferta su capacidad para soportar las siguientes 
+alternativas de integración, indicando para cada una las ventajas, limitaciones técnicas, requisitos 
+de infraestructura y esfuerzo de desarrollo necesario por parte de ASEPEYO y del equipo 
+responsable del mantenimiento evolutivo del HIS, así como qué parte de cada fase (captura / 
+retorno) asume el adjudicatario y qué parte corresponde desarrollar a ASEPEYO: 
+A. Integración vía API.  
+En esta modalidad, ASEPEYO desarrolla la interfaz visual, el control de dispositivos de captura, el 
+encoding del audio y las llamadas a la API del proveedor para subir el fichero y obtener el 
+identificador de sesión. La obtención del resultado podrá realizarse: 
+• Mediante polling periódico sobre la API del proveedor hasta disponer de la transcripción. 
+• Mediante callback del proveedor, lo que implica exponer un endpoint público vinculado a la 
+aplicación de grabación. 
+El licitador deberá aportar, como mínimo: documentación completa de la API (endpoints, 
+autenticación, esquemas de petición y respuesta), SDK o librerías cliente, entornos de pruebas 
+(sandbox) y soporte técnico al equipo de desarrollo durante la integración. 
+B. Integración vía iFrame.  
+El proveedor aporta el código de una página web (iframe) que ASEPEYO podrá alojar en su propia 
+infraestructura y embeber en una ventana específica del HIS. Dicho iframe deberá encargarse de: 
+• Gestionar los dispositivos de captura de audio del puesto del facultativo. 
+• Controlar el flujo de grabación (iniciar, pausar, reanudar, detener, reiniciar). 
+• Enviar la voz al servicio de transcripción en streaming, con objeto de minimizar el tiempo 
+de retorno. 
+• Generar un fichero JSON estructurado con los metadatos extraídos de la consulta, 
+conforme al mapeo de campos de los formularios del HIS que ASEPEYO facilite al 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 6 de 26 
+ 
+
+
+--- página 7 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+adjudicatario. Dicho fichero podrá entregarse mediante uno de los siguientes mecanismos, a 
+elección de ASEPEYO: 
+– Envío mediante HTTPS POST a un endpoint REST expuesto por HIS/
+ASEPEYO. Este patrón evita la existencia de ficheros intermedios en el puesto del 
+facultativo y permite que el propio HIS distribuya la información a las entidades 
+clínicas correspondientes (fichas, diagnósticos, alergias, prescripciones, etc.). 
+– Descarga desde el iframe a una ubicación local predefinida del puesto del 
+facultativo y que el HIS lo vaya a buscar con medios propios. 
+Esta modalidad presenta, entre sus características, las siguientes: (i) desacopla el desarrollo de la 
+captura de audio del equipo responsable del mantenimiento evolutivo del HIS, (ii) permite que la 
+lógica interna del HIS se limite a la lectura del fichero JSON resultante cuando el facultativo abre el 
+formulario del paciente correspondiente (diagnóstico, antecedentes, u otros módulos), y (iii) facilita 
+eventuales sustituciones de proveedor sin modificaciones sustanciales en el HIS, ya que bastaría 
+con reemplazar el iframe suministrado por el nuevo adjudicatario. 
+Por motivos de seguridad, ASEPEYO podrá requerir al adjudicatario la entrega del código fuente 
+del iframe para su alojamiento en infraestructura propia de la Mutua. 
+4.3.-  Requerimientos funcionales comunes a todas las alternativas 
+Con independencia de la modalidad de integración que finalmente se despliegue, el adjudicatario 
+deberá garantizar: 
+• Que el formato de salida (fichero JSON o equivalente) se ajuste al mapeo de campos de 
+los formularios del HIS que ASEPEYO facilitará al adjudicatario al inicio del proyecto 
+(diagnóstico, antecedentes, exploración física, plan diagnóstico-terapéutico, etc.). 
+• Capacidad de transcripción con envío de audio en streaming y procesamiento en tiempo 
+real del audio durante la locución, con objeto de garantizar el cumplimiento del indicador de 
+tiempo de retorno definido en el apartado 9.2.  
+Este requisito es obligatorio con independencia de la modalidad de integración elegida: en 
+la modalidad iFrame (apartado 4.2.B), el streaming es gestionado íntegramente por el 
+componente del adjudicatario; en la modalidad API (apartado 4.2.A), el licitador deberá 
+describir en su oferta el mecanismo técnico de streaming que propone (p. ej. WebSocket, 
+HTTP/2 streaming, gRPC u otro). 
+• Que la modalidad elegida permita incorporar el resultado de la transcripción en varios 
+módulos o formularios del HIS (por ejemplo: diagnóstico, antecedentes, exploración), de 
+modo que el facultativo pueda optar por su incorporación al abrir cada formulario sobre el 
+paciente cuya consulta se ha transcrito. 
+• Cumplimiento íntegro de los requisitos de seguridad, protección de datos e infraestructura 
+recogidos en los apartados 6, 7 y 8 del presente pliego (entre otros: ubicación de servidores 
+en EEE, cifrado en tránsito TLS 1.2/1.3, IP Whitelisting, ausencia de almacenamiento 
+permanente de audio). 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 7 de 26 
+ 
+
+
+--- página 8 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+4.4.-  Requerimientos técnicos comunes 
+Con independencia de la modalidad de integración definidas en el punto 4.2, la solución deberá 
+cumplir los siguientes requisitos técnicos: 
+A. Autenticación y autorización 
+• La autenticación frente al servicio de transcripción deberá basarse en el estándar OAuth 2.1 
+(o superior), soportando como mínimo los siguientes tipos de concesión (grant types): 
+– Client Credentials, para autenticación servidor-a-servidor entre los sistemas de 
+ASEPEYO y el servicio de transcripción. 
+– Authorization Code con PKCE (Proof Key for Code Exchange), para escenarios 
+en los que la autenticación se realiza en el contexto del usuario final (facultativo). 
+• El adjudicatario emitirá a ASEPEYO, como mínimo, un par client_id / client_secret por cada 
+entorno (preproducción y producción), con capacidad de rotación periódica. 
+• Los tokens de acceso deberán tener una caducidad limitada y soportar mecanismos de 
+refresco y revocación. 
+B. Modos de procesamiento 
+La solución deberá soportar los siguientes modos de procesamiento, ambos de carácter 
+obligatorio: 
+• Procesamiento en streaming: la solución deberá soportar el envío de audio en tiempo real 
+al motor de transcripción y la devolución progresiva del resultado durante la locución, de 
+forma que la transcripción estructurada quede disponible en el HIS en el plazo establecido 
+en el apartado 9.2.  
+• Procesamiento asíncrono: para casos de uso donde el streaming no sea técnicamente 
+viable, la solución deberá soportar procesamiento asíncrono del audio, con los siguientes 
+mecanismos de obtención del resultado que el adjudicatario deberá soportar: 
+– Polling periódico contra un endpoint de consulta de estado y resultado, 
+identificando cada sesión mediante un identificador único. 
+– Callback servidor-a-servidor (webhook) hacia un endpoint expuesto por 
+ASEPEYO, con firma/autenticación del mensaje para verificar su origen y 
+mecanismos de reintento en caso de indisponibilidad del endpoint receptor. 
+– POST desde el componente cliente (iframe o extensión) al endpoint REST 
+expuesto por HIS/ASEPEYO. Esta modalidad, aplicable cuando la integración se 
+realiza mediante iFrame, permite que el propio componente cliente entregue 
+directamente el resultado estructurado al sistema de Historia Clínica sin necesidad 
+de exponer endpoints públicos adicionales. 
+C. Formatos de audio 
+• El servicio deberá admitir los formatos de audio estándar MP3 y WebM.  
+D. Endpoints mínimos de la API 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 8 de 26 
+ 
+
+
+--- página 9 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Cuando la integración requiera el uso de la API del adjudicatario, ésta deberá exponer los siguientes 
+endpoints documentados: 
+• Subida de audio (tanto en modalidad asíncrona como streaming), con generación de un 
+identificador único de sesión / resultado (resultid o equivalente). 
+• Consulta del estado de procesamiento de una sesión determinada. 
+• Recuperación del resultado estructurado asociado a un identificador de sesión. 
+• Endpoints de autenticación (generación, refresco y revocación de tokens). 
+E. Identificador único y trazabilidad 
+• Cada consulta procesada deberá llevar asociado un identificador único e inmutable 
+(generado por el servicio), que permita: (i) la trazabilidad extremo a extremo, (ii) la 
+correlación con el registro en el HIS, y (iii) la gestión de incidencias y soporte técnico. 
+F. Estructura del resultado 
+• El resultado entregado por el servicio deberá proporcionarse en formato estructurado (JSON 
+u equivalente) e incluir, como mínimo, los apartados habituales de la documentación clínica 
+de una consulta: motivo de consulta, historia de la enfermedad actual, antecedentes, 
+alergias, exploración física, procedimientos realizados, juicio diagnóstico, plan 
+diagnóstico-terapéutico y prescripciones farmacológicas, adaptados al mapeo de campos 
+del HIS que ASEPEYO facilitará al adjudicatario. 
+• La estructura de salida deberá ser parametrizable por ASEPEYO para adaptarse a 
+distintas tipologías de consulta (primera visita, visita sucesiva, interconsulta, enfermería, 
+fisioterapia, etc.). 
+G. Documentación técnica 
+• El adjudicatario deberá aportar, en castellano, documentación técnica completa y mantenida 
+de la API y de los mecanismos de integración, incluyendo: guías de inicio rápido, referencia 
+de endpoints con ejemplos de petición y respuesta, especificación OpenAPI (o equivalente), 
+guías de autenticación, códigos de error y buenas prácticas. Dicha documentación deberá 
+estar accesible al equipo técnico de ASEPEYO durante toda la vigencia del contrato. 
+H. Invocación desde el HIS con contexto clínico 
+• La solución deberá poder ser invocada desde el HIS (por ejemplo, desde el formulario de 
+mantenimiento de actuaciones) mediante una URL parametrizable que incorpore, como 
+mínimo, un identificador opaco de la actuación o consulta clínica generado por el HIS 
+(encounter_id o equivalente), y opcionalmente identificadores de paciente y de facultativo. 
+• Dicho identificador deberá viajar sin modificaciones durante todo el ciclo (captura → 
+procesamiento → resultado), formando parte del JSON devuelto, con objeto de permitir la 
+asociación inequívoca entre transcripción y consulta clínica en el HIS sin recurrir a 
+mecanismos ambiguos (coincidencia temporal, búsqueda por nombre de paciente, etc.). 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 9 de 26 
+ 
+
+
+--- página 10 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+• La solución no tratará estos identificadores como datos de carácter clínico (serán opacos 
+desde su perspectiva), y su uso se limitará a garantizar la correcta correlación del resultado 
+con la actuación origen. 
+I. Compatibilidad de navegadores y políticas de seguridad web 
+Para las modalidades de integración que impliquen componentes web (iFrame o extensión de 
+navegador): 
+• Compatibilidad con navegadores: en la modalidad iFrame, el componente deberá ser 
+compatible con las versiones vigentes de Google Chrome. 
+• Políticas de seguridad web: el componente web que el adjudicatario provea a Asepeyo, 
+deberá cumplir con las políticas de seguridad del navegador y del contenedor HTML del 
+HIS, incluyendo (sin limitación): 
+– Configuración correcta de CORS (Cross-Origin Resource Sharing) para permitir su 
+incrustación en los dominios internos de ASEPEYO que se acuerden. 
+– Compatibilidad con Content-Security-Policy (CSP) y cabeceras X-Frame-Options / 
+frame-ancestors para permitir su embebido desde los orígenes autorizados por 
+ASEPEYO, sin cargar recursos externos que vulneren la política corporativa. 
+– Ausencia de errores de sintaxis JavaScript o CSS que impidan la correcta 
+visualización del componente en el visor HTML del HIS. 
+• Responsabilidad del adjudicatario: será responsabilidad del adjudicatario suministrar un 
+componente web técnicamente robusto y compatible con el entorno del HIS. El adjudicatario 
+colaborará con ASEPEYO y con el equipo responsable del mantenimiento evolutivo del HIS 
+durante la fase de integración para resolver cualquier incompatibilidad técnica (CORS, CSP, 
+errores JavaScript/CSS, bloqueos de seguridad) que pudiera aparecer. 
+4.5.-  Integración con el HIS de Asepeyo 
+Se establece un plazo máximo de seis (6) meses para la finalización de los trabajos de integración 
+técnica. La superación de este plazo sin que la integración sea plenamente funcional se considerará 
+un incumplimiento contractual, facultando a ASEPEYO para la resolución del contrato, conforme a lo 
+establecido en el apartado 1 del presente pliego. Este plazo y sus consecuencias contractuales 
+deben interpretarse de forma conjunta con el hito de integración recogido en dicho apartado. 
+Las pruebas funcionales se iniciarán tras la finalización de los trabajos de integración con los 
+sistemas de ASEPEYO (fundamentalmente, la integración con el HIS conforme a una de las 
+alternativas descritas en el apartado 4.2 del presente pliego), se ejecutará sobre un grupo acotado 
+de profesionales sanitarios y centros asistenciales designados por ASEPEYO y no podrán superar 
+el tiempo establecido para la FASE 1 en el punto 1 (Duración del Contrato) del presente pliego (12 
+meses). Tras la fase de integración, el adjudicatario deberá remitir a ASEPEYO un informe detallado 
+de finalización con toda la información relevante. Dicho informe deberá estar validado por 
+ASEPEYO, para que dicho informe tenga validez en cuanto al inicio de la prueba de concepto y su 
+facturación. 
+Específicamente durante la fase de integración (con el límite de 6 meses indicado), se realizarán 
+reuniones de seguimiento quincenales obligatorias para coordinar los avances técnicos entre los 
+equipos del adjudicatario y de ASEPEYO. Una vez superada la fase de integración e iniciada la 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 10 de 26 
+ 
+
+
+--- página 11 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Prueba de Concepto, estas reuniones quincenales serán sustituidas por las reuniones semanales 
+previstas en el apartado 2.1. Ambas periodicidades son secuenciales y no se solapan. 
+4.6.-  Modalidad a desplegar durante la PoC 
+El licitador propondrá en su oferta la modalidad de integración que considere más adecuada de 
+entre las alternativas descritas en el apartado 4.2, y la desplegará durante la Prueba de Concepto 
+definida en el apartado 2.1. La modalidad seleccionada deberá validarse y acordarse conjuntamente 
+con ASEPEYO y con el equipo responsable del mantenimiento evolutivo del HIS durante la fase 
+inicial del proyecto, con anterioridad al inicio de los trabajos de integración. 
+ 
+ 
+5.-  INFRAESTRUCTURA 
+La solución de transcripción clínica con IA deberá desplegarse conforme a los parámetros de 
+infraestructura que se detallan en este apartado.  
+5.1.-  Modelo de despliegue y ubicación 
+• La solución se prestará bajo el modelo SaaS (Software as a Service), en infraestructura 
+cloud del adjudicatario o del proveedor cloud subcontratado. 
+• Tanto los servidores como los servicios asociados deberán estar ubicados exclusivamente 
+dentro del EEE, conforme al apartado 6.1 del presente pliego. 
+• Las transferencias internacionales de datos están prohibidas sin el consentimiento previo y 
+expreso de ASEPEYO. 
+5.2.-  Entornos exigidos 
+El adjudicatario deberá proporcionar, como mínimo, los siguientes entornos independientes durante 
+toda la vigencia del contrato: 
+• Entorno de Producción (PRO): destinado al uso clínico real. Tratará datos reales de 
+pacientes bajo las condiciones de seguridad, privacidad y retención recogidas en el 
+apartado 7.2. 
+• Entorno de Preproducción (PRE): réplica funcional del entorno de producción. Se utilizará 
+para validación de cambios, pruebas de regresión antes de puesta en PRO, y formación del 
+personal sanitario. No se tratarán datos reales de pacientes en PRE; se emplearán datos 
+ficticios o anonimizados conforme al apartado 7.2. 
+• El adjudicatario facilitará credenciales, endpoints y documentación específica para cada uno 
+de los dos entornos. 
+• Las actualizaciones se promocionarán siempre en el orden PRE → PRO, con notificación 
+previa a ASEPEYO. 
+5.3.-  Capacidad y escalabilidad 
+La infraestructura deberá dimensionarse para absorber, como mínimo, los siguientes volúmenes 
+operativos estimados: 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 11 de 26 
+ 
+
+
+--- página 12 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Parámetro Valor orientativo 
+Número de centros asistenciales 170 
+Volumen diario de consultas transcritas (en régimen pleno) 2.300 
+Duración media de una consulta Entre 5 y 15 minutos 
+Duración máxima admitida por consulta Al menos 30 minutos 
+Requisitos adicionales: 
+• Escalado elástico automático para absorber picos operativos (franjas de mañana y tarde, 
+cambios de agenda) sin degradación de los SLAs. 
+• El adjudicatario aportará a ASEPEYO, con periodicidad mensual, un informe de consumo y 
+tendencia que permita anticipar necesidades de redimensionamiento. 
+• En caso de superarse de forma sostenida el 80% de la capacidad contratada, el 
+adjudicatario notificará a ASEPEYO y propondrá un plan de escalado sin impacto en el 
+servicio. 
+5.4.-  Almacenamiento y retención de la información 
+• Cifrado en tránsito: conforme al apartado 6.3 (TLS 1.2 o 1.3). 
+• Retención de logs técnicos: mínimo 12 meses. Los logs no contendrán contenido clínico 
+(política de “cero retención del contenido clínico” recogida en el apartado 7.2). 
+• Borrado seguro a la finalización del contrato: conforme al plan de devolución del servicio 
+y con certificación de destrucción, incluyendo subcontratistas. 
+• Continuidad de servicio y objetivos de recuperación: El adjudicatario garantizará, como 
+mínimo, los siguientes objetivos para el servicio en producción: 
+– RTO (Recovery Time Objective): ≤ 4 horas 
+– RPO (Recovery Point Objective): ≤ 1 hora, aplicado a configuraciones, 
+parametrizaciones y datos no transitorios del servicio. No aplica a las locuciones 
+(audios), sujetas a destrucción inmediata conforme al apartado 7.2. 
+Estos objetivos constituyen mínimos exigibles. Su afinamiento operativo, los procedimientos de 
+recuperación y las pruebas periódicas de continuidad se recogerán en el Plan de Continuidad de 
+Negocio acordado entre las partes durante la fase inicial del proyecto. 
+5.5.-  Monitorización y observabilidad 
+• El adjudicatario pondrá a disposición de ASEPEYO un cuadro de mandos (dashboard) en 
+tiempo real que visualice, como mínimo: 
+– Estado operativo del servicio (disponibilidad, latencia, tasa de error). 
+– Indicadores de calidad recogidos en el apartado 9.2 (tiempo de retorno, calidad de 
+la captación, calidad de la transcripción), con filtros por centro, facultativo, 
+especialidad y periodo. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 12 de 26 
+ 
+
+
+--- página 13 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+– Volumen de consumo (consultas procesadas, minutos de audio, consultas en cola). 
+• Alertas proactivas al equipo técnico de ASEPEYO ante incidencias (caídas, degradación 
+de latencia superior al umbral acordado, fallos de integración con el HIS). 
+• Informes mensuales automatizados en formato electrónico (PDF + CSV/XLSX) con 
+cumplimiento de SLAs, incidencias, indicadores de calidad y consumo. 
+5.6.-  Integración con la infraestructura corporativa de ASEPEYO 
+A. Conectividad de red 
+• Los requisitos de comunicaciones seguras, cifrado en tránsito y restricción por IP (IP 
+Whitelisting) están definidos en el apartado 6.3 del presente pliego, siendo de aplicación 
+íntegra en este contexto. 
+B. Gestión de identidades (SSO) 
+• La solución podrá soportar, con carácter opcional y valorable, la integración de la consola de 
+administración con el proveedor de identidad corporativo de ASEPEYO mediante protocolos 
+estándar (SAML 2.0 / OAuth). Esta capacidad será objeto de puntuación adicional conforme 
+a los criterios de adjudicación establecidos en el Pliego de Cláusulas Administrativas 
+Particulares (PCA). Con independencia de lo anterior, el acceso a la consola requerirá en 
+todo caso autenticación multifactor (MFA) conforme al apartado 6.3 
+• La autenticación técnica (servicio-a-servicio) se realizará mediante OAuth 2.1 conforme al 
+apartado 4.4.A. 
+C. Integración con el HIS 
+• Conforme a los apartados 4.2, en la modalidad que se acuerde con ASEPEYO. 
+D. Integración con sistemas de observabilidad 
+• Exportación de métricas operativas en formato estándar (por ejemplo, endpoints 
+compatibles con Prometheus / OpenTelemetry) si ASEPEYO lo requiere durante la 
+integración. 
+E. Puesto del facultativo 
+• Sistema operativo y navegador: el componente cliente (iframe u otros, cuando aplique) 
+deberá ser compatible con la configuración estándar del puesto clínico de ASEPEYO, 
+conforme a los requisitos de compatibilidad del apartado 4.4. 
+5.7.-  Matriz de responsabilidades 
+A efectos orientativos, la siguiente matriz resume el reparto de responsabilidades entre las 
+partes. Las responsabilidades finales se detallarán en el plan de proyecto acordado en la fase 
+inicial: 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 13 de 26 
+ 
+
+
+--- página 14 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Componente / responsabilidad Adjudicatario ASEPEYO 
+Infraestructura cloud (servidores, red, 
+almacenamiento) 
+Responsable — 
+Servicio de transcripción (ASR + estructuración IA) Responsable — 
+Entornos PRO, PRE Responsable Valida 
+ 
+Componente cliente (iframe, SDK, extensión) 
+Responsable del desarrollo 
+y mantenimiento 
+Aloja en infraestructura 
+propia si aplica (4.2.B), 
+valida 
+Endpoint REST de recepción en el HIS — Responsable 
+Integración componente cliente ↔ HIS Colabora Responsable 
+Red y conectividad corporativa (Internet, IP whitelist) Aporta IPs de servicio Responsable 
+SSO corporativo y gestión de identidades Integra Responsable 
+Micrófono externo omnidireccional en el puesto Define requisitos técnicos Suministra y mantiene 
+Sistema operativo y configuración del puesto clínico Compatibilidad Responsable 
+Formación de usuarios finales Responsable Colabora en convocatoria 
+Soporte y mantenimiento del servicio Responsable — 
+Monitorización operativa del servicio Responsable Supervisa 
+Gestión de identidades de pacientes en el HIS — Responsable 
+Plan de continuidad del servicio (DRP) Responsable Valida 
+ 
+ 
+6.-  SEGURIDAD Y PROTECCIÓN DE DATOS 
+ 
+ 
+6.1.-  Ubicación, soberanía del dato. 
+El servicio deberá garantizar la integridad y el control de la información clínica bajo los siguientes 
+parámetros: 
+ 
+● El licitador debe presentar obligatoriamente una declaración indicando el país y la localidad 
+exacta donde se ubicarán los servidores y desde dónde se prestarán los servicios 
+asociados. 
+● Los servidores y servicios asociados a los mismos deben estar ubicados dentro del EEE. No 
+se autorizará ninguna transferencia internacional de datos sin el consentimiento previo y 
+expreso de Asepeyo. 
+ 
+ 
+6.2.-  Cumplimiento normativo y certificaciones 
+Como garantía de la capacidad técnica para la ejecución del contrato, el licitador (así como el 
+proveedor de la infraestructura Cloud donde se aloje y procese la solución) deberá acreditar que 
+dispone de un sistema de gestión de seguridad de la información certificado en el Nivel ALTO del 
+Esquema Nacional de Seguridad (ENS), de acuerdo con el Real Decreto 311/2022. Asimismo, 
+deberá cumplir y estar certificado formalmente en las normas ISO/IEC 27001 e ISO 22301 o 
+normativas equivalentes. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 14 de 26 
+ 
+
+
+--- página 15 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+ 
+● Este requisito tiene por objeto acreditar el cumplimiento de las cinco dimensiones de 
+seguridad que establece el ENS: confidencialidad, integridad, disponibilidad, trazabilidad y 
+autenticidad. Su justificación está motivada por: 
+ 
+○ La tipología del servicio a prestar requiere disponer de accesos y/o integraciones 
+con los sistemas de información corporativos de Asepeyo. 
+○ El servicio a prestar requiere el acceso y/o tratamiento de activos de información 
+(datos de salud y biometría vocal) que poseen un nivel de criticidad/sensibilidad 
+significativo y de categoría especial. 
+○ El servicio a prestar está identificado y evaluado dentro del análisis de riesgos de 
+Asepeyo, determinando que la criticidad de los activos involucrados requiere un 
+marco de protección adecuado 
+ 
+● El licitador aportará el correspondiente Certificado de Conformidad vigente, expedido por 
+una entidad de certificación acreditada por la Entidad Nacional de Acreditación (ENAC). 
+ 
+ 
+6.3.-  Medidas técnicas y organizativas de ciberseguridad 
+ 
+● Comunicaciones y canales seguros: La comunicación entre el servicio de transcripción 
+Cloud y el entorno corporativo de Asepeyo deberá basarse obligatoriamente en protocolos 
+seguros (HTTPS con TLS 1.2 o 1.3). Se establecerá una restricción por IP (IP Whitelisting) 
+bidireccional: el entorno Cloud solo aceptará peticiones provenientes de los rangos de IP de 
+ASEPEYO comunicados por esta; de forma recíproca, el adjudicatario facilitará los rangos 
+de IP de salida de su plataforma para su inclusión en las listas blancas corporativas. 
+ 
+● Bastionado cloud y protección perimetral: La infraestructura deberá aplicar guías de 
+bastionado seguras (CIS o similares). Los servicios y APIs expuestos deberán estar 
+protegidos por un Web Application Firewall (WAF) corporativo o similar capaz de mitigar 
+amenazas como inyecciones SQL (SQLi), Cross-Site Scripting (XSS) y tráfico de bots. 
+Asimismo, la solución deberá incorporar capacidades de protección frente a ataques de 
+Denegación de Servicio (Anti-DDoS) y sistemas de detección y prevención de intrusiones 
+(IDS/IPS). 
+ 
+● Acceso a la “consola” (rol admin): El acceso a la consola de gestión por parte de roles 
+Administrador requerirá autenticación multifactor (MFA) como requisito obligatorio. A efectos 
+de administración de la plataforma, será suficiente con un único usuario administrador de 
+carácter genérico. Se valorará que el adjudicatario disponga de integración SSO/SAML con 
+el directorio corporativo de ASEPEYO, en cuyo caso la gestión del MFA quedará delegada 
+en el proveedor de identidad (IdP) de ASEPEYO. Las consolas de administración en Cloud 
+deberán estar restringidas para ser accedidas únicamente desde direcciones IP internas de 
+la entidad. 
+ 
+● Se mantendrá una trazabilidad exhaustiva (logs inmutables) que registre de forma auditable 
+quién, qué, cuándo y por qué se accede o se interactúa con el sistema. 
+ 
+ 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 15 de 26 
+ 
+
+
+--- página 16 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+7.-  CUMPLIMIENTO Y ÉTICA IA 
+ 
+ 
+7.1.-  Gobierno de la inteligencia artificial y ética 
+● Cumplimiento normativo (AI Act): La solución tecnológica deberá dar estricto cumplimiento 
+al Reglamento (UE) 2024/1689 de Inteligencia Artificial (AI Act) y a las directrices de la 
+AEPD vigentes sobre inteligencia artificial y sistemas agénticos. 
+ 
+● El proveedor deberá garantizar la calidad y representatividad de los datos originales con los 
+que se entrenó su modelo, implementando mecanismos para analizar y mitigar sesgos 
+(bias) que puedan llevar a decisiones discriminatorias o inexactitudes clínicas. 
+ 
+● La IA actuará exclusivamente como soporte a la decisión clínica. El sistema requerirá 
+siempre la validación consciente, edición y firma final por parte del profesional sanitario 
+antes de integrar los datos en la Historia Clínica, garantizando la reversibilidad de la acción 
+automatizada para evitar el sesgo de automatización. 
+ 
+● El proveedor notificará previamente a Asepeyo cualquier "cambio significativo" en el 
+algoritmo, parámetros, reglas o actualizaciones en los modelos de lenguaje (LLM) 
+subyacentes. 
+ 
+● El modelo de IA deberá garantizar la equidad y precisión en el reconocimiento y 
+estructuración de la voz, independientemente del acento o la variante dialectal del 
+facultativo. En línea con los requerimientos funcionales, la IA deberá soportar con precisión 
+el castellano, el catalán, el gallego y el euskera.  
+ 
+7.2.-  Privacidad y protección de datos en IA  
+● Queda terminantemente prohibido el uso de los audios, transcripciones, datos clínicos, 
+metadatos o correcciones manuales efectuadas por los facultativos de Asepeyo para el 
+entrenamiento, reentrenamiento, desarrollo o mejora de los modelos de IA generales del 
+proveedor o de terceros. 
+ 
+● Excepcionando el punto anterior, la solución deberá permitir la carga y adaptación de 
+información particular de Asepeyo (diccionarios médicos personalizados, plantillas, siglas y 
+arquetipos clínicos propios) para mejorar la precisión y adaptación a la Mutua. 
+ 
+● La voz será tratada a todos los efectos como un dato biométrico sensible. Queda prohibido 
+el almacenamiento local permanente de audios; la locución original y sus metadatos 
+asociados se destruirán o anonimizarán de forma inmediata tras generar la transcripción. 
+ 
+● El modelo se limitará a la transcripción y estructuración médica. Queda terminantemente 
+prohibido cualquier tratamiento oculto que infiera emociones, pensamientos, estado de 
+salud adicional o identificación biométrica del paciente o facultativo a partir del análisis del 
+tono de voz. 
+ 
+● Los registros técnicos (logs) del modelo de lenguaje no almacenarán en ningún caso el 
+contenido clínico de la transcripción ni de los prompts originales. 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 16 de 26 
+ 
+
+
+--- página 17 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+ 
+7.3.-  Cláusula de indemnidad por IA 
+El adjudicatario mantendrá totalmente indemne a Asepeyo frente a cualquier sanción, reclamación o 
+daño derivado de errores sistemáticos, "alucinaciones" de la IA, o de la generación automática de 
+datos personales que no estuvieran presentes en la locución original del médico. Asimismo, será el 
+único responsable de cualquier incumplimiento del Reglamento de IA (AI Act) o de Protección de 
+Datos (RGPD) imputable al diseño de su tecnología. 
+ 
+ 
+ 
+ 
+8.-  GESTIÓN DE LOS SERVICIOS 
+ 
+Previo: todas las actuaciones e informes que se detallan en el presente pliego, deberán estar 
+redactadas o realizadas en español, no admitiendo otro idioma. Cualquier documento en un idioma 
+distinto al español, se tendrá como no presentado. 
+Las empresas licitadoras deberán presentar en su oferta la metodología del servicio técnico como 
+de atención al usuario para el tratamiento de las incidencias, a partir de su reporte y hasta su 
+finalización.  
+El servicio de mantenimiento deberá contemplar tanto su aspecto correctivo como la asistencia 
+técnica a los usuarios.  
+Para la resolución de incidencias sobre el funcionamiento y procedimientos operacionales que 
+formen parte del proyecto se utilizará la asistencia telefónica o correo electrónico.  
+ 
+8.1.-  Relación ASEPEYO-Adjudicatario. 
+Dentro de la propuesta a presentar, se deberá detallar en profundidad las directrices del modelo 
+indicado en este apartado, relación por parte del licitador y terceros con Asepeyo, así como los 
+mecanismos de control asociados a los distintos niveles de responsabilidad que se definan.  
+Dentro de la fase inicial del proyecto, el adjudicatario en consenso con Asepeyo, se acordará y 
+definirá el modelo de relación, gestión y gobernanza que mejor se adecue a las necesidades. 
+ 
+Aunque la totalidad de los roles se definirá en el plan de proyecto al inicio del mismo junto con el 
+plan de comunicación, en la propuesta que el licitador presente del modelo de relación para una 
+correcta implantación, deberá indicarse y definirse las responsabilidades que se consideran 
+necesarias para permitir la correcta articulación con los roles asumidos. 
+ Como mínimo, incluirá: 
+  Gestor del contrato: Gestionarán los niveles estratégico y táctico del contrato, de acuerdo 
+con la metodología de gestión tradicional de proyectos. Será la figura de referencia para 
+todas las tareas de gestión administrativa y de seguimiento ejecutivo del contrato. 
+  Gestor del servicio: Gestionará la operativa del contrato. El adjudicatario asignará un 
+responsable de la gestión y seguimiento operativo de las actividades diarias, así como de la 
+resolución de conflictos, el aseguramiento del servicio y del correcto dimensionado de los 
+equipos técnicos y humanos vinculados a la prestación de los mismos. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 17 de 26 
+ 
+
+
+--- página 18 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Para presentar la oferta correctamente, se deben tener en cuenta los perfiles mínimos del equipo de 
+trabajo definidos en el apartado 8.5 de este mismo pliego. 
+ 
+8.2.-  Atención técnica al usuario 
+Se incluirá en la oferta, la atención al usuario vía telefónica y/o vía e-mail, en la que se resolverán 
+las dudas que estos pudieran tener acerca del funcionamiento del servicio. La atención al usuario 
+(funcionamiento del servicio) será: 24x7, 365 días al año. 
+ 
+ 
+8.3.-  Seguimiento y control del proyecto 
+Por defecto, las reuniones de seguimiento (Comité Táctico) se llevarán a cabo como mínimo 
+mensualmente, a no ser que desde Asepeyo se considere conveniente disminuir dicha periodicidad. 
+Preferentemente la modalidad de dichas reuniones se celebrarán de forma virtual. Aun así, 
+excepcionalmente y si como consecuencia de la evolución del Proyecto se considerara necesaria 
+por Asepeyo la realización de reuniones adicionales, éstas serán de carácter obligatorio para la 
+adjudicataria: por ejemplo, en periodos pre y post integración del producto en alguna de sus fases. 
+Para la realización de estas reuniones mensuales, se establece que previamente a dicha 
+celebración, la empresa adjudicataria debe aportar informe con los puntos detallados más adelante 
+dentro del Comité Táctico. Se establece que dicho informe se deberá aportar antes del día 15 de 
+cada mes.  
+Tanto la elaboración de los informes de seguimiento como su posterior presentación formal no 
+supondrá desembolso económico adicional alguno para Asepeyo. 
+A las reuniones de seguimiento y control deberán asistir, como mínimo, la persona responsable del 
+proyecto de la empresa adjudicataria, así como la persona encargada de la interlocución que 
+designe Asepeyo. 
+Si Asepeyo considera necesario que alguna reunión se deba realizar en modalidad presencial, los 
+gastos incurridos por desplazamiento del adjudicatario correrán por cuenta del mismo. Se priorizará 
+la modalidad virtual para estas reuniones. 
+ 
+8.4.-  Comités de gestión 
+El principal objetivo de los “Comités de gestión” será la función de control y coordinación de la 
+ejecución del contrato, de manera que se garantice la máxima calidad en todos los servicios objeto 
+del contrato. Una vez quede adjudicado el contrato, se establecerán responsabilidades conjuntas 
+entre Asepeyo y el adjudicatario a través de la creación, composición, definición, periodicidad e 
+implantación de los “Comités de gestión”. 
+El modelo de relación entre adjudicatario y Asepeyo deberá articularse con los Comités Estratégico, 
+Táctico y Operativo. Los licitadores deberán confirmar en sus propuestas que se crearán dichos 
+Comités y que como mínimo, se incluirán las características detalladas a continuación:  
+Adicionalmente y una vez configurados todos los comités de gestión, cabe la posibilidad que sean 
+modificados y/o anulados, dependiendo de los resultados que estén facilitando o su operatividad y 
+siempre de conformidad por parte de Asepeyo y el adjudicatario. Del mismo modo, existirá la 
+posibilidad de añadir nuevos “Comités” a los creados al principio de la ejecución del contrato. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 18 de 26 
+ 
+
+
+--- página 19 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Asepeyo se reserva el derecho, si así lo estimara conveniente, de exigir cambios en la frecuencia de 
+celebración de las reuniones de seguimiento, el contenido y actividades de las mismas, así como 
+solicitar reuniones extraordinarias de seguimiento. 
+Adicionalmente y de forma extraordinaria, bajo la supervisión de los comités de ámbito estratégico, 
+podrá formarse un equipo de trabajo de carácter temporal con objetivos específicos acordados 
+previamente. 
+Para todas las reuniones de los comités, el adjudicatario se compromete a formalizar un acta que irá 
+firmada por ambas partes, en formato PDF, con un plazo máximo de entrega de 5 días hábiles 
+posteriores a la celebración de cualquier comité. 
+El responsable del contrato de Asepeyo determinará el contenido obligatorio de las actas, que 
+deberán incluir como mínimo los temas tratados, los acuerdos alcanzados y las acciones 
+consensuadas. 
+ 
+NOMBRE DEL COMITÉ FUNCIONES 
+Estratégico 
+Responsable de la toma de 
+decisiones estratégicas a 
+medio-largo plazo 
+● Seguimiento económico global del contrato, evolución de la 
+facturación y del consumo (presupuesto). 
+● Seguimiento global de expectativas y feedback de Asepeyo al 
+adjudicatario con el servicio prestado. 
+● El adjudicatario deberá definir los integrantes que participarán en este 
+comité por su parte y proponer una periodicidad de sus reuniones.  
+● Para este Comité Estratégico, Asepeyo estima que su frecuencia 
+debería ser como mínimo semestral, sin perjuicio de que se puedan 
+convocar in situ en caso necesario. 
+Táctico 
+Responsable del seguimiento 
+del servicio a nivel gerencial. 
+● Revisión y aprobación de ANS. 
+● Seguimiento y control global de la operación y provisión del servicio. 
+Cumplimiento de niveles de servicio y penalizaciones aplicables 
+dentro del período. 
+● Análisis de KPIs de procesos de gestión de forma global y por 
+servicio. 
+● Nivel de alineación de los procesos de gestión del adjudicatario con 
+los procesos de Asepeyo. 
+● Seguimiento de situaciones especiales no recogidas en los procesos 
+de gestión. 
+● Cumplimiento del adjudicatario de los modelos de calidad y seguridad 
+de los servicios de Asepeyo. 
+● Seguimiento del contrato y facturación 
+● Seguimiento de indicadores de calidad de servicio. 
+● Seguimiento de incidencias y de la resolución de incidencias de casos 
+específicos o críticos. 
+● Gestión de riesgos: Riesgos identificados y planes de mitigación. 
+● El adjudicatario deberá definir los integrantes que participarán en este 
+comité por su parte y proponer una periodicidad de sus reuniones.  
+● Para este Comité Táctico, Asepeyo estima que su frecuencia debería 
+ser como mínimo mensual y en cada cierre de certificación, sin 
+perjuicio de que se puedan convocar in situ en caso necesario. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 19 de 26 
+ 
+
+
+--- página 20 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Operativo 
+Gestión diaria de la actividad 
+del servicio. 
+● Desarrollar y mantener los procedimientos operativos necesarios para 
+el correcto funcionamiento del servicio. 
+● Análisis de peticiones y situaciones de cambio en los servicios, así 
+como su escalado al ámbito estratégico si fuera necesario. 
+● Escalado de posibles mejoras detectadas en el servicio. 
+● Tratamiento de las problemáticas específicas detectadas. 
+● El adjudicatario deberá definir los integrantes que participarán en este 
+comité por su parte y proponer una periodicidad de sus reuniones.  
+● Para este Comité Operativo, Asepeyo estima que su frecuencia 
+debería ser a demanda, sin perjuicio de que se puedan convocar in 
+situ en caso necesario. 
+ 
+ 
+8.5.-  Equipo trabajo asignado al proyecto  
+ 
+El licitador deberá vincular y asignar a la ejecución de los trabajos objeto del presente pliego un 
+Equipo de Trabajo compuesto, como mínimo, por los siguientes perfiles profesionales:  
+● Responsable de Servicio / Jefe de Proyecto  
+● Especialista en Implantación y Configuración de IA 
+● Técnico de Integración 
+El número total de recursos asignados será el que la empresa considere necesario para garantizar 
+el correcto cumplimiento de las necesidades y requisitos definidos en este pliego, sin perjuicio de los 
+mínimos establecidos. 
+Requisitos mínimos de experiencia:  
+Todos los profesionales asignados y que integren el Equipo de Trabajo deberán acreditar la 
+siguiente experiencia mínima:  
+• Jefe de Proyecto: participación en, al menos, un proyecto de implantación de soluciones basadas 
+en IA generativa en el ámbito sanitario.  
+• Especialista en Implantación y Configuración de IA: Participación en, al menos, un proyecto de 
+configuración y onboarding de una solución de IA clínica (transcripción, asistente virtual o similar) en 
+un entorno asistencial real. 
+• Técnico de Integración: Experiencia mínima de 1 año en integración de soluciones SaaS con 
+aplicaciones HIS mediante API REST, iFrame o mecanismos equivalentes, desarrollada dentro de 
+los últimos 3 años.  
+La aportación del Curriculum vitae y portfolio de todos los perfiles del equipo asignado al proyecto 
+será obligatoria y se considerará criterio de solvencia técnica. 
+En caso de producirse sustituciones de personal durante la vigencia del contrato, la empresa 
+adjudicataria deberá presentar igualmente el Currículum Vitae de cada recurso que sustituya a otro, 
+garantizando que el nuevo profesional cumple, como mínimo, los requisitos de experiencia 
+establecidos en este pliego. 
+ 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 20 de 26 
+ 
+
+
+--- página 21 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+ 
+9.-  NIVELES DE SERVICIO (SLAs) 
+ 
+9.1.-  Disponibilidad del servicio 
+La solución deberá cumplir como mínimo los siguientes requisitos en cuanto a rendimiento: 
+ 
+La solución deberá garantizar una disponibilidad del servicio de al menos el 99,5% en régimen 
+(24x7), excluyendo mantenimientos planificados previamente notificados. La indisponibilidad 
+superior a este límite será considerada incumplimiento de SLA y dará lugar a las penalizaciones 
+correspondientes. Quedan igualmente excluidos del cómputo de indisponibilidad los períodos en 
+que la caída o degradación del servicio sea consecuencia directa y acreditada de causas ajenas al 
+control del adjudicatario, en particular interrupciones o cambios en los sistemas informáticos de 
+ASEPEYO o en el HIS Chamán, conforme a lo previsto en el apartado 2.1 del presente pliego. 
+ 
+9.2.-  Indicadores de calidad 
+Los siguientes indicadores de calidad serán de aplicación tanto durante la Prueba de Concepto 
+(apartado 2.1) como durante la ejecución ordinaria del contrato. El adjudicatario deberá reportarlos 
+con carácter periódico a ASEPEYO y su incumplimiento sostenido dará lugar a las penalizaciones 
+correspondientes o, en el caso de la PoC, a la no superación de la misma. Durante las dos (2) 
+primeras semanas de la PoC se aplicará un periodo de adaptación con umbrales reducidos: WRR ≥ 
+85% e índice de volcado al HIS ≥ 80%. A partir de la tercera semana y hasta la finalización de la 
+PoC serán exigibles los umbrales definitivos recogidos en la tabla siguiente. No se aplicarán 
+penalizaciones económicas durante la PoC; los indicadores se utilizarán exclusivamente como 
+criterio de evaluación para determinar su superación o no, conforme al apartado 2.1. 
+ 
+Indicador Definición Método de cálculo Umbral mínimo 
+exigido 
+Nivel de 
+incumplimiento 
+1. Tiempo de 
+retorno 
+Tiempo transcurrido 
+desde que finaliza la 
+locución clínica hasta 
+que la transcripción 
+estructurada queda 
+disponible y volcada 
+en el HIS. 
+Tiempo medido, por 
+cada consulta, entre el 
+evento “fin de 
+locución” y el evento 
+“transcripción 
+disponible en el HIS”. 
+Se reportará media, 
+mediana y percentil 95 
+sobre el conjunto de 
+consultas del periodo. 
+ 
+Inferior a 15 
+segundos para 
+consultas de hasta 
+15 minutos de 
+duración (conforme 
+al tiempo máximo 
+de procesamiento 
+establecido en el 
+presente apartado). 
+LEVE: ≥ 15s en 
+ < 5% de consultas 
+del periodo. 
+GRAVE: ≥ 15s en 
+5–10% de 
+consultas. 
+MUY GRAVE: ≥ 15s 
+en > 10% de 
+consultas o > 30s en 
+cualquier consulta. 
+2. Calidad de la 
+captación 
+(reconocimiento 
+de voz) 
+Porcentaje de 
+palabras emitidas 
+durante la 
+conversación clínica 
+que el sistema ha 
+reconocido 
+correctamente (Word 
+Recognition Rate). 
+Mide la calidad del 
+reconocimiento 
+(Palabras reconocidas 
+correctamente / Total 
+de palabras emitidas 
+en la conversación) × 
+100. Se calculará 
+sobre una muestra 
+representativa de 
+consultas, validada 
+contra transcripción de 
+referencia realizada 
+≥ 95% en 
+condiciones 
+clínicas reales 
+(acentos, 
+solapamientos de 
+voces, ruido 
+ambiental). 
+LEVE: WRR entre 
+90– 94%. 
+GRAVE: WRR entre 
+85– 89%. 
+MUY GRAVE: WRR 
+< 85%. 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 21 de 26 
+ 
+
+
+--- página 22 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Indicador Definición Método de cálculo Umbral mínimo 
+exigido 
+Nivel de 
+incumplimiento 
+automático del habla 
+(ASR) sobre la 
+totalidad de la 
+locución. 
+por personal de 
+ASEPEYO o un 
+tercero independiente. 
+ 
+3. Calidad de la 
+transcripción 
+(volcado 
+estructurado en 
+el HIS) 
+Porcentaje de la 
+información clínica 
+relevante 
+correctamente 
+captada que el 
+sistema logra 
+transcribir y volcar 
+en los campos 
+estructurados del 
+HIS, conforme a la 
+parametrización, 
+plantillas y 
+arquetipos clínicos 
+establecidos por 
+ASEPEYO. 
+(Ítems de información 
+correctamente 
+volcados en los 
+campos 
+parametrizados del 
+HIS / Total de ítems de 
+información 
+clínicamente relevante 
+presentes en la 
+locución) × 100. Se 
+calculará sobre una 
+muestra 
+representativa de 
+consultas validada por 
+personal médico de 
+ASEPEYO. 
+ 
+≥ 90% respecto a 
+la parametrización 
+establecida por 
+ASEPEYO. 
+LEVE: Volcado 
+entre 85– 89%. 
+GRAVE: Volcado 
+entre 80– 84%. 
+MUY GRAVE: 
+Volcado < 80%. 
+ 
+El adjudicatario deberá poner a disposición de ASEPEYO un cuadro de mandos (dashboard) en el 
+que se visualicen, como mínimo, estos tres indicadores, con capacidad de filtrado por centro 
+asistencial, facultativo, especialidad y periodo, y con posibilidad de exportación de los datos en 
+formatos estándar (CSV, XLSX) para su auditoría. 
+ 
+9.3.-  Incidencias 
+Para resolver las incidencias planteadas por los distintos usuarios de la solución, se deberá entregar 
+un plan de soporte y resolución de incidencias. Recogerá los protocolos de actuación, medios 
+disponibles para el soporte e igualmente podrá contemplar herramientas que permitan el reporte de 
+consultas o errores. Dicho plan deberá contemplar obligatoriamente la gestión de los tickets a través 
+de la herramienta corporativa de ASEPEYO (Easyvista), o bien mediante un mecanismo que 
+garantice la sincronización de la información.  
+ 
+Se incluirá en la oferta técnica la atención al usuario vía telefónica, e-mail y/o remota, en la cual se 
+resolverán las incidencias que estos pudieran tener acerca del funcionamiento de la herramienta, 
+por motivos de indisponibilidad / incidencias.  
+Asimismo, el adjudicatario deberá incluir en dicha oferta técnica, mecanismos que permitan a 
+Asepeyo consultar, con carácter mensual, el cumplimento y evolución de los ANS establecidos en 
+cuanto a disponibilidad del servicio, tiempos de respuesta y resolución de incidencias y/o consultas, 
+preferentemente a través de portales o consolas de gestión. Por defecto, en caso de no poder 
+ofrecer estos mecanismos de autoconsulta, será facilitada toda la información a través de informes 
+mensuales a tratar en los Comités Tácticos.  
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 22 de 26 
+ 
+
+
+--- página 23 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Las incidencias se clasifican en función de la gravedad, y se exigirá un nivel de servicio mínimo en 
+cuanto a tiempo de respuesta y tiempo de resolución tal y como se muestra en la siguiente tabla, en 
+base a las siguientes consideraciones: Los tiempos de respuesta y resolución indicados se 
+computan en horas naturales (ininterrumpidas), coherentemente con el requisito de atención 24x7 
+establecido en el apartado 8.2.   
+ 
+➢ Tiempo de respuesta: Tiempo transcurrido desde que se comunica la avería al Servicio de 
+Mantenimiento, hasta que dicho servicio se pone en contacto con el usuario o cliente. 
+➢ Tiempo de resolución: Tiempo transcurrido desde el instante en que se ha notificado por el 
+cliente un aviso de avería, hasta el momento en que el elemento del servicio, o servicios, se 
+ha restablecido a su normal funcionamiento.  
+➢ Tipo de incidencia  
+○ 1 - Prioritaria 
+○ 2 - Media 
+○ 3 - Baja 
+ 
+A continuación se incluye tabla, donde se definen los tiempos máximos contemplados y casuísticas 
+para cada tipo de incidencia:  
+ 
+  
+Tipo Definición y casuísticas Tiempo de 
+respuesta 
+Tiempo de 
+resolución 
+Tipo 1 
+PRIORITARIA 
+Fallo en el sistema impidiendo la ejecución de 
+funcionalidad clave sin que el sistema permita un 
+camino alternativo para el desarrollo de la misma 
+funcionalidad. 
+Ejemplos: 
+● Servicio de transcripción completamente 
+inaccesible (API no responde, plataforma 
+caída). 
+● Integración con Chamán no funcional: volcado 
+de datos al HIS imposible para todos los 
+usuarios. 
+● Brecha de seguridad o acceso no autorizado a 
+datos clínicos. 
+● Degradación muy grave de la calidad de 
+captación (WRR < 85%) de forma sostenida.  
+● Tiempo de retorno superior a 30 segundos en 
+cualquier consulta, o ≥ 15 segundos en más del 
+10% de las consultas del periodo, de forma 
+sostenida. 
+1 hora 8 horas 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 23 de 26 
+ 
+
+
+--- página 24 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Tipo 2 
+MEDIA 
+Fallo en el sistema impidiendo la ejecución de 
+funcionalidad clave aunque el sistema permite un 
+camino alternativo, o fallo en el sistema impidiendo 
+la ejecución de funcionalidad no clave pero que 
+afecta a un elevado número de usuarios. 
+Ejemplos: 
+● Degradación de la calidad de captación con WRR 
+entre 85% y 89% de forma sostenida. 
+● Tiempo de retorno ≥ 15 segundos en entre el 5% 
+y el 10% de las consultas del periodo, de forma 
+sostenida. 
+● Dashboard de monitorización inaccesible o con 
+datos incorrectos. 
+● Fallo en la diarización de locutores que afecte a la 
+mayoría de las consultas. 
+2 horas 16 horas 
+Tipo 3 
+BAJA 
+Fallo en el sistema impidiendo la ejecución de 
+funcionalidad no clave y que no afecta a un 
+elevado número de usuarios. 
+Ejemplos: 
+● Errores menores de visualización en la interfaz 
+del HIS que no impiden el uso. 
+● Fallos esporádicos en la exportación de informes 
+CSV/XLSX desde el dashboard. 
+● Lentitud puntual no sostenida en centros o 
+especialidades concretas. 
+4 horas 24 horas 
+ 
+ 
+10.-  DEVOLUCIÓN DEL SERVICIO 
+ 
+Con una antelación mínima de noventa (90) días naturales al término del contrato, por cualquier 
+causa, ASEPEYO notificará al adjudicatario el inicio del periodo de transición. Durante dicho 
+periodo, el adjudicatario mantendrá el mismo nivel de servicio y el mismo equipo asignado al 
+proyecto, garantizando el cumplimiento íntegro de los SLAs definidos en el apartado 9. 
+ 
+Plan de transición y devolución del servicio 
+El coste de las actividades de devolución estará incluido en la propuesta económica presentada por 
+el licitador. Antes del inicio del periodo de transición, el adjudicatario presentará un Plan de 
+Transición que recogerá, como mínimo: 
+•        Cronograma detallado de las actividades de devolución con hitos verificables. 
+•        Designación del interlocutor responsable de la transición por parte del adjudicatario. 
+•   Procedimiento de entrega de toda la documentación técnica y funcional actualizada 
+(configuraciones de la plataforma, mapeos de campos del HIS, diccionarios médicos, 
+plantillas clínicas y arquetipos específicos de ASEPEYO). 
+•  Procedimiento de exportación y entrega de los datos de ASEPEYO en formato 
+estructurado, de uso común y lectura mecánica, conforme al apartado 10.1. 
+•        Plan de borrado seguro y certificación de destrucción, conforme al apartado 10.2. 
+  
+Asistencia durante la transición 
+El adjudicatario prestará el soporte técnico razonablemente necesario para facilitar la continuidad 
+operativa de ASEPEYO o la migración a un nuevo proveedor. Este soporte incluirá, como mínimo: 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 24 de 26 
+ 
+
+
+--- página 25 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+•    Atención a las consultas técnicas del equipo de ASEPEYO o del nuevo adjudicatario 
+durante el periodo de transición. 
+•       Colaboración en las pruebas de verificación de integridad de los datos exportados. 
+•    Disponibilidad del servicio en modo lectura durante el periodo de transición acordado, 
+para permitir la consulta de transcripciones previas si ASEPEYO lo requiere. 
+  
+ASEPEYO no tendrá la obligación de asumir una dedicación significativa de recursos propios en las 
+actividades de devolución. Será ASEPEYO, o quien ASEPEYO designe, el responsable de 
+coordinar la transición con el proveedor entrante y saliente. 
+ 
+10.1.-  Portabilidad de los datos 
+A la terminación del contrato, por cualquier causa, el adjudicatario deberá entregar a ASEPEYO la 
+totalidad de la información que obre en su poder y que sea de titularidad de ASEPEYO, en 
+particular: 
+•  Configuraciones personalizadas de la plataforma: diccionarios médicos, plantillas 
+clínicas,arquetipos y mapeos de campos del HIS específicos de ASEPEYO. 
+•      Registros técnicos y logs de auditoría dentro del periodo de retención establecido en el 
+apartado 5.4, en la medida en que no contengan contenido clínico. 
+•      Cualquier otro dato o documento generado o tratado en ejecución del contrato que sea 
+de titularidad de ASEPEYO. 
+  
+La entrega se realizará en un formato estructurado, de uso común y lectura mecánica (JSON, CSV 
+o equivalente acordado), en el plazo establecido por ASEPEYO y sin coste adicional. Los audios de 
+las consultas no serán objeto de portabilidad, dado que deberán haberse destruido de forma 
+inmediata tras la generación de la transcripción conforme al apartado 7.2. 
+ 
+10.2.-  Garantías de borrado de los datos una vez extinguido el contrato 
+Una vez extinguido el contrato y completada la entrega de datos conforme al apartado 10.1, el 
+adjudicatario procederá al borrado seguro de toda la información de ASEPEYO que obre en su 
+poder, incluyendo copias de seguridad, entornos de preproducción y cualquier sistema de terceros o 
+subcontratistas que hayan tenido acceso a dicha información. 
+El borrado deberá realizarse aplicando los métodos considerados seguros conforme a las guías del 
+CCN (Centro Criptológico Nacional) o equivalentes, tal y como exige el Esquema Nacional de 
+Seguridad. 
+En un plazo máximo de treinta (30) días naturales desde la finalización del borrado, el adjudicatario 
+remitirá a ASEPEYO un Certificado de Destrucción que acredite, como mínimo: los activos 
+destruidos, el método de borrado empleado, la fecha de ejecución, y la confirmación expresa de que 
+los subcontratistas han procedido igualmente al borrado de todos los datos a los que hayan tenido 
+acceso. 
+ 
+ 
+11.-  CONDICIONES DE PAGO Y FACTURACIÓN 
+ 
+El adjudicatario emitirá como mínimo las siguientes facturas, conforme a los conceptos, precios 
+unitarios y condiciones de pago que se detallan a continuación: 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 25 de 26 
+ 
+
+
+--- página 26 ---
+ CP00115/2026 Contratación del Servicio de 
+desarrollo e implantación de solución de Notas Médicas con IA para 
+ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.  
+         
+Pliego de Prescripciones Técnicas 
+________________________________________________________ 
+Concepto Periodicidad Condición de pago 
+Integración Pago único Tras implantación y aceptación por ASEPEYO, sujeto a la 
+validación por ASEPEYO del Informe de Finalización de la 
+Integración conforme al apartado 4.5 
+Mantenimiento y Soporte Mensual A mes vencido. Aplicable desde el inicio de la Prueba de 
+Concepto (una vez validado el Informe de Finalización de la 
+Integración conforme al apartado 4.5) y durante el resto de la 
+duración del contrato y sus prórrogas. No se facturará 
+Mantenimiento y Soporte durante el periodo de integración 
+previo al inicio de la PoC. 
+Gestión del Cambio y 
+Despliegue 
+Pago único Al inicio de la FASE 2. El ejercicio presupuestario será 
+comunicado al adjudicatario con el inicio del despliegue 
+progresivo 
+Visitas transcritas (< 15 
+min) 
+Mensual A mes vencido, por las visitas transcritas en el mes anterior, 
+previa comunicación del adjudicatario (facturación por consumo) 
+Visitas transcritas (≥ 15 
+min) 
+Mensual A mes vencido, por las visitas transcritas en el mes anterior, 
+previa comunicación del adjudicatario (facturación por consumo) 
+ 
+Los pagos se realizarán mediante transferencia bancaria.  
+En todo caso, la factura deberá cumplir con lo dispuesto en el artículo 6 del RD 1496/2003 de 28 de 
+noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones de 
+facturación y, con lo dispuesto en la Ley 25/2013, de 27 de diciembre, de impulso de la factura 
+electrónica y creación del registro contable de facturas del Sector Público (http://
+www.facturae.gob.es/face/Paginas/FACE.aspx).  
+El código DIR corresponde al GE0000510 (en los 3 apartados: Órgano Gestor, Unidad Tramitadora 
+y Oficina Contable) 
+ 
+Asimismo, en cumplimiento con lo establecido en la normativa interna de contratación de esta 
+Mutua, el contratista deberá indicar en la factura o certificación correspondiente el número de 
+referencia del contrato que ASEPEYO facilitará a la empresa adjudicataria una vez firmado y 
+registrado el mismo en su base de datos. La no inclusión del número de referencia citado en la 
+factura retrasará de forma indefinida su aprobación y por tanto su pago. 
+ 
+ 
+                                      ASEPEYO, Mutua colaboradora con la Seguridad Social nº151 Página 26 de 26 
+ 

@@ -1,0 +1,1438 @@
+
+
+--- página 1 ---
+      
+PLIEGO DE PRESCRIPCIONES TÉCNICAS QUE REGIRÁ LA LICITACIÓN MEDIANTE 
+PROCEDIMIENTO  ABIERTO  Y  TRAMITACIÓN  ORDINARIA,  REFERIDO  A  LA 
+CONTRATACIÓN DEL SERVICIO DE IMPLEMENTACIÓN Y PUESTA A DISPOSICIÓN DE 
+UN  SISTEMA  DE  GESTIÓN  DE  EXPEDIENTES  Y  ADMINISTRACIÓN  ELECTRÓNICA 
+PARA IDECO, S.A.
+EXP. 196/2026
+1.- ANTECEDENTES 
+La entidad mercantil  “Gestión Insular para el Deporte, la Cultura y el Ocio S.A.” (IDECO, 
+S.A.), cuyo capital social pertenece íntegramente al Cabildo Insular de Tenerife, fue creada 
+para gestionar el servicio público de centros y programas culturales, deportivos, de ocio y 
+tiempo libre. 
+Establece el preámbulo de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo 
+Común de las Administraciones Públicas (en adelante LPAC), la tramitación electrónica “…
+debe constituir la actuación habitual de las Administraciones”, de modo que, en su camino a 
+la digitalización, en 2019 IDECO contrató un sistema gestor de expedientes y administración 
+electrónica conocido como “Gestiona”. Desde entonces y hasta el momento, ésta ha sido la 
+herramienta que ha utilizado la entidad para la gestión de los expedientes, contrataciones y 
+demás procesos que desarrolla, permitiendo optimizar la gestión y la organización.
+Posteriormente,  en  2023,  se  licitó  en  abierto  la  adquisición  de  un  sistema  gestor  de 
+expedientes y administración electrónica que cumpliera las mismas funciones que el anterior, 
+en atención a las mejoras que éste había supuesto.
+Con  este  proyecto,  IDECO  S.A.  ha  conseguido  mantener  unificados,  organizados, 
+localizados y custodiados todos sus expedientes, documentos y firmas electrónicas, 
+en su versión digital. Ha consolidado la utilización de la firma electrónica y ha implementado 
+la sede electrónica efectiva, que es utilizada tanto por ciudadanos como empresas en la 
+interacción con esta entidad. 
+Del mismo modo, ha permitido la implementación de un sistema de registro de entrada/salida 
+e interconexión con otras entidades y Administraciones, así como tareas de teletrabajo y 
+teleasistencia a los Consejos de Administración, entre otras funciones.
+En la actual base de datos se encuentran aproximadamente 28.300 expedientes, volumen 
+que deberá tomarse como referencia para dimensionar y ejecutar la migración.
+2.- OBJETO DEL CONTRATO 
+IDECO S.A.
+Pabellón de Deportes de Tenerife
+Santiago Martín
+C/ Mercedes s/n. Los Majuelos
+38108 La Laguna. TENERIFE
+Tel.: 922 82 20 56
+e-mail: info@idecogestion.net        Gestión Insular para el Deporte la Cultura y el Ocio S.A
+                           idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 33 
+
+--- página 2 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+El objeto de esta licitación es la contratación del servicio de implementación y puesta a 
+disposición  de  un  sistema  de  gestión  de  expedientes  y  administración  electrónica  que 
+permita a esta entidad la tramitación administrativa digital y basada en la normativa vigente. 
+Principalmente en las siguientes normas:
+ Ley  39/2015,  de  1  de  octubre,  del  Procedimiento  Administrativo  Común  de  las 
+Administraciones Públicas.
+ Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+ RD 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y 
+funcionamiento del sector público por medios electrónicos.
+ Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.
+ Real Decreto 424/2017, de 28 de abril, por el que se regula el régimen jurídico del 
+control interno en las entidades del Sector Público Local.
+ Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de 
+Seguridad.
+ Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de 
+Interoperabilidad en el ámbito de la Administración Electrónica y las normas técnicas 
+de desarrollo.
+ Ley 10/2021, de 9 de julio, de trabajo a distancia.
+ Ley  6/2020,  de  11  de  noviembre,  reguladora  de  determinados  aspectos  de  los 
+servicios electrónicos de confianza.
+ Ley Orgánica 3/2018 LOPDGDD, Ley Orgánica de Protección de Datos y Garantía de 
+Derechos Digitales.
+La solución contratada por este procedimiento debe considerarse como una solución de 
+Software as a Service (SaaS de sus siglas en inglés), sin que sea necesario que esta entidad 
+realice inversiones de instalación o dotación de infraestructura propia de sistemas. Por lo 
+tanto, la empresa adjudicataria dispondrá de todo lo necesario para que la solución funcione 
+adecuadamente,  incluyendo  la  migración  de  los  datos  de  la  solución  actual  a  la 
+implementada, que es un requisito indispensable para la puesta en marcha de la nueva 
+solución.
+El proceso de migración debe garantizar en todo momento el funcionamiento del servicio, 
+teniendo  en  cuenta  los  expedientes  y registros  finalizados  y  los  que  se encuentran  en 
+tramitación. Para ello, toda intervención deberá ser coordinada con el Área de Tecnologías 
+de la Información y la Comunicaciones de IDECO. Además, se debe configurar para que la 
+operatividad sea lo necesariamente adecuada y adaptada suficientemente parecida como 
+para que IDECO no pierda operatividad ni capacidad de respuesta ante su actividad diaria. 
+La  plataforma  actual  es  Gestiona,  de  la  empresa  ESPUBLICO  SERVICIOS  PARA  LA 
+ADMINISTRACIÓN S.A. En caso de cambio de empresa adjudicataria, será responsabilidad 
+del nuevo adjudicatario definir los aspectos técnicos a tener en cuenta para facilitar y llevar a 
+cabo la importación. Deberá de ponerse en contacto con la actual empresa para obtener los 
+datos exportados, o indicarle IDECO S.A. los pasos a seguir para obtenerlos. Los datos a 
+exportar deberán incluir, entre otros, los siguientes:
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 33 
+
+--- página 3 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+- Expedientes
+- Documentos y firmas
+- Tramites
+- Usuarios
+- Grupos
+- Circuitos de tramitación
+- Base de datos e índices
+Una vez obtenidos, será responsabilidad del adjudicatario la importación a su sistema, sin 
+que  esta  entidad  tenga  que  interactuar  sobre  los  datos  para  adaptarlos  a  un  formato 
+concreto.
+Como datos orientativos, se indica el volumen de información con el que actualmente se 
+trabaja en IDECO:
+ Registros de entrada: 35.600 aproximadamente.
+ Registros de salida: 14.500 aproximadamente.
+ Expedientes: 28.300 aproximadamente.
+A la finalización del contrato, la empresa adjudicataria deberá facilitar el acceso a los datos 
+para la extracción e importación en una posible nueva plataforma.
+3.- CARACTERÍSTICAS TÉCNICAS MÍNIMAS DE LA PLATAFORMA 
+La plataforma objeto de este contrato es pieza fundamental del sistema de información para 
+dar  cumplimiento  a  las  obligaciones  derivadas  de  la  implantación  de  la  administración 
+electrónica, por lo que debe cumplir con el Esquema Nacional de Seguridad y el Esquema 
+Nacional de Interoperabilidad, que en ambos casos constituyen prescripciones técnicas de 
+carácter obligatorio a nivel nacional. 
+La solución propuesta debe estar basada en tecnologías y arquitecturas lo suficientemente 
+robustas, redundantes y probadas para que pueda dar servicio desde diferentes ubicaciones 
+en caso de desastre y para las diferentes ubicaciones desde donde IDECO S.A. requiera su 
+utilización. 
+Los lugares donde esté alojada la solución deben ser Centros de Proceso de Datos (CPD) 
+ubicados en territorio de la Unión Europea y se debe disponer de, al menos:
+ CPD principal: Lugar obligatorio donde se alojan los servidores, bases de datos, 
+almacenamiento  de  ficheros,  dispositivos  de  red  y  todos  aquellos  elementos 
+necesarios para una correcta ejecución del servicio en su funcionamiento normal. 
+Debe cumplir los siguientes requisitos mínimos: 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 33 
+
+--- página 4 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+- Ser al menos Tier IV o disponer de una infraestructura técnicamente equivalente 
+que garantice niveles comparables de disponibilidad, redundancia, tolerancia a 
+fallos, mantenibilidad y continuidad. 
+- Disponer de dos líneas de acceso a Internet con proveedores diferentes para 
+poder dar servicio en caso de que una de ellas falle o acreditar ser sistema 
+autónomo de Internet (AS) realizando su propia gestión de tráfico a Internet, por lo 
+que no necesite la contratación de proveedores de acceso. 
+ CPD secundario: Lugar obligatorio donde se alojan los servidores, bases de datos, 
+almacenamiento  de  ficheros,  dispositivos  de  red  y  todos  aquellos  elementos 
+necesarios  para  una  correcta  ejecución  del  servicio  cuando  el  CPD  principal  no 
+pueda dar servicio total o parcialmente. Para que un CPD se considere secundario 
+debe tener al menos una réplica de todas las bases de datos y de todos los ficheros 
+almacenados con menos de 1h de retraso respecto de los del principal. Debe cumplir 
+los siguientes requisitos mínimos: 
+- Ser al menos Tier III o disponer de una infraestructura técnicamente equivalente 
+que garantice niveles comparables de disponibilidad, redundancia, recuperación y 
+continuidad. 
+La  equivalencia  podrá  acreditarse  mediante  certificaciones  expedidas  por  entidades 
+independientes  o  mediante  documentación  técnica  suficiente  que  permita  comprobar 
+objetivamente el cumplimiento de dichos niveles.
+Las comunicaciones entre los distintos CPD deberán ser realizadas por líneas punto a punto. 
+La  plataforma  objeto  de  contratación  deberá  asegurar  un  adecuado  nivel  de 
+interoperabilidad organizativa, semántica y técnica de los datos, informaciones y servicios 
+que esta entidad gestione en el ejercicio de sus competencias. Por ello, será necesario de 
+que el sistema de gestión se integre perfectamente con las aplicaciones y servicios comunes 
+que la Administración General del Estado ha puesto a disposición de las administraciones 
+públicas para cumplir con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo 
+Común.
+En primer lugar, con respecto al Sistema de Intercambio de Registro (“SIR”), la solución debe 
+cumplir los requisitos técnicos establecidos para integrarse efectivamente en el mismo. Para 
+ello,  deberá  haber  pasado  un  proceso  de  certificación  ante  el  órgano  competente  del 
+Ministerio, figurando, a fecha de presentación de oferta, en el listado oficial de aplicaciones 
+de registro certificadas en SIR, concretamente en la modalidad de instalación certificada 
+en SIR de un proveedor Punto de Presencia en la red SARA (PdP).
+Con ello  se busca garantizar y facilitar la interoperabilidad  de la solución  ofertada para 
+IDECO,  S.A.  La  certificación  eximirá  a  IDECO  de  tener  que  certificar  nuevamente  su 
+aplicación de registro, ya que el mismo cumpliría con los requisitos exigidos por las normas 
+técnicas de interoperabilidad.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 33 
+
+--- página 5 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Por su parte, es preciso que la solución también se integre sistémicamente con la Plataforma 
+de Contratación del Sector Público (PCSP), permitiendo el intercambio automatizado de la 
+información y documentación necesaria para la gestión y publicación de los expedientes.
+En el ámbito de la interoperabilidad, será responsabilidad del adjudicatario la tramitación de 
+las altas, activaciones y/o migraciones necesarias, sin que IDECO S.A. deba realizar ningún 
+proceso de gestión, adaptación y/o certificación en sus instalaciones.
+En el caso del Sistema de Intercambio de Registro (SIR) y de la Plataforma de Contratación 
+del Sector Público (PCSP), la solución deberá acreditar las certificaciones, homologaciones o 
+reconocimientos oficiales que resulten aplicables. Cuando no exista un procedimiento oficial 
+de certificación para una integración concreta, su cumplimiento podrá acreditarse mediante 
+documentación técnica suficiente y quedará sujeto a comprobación durante la implantación.
+Hay  que  tener  en  cuenta  que  muchas  de  estas  integraciones  requieren  que  las 
+comunicaciones se realicen a través de la Red SARA. Dado que el servicio contratado debe 
+prestarse íntegramente en modalidad SaaS, será necesario que el licitador haya obtenido el 
+reconocimiento de la condición de Punto de Presencia de la Red SARA con el objetivo de 
+garantizar y facilitar la interoperabilidad de la solución ofertada para IDECO, S.A.
+La integración de la aplicación ofertada con el Sistema de Intercambio de Registros (SIR) 
+deberá de haber pasado un proceso de certificación ante el órgano competente de Ministerio 
+la cual eximirá a la presente entidad de tener que certificar nuevamente su aplicación de 
+registro, ya que el mismo cumpliría con todos y cada uno de los requisitos exigidos para 
+cumplir con todas las normas técnicas de interoperabilidad.
+3.1 ESQUEMA NACIONAL DE SEGURIDAD
+La solución presentada deberá disponer, a fecha de presentación de oferta, de Certificación 
+de Conformidad con el Esquema Nacional de Seguridad en su CATEGORÍA ALTA.
+De forma previa a la adjudicación, el  licitador propuesto adjudicatario  deberá aportar la 
+certificación correspondiente.
+Justificación: La exigencia de la certificación de conformidad con el ENS en categoría ALTA 
+se encuentra directamente vinculada a la naturaleza y riesgos del contrato, al tratarse de una 
+solución  SaaS  destinada  a  gestionar  y  alojar  expedientes,  documentos  e  información 
+administrativa de IDECO. Una incidencia de seguridad, pérdida de disponibilidad, alteración 
+de la información o acceso no autorizado podría comprometer la continuidad de los servicios 
+y la integridad y confidencialidad de la información gestionada.
+Por ello, la exigencia de esta certificación resulta necesaria y proporcionada al nivel de 
+riesgo asociado a la prestación, al permitir acreditar que la solución reúne las garantías de 
+seguridad exigibles para su utilización en este ámbito. La certificación ENS constituye un 
+requisito técnico mínimo de la solución, no una habilitación empresarial o profesional. La 
+exigencia de categoría ALTA deberá quedar respaldada por la categorización formal del 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 33 
+
+--- página 6 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+sistema y por el análisis de riesgos correspondiente, que IDECO deberá validar antes de 
+aprobar el expediente.
+La  certificación  ENS  constituye  un  requisito  técnico  mínimo  de  la  solución  y  no  una 
+habilitación  empresarial  o  profesional.  La  exigencia  de  categoría  ALTA  solo  resultará 
+procedente si la categorización formal del sistema y el análisis de riesgos aprobados por 
+IDECO, S.A. determinan que alguna dimensión de seguridad alcanza nivel ALTO. Dicha 
+categorización deberá incorporarse al expediente antes de la aprobación de los pliegos; en 
+caso contrario, deberá adecuarse la categoría exigida al resultado formalmente aprobado.
+El licitador propuesto como adjudicatario deberá aportar, antes de la adjudicación, una matriz 
+de  cumplimiento  de  los  requisitos  técnicos  mínimos  del  PPT,  identificando  para  cada 
+requisito  su  forma  de  cumplimiento  y  el  medio  de  acreditación  correspondiente.  Las 
+certificaciones oficiales se aportarán cuando exista un procedimiento formal de certificación; 
+en los restantes casos se admitirá documentación técnica o declaración responsable, sin 
+perjuicio de la comprobación posterior por IDECO.
+4.- PRESTACIONES MÍNIMAS A CUBRIR POR LA PLATAFORMA
+La adjudicataria está obligada a cumplir lo establecido en los pliegos que rigen el presente 
+expediente, así como las instrucciones que, en su caso, le diere el responsable del contrato 
+designado por el órgano de contratación. 
+4.1 Sede electrónica.
+La sede electrónica deberá cumplir con lo dispuesto en el artículo 38 de la Ley 40/2015, de 1 
+de octubre, de Régimen Jurídico del Sector Público (LRJSP), y en el artículo 11 del RD 
+203/2021,  de  30  de  marzo,  por  el  que  se  aprueba  el  Reglamento  de  actuación  y 
+funcionamiento del sector público por medios electrónicos, que regula el contenido mínimo y 
+los servicios a disposición de las personas interesadas.
+Deberá ofrecerse de forma pública el catálogo de trámites disponibles incorporando toda la 
+información  de  instancias,  plazos,  descripción  de  la  tramitación,  etc.  Este  componente 
+contemplará:
+1) Un área privada (Carpeta Ciudadana) que permitirá: 
+ La identificación de los interesados, de conformidad con el artículo 9.1 de la Ley 
+39/2015,  de  1  de  octubre,  del  Procedimiento  Administrativo  Común  de  las 
+Administraciones Públicas (LPAC) y el artículo 26 del RD 203/2021, se realizará 
+mediante el sistema Cl@ve, permitiendo  la identificación  a través de certificados 
+digitales, DNI electrónico, Cl@ve PIN y Cl@ve Permanente y, en cumplimiento del 
+artículo  6.1.  del  Reglamento  elDAS,  también  se  permitirá  la  identificación  de 
+ciudadanos de la Unión Europea con los medios de identificación expedidos en sus 
+países de origen.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 33 
+
+--- página 7 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ En virtud del artículo 5.1. LPAC y del artículo 32 RD 203/2021, este componente 
+deberá permitir a los interesados con capacidad de obrar la posibilidad de actuar por 
+medio de un representante, pudiendo acreditar su representación como mínimo a 
+través  de  estos  medios  válidos  en  Derecho:  identificándose  con  un  certificado 
+electrónico  de  representación o  a  través  de  una  inscripción  de  un 
+apoderamiento en el Registro Electrónico de Apoderamientos de la Administración 
+General del Estado (APODERA) o con un poder notarial recabado a través de los 
+servicios  de  consulta  de  Poderes  Notariales  (NOTARÍA)  de  la  Plataforma  de 
+lntermediación de Datos.
+ Permitirá  iniciar  por  medios  electrónicos  todos  los  trámites  en  los  que  exista  la 
+posibilidad de una iniciación a instancia de parte, utilizando para cada trámite los 
+formularios electrónicos que se definan, y consultar el estado de los mismos.
+ Permitirá  gestionar  cadenas  de  representación,  permitiendo  por  ejemplo  que  el 
+representante  legal  de  una  gestoría  pueda  realizar  trámites  en  nombre  de  un 
+interesado representado legalmente por la misma.
+ Para  cada  trámite  se  podrá  configurar  la  documentación  que  se  debe  aportar 
+obligatoriamente y la documentación que puede aportar opcionalmente el solicitante.
+ El formulario de solicitud electrónica de cada trámite se podrá personalizar con textos 
+fijos  y  campos  de  solicitud  de  información.  Los  campos  de  solicitud  se  podrán 
+configurar como  obligatorios  u opcionales  y se  podrá  restringir  el  tipo  de  datos, 
+longitud máxima y mínima, valores máximos y mínimos.
+ Se podrá dotar a los formularios  de solicitud  electrónica de lógica  sin que  sean 
+necesarios nuevos desarrollos, de tal forma que, en función de los datos introducidos 
+en ciertos campos, el formulario se pueda construir dinámicamente tal y como el 
+solicitante va introduciendo información. La lógica del formulario también permitirá 
+que en función de los datos introducidos en el mismo se exija al solicitante una 
+documentación u otra.
+ Los  trámites  realizados  por  la  ciudadanía  generarán  un  registro  electrónico  de 
+entrada en la herramienta.
+ Permitir  a  la  ciudadanía  la  firma  de  documentos  ofreciendo  un  portafirmas  con 
+funcionalidades  de  bandeja  de  documentos  a  firmar  y  consulta  de  documentos 
+firmados, remitidos por IDECO S.A.
+ Ofrecer la consulta de expedientes, de acuerdo con lo dispuesto en el artículo 53.1.a) 
+LPAC y el artículo 52 del RD 203/2021. 
+ Disponer  de  un  buzón  para  recibir  comunicaciones  y  notificaciones  electrónicas 
+contemplando la contabilización de los plazos legales.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 33 
+
+--- página 8 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Consultar los registros de entrada presentados por el interesado y los de salida 
+comunicados por la entidad al interesado.
+2) Un área pública que dispondrá de:
+ Tablón  de  anuncios:  integrado  con  el  gestor  documental  y  que  se  alimentará 
+automáticamente desde el gestor de expedientes ofertado. Podrán consultarse todos 
+aquellos anuncios y edictos relativos tanto a materias de competencia de la entidad 
+como de otras Administraciones Públicas y Organismos que, por disposición legal o 
+reglamentaria, deben exponerse al público por esta vía. El plazo de dicha exposición 
+vendrá determinado en cada caso por la norma reguladora de cada procedimiento.
+ Perfil del contratante: enlace que permitirá acceder a la Plataforma de Contratación 
+del Sector Público y consultar las licitaciones abiertas o en curso, la adjudicación de 
+los  contratos,  los  procedimientos  anulados  y  cualquier  otra  información  útil  de 
+carácter  general,  así  como  acceder  a  los  pliegos  y  demás  documentación 
+complementaria de los expedientes de contratación.
+ Validación de documentos: para ello, a través del Código Seguro de Verificación 
+(CSV), permitirá el cotejo de la autenticidad e integridad de los documentos firmados 
+electrónicamente emitidos por esta entidad.
+ Firma de terceros: plataforma de firma donde los terceros puedan acceder a firmar 
+contratos, convenios, etc, de acuerdo con lo dispuesto en el artículo 10 LPAC y el 
+artículo 27.1 del Reglamento eIDAS.
+3) Un área para empleados y para miembros de la entidad, que permitirá realizar sus 
+tramitaciones propias.
+La sede electrónica deberá poder ser configurada y permitir personalizar como mínimo:
+ El logotipo de la entidad
+ El estilo de la Sede
+ Los textos de la Información legal
+ Los textos de política de privacidad
+ Los textos de Esquema Nacional de Seguridad
+ La creación de enlaces personalizados
+4.2 Registro.
+Deberá cumplir con lo dispuesto en el artículo 16 LPAC y en el artículo 37 del RD 203/2021, 
+por ello la herramienta deberá ofrecer un registro presencial y electrónico de entrada/salida, 
+con el objeto de constatar y guardar constancia de las solicitudes de los interesados y las 
+respuestas de la administración. Este módulo debe incluir necesariamente las siguientes 
+funcionalidades:
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 33 
+
+--- página 9 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+El registro deberá disponer de integración con el Sistema de Interconexión de Registros 
+(SIR) para permitir el intercambio de los mismos con otras administraciones públicas, de 
+manera que  se  puedan  recibir y enviar  registros con dicho  sistema. Este registro debe 
+cumplir con los requisitos marcados por la Norma Técnica de lnteroperabilidad de Modelo de 
+Datos para el intercambio de asientos entre entidades registrales, SICRES 3.0 y que se 
+integren con el Directorio Común, DlR3.
+A fecha de presentación de la oferta, la aplicación deberá constar en el listado oficial de 
+aplicaciones  de  registro  certificadas  en  la  plataforma  SIR  en  la  modalidad  “instalación 
+certificada en SIR de un proveedor Punto de Presencia en la red SARA (PdP)”:
+Permitirá filtrar los registros por varios criterios y la exportación del resultado obtenido a un 
+formato que permita ser explotado por herramientas ofimáticas.
+1) Registro de Entrada:
+ La solución de Registro ofertada deberá permitir la digitalización de documentos, de 
+acuerdo con la LPAC y el Esquema Nacional de Interoperabilidad (ENI) cumpliendo la 
+Norma  Técnica  de  Interoperabilidad  de  Procedimientos  de  copiado  auténtico  y 
+conversión entre documentos electrónicos.
+ Deberá integrarse y garantizar su funcionamiento como un registro unificado que 
+contemple tanto las funcionalidades del registro electrónico como las del registro 
+presencial,  garantizando  la  concurrencia,  identificación  única  y  consolidación  de 
+apuntes.
+ Se podrá incorporar terceros al registro, indicando como mínimo su tipo de relación 
+con el mismo y el medio de comunicación, así como su domicilio en caso de ser el 
+medio en papel.
+ Permitirá que el personal autorizado por IDECO, S.A. asista a las personas usuarias 
+en  el  empleo  de  medios  electrónicos  cuando  resulte  necesario.  Los  perfiles 
+habilitados deberán estar identificados en el sistema y disponer exclusivamente de 
+los permisos necesarios para prestar dicha asistencia, con plena trazabilidad de sus 
+actuaciones. 
+ Deberá poder crearse un expediente desde un registro de entrada incorporando los 
+datos aportados en el mismo, así como añadir dicha documentación a un expediente 
+ya existente.
+2) Registro de Salida:
+ Permitirá  registrar  comunicaciones  de  documentos  a  personas  físicas,  personas 
+jurídicas y otras administraciones públicas. Independientemente del tipo de persona, 
+las comunicaciones deberán estar puestas a disposición de la persona destinataria a 
+través del buzón de la sede electrónica, a excepción de las comunicaciones a otras 
+AAPP,  las  cuales  se  encaminarán  automáticamente  a  través  del  Sistema  de 
+Interconexión de Registros (SIR). En caso de que la persona destinataria no tenga la 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 33 
+
+--- página 10 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+obligación de relacionarse electrónicamente con las Administraciones Públicas según 
+el artículo 14 de la LPAC, podrá elegir que la comunicación sea emitida en papel.
+ Permitirá  registrar  notificaciones  de  documentos  a  personas  físicas,  personas 
+jurídicas y otras administraciones públicas para su recepción y contabilización de 
+plazos según el artículo 40 y siguientes de la LPAC. Independientemente del tipo de 
+persona,  las  notificaciones  deberán  estar  puestas  a  disposición  de  la  persona 
+destinataria a través del buzón de la sede electrónica. En caso de que la persona 
+destinataria  no  tenga  la  obligación  de  relacionarse  electrónicamente  con  las 
+Administraciones  Públicas  según  el  artículo  14  de  la  LPAC,  podrá  elegir  que  la 
+notificación sea emitida en papel.
+ Permitirá enviar notificaciones electrónicas desde la tramitación de documentos en 
+los expedientes.
+ Si la persona destinataria ha indicado un correo electrónico, tanto en notificaciones 
+como en comunicaciones electrónicas, se le deberá enviar un correo electrónico de 
+aviso  de  puesta  a  disposición  de  la  notificación  o  comunicación  en  la  sede 
+electrónica.
+4.3 Expediente electrónico.
+De acuerdo con lo dispuesto en el artículo 70 de la LPAC, la herramienta permitirá realizar 
+una completa gestión del ciclo de vida de los expedientes electrónicos en todas sus fases.
+Este componente contemplará las siguientes funcionalidades:
+ La herramienta  dispondrá  de un catálogo  de  procedimientos  administrativos, que 
+pueda  personalizarse,  desde  el  que  se  podrán  crear  los  diferentes  expedientes 
+electrónicos.
+ La herramienta deberá disponer de un catálogo de plantillas normalizadas, asociadas 
+a procedimientos  administrativos, que se mantendrán actualizadas  a los cambios 
+legislativos.  Se  permitirá  la  creación  de  nuevas  plantillas  y  modificación  de  las 
+mismas. Estas plantillas se podrán combinar con los datos del expediente para la 
+generación de documentos. 
+ Deberá  poder  recoger  los  datos  particulares  para  cada  tipo  de  expediente  que 
+permitan identificar y contemplar los datos necesarios para su tramitación, así como 
+poder relacionar la dirección con su referencia catastral correspondiente.
+ Se  podrá  incorporar  terceros  al  expediente,  indicando  como  mínimo  su  tipo  de 
+relación con el mismo y el medio de notificación, así como su domicilio en caso de ser 
+el medio en papel.
+ Permitirá la incorporación de documentos en distintos formatos (entre otros PDF, 
+CAD, DOC, ODT,etc).
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 33 
+
+--- página 11 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Cuando el expediente se cree a partir de un registro de entrada, se incorporarán al 
+mismo los datos del formulario de solicitud de tal forma que puedan ser consultados 
+desde  el  expediente  sin  ser necesario  acceder  al  documento  de  la  instancia  de 
+solicitud.  También  se  incorporarán  los  terceros  presentes  en  la  anotación  y  los 
+documentos de la misma.
+ Se podrá realizar la tramitación de los documentos que forman parte del expediente, 
+de forma que se puedan enviar a un circuito de firmas, así como registrarlos de 
+salida. También se permitirá compartir documentos entre diferentes expedientes.
+ Dispondrá, a su vez, de circuitos de tramitación propia del expediente que podrán ser 
+de  forma  libre,  automatizada  y  de  flujo  cerrado,  sin  necesidad  de  programación 
+previa. En los circuitos de tramitación de flujo cerrado se podrán utilizar sellos de 
+órgano para actuaciones administrativas automatizadas.
+ Deberá permitir asociar determinados eventos a una tramitación o firma, de forma 
+que  una  vez  completada  se  generen  automáticamente  acciones  sobre  los 
+documentos y/o los expedientes y, al menos, las siguientes:
+o el registro de salida del documento firmado
+o la publicación del documento firmado en el tablón de edictos
+o el envío del documento firmado en copia a otro expediente
+o la asignación del expediente a otros usuarios o grupos de usuarios
+o enviar una copia a un libro oficial
+ Deberá poder relacionar expedientes entre sí, para facilitar el acceso a expedientes 
+que hagan referencia a asuntos que estén relacionados.
+ Permitirá  exportar  los  expedientes  siguiendo  las  normas  técnicas  del  Esquema 
+Nacional de Interoperabilidad (ENI) en el Ámbito de la Administración Electrónica 
+regulado en el Real Decreto 4/2010 de 8 de enero.
+ Deberá poder enviar de forma automática documentos a publicar en el Tablón de 
+Edictos que estará visible desde la Sede Electrónica según las fechas de publicación.
+ El foliado de los expedientes administrativos electrónicos se llevará a cabo mediante 
+un índice electrónico autenticado, que garantizará la integridad del expediente. 
+4.4 Gestión de usuarios.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 33 
+
+--- página 12 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+La plataforma deberá permitir la gestión y el acceso de número ilimitado de usuarios internos 
+de la organización.
+4.4.1 Identificación, acceso y auditoría.
+La identificación de los usuarios para el acceso a la plataforma deberá poder realizarse, al 
+menos, de manera alternativa mediante la asignación de un usuario único con contraseña 
+(deberá contener como mínimo 8 caracteres incluyendo al menos una letra y un número) o 
+bien mediante certificado electrónico. Deberá permitir la posibilidad de activar un acceso 
+mediante OTP (sistema “one time password”) mediante el envío de un mensaje al teléfono 
+móvil del usuario. La plataforma deberá registrar la actividad de los usuarios en auditorías de 
+acceso, información consultada y acciones realizadas.
+4.4.2 Permisos de administración
+La  herramienta  deberá  permitir  crear  usuarios  administradores  que  podrán  realizar  las 
+siguientes funciones, sin necesidad de intermediación de la empresa adjudicataria.
+4.4.3. Permisos de cada usuario
+La herramienta deberá garantizar la separación de tareas, roles y/o funciones entre los 
+distintos  usuarios,  asignando  distintos  permisos  configurables.  De  acuerdo  con  las 
+funcionalidades y requerimientos señalados en el presente Pliego, deberán establecerse, al 
+menos, los siguientes permisos que serán independientes entre sí:
+ Registro
+ Registrar de entrada
+ Registrar de salida
+ Modificar Registros
+ Anular Registros
+ Acceso bandeja SIR
+ Expediente electrónico
+ Crear expedientes
+ Modificar expedientes
+ Consultar expedientes
+ Cerrar expedientes
+ Exportar expedientes formato ENI
+ Terceros
+ Crear terceros
+ Consultar terceros
+ Modificar terceros
+ Firma electrónica
+ Crear circuitos de firmas (Administrador) 
+ Enviar a circuito de firmas
+ Enviar a firmantes
+ Firmar documentos
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 33 
+
+--- página 13 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Libros oficiales
+ Crear libros (Administrador)
+ Enviar documentos a libros
+ Consultar libros
+ Órganos colegiados
+ Crear órganos
+ Gestionar expedientes de órganos concretos
+ Enviar expedientes a órganos concretos
+ Archivo electrónico
+ Configurar Gestor documental y Archivo electrónico
+ Consultar Archivo
+ Archivar
+Deberá permitir la posibilidad de configurar modelos o categorías tipo de usuario que permita 
+la asignación en bloque de permisos a varios usuarios con similares funciones o perfiles en 
+la organización.
+4.4.4. Delegación de acceso
+El sistema debe incluir una funcionalidad configurable por el administrador para la gestión de 
+delegaciones  y sustituciones de firmantes, permitiendo configurar sustituciones de forma 
+planificada y sustituciones imprevistas, de manera que se redirija el flujo de firmantes según 
+la necesidad. La gestión de las sustituciones o delegaciones deberá permitir su activación 
+por  la  persona  usuaria  que  fuera  a  ser  sustituida.  La  activación  de  una  delegación  o 
+sustitución no impedirá el acceso a la Plataforma ni el uso de la misma por la persona 
+sustituida mientras dure la sustitución.
+4.4.5. Grupos de usuarios
+Para una mejor gestión y organización del trabajo la plataforma deberá permitir la creación 
+de  grupos  de usuarios  a  los  que  poder  asignarles  conjuntos  de  registros, expedientes, 
+tareas,  comunicaciones.  La  configuración  de  los  grupos  usuarios  será  de  competencia 
+exclusiva de la Entidad contratante, mediante la asignación de los grupos organizativos o 
+funcionales  que estime conveniente, pudiendo  tales grupos coincidir o no con unidades 
+administrativas identificadas de la organización. Un usuario podrá pertenecer a dos o más 
+grupos. La configuración y gestión de los grupos de usuarios deberá poder realizarse sin 
+programación por usuarios que no dispongan de conocimientos informáticos específicos.
+4.5 Firma electrónica.
+El módulo de firma electrónica tiene que cumplir las siguientes funcionalidades:
+ Dispondrá  de  un  portafirmas  web,  que  permita  funcionalidades  de  bandeja  de 
+documentos a firmar, consulta de documentos firmados, implementación de circuitos 
+de  firma,  implementación  de  firma  desatendida,  gestión  de  delegaciones  y 
+sustituciones.  Este  sistema  de  firma  en  el  navegador  deberá  cumplir  con  los 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 33 
+
+--- página 14 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+estándares de seguridad que adopte la industria y se encuentre presente en los 
+principales navegadores, con los que tendrá que ser compatible.
+ Deberá disponer de un componente de firma, que incluya los servicios necesarios 
+para efectuar la firma electrónica de documentos y que obligatoriamente utilizarán en 
+el resto de los módulos y componentes del proyecto. Dicho componente permitirá la 
+firma de un solo documento o de varios documentos seleccionados a la vez, además 
+de poder realizar firmas de diferentes firmantes en un mismo documento.
+ Deberá hacer uso de firmas reconocidas siguiendo la Resolución de 27 de octubre de 
+2016 (BOE de 3 de noviembre), de la Secretaría de Estado de Administraciones 
+Públicas, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de 
+Firma y Sello Electrónicos y de Certificados de la Administración.
+ Deberá disponer de la posibilidad de asignar distintos cargos de firma a los firmantes 
+y enviar documentos en paralelo y en cascada.
+ La plataforma deberá permitir asignar a una misma persona usuaria varios cargos, 
+roles o perfiles y seleccionar, al tramitar la firma de un documento, el cargo o rol con 
+el que actúa, con el correspondiente alcance de permisos y competencias.
+ En caso de documentos a firmar por varias personas la plataforma deberá permitir a 
+la persona tramitadora seleccionar si el orden de las firmas del documento debe 
+realizarse de manera secuencial o indistinta por todas las personas firmantes.
+ La plataforma deberá disponer de una funcionalidad que permita la validación, visado 
+o revisión previa de los documentos por uno o varios usuarios con anterioridad a que 
+el documento vaya a ser firmado. En la bandeja de firmas deberá poder consultarse 
+la validación  o autorización  previa. La validación  deberá  quedar  registrada  en  la 
+Plataforma a los efectos de su consulta por los usuarios con acceso al expediente, 
+pero no podrá incorporarse como firma del documento.
+ La plataforma deberá permitir la firma en bloque de varios documentos y su filtrado a 
+efectos de selección.
+ La  copia  impresa  de  los  documentos  firmados  electrónicamente  deberá  mostrar 
+gráficamente, al menos, los datos de identidad de las personas firmantes, fecha o 
+fechas de firma y referencia a un código seguro de verificación, así como la dirección 
+electrónica para la comprobación de la validez del documento. La plataforma deberá 
+permitir  la  tramitación  para  que,  sin  programación  o  parametrización  previa,  un 
+documento incluya firmas de usuarios de la propia organización y de terceros ajenos 
+a la misma (por ejemplo, un contrato que se firme por el representante del órgano de 
+contratación de la entidad y por el representante de la empresa). La funcionalidad de 
+firma por terceras personas deberá realizarse a través de la sede electrónica, sin que 
+ello implique asignación de permisos de acceso en la plataforma.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 33 
+
+--- página 15 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ La  plataforma  deberá  permitir  la  creación  de  circuitos  o  flujos  de  firma 
+preconfigurados de forma que al seleccionarse por los usuarios se determinen las 
+personas y cargos que van a intervenir en la firma (y, en su caso, revisión de los 
+documentos) así como las acciones o eventos asociados a dicha firma.
+ Los circuitos o flujos de firma deberán cumplir las siguientes funcionalidades:
+o La configuración y parametrización de los circuitos de firma deberá poder realizarse 
+sin  necesidad  de  programación  informática  por  usuarios  sin  conocimientos 
+informáticos específicos.
+o La configuración de los flujos o circuitos de firma deberá permitir restringir el acceso a 
+los mismos a determinados usuarios o grupos de usuarios.
+o La configuración de los flujos o circuitos de firma deberá permitir la creación de 
+circuitos  que  podrán  ser  modificados  por  los  usuarios  al  momento  de  iniciar  su 
+tramitación y de circuitos bloqueados, que no serán susceptibles de variación con 
+ocasión de la tramitación de documentos a la firma.
+ Los  circuitos  o  flujos  de  firma  deberán  garantizar  su  plena  integración  con  las 
+funcionalidades de gestión de órganos unipersonales y colegiados
+ La  plataforma  deberá  permitir  la  firma  automatizada  o  desatendida  mediante 
+documentos a través de sello de órgano. De acuerdo con la naturaleza y regulación 
+de las actuaciones administrativas automatizadas, la configuración de la plataforma 
+deberá  garantizar  que  la  firma  de  documentos  a  través  de  sello  de  órgano 
+únicamente se pueda configurar a través de circuitos o flujos de firma no susceptibles 
+de  ser  modificados  o,  adicionalmente  a  lo  anterior,  por  usuarios  con  permisos 
+específicos e individualizados para el uso de dichos sellos.
+4.6 Libros oficiales.
+La herramienta deberá incluir la gestión de libros oficiales, tales como libros de resoluciones, 
+libros de actas y otros análogos, con las siguientes funcionalidades:
+ El número de libros a crear deberá ser ilimitado, quedando a elección de la entidad.
+ Asimismo,  deberá  ser  configurable  para  la  entidad  la  determinación  de  los 
+documentos que deban formar parte de un libro oficial. 
+ Particularmente, la herramienta deberá permitir que en un mismo libro se agrupen las 
+resoluciones  o  acuerdos  de  distintos  órganos,  unidades  o  personas  con 
+competencias delegadas, sin necesidad de crear un libro independiente para cada 
+unidad o delegación.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 33 
+
+--- página 16 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Los libros oficiales incorporarán de manera numerada, correlativa y en estricto orden 
+temporal  los  documentos  que  se  incorporen  a  los  mismos.  En  cada  documento 
+electrónico que se añada a un libro oficial, deberá incorporarse, al menos, la fecha de 
+firma, el número del libro que se haya asignado al documento y la referencia al libro 
+de que se trate. Las menciones anteriores deberán ser visibles en la copia impresa 
+del documento electrónico.
+ De cada documento que se incorpore a un libro oficial deberá generarse un asiento o 
+anotación a los efectos de su registro, incluyendo un resumen explicativo de cada 
+documento. Dicho resumen deberá poder configurarse al crear los circuitos y flujos de 
+firma del libro y deberá ser editable por todas las personas que intervengan en el 
+proceso de tramitación de la firma de los documentos (envío, validación o revisión y 
+firma).
+ La  herramienta  deberá  garantizar  la  integridad  del  libro  oficial,  asegurando  la 
+numeración  automática  y  correlativa  de  los  asientos  del  libro,  así  como  su 
+permanencia y seguridad, de manera que cualquier permiso que permitiera alterar el 
+libro o sus asientos deberá ser independiente de cualquier otro y restringido para los 
+usuarios que, en su caso, la organización determine.
+ Con ocasión del cambio de ejercicio, la herramienta deberá gestionar de manera 
+automática  el  cambio  de  ejercicio.  No  obstante,  deberá  poder  permitir  que  un 
+documento se incorpore a un año anterior a aquel en que el documento se tramite y/o 
+firme (por ejemplo, un acta de una sesión celebrada el mes de diciembre deberá 
+poder incorporarse al libro con referencia al año en que se celebró con independencia 
+de la fecha en que el acta fuera aprobada y firmada).
+ A fin de garantizar que no se incorporen al libro documentos que no deban incluirse 
+en el mismo deberá garantizarse que la transcripción de documentos a los libros se 
+realice a través de flujos o circuitos de firma de carácter cerrado. Adicionalmente, se 
+podrá establecer un permiso específico e independiente para envío de documentos a 
+libros, que deberá ser individualizado e independiente para cada libro.
+ La herramienta deberá disponer de un permiso específico de acceso a la información 
+o consulta de los libros oficiales, individual para cada uno de los libros.
+ La consulta de los libros oficiales deberá incluir la emisión de informes que, al menos, 
+permita la exportación en formato reutilizable (hoja de cálculo o similar) de los datos 
+de los documentos incorporados al libro indicando al menos, su numeración, fecha de 
+firma y extracto o resumen.
+ La funcionalidad de libros oficiales deberá garantizar su plena integración con las 
+funcionalidades de gestión de órganos unipersonales y colegiados.
+4.7 Órganos unipersonales y colegiados.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 33 
+
+--- página 17 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+4.7.1 Aspectos generales
+Con la finalidad de gestionar las resoluciones y acuerdos a adoptar, la herramienta deberá 
+disponer de una funcionalidad de gestión de los órganos unipersonales y colegiados con 
+competencias para la aprobación de actos administrativos.
+Dicha funcionalidad deberá contar, al menos, con las siguientes características:
+ Deberá permitir la creación de tantos órganos, unipersonales o colegiados, que sea 
+necesario configurar.
+ Respecto de los órganos unipersonales, deberá permitir, al menos, la configuración 
+de cada órgano administrativo. En cada órgano se deberá identificar la persona física 
+que ostenta su titularidad, asegurándose que una misma persona física pueda ser 
+titular de dos o más órganos unipersonales.
+ Respecto de los órganos colegiados, deberá permitir al menos la configuración de 
+cada órgano distinguiendo si el órgano ostenta facultades de resolución o de informe 
+y consulta (comisiones informativas). Deberán poder preconfigurarse los miembros 
+del órgano con derecho a voto así como aquellas otras personas que participen en 
+las sesiones como invitados (sin voz ni voto), sin perjuicio de que los datos de las 
+personas  asistentes  deban  poder  editarse  con  ocasión  de  la  convocatoria  o 
+celebración de cada sesión.
+4.7.2 Aspectos comunes a los órganos unipersonales y colegiados
+Con carácter general, tanto para órganos unipersonales como para órganos colegiados:
+ La  herramienta  deberá  permitir  la  configuración  personalizada  de  los  modelos 
+documentales de cada órgano.
+ La herramienta deberá permitir la gestión del envío a firma de resoluciones (en el 
+caso de órganos unipersonales) o propuestas (en el caso de órganos colegiados). La 
+configuración de los flujos de firma de las propuestas y resoluciones deberá poder 
+configurarse libremente por la entidad, por usuarios sin necesidad de conocimientos 
+informáticos avanzados.
+ En  cada  propuesta  o  resolución  que  se  envíe  a  firma  deberán  distinguirse  los 
+antecedentes y la parte dispositiva. La generación de dichos documentos deberá 
+poder  preconfigurarse  mediante  plantillas,  relacionadas  con  las  tipologías  de 
+procedimiento y/o los órganos competentes para su resolución y deberá garantizarse 
+que  se  puedan  incorporar  de  manera  automática  al  expediente  aquellos  datos 
+previamente determinados y seleccionados por la entidad en relación con el tipo de 
+expediente o procedimiento de que se trate. La herramienta deberá garantizar que, 
+sin perjuicio de su generación automática, los documentos que se generen sean 
+susceptibles de edición por los usuarios.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 33 
+
+--- página 18 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Durante la tramitación de las propuestas y resoluciones se deberá permitir la opción 
+de generar las notificaciones de los acuerdos y resoluciones, con la posibilidad de 
+automatizar la emisión de dichas notificaciones mediante un sello de órgano. Dicha 
+funcionalidad deberá ser voluntaria, a fin de que, en su caso, las notificaciones se 
+puedan generar manualmente cuando las circunstancias del acuerdo o resolución así 
+lo  requieran.  Las  notificaciones  deberán  incorporar  de  manera  automática  los 
+correspondientes pies de recurso. La configuración y elección de los pies de recurso, 
+así como el texto de los mismos deberá ser plenamente configurable por la entidad 
+en  atención  a  la  diversidad  de  casuísticas  existentes  en  el  procedimiento 
+administrativo (circunstancias del acto, de los interesados, resolución de recursos 
+previos, etc.).
+ La herramienta deberá garantizar que la funcionalidad de órganos y resoluciones se 
+encuentre plenamente integrada con las funcionalidades de firma y de libros oficiales, 
+a fin de que las resoluciones o decretos, y actas o certificados una vez firmadas se 
+incorporen a los correspondientes libros.
+4.7.3 Especialidades de los órganos colegiados
+a)  La  herramienta  deberá  disponer  de  un  permiso  específico  de  usuarios  o  grupos  de 
+usuarios que permita la gestión del órgano colegiado a fin de permitir la gestión de las 
+convocatorias  y  sesiones  y  el  despacho  de  los  asuntos  por  el  personal  adscrito  a  la 
+secretaría de dicho órgano. Dicho permiso deberá poder individualizarse por cada órgano y 
+deberá  poder  asignarse  al  número  de  personas  que  la  entidad  estime  conveniente.  El 
+permiso  de  gestión  de  las  convocatorias  deberá  permitir,  al  menos,  la  creación  y 
+configuración de las sesiones del órgano y la aceptación o rechazo de los expedientes a 
+incluir en la sesión.
+b) La  herramienta  deberá  permitir  la  asignación  al  órgano  colegiado  de  una  oficina  de 
+registro, con funcionalidades similares al módulo de registro, a fin de que los miembros del 
+órgano puedan dirigir y formular solicitudes al órgano correspondiente a través de la sede 
+electrónica. Asimismo, en estos registros deberá garantizarse el registro manual o presencial 
+de solicitudes. Las solicitudes que se presenten deberán poder incorporarse directamente a 
+los expedientes de una sesión sin necesidad de crear un nuevo expediente (por ejemplo, el 
+ruego o pregunta que presente por registro un miembro del Consejo de Administración se 
+debe poder incluir en el expediente de la sesión en que se vaya a tratar).
+c)  La  herramienta  deberá  permitir  el  envío  de  expedientes,  mediante  la  firma  de  las 
+propuestas de acuerdo.
+La herramienta deberá garantizar que, una vez firmada la propuesta, el expediente no pueda 
+ser modificado, en tanto no se resuelva sobre su inclusión o no en la sesión y, en caso de 
+incluirse en la sesión, en tanto no se celebre la sesión y se incorpore el resultado del 
+acuerdo adoptado en su caso.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 33 
+
+--- página 19 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+d) La herramienta deberá permitir que, una vez enviado el expediente a un órgano colegiado, 
+los usuarios con permisos para la gestión de la convocatoria puedan aceptarlo para su 
+inclusión en una sesión o devolverlo al área gestora si no estuviera en condiciones de ser 
+incluido en una sesión. En cualquier caso, la aceptación del expediente deberá permitir la 
+selección de la sesión en que el expediente va a ser tratado (la aceptación del expediente no 
+puede  implicar  su  inclusión  automática  en  una  sesión  determinada,  pudiendo  quedar 
+pendiente a una sesión posterior).
+e) La herramienta deberá permitir, asimismo, la posibilidad de que por los usuarios con 
+permisos  para la gestión  de un órgano  colegiado  se introduzcan asuntos que no estén 
+relacionados  con  un  expediente  previamente  creado  (p.ej.  la  toma  de  posesión  de  un 
+miembro del Consejo de Administración).
+f) La herramienta deberá permitir para cada órgano la creación de tantas sesiones como se 
+considere conveniente, debiendo generarse un expediente por cada sesión. La numeración 
+de los expedientes de las sesiones deberá distinguir el órgano que la celebra y numerarse de 
+manera  correlativa  y  diferenciando  el  año  a  que  correspondan.  La  herramienta  debe 
+garantizar que puedan tramitarse de manera simultánea varias convocatorias, sin necesidad 
+de que se haya celebrado una sesión para aperturar una nueva convocatoria (p.ej. debe 
+permitirse que el lunes se convoque una sesión ordinaria para el jueves siguiente y el martes 
+debe poder convocarse una sesión extraordinaria y urgente a celebrar el miércoles). De cada 
+sesión se deberá poder seleccionar su carácter ordinario, extraordinario o extraordinario y 
+urgente, así como los datos básicos de su celebración (al menos, fecha y lugar y personas 
+convocadas a la sesión).
+g) La herramienta deberá permitir a los usuarios gestores de la convocatoria la selección de 
+los asuntos y/o expedientes a tratar en la sesión, incorporándolos en el orden del día o 
+relación de asuntos a tratar. 
+h) La herramienta deberá permitir la generación de los documentos de cada sesión, en las 
+que se incorporen los datos básicos de su celebración (fecha, carácter de la sesión, hora de 
+inicio  y  de  final,  relación  de  asistentes,  etc.).  Al  menos  deberán  poder  generarse  los 
+siguientes  documentos:  orden  del  día  o  relación  de  asuntos  a  tratar,  resolución  de 
+convocatoria, comunicación de la convocatoria, y borrador del acta. La configuración de 
+dichos modelos deberá poder realizarse libremente para cada entidad. 
+i) La herramienta deberá permitir la comunicación por medios electrónicos de la convocatoria 
+a los miembros del órgano y al resto de personas que resulten convocadas. Asimismo, la 
+herramienta deberá permitir que, de manera automática, una vez se proceda a la firma de la 
+convocatoria de la sesión y su comunicación a los miembros del órgano, estos puedan 
+acceder  a  la  totalidad  de  la  documentación  íntegra  de  la  sesión  a  través  de  la  sede 
+electrónica o espacio electrónico análogo. El acceso a los expedientes de la sesión deberá 
+realizarse de manera que, al menos, se pueda acceder íntegramente a todos y cada uno de 
+los expedientes y asuntos de la sesión y a los documentos que lo integran. La herramienta 
+deberá garantizar que dicho permiso de acceso sea temporal, relacionada con la celebración 
+de la sesión.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 33 
+
+--- página 20 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+j) En cumplimiento de la normativa vigente, la herramienta deberá permitir que una vez se 
+convoque la sesión se puedan incorporar a la misma asuntos no incluidos en el orden del 
+día, de acuerdo con las reglas y formalidades del régimen de sesiones y acuerdos que 
+resulte de aplicación para cada órgano colegiado.
+k) La herramienta deberá permitir incluir respecto de cada asunto tratado en la sesión el 
+resultado de la votación, con indicación de si el asunto ha sido objeto de aprobación o 
+rechazo, así como las circunstancias de cada votación (con indicación, al menos, del número 
+de votos a favor, en contra y abstenciones). Deberá distinguirse, además el tipo de votación 
+(ordinaria, nominal o secreta).
+l) De cada acuerdo se deberá poder emitir un certificado o documento similar que acredite el 
+acuerdo adoptado. Dichos certificados, incorporados en sus respectivos  expedientes, se 
+deberán  generar  de  manera  automática,  pudiéndose  seleccionar  para  cada  órgano  la 
+posibilidad de que los certificados se firmen de manera automatizada mediante sello de 
+órgano o bien mediante firma electrónica. Los certificados deberán incorporar, al menos, la 
+información sobre el órgano que adoptó el acuerdo, la fecha de la sesión y transcribir el 
+acuerdo  adoptado.  Se  debe  garantizar  que  los  acuerdos  sean  susceptibles  de  ser 
+registrados en un libro oficial a fin de poder realizar consultas de los acuerdos adoptados y 
+explotar dicha información.
+m) Una vez despachado el asunto (mediante la consignación del resultado de la votación y la 
+emisión del  certificado  del acuerdo) el expediente  podrá continuar  su tramitación  por el 
+departamento o programa encargado de su tramitación.
+n) Con ocasión de la adopción de los acuerdos se deberá incluir una funcionalidad que 
+permita la emisión automatizada de las notificaciones de los mismos, de acuerdo con las 
+reglas del punto anterior “aspectos comunes a los órganos unipersonales y colegiados”.
+o)  De  cada  sesión  se  deberá  poder  obtener  un  borrador  de  acta,  que  incluya  los 
+requerimientos mínimos legales establecidos en la normativa aplicable (al menos, datos de la 
+sesión, relación de asistentes, hora de inicio y fin y transcripción de los acuerdos adoptados 
+con  resultado  de  las  votaciones).  A  fin  de  poder  incluir  vicisitudes  o  incidencias  no 
+susceptibles  de  parametrizarse  informáticamente,  la  herramienta  deberá  permitir  la 
+generación del borrador del acta en un formato editable (doc, .odt o similar) a fin de ultimar 
+su redacción.
+4.8 Gestión documental y archivo electrónico.
+En virtud del  artículo  26 LPAC “Las Administraciones  Públicas  emitirán los documentos 
+administrativos por escrito, a través de medios electrónicos, a menos que su naturaleza exija 
+otra forma más adecuada de expresión y constancia”.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 33 
+
+--- página 21 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Para dar cumplimiento a este precepto, la plataforma deberá cumplir con lo dispuesto en 
+Resolución de 19 de julio de 2011, de la Secretaría de Estado para la Función Pública, por la 
+que se aprueba la Norma Técnica de Interoperabilidad de Documento Electrónico.
+En virtud del artículo 70.2. LPAC “Los expedientes tendrán formato electrónico”.
+Para dar cumplimiento a este precepto, la plataforma deberá cumplir con lo dispuesto en la 
+Resolución de 19 de julio de 2011, de la Secretaría de Estado para la Función Pública, por la 
+que se aprueba la Norma Técnica de Interoperabilidad del Expediente Electrónico.
+En virtud del artículo 70.3 LPAC “cuando en virtud de una norma sea preciso remitir el 
+expediente electrónico, se hará de acuerdo con lo previsto en el Esquema Nacional de 
+Interoperabilidad  y  de  las  correspondientes  Normas  Técnicas  de  Interoperabilidad,  y  se 
+enviará completo, foliado, autentificado y acompañado de un índice, asimismo autentificado, 
+de los documentos que contenga”.
+Para  dar  cumplimiento  a  esta  obligación,  la  plataforma  deberá  ser  capaz  de  exportar 
+documentos y expedientes electrónicos conforme a los formatos estructurados previstos en 
+las dos normas técnicas citadas en este apartado.
+Para la remisión electrónica de expedientes a órganos judiciales, la plataforma deberá estar 
+integrada con INSIDE.
+De conformidad con el artículo 17 LPAC y el 46 LRJSP la “Administración deberá mantener 
+un  archivo  electrónico  único  de  los  documentos  electrónicos  que  correspondan  a 
+procedimientos finalizados”.
+Para ello la plataforma deberá de incluir los módulos necesarios para que la administración 
+pueda llevar la gestión archivística desde la apertura del procedimiento y en términos de 
+facilitar:
+ La organización del fondo documental.
+ La clasificación de las unidades documentales respetando, en su caso, el cuadro de 
+clasificación propio de la entidad.
+ La descripción archivística de las unidades documentales (gestión de metadatos).
+Además, la plataforma deberá ser capaz de generar ficheros SIP para que puedan ser 
+transferidos a una instalación de ARCHIVE u a otra herramienta de archivo definitivo que 
+también este diseñada conforme al modelo de referencia OAIS (ISO 14721).
+4.9 Control interno.
+La plataforma incorporará un módulo de control económico-financiero interno adaptado a la 
+organización y procedimientos de IDECO, S.A., que permita la revisión previa, seguimiento, 
+formulación de observaciones y trazabilidad de las actuaciones sometidas a control. Como 
+mínimo, deberá contar con las siguientes funcionalidades:
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 21 de 33 
+
+--- página 22 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Las unidades gestoras podrán remitir sus propuestas y documentación al órgano o 
+unidad interna competente para su revisión antes de su aprobación.
+ El órgano o unidad de control podrá verificar los requisitos aplicables mediante el 
+examen de la documentación incorporada al expediente.
+ Esta  verificación  podrá  realizarse  mediante  la  fiscalización  e  intervención  previa 
+ordinaria o bien mediante un régimen de fiscalización limitada previa.
+ Las unidades gestoras podrán formular observaciones o discrepancias respecto de 
+las conclusiones emitidas por el órgano o unidad de control, dejando constancia de 
+ellas en el expediente.
+ El sistema permitirá generar y exportar la información y documentación necesaria 
+para  atender  las  obligaciones  de  control,  auditoría,  transparencia  o  rendición  de 
+cuentas que resulten aplicables a IDECO, S.A.
+Toda la información generada en el ejercicio del control interno se volcará en el sistema de 
+analítica de la plataforma para facilitar al órgano de control el ejercicio del control financiero, 
+tanto en su modalidad de control permanente como en su modalidad de auditoría.
+A través del módulo de analítica, el órgano de control podrá comprobar, de forma continua, 
+que  el  funcionamiento  de  la  actividad  económico-financiera  se  ajusta  al  ordenamiento 
+jurídico y a los principios generales de buena gestión financiera.
+Este sistema también permitirá la verificación, realizada con posterioridad y efectuada de 
+forma sistemática, de la actividad económico-financiera del sector público local, mediante la 
+aplicación de los procedimientos de revisión selectivos.
+La herramienta de analítica permitirá definir cuadros de mando múltiples: contratos menores, 
+subvenciones, facturas, etc.
+Las  actuaciones  de  control  predefinidas  deberán  de  poder  personalizarse  con  nuevos 
+requisitos tanto en el régimen de requisitos básicos (fiscalización previa limitada) como en el 
+régimen ordinario (fiscalización previa plena).
+El órgano de control interno tendrá a su disposición un repositorio de actuaciones de control, 
+informes y modelos de muestra. Como mínimo deberán incorporar modelos y guías para la 
+tramitación anual del control financiero:
+ Informes de Control Financiero
+ Plan Anual de Control Financiero
+ Informe resumen anual sobre el Control Interno Plan de Acción
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 22 de 33 
+
+--- página 23 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+ Informe de Intervención sobre la ejecución del Plan de Acción
+4.10 Integraciones.
+La herramienta ofertada deberá disponer de las integraciones que se detallan a continuación:
+ Integración  con Representa:  la  herramienta  permitirá verificar la  representación 
+cuando la actuación se realice con la asistencia de personal autorizado por IDECO, 
+S.A. Esta funcionalidad deberá integrarse en un plazo máximo de seis meses desde 
+que  la  Administración  General  del  Estado  ofrezca  la  disponibilidad  efectiva  del 
+servicio.
+ Integración  con  Apodera:  la  herramienta  permitirá  en  su  Sede  que  se  pueda 
+verificar la representación en el caso de estar inscrito en el Registro Electrónico de 
+Apoderamientos. Esta funcionalidad se deberá integrar en un plazo máximo de 6 
+meses desde que la Administración del Estado ofrezca la disponibilidad del servicio
+ Integración con Notaria: la herramienta deberá permitir en su Sede que se pueda 
+verificar la representación a través de un poder notarial por parte a través de Notaría 
+que ofrece un servicio de consulta en tiempo real sobre el estado de vigencia de un 
+poder notarial y la cadena de revocaciones, si las tuviera. Esta funcionalidad se 
+deberá integrar en un plazo máximo de 6 meses desde que la Administración del 
+Estado ofrezca la disponibilidad del servicio.
+ Integración con la Plataforma de Contratación del Sector Público (PCSP):  la 
+herramienta permitirá crear licitaciones en dicha plataforma desde el propio gestor de 
+expedientes, recogiendo los datos de la licitación y enviándolos a la plataforma que 
+recibirá  mediante  servicios  web  los  documentos  de  contratación  y  los  publicará 
+(incluidos diarios oficiales). El adjudicatario debe prestar dentro del precio ofertado un 
+servicio de soporte especializado en la PCSP dirigido a los órganos de contratación y 
+de asistencia. Este soporte deberá estar disponible para atender cualquier tipo de 
+consulta relacionada con la PCSP.
+ Integración con la Plataforma de Intermediación de Datos (PID): la herramienta 
+deberá utilizar esta plataforma para verificar o consultar los datos de un ciudadano 
+que ha iniciado un trámite con la entidad. De este modo, la ciudadanía no tendrá que 
+aportar documentos acreditativos que ya figuran en la Administración, por ejemplo, de 
+identidad  o  de  residencia  entre  muchos  otros,  en  los  trámites  que  inicie.  Esta 
+funcionalidad  se deberá integrar en un plazo máximo de 6 meses desde que la 
+Administración del Estado ofrezca la disponibilidad del servicio
+ Integración con Notific@: la herramienta deberá hacer uso de esta plataforma para 
+poder gestionar automáticamente notificaciones y comunicaciones que se generen en 
+la entidad, lo que permitirá que la entrega de dichas notificaciones/comunicaciones 
+pueda realizarse por varias vías, en función de las condiciones establecidas por el 
+destinatario  para  su  relación  con  la  Administración:  mediante  comparecencia 
+electrónica en carpeta Ciudadana del Punto de Acceso General, en soporte papel y/o 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 23 de 33 
+
+--- página 24 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+comparecencia en la Dirección Electrónica Habilitada (DEH) y en la Sede de IDECO 
+S.A.
+ Integración con el Sistema de Información Administrativa (SIA): la herramienta 
+deberá crear y mantener los procedimientos creados en la entidad con el inventario 
+de  información  administrativa  de  la  AGE,  el  cual  contiene  la  relación  de 
+procedimientos y servicios de la AGE y las diferentes Administraciones Públicas.
+ Integración  con  el  Tablón  Edictal  Único  del  Boletín  Oficial  del  Estado:  la 
+herramienta deberá permitir publicar en el servicio de anuncios de notificación del 
+Tablón  Edictal Único  de la Agencia  Estatal Boletín Oficial  del Estado, cuando la 
+tramitación del procedimiento así lo requiera.
+ Integración con el Punto General de Entrada de Facturas Electrónicas de la 
+Administración  General  del  Estado  (FACE):  permitirá  recepcionar  facturas  de 
+proveedores y distribuirlas electrónicamente a las unidades tramitadoras a efectos de 
+recabar por medios electrónicos la conformación o el rechazo de aquellas.
+ Integración con ERP.  Posibilidad de integrarse a través de una API con Microsoft 
+Dynamics NAV o Business Central o el ERP que Ideco utilice. Esta integración debe 
+permitir la descarga de facturas, la actualización de los estados de las mismas y 
+descarga de documentos adjuntos. Asimismo, se debe poder enviar desde NAV un 
+cambio de estado cuando desde el departamento contable se realice el pago de las 
+facturas. 
+Las integraciones para las que exista un procedimiento oficial de certificación, homologación 
+o reconocimiento deberán acreditarse mediante la certificación correspondiente cuando el 
+PPT exija expresamente que estén disponibles desde la presentación de la oferta.
+En particular, la integración con SIR deberá cumplir los requisitos oficiales aplicables y la 
+solución  deberá  figurar,  cuando  resulte  exigible,  en  el  correspondiente  listado  de 
+aplicaciones certificadas.
+Para  las  integraciones  respecto  de  las  cuales  no  exista  un  procedimiento  oficial  de 
+certificación, el licitador presentará una declaración responsable y documentación técnica 
+que describa su disponibilidad, funcionamiento y forma de implantación.
+Las  integraciones  que  requieran  configuración,  activación,  alta,  migración  o  adaptación 
+específica a los sistemas de IDECO deberán quedar plenamente operativas dentro de los 
+hitos de implantación establecidos en el apartado 5.2 y, en todo caso, antes de la puesta en 
+producción. No podrá exigirse que estén previamente operativas aquellas integraciones cuya 
+puesta  en  funcionamiento  dependa  de  actuaciones,  credenciales  o  configuraciones 
+específicas de IDECO.
+Las funcionalidades condicionadas a que la Administración General del Estado ponga a 
+disposición el correspondiente servicio deberán implantarse dentro del plazo máximo de seis 
+meses desde su disponibilidad efectiva.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 24 de 33 
+
+--- página 25 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+4.11 Herramientas de analítica y explotación de datos.
+Forma parte de este contrato el módulo de analítica que permita realizar una explotación 
+avanzada de toda la información existente en la plataforma de administración electrónica, 
+dotando  a  los  usuarios  de  los  elementos  necesarios  para  el  correcto  análisis  de  la 
+información a la que estén autorizados.
+La solución analítica, comprenderá, como elementos base, soluciones de análisis para las 
+distintas áreas de la plataforma de administración electrónica agrupándolas en módulos, de 
+forma que los análisis y medios aportados se puedan adaptar mejor a las necesidades de 
+cada una de las citadas áreas.
+En cualquier caso, y cómo mínimo, las áreas que deben contar con analítica comprenderán, 
+como mínimo: la explotación de los datos generados por la sede electrónica, el registro de 
+entradas y salidas, la base de datos de terceros, el gestor de expedientes, el módulo de 
+contratación electrónica, el módulo de control interno, y todas las operativas generadas por 
+los conectores de interoperabilidad con los servicios de la Administración General del Estado 
+(SIR, Notifica, etc.)
+Estos módulos analíticos por área deberán evolucionar como parte del mantenimiento y 
+podrán crecer en número, en caso de contar con nuevas áreas, servicios o nuevos enfoques 
+analíticos.
+Los requerimientos y coberturas tecnológicas necesarias del citado módulo se codifican y 
+desglosan en la siguiente tabla:
+REQUERIMIENTOS Y COBERTURAS TECNOLÓGICAS MÓDULO ANALÍTICA
+Categoría Requerimiento Descripción
+Plataforma
+AED-01
+El  adjudicatario  deberá  proveer,  en  el  contexto  de 
+contrato,  las  licencias  asociadas  a  las  plataformas 
+tecnológicas utilizadas en la solución para todos los 
+usuarios que utilicen la herramienta.
+AED-02
+El  adjudicatario  será  responsable  de  proveer  la 
+plataforma  hardware  y  la  infraestructura  tecnológica 
+necesarias  para  un  adecuado  funcionamiento  del 
+módulo analítico, de acuerdo con los volúmenes de 
+información  procesados  en  cada  momento.  Esta 
+infraestructura  deberá  ser  escalable  para  poder 
+adecuarse  a  los  crecimientos  de  volumetría  de  la 
+información a procesar a lo largo del tiempo.
+Gobierno  del 
+dato
+AED-03 El  módulo  analítico  deberá  contar  con  un  entorno 
+gobernado  en  el  que  los  administradores  de  la 
+plataforma  puedan  decidir  tanto  qué  datos  son 
+accesibles por cada usuario, como qué analíticas son 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 25 de 33 
+
+--- página 26 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+accesibles por los mismos.
+Cobertura 
+Datos
+AED-04
+El  sistema  deberá  procesar  información  de  todo  el 
+histórico  de  datos  cargados  en  la  plataforma  de 
+administración  electrónica  hasta  el  momento,  sin 
+horquillas límite de tiempo a procesar.
+AED-05
+El módulo analítico comprenderá analíticas asociadas 
+a los datos de la plataforma tecnológica agrupados en 
+módulos, de forma que puedan representar el valor 
+diferencial  de  cada  uno  de  los  contextos  que 
+representan.
+AED-06
+La  plataforma  deberá  permitir  la  navegación  desde 
+visiones  más  generales  de  cuadro  de  mando 
+(dashboard)  al  dato  más  concreto  (unidad 
+transaccional) en cada contexto de trabajo.
+AED-07
+El  módulo  analítico  deberá  estar  integrado  con  la 
+plataforma  de  administración  electrónica,  de  forma 
+que desde las selecciones realizadas en el mismo se 
+pueda  navegar  a  un  registro  concreto  de  dicha 
+plataforma  para  su  revisión  o  edición  mediante 
+enlaces u otros mecanismos que lo faciliten.
+AED-08
+La información contenida en el módulo analítico será 
+susceptible  de  mantenerse  actualizada  con  una 
+cadencia  de  carácter  diario,  como  mínimo,  sin 
+perjuicio  de  que,  atendiendo  a  la  criticidad  de 
+determinadas  fuentes  de  información,  se  puedan 
+acordar tiempos de refresco más breves.
+Visualización 
+Datos
+AED-09
+El  módulo  analítico,  además  de  contar  con  las 
+visualizaciones  base  de  cada  área,  permitirá,  para 
+aquellos usuarios autorizados, la creación de nuevas 
+visualizaciones y analíticas, basadas en la información 
+contenida en cada módulo de trabajo. Además, estas 
+nuevas  visualizaciones  deberán  poder  ser 
+compartidas  con  el  resto  de  los  usuarios  de  la 
+organización.
+AED-10
+El módulo analítico deberá tener un comportamiento 
+“responsive” adecuando su visualización y operativa al 
+entorno  utilizado  en  cada  caso.  Deberá  contar,  así 
+mismo,  con  aplicación  móvil  independiente  para  su 
+acceso, habilitada para Android e iOs.
+AED-11 El  sistema  dispondrá  de  manera  integrada,  de 
+visualizaciones  geoespaciales  con  capacidades  de 
+selección  equivalentes  al  resto  de  elementos  de  la 
+plataforma.  Estos  mapas,  además,  deberán  poder 
+mostrar  (de  forma  solapada  o  por  navegación) 
+distintas capas/niveles de información. El contexto de 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 26 de 33 
+
+--- página 27 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+utilización  de  estos  elementos  se  circunscribirá  a 
+información  georeferenciada  (puntos  geográficos, 
+áreas…) o georeferenciables (provincias, municipios, 
+códigos postales…), dentro del catálogo del módulo.
+Mantenimiento AED-12
+Es responsabilidad del adjudicatario, el mantenimiento 
+y modificación del módulo analítico para garantizar el 
+correcto  alineamiento  con  la  plataforma  de 
+administración  electrónica  que  nutre  sus  análisis. 
+Cualquier  cambio  sobre  la  plataforma  de 
+administración electrónica conllevará la consecuente 
+actualización sobre el módulo analítico asociado.
+Cada  requisito  identificado  mediante  código  AED  tiene  carácter  mínimo  y  obligatorio, 
+debiendo  ser  acreditado  por  el  adjudicatario  mediante  una  matriz  de  cumplimiento  que 
+identifique  el  cumplimiento  y la  funcionalidad  de  la  solución  implantada.  Esta  matriz  se 
+entregará junto a la puesta en servicio de la herramienta en el plazo previsto.
+4.12 Videoconferencia.
+De  conformidad  con  el  artículo  17.1  LRJAP;  “Todos  los  órganos  colegiados  se  podrán 
+constituir, convocar, celebrar sus sesiones, adoptar acuerdos y remitir actas tanto de forma 
+presencial  como  a  distancia,  salvo  que  su  reglamento  interno  recoja  expresa  y 
+excepcionalmente lo contrario.
+En las sesiones que celebren los órganos colegiados a distancia, sus miembros podrán 
+encontrarse en distintos lugares siempre y cuando se asegure por medios electrónicos, 
+considerándose también tales los telefónicos, y audiovisuales, la identidad de los miembros o 
+personas que los suplan, el contenido de sus manifestaciones, el momento en que éstas se 
+producen, así como la interactividad e intercomunicación entre ellos en tiempo real y la 
+disponibilidad de los medios durante la sesión. Entre otros, se considerarán incluidos entre 
+los  medios  electrónicos  válidos,  el  correo  electrónico,  las  audioconferencias  y  las 
+videoconferencias.”
+La plataforma deberá permitir la celebración de reuniones telemáticas de los órganos de 
+gobierno, órganos administrativos, mesas de contratación, etc.
+Las  videoconferencias  realizadas  podrán  ser  grabadas  y  certificadas  incluyéndose 
+automáticamente en el expediente administrativo del órgano colegiado o ser publicadas en el 
+portal de transparencia.
+Dichas sesiones podrán ser retransmitidas en directo en plataformas de difusión o redes 
+sociales.
+Se deberá  incluir  un  módulo integrado de  mensajería instantánea  y chat que agilice  la 
+comunicación  interna  y el trabajo  colaborativo,  reduciendo  el  uso del  correo  electrónico 
+mediante un espacio digital que organice la comunicación para hacerla más eficiente.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 27 de 33 
+
+--- página 28 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Además,  la  herramienta  ofertada  estará  dotada  de  sistemas  de  atención  telemática  a 
+ciudadanos y empresas, permitiendo evitar desplazamientos innecesarios posibilitando la 
+realización de determinados trámites por videoconferencia.
+4.13 APP móvil.
+La  empresa  licitadora  deberá  disponer  de  una  APP  específica  para  dispositivos  IOS  y 
+Android que permita al personal de la entidad con tal facultad, como mínimo, visualizar y 
+firmar los documentos pendientes de firma.
+4.14 Cita previa.
+La herramienta deberá disponer de un sistema de cita previa para la atención presencial y el 
+control de aforo en las oficinas y que permita gestionar de forma eficiente agenda y citas. 
+Este sistema debe estar integrado en la sede electrónica. 
+4.15 Sistema interno de información y Canal interno de información.
+La  herramienta  deberá  incorporar  un  Sistema  interno  de  información,  incluido  su  Canal 
+interno  de  información,  conforme  a  la  Ley  2/2023,  de  20  de  febrero,  reguladora  de  la 
+protección de las personas que informen sobre infracciones normativas y de lucha contra la 
+corrupción,  y  a  la  Directiva  (UE)  2019/1937.  La  solución  deberá  garantizar  la 
+confidencialidad,  seguridad,  trazabilidad  y  protección  de  la  identidad  de  la  persona 
+informante y de las personas afectadas, en los términos legalmente exigibles.
+5.- EJECUCIÓN DEL CONTRATO
+La  herramienta  deberá  ponerse  en  servicio  en  un  plazo  máximo  de  DIEZ  (10)  DÍAS 
+NATURALES desde el día siguiente al de la formalización del contrato. El adjudicatario 
+deberá alcanzar dentro de dicho plazo los hitos establecidos en el apartado 5.2:
+ Finalizar la migración de todos los datos desde la plataforma anterior a la que aporte, 
+si fuese necesario.
+ Adecuar su sistema a los requerimientos de IDECO S.A. 
+ Desarrollar e implementar las conexiones vía API con el sistema ERP que IDECO 
+utiliza. 
+Todos los costes que de la consecución de estos hitos se desprendan correrán a cargo del 
+adjudicatario.
+La empresa adjudicataria ofrecerá un servicio de soporte y consultoría presencial consistente 
+en mínimo de 10 sesiones anuales de 6 horas cada una.
+La  empresa  adjudicataria  deberá  realizar  informes  de  auditoría  de  acceso  a  datos  y 
+expedientes que se soliciten a través del responsable del contrato y del proyecto de IDECO 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 28 de 33 
+
+--- página 29 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+S.A. Dichos informes deberán entregarse en un plazo máximo de cinco (5) días hábiles 
+desde  la  recepción  de  la  correspondiente  solicitud.  En  casos  de  especial  complejidad, 
+debidamente justificados por el adjudicatario antes del vencimiento del plazo, el responsable 
+del contrato podrá autorizar su ampliación hasta un máximo de diez (10) días hábiles.
+La empresa adjudicataria deberá ofrecer los servicios de un consultor de referencia para 
+apoyar  al  responsable  del  contrato  y  del  proyecto  de  IDECO  S.A.  en  la  resolución  de 
+problemas, el establecimiento de estrategias y asesoramiento personalizado.
+La empresa adjudicataria deberá contar con un sistema de copias de seguridad que deberá 
+ser  diario  y  permitir  la  recuperación  de  los  datos  en  caso  de  pérdidas  de  información 
+causadas por problemas del sistema o borrado accidental.
+Dentro del precio ofertado, la empresa adjudicataria deberá realizar el mantenimiento y el 
+servicio de soporte de primer nivel a los usuarios durante todo el plazo de duración del 
+contrato. Los informes deberán entregarse en un plazo máximo de cinco (5) días hábiles 
+desde la recepción  de  la solicitud.  Cuando  la especial  complejidad  o el  volumen  de la 
+información requerida impidan razonablemente cumplir dicho plazo, el adjudicatario deberá 
+comunicarlo y justificarlo antes de su vencimiento, proponiendo un nuevo plazo que, previa 
+autorización del responsable del contrato no podrá exceder de diez (10) días hábiles. En 
+aquellos supuestos que sean calificados expresamente como urgentes, el informe deberá 
+facilitarse en un plazo máximo de dos (2) días hábiles.
+Cualquier usuario de IDECO S.A. podrá ser atendido por el servicio de soporte de primer 
+nivel  en  el  momento  que  lo  necesite  para  resolver  dudas,  incidencias,  problemas  de 
+configuración, etc., a las cuales se les deberá dar respuesta en el plazo máximo de 24 horas. 
+Las características mínimas de este soporte serán:
+ Soporte telefónico directo, disponible durante el horario laboral.
+ Soporte de atención por correo electrónico.
+ Gestión de incidencias mediante un sistema de tickets.
+ Envío periódico de informe en formato electrónico con la información relativa a la 
+gestión de incidencias.
+El  servicio  de  soporte,  además,  debe  complementarse  con  otro  tipo  de  herramientas 
+colaborativas que habiliten el acceso a la documentación y a los manuales de usuario, y que 
+ayuden a gestionar los procesos de comunicación interna durante el arranque del proyecto y 
+su ejecución.
+Los  informes  de  auditoría  de  accesos,  exportaciones  de  información  y  demás  informes 
+técnicos solicitados por la persona responsable del contrato deberán entregarse en un plazo 
+máximo  de  cinco  días  hábiles.  Cuando  su  especial  complejidad  o  volumen  impida 
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 29 de 33 
+
+--- página 30 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+razonablemente  cumplir  dicho  plazo,  el  adjudicatario  deberá  justificarlo  antes  de  su 
+vencimiento, pudiendo autorizarse una ampliación hasta un máximo de diez días hábiles.
+Los  informes  declarados  urgentes  por  la  persona  responsable  del  contrato  deberán 
+entregarse en un máximo de dos días hábiles. Los informes relativos a interrupciones del 
+servicio o incidencias graves o muy graves deberán facilitarse en un máximo de setenta y 
+dos  horas,  sin  perjuicio  de  los  tiempos  de  respuesta  y  resolución  establecidos  en  el 
+correspondiente acuerdo de nivel de servicio. 
+En caso de tratarse de comunicaciones  formales, estas deberán realizarse a través del 
+registro de entrada de la entidad. El servicio de mantenimiento será el responsable de la 
+elaboración de nuevas versiones del producto, que resuelvan las incidencias detectadas en 
+el producto en versiones anteriores.
+Las nuevas versiones del producto irán acompañadas de la correspondiente documentación 
+explicativa de los cambios que se incorporan, tanto a nivel técnico como de usuario. El 
+servicio incluirá:
+ La corrección de incidencias y errores que se detecten en el manejo del software.
+ Las nuevas versiones de la aplicación que, de forma estándar, se lancen al mercado 
+periódicamente y que incorporen mejoras funcionales, es decir, evolutivos.
+ Los nuevos desarrollos evolutivos (funcionalidades o mejoras) que se incorporen a la 
+aplicación por iniciativa de la empresa.
+ El  desarrollo  de  las  modificaciones  realizadas  para  cumplimiento  de  cambios  o 
+nuevos requisitos legales.
+Las actualizaciones  del  software no deberán  interrumpir el  servicio  en horario laboral  y 
+deberán ser notificadas con una antelación mínima de 48 horas a IDECO S.A. para su 
+aprobación y conocimiento, o modificación, en su caso.
+A la finalización del contrato, el adjudicatario deberá entregar a IDECO, sin coste adicional, 
+todos los documentos, datos, metadatos, índices, registros, firmas, evidencias, permisos, 
+configuraciones, flujos de trabajo, diccionarios de datos y documentación técnica necesarios 
+para migrar la información a otra solución. La entrega se realizará en formatos abiertos, 
+estructurados,  interoperables  y  reutilizables,  con  la  asistencia  técnica  necesaria  para  la 
+transición,  manteniéndose  la  continuidad  del  servicio  hasta  su  aceptación  por  IDECO. 
+Posteriormente, el adjudicatario deberá acreditar la eliminación segura de las copias que 
+permanezcan en sus sistemas, salvo obligación legal de conservación.
+5.1 Acuerdos de Nivel de Servicio
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 30 de 33 
+
+--- página 31 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Dado que el sistema de gestión de expedientes es esencial para el desarrollo de la actividad 
+de IDECO y que IDECO presta en algunos de sus servicios hasta 24 horas al día, es 
+necesaria la definición de los siguientes conceptos:
+-Incidencia: toda solicitud de atención que desde IDECO se realice al ADJUDICATARIO por 
+cualquiera de los medios acordados a tal efecto. Puede tratarse desde una duda hasta un 
+mal  funcionamiento,  pasando  por  la  indisponibilidad  total  o  parcial  de  los  servicios  y/o 
+equipos contratados.
+-Tiempo de respuesta: el tiempo transcurrido desde la comunicación de una incidencia por 
+parte  de  IDECO  al  ADJUDICATARIO  hasta  la  respuesta  de  este.  Podríamos  definirla 
+también  como  el  tiempo  que  tarda  el  ADJUDICATARIO  en  notificar  la  recepción  de  la 
+incidencia, a contar desde su comunicación.
+-Tiempo de resolución: el tiempo transcurrido desde que el ADJUDICATARIO notifica la 
+recepción de la incidencia hasta que esta es resuelta.
+Igualmente, definiremos los tipos de incidencia de la siguiente manera:
+-Muy  Grave:  serán  las  incidencias  que  afecten  a  la  productividad  de  IDECO  y  a  la 
+disponibilidad total o parcial de los servicios y equipos contratados.
+-Graves: serán las incidencias que afecten parcialmente a la productividad de IDECO y no 
+incurran en una indisponibilidad de los servicios y equipos contratados.
+-Leves: serán las incidencias que no alteren el funcionamiento de la solución adquirida pero 
+que requieran de intervención o apoyo del ADJUDICATARIO para ser resueltas de manera 
+óptima.
+Se  definen  los  valores  de  los  tiempos  y  para  los  diferentes  tipos  de  incidencias  en  la 
+siguiente tabla:
+Tipo de Incidencia Tiempo de Respuesta Tiempo de Resolución
+Muy grave 15 min. 120 min
+Grave 25 min 240 min
+Leve 60 min 24 hrs
+5.2. Implantación y puesta en servicio
+La herramienta deberá encontrarse plenamente implantada y operativa en un plazo máximo 
+de DIEZ (10) DÍAS NATURALES, contado desde el día siguiente al de la formalización del 
+contrato.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 31 de 33 
+
+--- página 32 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Dentro de dicho plazo, el adjudicatario deberá ejecutar las actuaciones de implantación, 
+configuración, migración, integración, comprobación y puesta en producción necesarias, de 
+conformidad con los siguientes hitos parciales:
+ Hito 1.  Inicio del proyecto, inventario y plan definitivo de implantación y migración: 
+dentro de los primeros dos (2) días naturales, el adjudicatario celebrará la reunión de 
+inicio, completará el inventario inicial de la información y presentará el plan definitivo, 
+identificando fases, tareas, responsables, medios, dependencias, riesgos, medidas 
+de contingencia, pruebas y entregables.
+ Hito 2.  Configuración, integraciones y entorno de pruebas: dentro de los primeros 
+cuatro (4) días naturales, deberá completarse la configuración inicial de la solución, 
+su adecuación a los requerimientos de IDECO, S.A., la habilitación del entorno de 
+pruebas y el desarrollo o configuración de las conexiones e integraciones exigidas, 
+incluida la conexión mediante API con el ERP utilizado por IDECO.
+ Hito  3.  Migración  de  prueba  y  validación:  dentro  de  los  primeros  siete  (7)  días 
+naturales,  el  adjudicatario  ejecutará  una  migración  de  prueba  y  facilitará  los 
+resultados  de  las  comprobaciones  sobre  integridad,  completitud,  trazabilidad, 
+accesibilidad y correcta vinculación de la información. Las incidencias detectadas 
+deberán corregirse antes de la migración definitiva.
+ Hito 4. Migración definitiva y puesta en producción: dentro del plazo máximo de diez 
+(10) días naturales, deberá completarse la migración definitiva, la configuración, las 
+integraciones, las pruebas funcionales y técnicas, la corrección de incidencias y la 
+puesta en producción de la solución.
+La planificación detallada deberá asegurar que IDECO mantenga el acceso a la plataforma 
+vigente durante la implantación y hasta la aceptación de la nueva solución.
+La  puesta  en  servicio  quedará  condicionada  a  la  comprobación  por  IDECO,  S.A.  del 
+cumplimiento de los requisitos establecidos en el PPT y de la integridad y operatividad de la 
+información migrada. La validación de la puesta en servicio no eximirá al adjudicatario de su 
+responsabilidad por errores, omisiones, pérdidas, duplicidades o defectos que se detecten 
+posteriormente.
+Durante  el  proceso  de  implantación  y  migración,  el  adjudicatario  deberá  garantizar  la 
+continuidad del servicio y coordinar todas las actuaciones con la persona responsable del 
+contrato y con el Área de Tecnologías de la Información y las Comunicaciones de IDECO, 
+S.A.
+La  migración  no  podrá  implicar  una  indisponibilidad  continuada  durante  el  plazo  de 
+implantación. La eventual ventana de corte necesaria para la migración definitiva deberá 
+realizarse fuera del horario ordinario, ser previamente autorizada por IDECO, S.A. y no podrá 
+superar OCHO (8) HORAS, salvo causa excepcional debidamente justificada y autorizada 
+por la persona responsable del contrato.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 32 de 33 
+
+--- página 33 ---
+Gestión Insular para el Deporte, la Cultura y el Ocio S.A. (Unipersonal).  A 38615191. Inscrita en el Registro Mercantil de S/C de Tenerife, Tomo 2.102 de la Sec. Gral., Hoja TF – 24.651, Folio56, Inscripción 1ª.
+Todos  los  costes  derivados  de  la  implantación,  configuración,  migración,  validación, 
+corrección, integración y puesta en producción de la solución se entenderán incluidos en el 
+precio del contrato y serán asumidos íntegramente por el adjudicatario, sin posibilidad de 
+facturación adicional.
+6.- FORMACIÓN.
+La empresa adjudicataria deberá realizar un plan de formación tanto para usuarios técnicos 
+(20% de las horas) como no técnicos (80% de las horas) aportando el contenido formativo, 
+incluidos  los  manuales  y el profesorado. La empresa adjudicataria  será responsable  de 
+impartir esta formación y deberá aportar los contenidos y el material formativo necesarios 
+para el desarrollo de estas actividades  de formación presencial, en formato electrónico, 
+estando todos los trabajos de formación incluidos en el precio de la oferta.
+La empresa licitadora deberá entregar en la oferta a la entidad una propuesta básica de Plan 
+de Formación presencial con la relación de los cursos a impartir incluyendo una memoria 
+(temario, objetivos y destinatario) de los mismos. Este plan de formación deberá cubrir, los 
+siguientes temas, en función del perfil del destinatario del curso:
+ Administradores: configuración de la herramienta y gestión de roles y usuarios.
+ Usuarios finales: utilización de los diferentes módulos de la herramienta en función 
+del perfil de cada usuario o grupo de usuarios.
+Deberá incluirse en la oferta el número de jornadas formativas y el perfil destinatario de cada 
+una. La formación será presencial. IDECO S.A. dispondrá las aulas y ordenadores para la 
+formación.
+    idecogestion.net
+Cód. Validación: AS35YJNSK7SCYGLQ6CRQ6YSLT 
+Verificación: https://idecogestion.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 33 de 33 

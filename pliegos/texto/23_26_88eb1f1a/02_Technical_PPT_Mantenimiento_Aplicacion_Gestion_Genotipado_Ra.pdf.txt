@@ -1,0 +1,311 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+SERVICIO DE MANTENIMIENTO Y MEJORA DE LA 
+APLICACIÓN DE GESTIÓN Y GENOTIPADO DE 
+COLONIAS DE RATONES MODIFICADOS 
+GENÉTICAMENTE 
+ 
+Nº Expdte. 23/26 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 1/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 2 ---
+ 
+Pág. 2 de 7 
+ 
+ 
+ 
+ÍNDICE 
+ 
+1 OBJETO DEL CONTRATO ........................................................................................................... 3 
+2 DESCRIPCIÓN DE LA APLICACIÓN INFORMÁTICA ................................................................... 3 
+3 ALCANCE Y DESCRIPCIÓN DE LOS SERVICIOS ......................................................................... 4 
+4 MEDIOS PERSONALES ............................................................................................................... 5 
+5 MEDIOS TÉCNICOS Y MATERIALES .......................................................................................... 6 
+6 NIVELES DE SERVICIO Y GESTIÓN DE INCIDENCIAS ............................................................... 6 
+7 SEGUIMIENTO Y CONTROL DEL CONTRATO ............................................................................ 6 
+8 FINALIZACIÓN DEL CONTRATO Y TRANSICIÓN DEL SERVICIO .............................................. 7 
+ 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 2/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 3 ---
+ 
+Pág. 3 de 7 
+ 
+ 
+1 OBJETO DEL CONTRATO 
+El objeto del presente contrato es la prestación del servicio de mantenimiento, soporte técnico y mejora de la aplicación 
+informática de gestión y genotipado de colonias de ratones modificados genéticamente de la Fundación del Sector Público 
+Estatal Centro Nacional de Investigaciones Oncológicas Carlos III (en adelante, F.S.P. CNIO), con la finalidad de garantizar su 
+correcto funcionamiento, disponibilidad y continuidad operativa, resolver las incidencias técnicas y funcionales, optimizar su 
+rendimiento y facilitar su adaptación a las necesidades de la actividad investigadora. 
+ 
+2 DESCRIPCIÓN DE LA APLICACIÓN INFORMÁTICA 
+El F.S.P. CNIO dispone de una aplicación informática desarrollada a medida para la gestión de colonias de ratones modificados 
+genéticamente (Mouse Colony Management), de titularidad del F.S.P. CNIO, utilizada por la Unidad de Animalario y por los 
+investigadores que trabajan con modelos animales en sus proyectos de investigación. 
+La aplicación constituye el sistema de registro y gestión de los animales alojados en el animalario, permitiendo mantener 
+actualizada su información individualizada y realizar el seguimiento durante toda la vida del animal, desde su nacimiento hasta 
+su baja. Entre otros datos, recoge su identificación, sexo, fecha de nacimiento y fallecimiento, línea genética, progenitores, 
+proyecto de investigación, ubicación y estado. Asimismo, permite gestionar las principales actividades relacionadas con el 
+mantenimiento y la reproducción de las colonias, incluyendo la planificación y seguimiento de cruces, nacimientos, 
+identificación y destetes, así como la gestión de líneas genéticas y sus correspondientes genotipos. Además, la aplicación 
+permite el volcado directo de los genotipos tras el procesado e identificación por la Unidad de Genómica del centro. 
+Desde el punto de vista tecnológico, la aplicación está desarrollada sobre tecnología .NET/C#, con una interfaz web basada en 
+HTML, JavaScript, jQuery, CSS y AJAX, y utiliza una base de datos Microsoft SQL Server. 
+La aplicación incorpora funcionalidades para la solicitud y gestión de diferentes actuaciones sobre los animales, como la 
+creación de cruces, la realización de ensayos y procedimientos, las bajas y los cambios de ubicación. También permite registrar 
+observaciones sobre los animales, introducir información relativa a necropsias y consultar el historial de actuaciones y 
+modificaciones realizadas. Dispone, además, de herramientas de consulta, búsqueda y extracción de información, incluida la 
+generación de informes y listados exportables, así como de funcionalidades para la gestión de proyectos de investigación, 
+usuarios y perfiles de acceso. Asimismo, la aplicación permite generar y extraer la información necesaria para elaborar las 
+tablas e informes estadísticos anuales relativos a la utilización de animales, que deben remitirse a la autoridad competente en 
+cumplimiento de las obligaciones de información establecidas en el artículo 41 del Real Decreto 53/2013, de 1 de febrero. Esta 
+información incluye los datos relativos a los animales utilizados y a los procedimientos realizados, necesarios para la 
+elaboración de la correspondiente declaración anual. 
+La aplicación cuenta con más de 75 ventanas y diversos controles de usuario. Su base de datos contiene aproximadamente 200 
+tablas y más de 900 procedimientos almacenados que soportan las operaciones de consulta, registro, modificación y 
+tratamiento de la información. 
+La aplicación se encuentra operativa en la infraestructura informática del F.S.P. CNIO, disponiendo de entornos para el 
+desarrollo, las pruebas y la puesta en producción de modificaciones y mejoras. 
+SERVICIO DE MANTENIMIENTO Y MEJORA DE LA APLICACIÓN DE GESTIÓN Y 
+GENOTIPADO DE COLONIAS DE RATONES MODIFICADOS GENÉTICAMENTE 
+Expediente Nº 23/26 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 3/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 4 ---
+ 
+Pág. 4 de 7 
+ 
+3 ALCANCE Y DESCRIPCIÓN DE LOS SERVICIOS 
+La empresa adjudicataria deberá realizar, como mínimo, las siguientes actuaciones: 
+ Mantenimiento preventivo y optimización del rendimiento: 
+ Optimización del rendimiento de la aplicación, incluida la realización de pruebas de carga, estrés y rendimiento. 
+ Revisión y optimización del código fuente y de los componentes que puedan afectar al rendimiento y estabilidad de la 
+aplicación. 
+ Revisión y optimización de las consultas a bases de datos, procedimientos almacenados, índices y estructuras de datos, 
+con el fin de mejorar los tiempos de respuesta y reducir el consumo de recursos. 
+ Mejora de la gestión de conexiones con las bases de datos y de los procesos de acceso y tratamiento de la información. 
+ Mantenimiento correctivo y resolución de incidencias: 
+ Identificación, diagnóstico y corrección de errores de ejecución, bloqueos, problemas de conectividad con bases de 
+datos y demás incidencias técnicas y funcionales de la aplicación. 
+ Identificación y corrección de inconsistencias en los datos de la aplicación derivadas de errores de ejecución o de 
+procesos incompletos, garantizando la integridad de la información y la correcta finalización de las operaciones. 
+ Seguimiento, análisis y resolución de las incidencias registradas en los archivos de log de la aplicación. 
+ Revisión y corrección de deficiencias detectadas en el código fuente. 
+ Seguimiento y resolución de incidencias del módulo de genotipado. 
+ Soporte técnico y funcional: 
+ Atención de solicitudes de usuarios y resolución de consultas e incidencias relacionadas con el funcionamiento de la 
+aplicación. 
+ Asistencia técnica y funcional en la utilización de los distintos módulos de la aplicación. 
+ Atención de solicitudes de consulta, extracción y explotación de datos de la aplicación. 
+ Mantenimiento evolutivo y desarrollo de mejoras: 
+ Modificación y mejora de las funcionalidades existentes, así como desarrollo de nuevas funcionalidades. 
+ Incorporación y mejora de mecanismos de validación de datos y controles funcionales que permitan prevenir errores 
+en la introducción, modificación y tratamiento de la información de la aplicación. 
+ Mantenimiento y actualización de las conexiones con otras aplicaciones del Programa de Biotecnología. 
+ Mantenimiento y actualización de la conexión con el sistema de facturación SAP del F.S.P. CNIO. 
+ Desarrollo de los módulos identificados, implantación, puesta en marcha y migración de datos, cuando estas 
+actuaciones resulten necesarias para la ejecución de las mejoras y desarrollos previamente definidos y planificados por 
+el F.S.P. CNIO, dentro de las condiciones y dedicación previstas en el contrato. 
+Las actuaciones de mantenimiento evolutivo y desarrollo de nuevas funcionalidades se realizarán de acuerdo con las 
+necesidades y prioridades establecidas por el F.S.P. CNIO, previa definición de su alcance funcional y técnico, y estimación 
+de las horas necesarias para su ejecución, y conforme a la planificación de trabajos acordada con la empresa adjudicataria, 
+dentro de las condiciones y dedicación previstas en el contrato. 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 4/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 5 ---
+ 
+Pág. 5 de 7 
+ 
+ Documentación, control de versiones y entrega de los trabajos: 
+ Documentación de los cambios realizados y mantenimiento del repositorio Git, asegurando la correcta gestión de 
+versiones y la trazabilidad de las modificaciones. 
+ Actualización del código fuente y del modelo de base de datos con las modificaciones y desarrollos realizados. 
+ Realización de pruebas en entornos de calidad antes de la puesta en producción de las modificaciones y desarrollos. 
+ Entrega semanal de las modificaciones y desarrollos realizados para el mantenimiento y gestión de incidencias, 
+incluyendo los cambios efectuados en el código fuente, el modelo de base de datos y los módulos de la aplicación, 
+siempre que se hayan realizado modificaciones durante dicho período. 
+La empresa adjudicataria realizará los trabajos sobre los actuales entornos de desarrollo de los Sistemas de Información del 
+F.S.P. CNIO, de acuerdo con las condiciones de acceso y seguridad establecidas por el F.S.P. CNIO. La modalidad de prestación 
+del servicio, presencial en las instalaciones del F.S.P. CNIO o en remoto, se acordará entre ambas partes en función de la 
+naturaleza de los trabajos y de las necesidades del servicio. El F.S.P. CNIO podrá requerir la presencia del personal técnico de 
+la empresa adjudicataria cuando así lo considere necesario para la adecuada ejecución de los trabajos. 
+ 
+4 MEDIOS PERSONALES 
+La empresa adjudicataria deberá disponer de una estructura de personal adecuada para la correcta ejecución de los trabajos 
+contemplados en el presente pliego, garantizando la disponibilidad de personal con la cualificación, experiencia y 
+conocimientos técnicos necesarios para la prestación del servicio. 
+La empresa adjudicataria deberá adscribir a la ejecución del contrato, al menos, un técnico con una dedicación ordinaria 
+prevista de veinte (20) horas semanales, que podrá ampliarse en función de las necesidades del servicio y de posibles 
+incrementos puntuales de actividad, dentro del volumen de horas previsto en el contrato. 
+El personal técnico adscrito a la prestación del servicio deberá cumplir los siguientes requisitos mínimos: 
+Requisito Descripción 
+Formación académica Titulación universitaria superior, preferiblemente Licenciatura o Grado en Ingeniería Informática. 
+Experiencia 
+Experiencia mínima de dos (2) años en el desarrollo, mantenimiento o gestión de aplicaciones informáticas 
+destinadas a la gestión de información científica, animalarios o entornos de investigación, o aplicaciones de 
+características y complejidad técnica equivalentes. 
+Conocimientos 
+técnicos Desarrollo de aplicaciones web. 
+Lenguajes back-end .NET C#. 
+Bases de datos SQL Server: diseño de bases de datos, Transact-SQL, creación de paquetes y procedimientos almacenados. 
+Lenguajes front-end HTML5, JavaScript, jQuery, CSS3 y AJAX. 
+Framework Bootstrap. 
+Corresponderá exclusivamente a la empresa adjudicataria la selección del personal adscrito a la ejecución del contrato, que 
+deberá cumplir los requisitos de titulación, experiencia y conocimientos técnicos establecidos en el presente pliego, sin 
+perjuicio de la facultad del F.S.P. CNIO de verificar su cumplimiento. La empresa adjudicataria procurará mantener la 
+estabilidad del personal asignado al servicio, informando al F.S.P. CNIO de las variaciones que se produzcan. 
+ 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 5/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 6 ---
+ 
+Pág. 6 de 7 
+ 
+5 MEDIOS TÉCNICOS Y MATERIALES 
+La empresa adjudicataria deberá disponer durante toda la ejecución del contrato de los medios técnicos necesarios para 
+garantizar la correcta prestación del servicio objeto del contrato. 
+Por su parte, el F.S.P. CNIO facilitará a la empresa adjudicataria el acceso a los entornos de desarrollo y sistemas de 
+información necesarios para la ejecución de los trabajos. 
+La empresa adjudicataria deberá hacer un uso adecuado de los entornos y sistemas facilitados por el F.S.P. CNIO, respetando 
+las condiciones de acceso y las medidas de seguridad de la información establecidas por el F.S.P. CNIO. 
+ 
+6 NIVELES DE SERVICIO Y GESTIÓN DE INCIDENCIAS 
+La empresa adjudicataria deberá garantizar la adecuada atención, seguimiento y resolución de las incidencias técnicas y 
+funcionales que se produzcan durante la ejecución del contrato, con el fin de asegurar la continuidad operativa y el correcto 
+funcionamiento de la aplicación. 
+La prestación del servicio se realizará en días laborables, dentro del horario de 08:00 a 15:00 horas, sin perjuicio de que dicho 
+horario pueda modificarse de común acuerdo entre las partes, en función de las necesidades del F.S.P. CNIO. 
+La empresa adjudicataria dispondrá de un servicio de incidencias durante los días laborables, a través de un teléfono de 
+contacto para la comunicación de las intervenciones urgentes. 
+En función del tipo de incidencia o solicitud, se establecen los siguientes tiempos máximos de respuesta e inicio de la 
+intervención, computados desde la comunicación de la incidencia o solicitud a la empresa adjudicataria: 
+Tipo de incidencia o solicitud Descripción 
+Tiempos máximos de 
+respuesta e inicio de la 
+intervención 
+Incidencias urgentes Aplicación completamente parada, inaccesible o fallo de una funcionalidad que impida realizar tareas esenciales. 4 horas laborables 
+Incidencias técnicas y 
+funcionales 
+Resolución de errores funcionales o técnicos que afecten al correcto 
+funcionamiento de la aplicación. 8 horas laborables 
+Peticiones de usuarios Consultas de datos, solicitudes de información, configuraciones y requerimientos operativos. 8 horas laborables 
+ 
+7 SEGUIMIENTO Y CONTROL DEL CONTRATO 
+La empresa adjudicataria será responsable de la organización, supervisión y control operativo del servicio, garantizando su 
+correcta ejecución conforme a las condiciones establecidas en el presente pliego. 
+Desde el inicio del contrato, la empresa adjudicataria deberá designar a una persona responsable del servicio, que actuará 
+como interlocutor con el F.S.P. CNIO. Esta persona asumirá las funciones de coordinación, planificación de los trabajos, 
+gestión de incidencias, supervisión del personal adscrito al contrato y seguimiento del desarrollo del servicio. Deberá tener 
+capacidad de decisión, disponibilidad para el contacto directo y conocimiento suficiente de las condiciones y características 
+técnicas del contrato. 
+ 
+ 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 6/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).
+
+
+--- página 7 ---
+ 
+Pág. 7 de 7 
+ 
+El F.S.P. CNIO llevará a cabo el seguimiento y control del servicio, con el fin de verificar el correcto cumplimiento de las 
+condiciones establecidas en el presente pliego y podrá requerir reuniones periódicas para la evaluación del servicio y mantener 
+una comunicación fluida con el responsable designado por la empresa adjudicataria. 
+Para proceder a la verificación de la correcta ejecución del servicio, con la periodicidad establecida para la facturación, la 
+empresa adjudicataria deberá presentar un Informe de Actividad correspondiente al periodo facturado, que deberá incluir, 
+como mínimo: 
+ Relación y descripción de las actividades de mantenimiento preventivo, correctivo y evolutivo realizadas durante el 
+periodo, identificando los módulos o componentes de la aplicación sobre los que se haya intervenido. 
+ Descripción de las incidencias técnicas y funcionales detectadas, las actuaciones realizadas para su resolución y las 
+soluciones aplicadas. 
+ Detalle de las modificaciones, optimizaciones y desarrollos efectuados sobre el código fuente, las funcionalidades de 
+la aplicación y la base de datos, incluyendo, cuando proceda, las consultas y procedimientos almacenados 
+modificados. 
+ Estado de los trabajos realizados, en curso o pendientes, incluyendo, cuando proceda, las pruebas efectuadas y las 
+modificaciones implantadas en los entornos de desarrollo, pruebas o producción. 
+ Relación nominal del personal adscrito al servicio que haya intervenido durante el periodo objeto del informe, 
+indicando el número de horas efectivamente prestadas por cada trabajador. 
+ 
+8 FINALIZACIÓN DEL CONTRATO Y TRANSICIÓN DEL SERVICIO 
+A la finalización del contrato, cualquiera que sea su causa, la empresa adjudicataria deberá garantizar la adecuada entrega de 
+los trabajos realizados y facilitar la continuidad del mantenimiento y soporte de la aplicación informática objeto del contrato. 
+A tal efecto, deberá poner a disposición del F.S.P. CNIO la versión actualizada del código fuente, los modelos de bases de datos, 
+la documentación técnica y funcional disponible y cualquier otra información generada durante la ejecución del contrato que 
+resulte necesaria para garantizar la continuidad del servicio. 
+Asimismo, deberá asegurar que el repositorio de código y la documentación de las modificaciones realizadas se encuentren 
+debidamente actualizados, de conformidad con las obligaciones establecidas en el apartado de alcance del servicio. 
+La empresa adjudicataria deberá colaborar con el F.S.P. CNIO y, en su caso, con el nuevo adjudicatario, facilitando la 
+información y las aclaraciones técnicas necesarias para permitir una transición ordenada del servicio. 
+Las actuaciones necesarias para garantizar la adecuada transición del servicio deberán planificarse con antelación suficiente a 
+la finalización del contrato y estarán comprendidas dentro del alcance y la dedicación previstos en el mismo. 
+ 
+DIRECTOR DEL PROGRAMA DE BIOTECNOLOGÍA - D. Fernando Peláez Pérez 
+RESPONSABLE DE COMPRAS Y LOGÍSTICA - D. Pedro Álamo Orellana 
+DIRECTORA GERENTE F.S.P. CNIO – Dª. Cristina Navarro Enterría 
+Código Seguro De Verificación EjZPPv0riPrWp8O9ILfAHw== Estado Fecha y hora
+Firmado Por Cristina Navarro Enterría - Directora - Gerente Firmado 15/12/2026 14:23:08
+Pedro Alamo Orellana - Responsable - Compras y Logística Firmado 14/12/2026 15:44:23
+Fernando Peláez Pérez - Director - Biotecnología Firmado 14/12/2026 14:49:13
+Observaciones Página 7/7
+Url De Verificación https://portafirmas.cnio.es/verifirma/code/EjZPPv0riPrWp8O9ILfAHw%3D%3D
+Normativa Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).

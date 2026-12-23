@@ -10,5 +10,5 @@
 
 ## Documentos
 
-- [Legal] PAS_3-2026_PCAP.pdf: 01_Legal_PAS_3-2026_PCAP.pdf (611 KB)
+- [Legal] PAS_3-2026_PCAP.pdf: 01_Legal_PAS_3-2026_PCAP.pdf (617 KB)
 - [Technical] PAS_3-2026_PPT.pdf: 02_Technical_PAS_3-2026_PPT.pdf (317 KB)

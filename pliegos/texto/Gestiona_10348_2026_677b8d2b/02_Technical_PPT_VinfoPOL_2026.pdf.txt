@@ -1,0 +1,236 @@
+
+
+--- página 1 ---
+Expedient núm.: 10348/2026
+Plec de prescripcions tècniques
+Procediment: Contracte de servicis per procediment negociat sense publicitat
+Assumpte: Contracte administratiu del «Servici de suport i manteniment de l'aplicació de 
+gestió policial VinfoPOL de la Policia Local» per procediment negociat sense publicitat per 
+raons d'exclusivitat.
+Document signat per: El Tècnic Mitjà Informàtic
+PLEC DE PRESCRIPCIONS TÈCNIQUES DEL SERVICI DE SUPORT I 
+MANTENIMENT DE L'APLICACIÓ DE GESTIÓ POLICIAL VINFOPOL
+CLÀUSULA PRIMERA. Objecte
+L'objecte d'aquest plec és definir les prescripcions tècniques que regiran el servici de suport i 
+manteniment de l'aplicació de gestió policial VinfoPOL, propietat de SUITABLE SOFTWARE 
+VINFOVAL, SL, que utilitza la Policia Local de l'Ajuntament de Montserrat des de l'any 2020.
+El servici comprén el manteniment correctiu, perfectiu i adaptatiu de l'aplicació, l'atenció a 
+l'usuari  i  el  subministrament  de  les  noves  versions  del  producte,  en  els  termes  que 
+s'estableixen en aquest plec.
+Les condicions administratives, econòmiques i jurídiques del contracte (durada, pressupost, 
+preu, forma de pagament, penalitats, protecció de dades i règim jurídic) es regulen en el plec 
+de clàusules administratives particulars (PCAP). En cas de contradicció entre ambdós plecs, 
+prevaldrà el PCAP.
+CLÀUSULA SEGONA. Abast del servici
+2.1. Mòduls inclosos
+El servici s'estén als mòduls de l'aplicació que té contractats l'Ajuntament, que són els 
+següents:
+Mòdul Funcionalitats principals
+Agents Fitxes d'agents, parts de novetats, informes, registre d'entrades 
+i eixides, ordres de servici, assignació de patrulles i tasques, 
+gestió de la flota de vehicles policials, del material, del 
+magatzem i de les compres, quadrants, i sol·licituds de 
+llicències i permisos.
+Vehicles Gestió dels vehicles existents en el sistema, descàrrega de 
+dades de la DGT, retirades de vehicles (depòsit, immobilitzats, 
+precintes, desplaçats, eixides de grua i enganxaments), 
+procediment de vehicles abandonats i registre de denúncies.
+Policia Administrativa Citacions judicials, permisos d'armes, talls de carrers, 
+inspeccions d'establiments i d'obres, guals, registre d'animals, 
+desperfectes urbans i objectes perduts.
+Violència Expedients de les diferents tipologies de violència, ordres 
+Pàgina 1 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 6
+
+--- página 2 ---
+d'allunyament, seguiments, informes i estadístiques.
+Mediació Policial Expedients de mediació, grau de satisfacció de les parts, 
+seguiment de reclamants i reclamats, informes i estadístiques.
+Atestats Atestats de trànsit i de policia judicial, croquis d'accidents sobre 
+plànol GIS, diligències i composició de l'atestat per a la seua 
+remissió al jutjat, etilòmetres i revisions, llibre de registre 
+d'atestats, seguiment dels implicats, publicació en ARENA2 de 
+la DGT, llibre de detinguts i llibre d'identificacions.
+Sistema Taules mestres, llistats, estadístiques i geolocalització 
+d'intervencions.
+Mòbil Aplicació de mobilitat per als agents, amb consulta en temps 
+real d'antecedents, vehicles i incidències, connexió amb la DGT 
+i, si escau, amb les bases de dades d'altres policies locals 
+adherides a convenis de col·laboració.
+Multes de Trànsit Expedients sancionadors, notificacions, publicacions edictals, 
+resolucions, al·legacions i recursos.
+Integració amb RIVIA Intercanvi de dades entre VinfoPOL i RIVIA.
+El manteniment comprén també les integracions de l'aplicació amb sistemes externs que 
+formen part del producte, en particular amb la DGT, la plataforma ARENA2 i el gestor 
+d'expedients municipal.
+La incorporació de nous mòduls no està inclosa en l'objecte del contracte.
+2.2. Entorn tecnològic
+L'aplicació  està  instal·lada  en  la  infraestructura  de  servidors  virtuals  del  centre  de 
+processament  de  dades  municipal,  a  excepció  dels  components  del  producte  que  el 
+fabricant preste des de la seua pròpia infraestructura, els quals s'hauran d'identificar en la 
+declaració sobre la ubicació dels servidors prevista en el PCAP.
+L'Ajuntament  és  responsable  de  la  infraestructura  (maquinari,  sistemes  operatius, 
+virtualització,  còpies  de  seguretat  i  comunicacions).  L'adjudicatari  és  responsable  del 
+funcionament del programari i ha d'indicar a l'Ajuntament els requisits tècnics de cada versió 
+(sistema  operatiu,  base  de  dades,  navegadors  i  dispositius  mòbils  compatibles)  amb 
+antelació suficient a la seua implantació.
+CLÀUSULA TERCERA. Prestacions
+3.1. Manteniment correctiu
+Comprén el diagnòstic i la correcció de les incidències i errors imputables al programari, 
+inclosa  la  recuperació  de les dades errònies que  haja  generat el  mal  funcionament  de 
+l'aplicació.
+Pàgina 2 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 2 de 6
+
+--- página 3 ---
+3.2. Manteniment perfectiu
+Comprén la incorporació de les noves funcionalitats i millores que el fabricant introduïsca en 
+el producte durant la vigència del contracte, i la implantació de les noves versions amb la 
+documentació associada.
+3.3. Manteniment adaptatiu
+Comprén l'adaptació del programari als canvis de la normativa i dels procediments que 
+afecten els mòduls inclosos, i als canvis en les interfícies dels sistemes externs amb què 
+està  integrat,  en  particular  la  DGT  i  ARENA2.  Les  adaptacions  derivades  de  canvis 
+normatius s'hauran d'implantar abans de la data en què siguen exigibles, sempre que la 
+norma s'haja publicat amb una antelació raonable.
+3.4. Atenció a l'usuari
+Comprén la resolució de les consultes sobre l'operativa i l'explotació de l'aplicació, tant de 
+caràcter funcional com tècnic, formulades pels usuaris de la Policia Local i pel personal 
+informàtic municipal, i la resolució de les incidències de l'entorn d'explotació relacionades 
+directament amb el producte.
+3.5. Actualització de versions
+L'adjudicatari subministrarà, sense cost addicional per a l'Ajuntament, totes les versions, 
+revisions i pegats del producte que es publiquen durant la vigència del contracte per als 
+mòduls inclosos, juntament amb la documentació de canvis.
+Abans d'implantar una versió que modifique el funcionament de l'aplicació, l'adjudicatari 
+l'haurà de comunicar a l'Ajuntament amb una antelació mínima de cinc (5) dies hàbils, 
+indicant-ne els canvis, els requisits tècnics i, si escau, el període d'indisponibilitat previst. Les 
+actualitzacions  que  comporten  indisponibilitat  s'hauran  de  planificar  d'acord  amb  el 
+responsable del contracte. Se n'exceptuen les correccions urgents de seguretat, que es 
+podran implantar de manera immediata amb comunicació simultània.
+En  cas  que  el  fabricant  substituïsca  algun  dels  mòduls  per  un  altre  de  funcionalment 
+equivalent o canvie la seua denominació, l'adjudicatari estarà obligat a subministrar el nou 
+mòdul sense cost addicional  i a comunicar-ho amb antelació  suficient per a garantir la 
+continuïtat del servici.
+CLÀUSULA QUARTA. Gestió d'incidències
+4.1. Canals de comunicació
+L'adjudicatari posarà a disposició  de l'Ajuntament, almenys, un telèfon i una adreça de 
+correu electrònic de suport, i facilitarà el procediment per a comunicar les incidències. Si 
+disposa d'una plataforma web de gestió d'incidències, en facilitarà l'accés al personal que 
+designe l'Ajuntament, perquè puga consultar-ne l'estat.
+4.2. Classificació de les incidències
+L'Ajuntament assignarà a cada incidència, en el moment de comunicar-la, un dels nivells 
+d'urgència següents:
+Pàgina 3 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 3 de 6
+
+--- página 4 ---
+Urgència Definició
+Alta L'aplicació no està disponible per al conjunt dels usuaris, o no es pot 
+utilitzar algun mòdul o funcionalitat essencial (en particular atestats, llibre 
+de detinguts, consultes a la DGT o aplicació mòbil), sense que existisca 
+una solució alternativa.
+Mitjana Una funcionalitat no opera correctament, però existeix una solució 
+alternativa o l'afectació es limita a una part dels usuaris, de manera que 
+el servici es pot prestar encara que de manera degradada.
+Baixa Errors amb un impacte mínim, consultes, sol·licituds d'informació o de 
+configuració.
+L'adjudicatari  podrà  proposar  de  manera  motivada  la  reclassificació  d'una  incidència,  i 
+correspondrà al responsable del contracte decidir-la.
+4.3. Registre i tancament
+Cada  incidència  s'identificarà  amb  un  número  de  referència  i  en  quedaran  registrades, 
+almenys, la data i l'hora de comunicació, d'inici de l'actuació i de resolució. Una incidència 
+només es considerarà resolta quan l'Ajuntament n'haja confirmat la resolució o, en defecte 
+de resposta, quan transcórreguen dos (2) dies hàbils des que l'adjudicatari n'haja comunicat 
+el tancament.
+CLÀUSULA CINQUENA. Horari i nivells de servici
+5.1. Horari d'atenció
+L'horari mínim d'atenció serà de dilluns a divendres laborables, de 8.30 a 16.00 hores. Fora 
+d'aquest  horari,  l'Ajuntament  podrà  comunicar  les  incidències  per  correu  electrònic,  i 
+l'adjudicatari les atendrà amb la màxima urgència possible i, en tot cas, dins dels temps 
+establits en l'apartat següent, que es computaran des de l'inici de l'horari d'atenció següent.
+5.2. Temps de resposta i de resolució
+Es considera temps de resposta el que transcorre des de la comunicació de la incidència 
+fins a l'inici efectiu de les actuacions per a resoldre-la. Es considera temps de resolució el 
+que transcorre des de la comunicació fins que la incidència queda resolta o s'aplica una 
+solució alternativa que permeta continuar prestant el servici. Els temps es computen en 
+hores i dies dins de l'horari d'atenció.
+L'adjudicatari complirà, com a mínim, els temps següents:
+Urgència Temps màxim de resposta Temps màxim de resolució
+Alta [2] hores [8] hores (1 dia hàbil)
+Mitjana [4] hores [3] dies hàbils
+Baixa [1] dia hàbil [10] dies hàbils
+Pàgina 4 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 4 de 6
+
+--- página 5 ---
+Quan la resolució definitiva d'una incidència requerisca una nova versió del producte, n'hi 
+haurà prou amb aplicar en el termini establit una solució alternativa i incorporar la correcció 
+definitiva en la versió següent, en el termini que acorden les parts.
+L'horari d'atenció i els temps de resposta i de resolució són objecte de negociació d'acord 
+amb el PCAP. Els valors d'aquesta clàusula són mínims: l'oferta definitiva podrà millorar-los, 
+però no empitjorar-los, i els valors oferits passaran a formar part del contracte.
+5.3. Assistència presencial
+Les actuacions es prestaran preferentment en remot. Quan una incidència d'urgència alta no 
+es puga resoldre en remot, l'adjudicatari prestarà l'assistència presencial necessària en les 
+dependències de la Policia Local, sense cost addicional.
+CLÀUSULA SISENA. Accés als sistemes municipals i seguretat
+L'accés remot de l'adjudicatari als sistemes municipals es farà exclusivament pels mitjans 
+que  habilite  l'Ajuntament,  i  haurà  de  ser  puntual,  vinculat  a  una  incidència  o  actuació 
+concreta, nominatiu, traçable i amb autenticació de doble factor. L'adjudicatari comunicarà la 
+relació de persones que hi accediran i qualsevol canvi en aquesta relació.
+L'adjudicatari no podrà extraure dades de l'aplicació fora dels sistemes municipals, ni fer-ne 
+còpies,  llevat  que  siga  imprescindible  per  a  resoldre  una  incidència  concreta  i  amb 
+l'autorització prèvia i per escrit del responsable del contracte. En aquest cas, les dades es 
+tractaran  d'acord  amb  l'encàrrec  de  tractament  i  se  suprimiran  una  vegada  resolta  la 
+incidència.
+L'adjudicatari  complirà  les  mesures  de  l'Esquema  Nacional  de  Seguretat  (Reial  decret 
+311/2022,  de  3  de  maig) aplicables  als  sistemes  i  servicis  que  preste, i  comunicarà  a 
+l'Ajuntament, sense dilació indeguda, qualsevol incident de seguretat o vulnerabilitat que 
+afecte el producte, així com les mesures adoptades per a corregir-la.
+CLÀUSULA SETENA. Interlocució i informes de seguiment
+L'adjudicatari designarà un interlocutor responsable de la prestació del servici, que serà el 
+contacte amb el responsable del contracte per a la coordinació, el seguiment i l'escalat de 
+les incidències.
+Amb periodicitat anual, i en tot cas abans de l'acord de cada pròrroga, l'adjudicatari lliurarà 
+un informe del servici prestat que incloga, almenys, la relació de les incidències de l'any amb 
+la  seua  urgència,  els  temps  de  resposta  i  de  resolució  de  cadascuna,  les  versions 
+implantades i les adaptacions normatives realitzades. L'Ajuntament podrà sol·licitar aquesta 
+informació en qualsevol moment.
+CLÀUSULA HUITENA. Obligacions de l'adjudicatari
+A més de les obligacions establides en el PCAP, l'adjudicatari haurà de:
+– Prestar el servici amb personal qualificat i coneixedor del producte.
+Pàgina 5 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 5 de 6
+
+--- página 6 ---
+– Conservar la integritat de les dades de l'aplicació i abstindre's de qualsevol actuació 
+que puga alterar-les, fora de les correccions necessàries per a resoldre una incidència.
+– Mantindre actualitzada la documentació d'usuari i tècnica de l'aplicació i posar-la a 
+disposició de l'Ajuntament.
+– En finalitzar el contracte, per qualsevol  causa, col·laborar  amb l'Ajuntament  per a 
+garantir la continuïtat del servici i facilitar l'extracció de les dades de l'aplicació en un 
+format estructurat i d'ús comú, si així ho sol·licita l'Ajuntament.
+CLÀUSULA NOVENA. Durada, pressupost i condicions econòmiques
+La durada, les pròrrogues, el pressupost base de licitació, el valor estimat, el preu, la forma 
+de pagament i les penalitats del contracte són els establits en el PCAP.
+CLÀUSULA DESENA. Responsable del contracte
+El  responsable  del  contracte  serà  el  Tècnic  Mitjà  Informàtic  de  l'Ajuntament,  amb  les 
+funcions que preveu l'article 62 LCSP i les que li atribueix el PCAP.
+Montserrat, a la data de la signatura electrònica.
+El Tècnic Mitjà Informàtic
+DOCUMENT SIGNAT ELECTRÒNICAMENT
+Pàgina 6 de 6
+Codi Validació: DHJK4M225JT474L9ERE6S7M6W 
+Verificació: https://montserrat.sedelectronica.es/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 6 de 6

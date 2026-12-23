@@ -1,0 +1,715 @@
+
+
+--- página 1 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ANEXO I  
+PLIEGO DE CONDICIONES PARTICULARES PARA LA CONTRATACIÓN DEL MANTENIMIENTO Y 
+SOPORTE DE SOFTWARE JFROG ARTIFACTORY PROX SELF-HOST 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+1. OBJETO 
+El objeto de estas especificaciones técnicas es el soporte y mantenimiento de la suscripción 
+de JFrog Artifactory Enterprise X Self-Hosted con soporte oficial del fabricante durante doce 
+meses. 
+La contratación tiene por finalidad mantener la continuidad del repositorio corporativo y 
+permitir el paso de Pro X a Enterprise X. 
+2. ANTECEDENTES 
+RENFE-Operadora dispone de JFrog Artifactory implantado como repositorio corporativo de 
+artefactos software, paquetes, binarios e imágenes de contenedores.  
+La solución se integra en los procesos de construcción y despliegue de aplicaciones y es 
+utilizada por los equipos de Desarrollo, Sistemas y DevOps, incluidos los repositorios 
+empleados por OpenShift.  
+La suscripción vigente corresponde a JFrog Artifactory Pro X Self-Hosted. La nueva 
+contratación debe garantizar la continuidad del servicio y su evolución a Enterprise X. 
+3. ALCANCE  
+ 
+El CONTRATISTA facilitará a RENFE-Operadora las licencias emitidas por JFrog para la 
+suscripción de JFrog Artifactory Enterprise X Self-Hosted. La suscripción incluirá el derecho de 
+uso, el acceso a las actualizaciones y a la documentación del producto y el soporte oficial de 
+JFrog durante toda su vigencia. 
+ 
+La suscripción deberá incluir las capacidades de alta disponibilidad e integración con 
+AD/LDAP correspondientes a Enterprise X.  
+ 
+El CONTRATISTA actuará como intermediario entre RENFE-Operadora y JFrog para tramitar el 
+acceso a las prestaciones incluidas en la suscripción. El alcance no incluye la instalación, la 
+configuración, la implantación de la alta disponibilidad ni la modificación del producto por 
+parte del CONTRATISTA. 
+
+--- página 3 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+4. SERVICIOS INCLUIDOS 
+Corrección de errores: El CONTRATISTA trasladará a JFrog las incidencias relativas a errores o 
+defectos del producto y comunicará a RENFE-Operadora la respuesta del fabricante. 
+Corresponde a JFrog la corrección del producto. 
+Actualizaciones: El CONTRATISTA facilitará el acceso a las actualizaciones, nuevas versiones y 
+parches de seguridad que JFrog publique y ponga a disposición de RENFE-Operadora durante 
+la vigencia de la suscripción. Su instalación no forma parte del suministro. 
+Modificaciones: El CONTRATISTA facilitará el acceso a las modificaciones de compatibilidad 
+que JFrog publique para el producto y que estén incluidas en la suscripción. El CONTRATISTA 
+no realizará desarrollos ni modificaciones del software. 
+Mantenimiento de la documentación: El CONTRATISTA facilitará el acceso a la documentación 
+que publique JFrog durante la vigencia de la suscripción, incluidas las instrucciones y los 
+requisitos para la activación de Enterprise X y la configuración de la alta disponibilidad. 
+Asesoramiento y servicio de soporte: El CONTRATISTA canalizará ante el soporte oficial de 
+JFrog las consultas e incidencias de RENFE-Operadora sobre la instalación, configuración, 
+actualización y uso del producto, y hará seguimiento de las solicitudes. El asesoramiento 
+técnico y el soporte del producto corresponden a JFrog en las condiciones de la suscripción. 
+5. CUMPLIMIENTO Y SEGUIMIENTO 
+ 
+Cuando RENFE-Operadora detecte un incumplimiento en la entrega de las licencias o en las 
+gestiones de intermediación, lo comunicará al CONTRATISTA, que deberá subsanarlo en el 
+plazo improrrogable de quince días desde la comunicación. Este plazo no se aplica a la 
+resolución técnica de incidencias por JFrog, que se regirá por las condiciones del soporte 
+oficial incluidas en la suscripción. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- página 4 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+ANEXO I REQUISITOS DE SEGURIDAD EN MATERIA DE CONFIDENCIALIDAD DE LA 
+INFORMACIÓN 
+ 
+PARTE I 
+El licitador cumplirá cada uno de los requisitos expuestos a continuación y desarrollados en la 
+PARTE II del presente ANEXO. Se acreditará mediante la cumplimentación de la declaración 
+responsable de acreditación de documentación (ANEXO II del PCP): 
+• El licitador asegura que, en caso de resultar adjudicatario, dispondrá de las siguientes 
+figuras, estando debidamente recogidas y documentadas, y siendo personas distintas; 
+tal y como establece el artículo 13.5 en su apartado 5 del RD 311/2022, de 3 de mayo, 
+por el que se regula el Esquema Nacional de Seguridad (en adelante ENS) conforme a 
+lo indiciado en el punto 1.4 de la PARTE II del Anexo I de las Especificaciones Técnicas: 
+o Responsable del Proyecto 
+o Responsable de Seguridad 
+ 
+• El licitador asegura que, en caso de resultar adjudicatario, completará el cuestionario 
+de evaluación de seguridad de la cadena de suministro, como parte de la verificación 
+periódica destinada a asegurar la conformidad con los estándares mínimos de 
+seguridad y conforme a lo indicado en el punto 1.9 de la PARTE II del Anexo I de las 
+especificaciones Técnicas. 
+• El licitador asegurará que, en caso de resultar adjudicatario mantendrá y pondrá a 
+disposición del Grupo Renfe, un inventario actualizado de la totalidad de equipos de la 
+presente licitación, conforme a lo indicado en el punto 7.3 de la PARTE II del Anexo I 
+de las Especificaciones Técnicas. 
+• El adjudicatario se asegurará de que los servicios prestados en virtud del presente PCP, 
+así como los sistemas de información que los sustentan, se presten con un 
+compromiso de cumplimiento de los requisitos de seguridad establecidos en el 
+Esquema Nacional de Seguridad y, como mínimo, de todos los requisitos adicionales 
+que se detallan en el anexo, conforme a lo indicado en el punto 9.1 de la PARTE II del 
+presente Anexo de las Especificaciones Técnicas. 
+ 
+
+--- página 5 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+ 
+PARTE II 
+1. Relacionados con las Políticas de Seguridad, se deberá cumplir con los siguientes 
+requisitos: 
+1.1. El adjudicatario, deberá conocer y cumplir las medidas de Seguridad recogidas y 
+especificadas en el resto de Requisitos que se detallan a continuación. 
+1.2. El adjudicatario, deberá tener establecidas Políticas de Seguridad de los Sistemas de 
+Información en su empresa. 
+1.3. El adjudicatario, deberá disponer de un programa sobre Seguridad de la Información 
+para supervisar el establecimiento y mantenimiento de las políticas, estándares e 
+iniciativas sobre seguridad de la Información. 
+1.4. El adjudicatario deberá asegurar que, en caso de resultar adjudicatario, dispondrá de 
+las siguientes figuras, estando debidamente recogidas y documentadas, y siendo 
+personas distintas; tal y como establece el artículo 13 en su apartado 5 del ENS. 
+1.4.1. Responsable del Proyecto. 
+1.4.2. Responsable de Seguridad para el proyecto (POC – Punto de Contacto de 
+Seguridad) con la adecuada formación y experiencia en gestionar el servicio 
+tal y como establece el artículo 13 en su apartado 5 del ENS.  
+1.4.2.1. Asimismo, el adjudicatario deberá aportar el Punto de Contacto de 
+Seguridad de la empresa proveedora de la infraestructura, licencias, etc. en 
+función de la tipología del servicio. 
+1.5. En el caso de que el alcance del contrato requiera de desarrollos de software, el 
+adjudicatario deberá disponer y seguir una metodología de Desarrollo Seguro. Los 
+desarrollos y las pruebas realizadas deberán estar alineados con dicha metodología. 
+1.6. La gestión de la Seguridad de la Información se abordará desde un enfoque basado en 
+el riesgo. Por lo tanto, el adjudicatario deberá implementar procesos, procedimientos 
+o metodologías formales y documentadas para la evaluación del Riesgo de Seguridad 
+de la Información. 
+1.7. En su caso, las empresas subcontratadas por el adjudicatario que sean o puedan llegar 
+a ser procesadores de información del Grupo RENFE o bien tengan acceso a la red o 
+sistemas del Grupo RENFE, deberán adoptar las mismas políticas y estándares sobre 
+seguridad de la información que mantiene con el Grupo RENFE. 
+1.8. El personal del adjudicatario y el personal de las empresas subcontratadas por el 
+adjudicatario (en caso de que aplique) deberá firmar un Acuerdo de Confidencialidad 
+con el Grupo Renfe, así como cumplir los procedimientos de seguridad establecidos 
+para los adjudicatarios. 
+1.9. El adjudicatario deberá completar el cuestionario de evaluación de seguridad de la 
+cadena de suministro, como parte de la verificación periódica destinada a asegurar la 
+conformidad con los estándares mínimos de seguridad. Este cuestionario deberá ser 
+completado y entregado dentro de los 30 días posteriores al envío del mismo por 
+
+--- página 6 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+parte de la Gerencia de Área de Ciberseguridad y Privacidad y actualizado una vez al 
+año. 
+ 
+2. El adjudicatario deberá cumplir con los siguientes requisitos de seguridad relativos a la 
+Clasificación de Seguridad, confidencialidad y propiedad intelectual de la Información: 
+2.1. Deberá realizar un tratamiento de la Información teniendo en cuenta la clasificación de 
+la Información que haya realizado el Responsable de la Información interno de Renfe. 
+2.2. Deberá contar con controles asociados a la información clasificada en virtud de esa 
+confidencialidad. 
+2.3. El adjudicatario no divulgará información de proyecto (naturaleza, herramientas de 
+desarrollo, arquitectura, etc.) a terceros no autorizados, con especial atención a otro 
+personal del adjudicatario no autorizado en el proyecto adjudicado, así como la fuga 
+por divulgación en redes sociales de la empresa o en los perfiles profesionales de sus 
+trabajadores. 
+2.4. Deberá respetar la propiedad intelectual del Grupo Renfe sobre los requisitos, códigos, 
+ejecutables y documentación. 
+2.5. Relativo al acceso a la Información, el adjudicatario deberá disponer de 
+documentación formal en la que se detallen los requisitos necesarios para garantizar 
+una gestión eficaz del acceso a la información, incluyendo su otorgamiento, 
+aprobación, revisión y retirada. 
+2.6. El adjudicatario sólo podrá disponer de la información del Grupo Renfe que el mismo 
+le autorice o esté recogida dentro del alcance del servicio. 
+2.7. Toda información que sea entregada por el Grupo Renfe al adjudicatario para que 
+salga de las instalaciones del Grupo mediante un soporte de información o elemento 
+hardware (disco, memoria, etc.), se realizará a través de un dispositivo cifrado 
+proporcionado por el adjudicatario. 
+ 
+3. En relación con la Notificación de Incidentes de Seguridad, el adjudicatario deberá 
+cumplir con los siguientes requisitos: 
+3.1. El adjudicatario, debe conocer y cumplir las obligaciones, que, en relación con los 
+incidentes de seguridad, el Grupo RENFE tiene con las diferentes autoridades de 
+control y de las que por proveer el servicio asume bajo el alcance del contrato. 
+3.2. El adjudicatario deberá comunicar a la Gerencia de Área de Ciberseguridad del Grupo 
+Renfe los incidentes de seguridad categorizados con un nivel de impacto medio, alto, 
+muy alto o crítico, a través de la dirección 
+notificaciones.pocterceros.ciberseguridad@renfe.es, que actúa como Punto de 
+Contacto de Seguridad (POC) designado por Renfe. 
+
+--- página 7 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+La clasificación del nivel de impacto de los ciberincidentes deberá realizarse 
+conforme a las directrices y criterios establecidos en la Guía de Seguridad de las TIC 
+CCN-STIC 817, con el fin de garantizar una adecuada comunicación y coordinación. 
+Asimismo, el adjudicatario deberá incorporar dicha dirección en su propia plataforma 
+de notificación de incidentes de seguridad. 
+3.3. En el tratamiento de los incidentes de seguridad de la información, deberá contactarse 
+con el Responsable de Seguridad del Grupo Renfe. 
+3.4. Deberá ofrecer mecanismos para que: 
+3.4.1. El Grupo Renfe pueda informar al adjudicatario sobre eventos de seguridad 
+que ha detectado. 
+3.4.2. El adjudicatario pueda informar al Grupo Renfe sobre eventos de seguridad 
+que ha detectado. 
+3.4.3. El Grupo Renfe pueda realizar un seguimiento de la situación de un evento de 
+seguridad del que haya sido informado. 
+ 
+4. En relación con la seguridad del software, el adjudicatario deberá cumplir con los 
+siguientes requisitos de seguridad en los desarrollos, los cuales son de aplicación sea cual 
+sea el lenguaje utilizado, o el sistema final, lo que incluye los desarrollos para las tabletas y 
+móviles inteligentes o cualquier otro entorno o sistema anfitrión del desarrollo: 
+4.1. El adjudicatario debe incluir controles y medidas de seguridad en los diferentes análisis 
+funcionales, de manera que los desarrollos respeten el principio de “security and 
+privacy by design”. 
+4.2. El adjudicatario debe contar con una metodología y prácticas en el desarrollo seguro, 
+conforme a buenas prácticas y estándares reconocidos. 
+Para las tareas de mantenimiento, el adjudicatario deberá igualmente disponer y 
+seguir una metodología de Desarrollo Seguro. Los desarrollos y las pruebas realizadas 
+deberán estar alineados con dicha metodología. El adjudicatario, expondrá las 
+metodologías que se plantea aplicar.  
+4.2.1. Si, como consecuencia de las labores de soporte y mantenimiento, fuera 
+imprescindible acceder a datos de entornos de Producción, estos solo se podrán 
+utilizar con la única finalidad de dar solución a la incidencia y durante el mínimo 
+tiempo necesario para su resolución.  
+4.3. El adjudicatario debe contar, y detallar, con una práctica adecuada para integrar el 
+desarrollo seguro en las herramientas de elaboración de código. 
+4.4. El adjudicatario deberá establecer procesos y mecanismos específicos de aceptación 
+del código, preservando las trazas necesarias para posibilitar a Renfe auditorías del 
+código generado. 
+4.5. Los resultados de las pruebas estáticas y dinámicas (caja negra y blanca) del código que 
+pase a producción deben ser notificados a la Gerencia de Área de Ciberseguridad y 
+Privacidad de Renfe. 
+4.6. El adjudicatario, en el caso que sea necesario, para desarrollar las tareas de desarrollo 
+en remoto, deberá tener el tráfico segregado y seguro en su compañía. Además, si 
+dichas tareas de desarrollo se realizan por parte del adjudicatario con sus propios 
+equipos, éstos deberán estar bastionados, disponiendo de antivirus (preferiblemente 
+
+--- página 8 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+del tipo EDR) y el sistema operativo actualizado con las últimas revisiones de 
+seguridad. 
+ 
+5. Relacionados con la Seguridad de la Red, del Software, de la Operación y de las 
+tecnologías de la Información, el adjudicatario deberá cumplir con los siguientes 
+requisitos: 
+5.1. Deberán disponer de procesos documentados, incluyendo criterios y evaluación, para 
+garantizar que el software y las aplicaciones utilizadas como soporte de las 
+actividades empresariales del Grupo RENFE estén debidamente autorizados, 
+adquiridos o creados. 
+5.2. Deberá disponer de documentación formal detallando las medidas necesarias para 
+proteger los sistemas de Información frente a los actos maliciosos o 
+malintencionados. 
+5.3. Siempre que sea de aplicación conforme al objeto del proyecto, deberá existir 
+documentación formal detallando las medidas necesarias para la configuración 
+segura de los dispositivos de red, aplicaciones y desarrollos. Se deben evitar entre 
+otras malas prácticas las configuraciones “de caja”, las credenciales por defecto, los 
+permisos no ajustados a las necesidades, el uso de credenciales no unipersonales, 
+entre otras. 
+5.4. Los sistemas del adjudicatario dentro del alcance de estos trabajos deberán tener 
+instaladas las últimas revisiones del software y deberá existir un programa/proceso 
+de actualización. 
+5.5. Tanto el software como las aplicaciones utilizadas como soporte de las actividades 
+empresariales de Renfe deben estar configurados para solucionar factores de 
+vulnerabilidad y amenazas conocidas y nuevas en un plazo aceptable. 
+5.6. El adjudicatario debe colaborar en la medida de lo posible con la Gerencia de Área de 
+Ciberseguridad y Privacidad para realizar un escaneo de vulnerabilidades de la 
+solución ofertada. 
+5.7. El adjudicatario deberá disponer de una política de copias de seguridad (backup) 
+específica, la cual debe incluir la identificación no sólo de los procesos identificados 
+como relacionados con el proyecto, sino también aquellos procesos internos del 
+adjudicatario que incorporan copia de información del Grupo RENFE como parte de 
+sus datos. Deberán implantarse procesos o procedimientos formales y 
+documentados para garantizar la realización de copias de seguridad y para la 
+recuperación de la información. 
+5.8. A la hora de realizar una copia de seguridad (backup) de los equipos que contengan 
+datos del Grupo RENFE, el adjudicatario deberá solicitar autorización expresa, 
+indicando la información que contienen dichos equipos. En cualquier otro caso en el 
+que la información deba salir del ámbito del Grupo RENFE, el adjudicatario deberá 
+tomar las medidas necesarias en virtud de la clasificación de seguridad de la 
+información.  
+
+--- página 9 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+5.9. Los sistemas de información, como equipos personales (portátiles entre otros) que 
+sean propiedad del adjudicatario o bien de las empresas subcontratadas por el 
+adjudicatario (en caso de que aplique) y hagan uso de las redes de usuario del Grupo 
+de Renfe o bien en los que se trate información del Grupo Renfe, deberán estar 
+correctamente protegidos y configurados para que no representen una amenaza a la 
+confidencialidad, disponibilidad e integridad de la información de Renfe. Entre otras 
+cuestiones de configuración de los mismos, NO deben generar tráficos no 
+autorizados desde las redes del Grupo Renfe hacia recursos externos o internos de la 
+red del adjudicatario. 
+5.10. El adjudicatario deberá asegurar que la solución genera unos logs, que recojan al 
+menos los siguientes campos: 
+a. Actividad 
+b. Acceso 
+c. IP origen 
+d. IP destino 
+e. Usuario 
+5.10.1. Los registros de log deberán mantenerse debidamente protegidos y estar 
+accesibles y disponibles para el Grupo Renfe cuando así se requiera. Asimismo, 
+deberán integrarse en el SIEM de Renfe en caso de que así se solicite. 
+5.11. El adjudicatario, en caso de alojar información del Grupo Renfe en Bases de Datos 
+ajenas al mismo; deberá seguir las recomendaciones de seguridad establecidas en la 
+Guía “CCN-CERT BP/24 Recomendaciones de seguridad en bases de datos”. 
+5.11.1. Si la tecnología de las Bases de Datos es DB2, deberá seguir adicionalmente las 
+recomendaciones de seguridad establecidas en la Guía “CCN-CERT BP/23 
+Recomendaciones de seguridad para bases de datos DB2”. 
+5.11.2. Si la tecnología de las Bases de Datos es Oracle, deberá seguir adicionalmente 
+las recomendaciones de seguridad establecidas en la Guía “CCN-CERT BP/22 
+Recomendaciones de seguridad para Oracle Database 19C”. 
+ 
+6. En relación con la criptografía, se deberán cumplir los siguientes requisitos: 
+6.1. El adjudicatario deberá llevar a cabo la implementación de tal manera que únicamente 
+se permitirá el uso de suite de cifrado consideradas robustas, según la guía CCN-STIC-
+807. 
+6.2. Se deberá detallar los algoritmos y las longitudes de las claves a utilizar.  
+6.3. La custodia de certificados y claves de acceso, así como claves de cifrado se realizará 
+por el adjudicatario en contenedores hardware seguros HSM, salvo impedimento 
+técnico en cuyo caso, debe ser autorizada la excepción al presente requisito. 
+6.4. El adjudicatario deberá habilitar un certificado en el servicio que sea emitido por una 
+entidad certificadora reconocida. 
+6.4.1. El adjudicatario deberá habilitar un certificado vigente (no revocado). 
+
+--- página 10 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+6.4.2. El adjudicatario deberá habilitar un certificado con un periodo de vigencia no 
+superior a 398 días. 
+6.4.3. El adjudicatario deberá habilitar un certificado con los parámetros de control de 
+revocación definidos (CRL y OCSP). 
+ 
+7. En relación con los equipos de usuario del adjudicatario que vayan a conectarse a las 
+redes o sistemas de información del Grupo Renfe, o vayan a tratar información del Grupo 
+Renfe, el adjudicatario deberá: 
+7.1. El adjudicatario deberá contar con un plan de acciones correctivas dentro del proceso 
+de mantenimiento para hacer frente a cualquier incidencia software y/o hardware 
+que se produzca en los equipos o cualquiera de sus componentes. 
+7.2. El adjudicatario deberá mantener los equipos actualizados a la última versión de 
+Software disponible por el fabricante o fabricantes, según un proceso o política de 
+actualización que deberá ser elaborado por el adjudicatario. Además, no debe estar 
+próxima la fecha de finalización del soporte el software instalado en dichos equipos. 
+7.3. Deberá mantener y poner a disposición del Grupo Renfe de un inventario actualizado 
+de la totalidad de equipos. Este inventario deberá contener al menos los siguientes 
+campos: 
+a. Dirección IP del equipo. 
+b. Nombre del equipo (hostname). 
+c. Dirección MAC del equipo 
+d. Inventario actualizado del Software instalado en cada equipo. 
+e. Modelo del equipo. 
+f. Versión del sistema operativo instalado. 
+g. Marca, modelo y Versión de antimalware instalado. 
+7.4. El adjudicatario realizará la remediación de infecciones que se produzcan en los 
+equipos y se responsabilizará de la efectividad de dicha remediación. Asimismo, y 
+para minimizar el número de estas posibles acciones, el adjudicatario deberá realizar 
+la instalación y el mantenimiento de actualizaciones de un producto antimalware. 
+7.5. El adjudicatario que haga uso de equipos de usuario (Windows 10 y Windows 11, Linux 
+centOs 7 y Linux centOs 8) portátiles, sobremesa o cualquier otro tipo de dispositivo 
+(Surface), no gestionado por Renfe, en los que se vaya a tratar información del Grupo 
+Renfe o se vayan a conectar a la red o sistemas de información del Grupo Renfe, 
+deberá proporcionar a la Gerencia de Área de Ciberseguridad y Privacidad la 
+siguiente información para cada uno de los equipos: 
+7.5.1. Informe individual del equipo con el detalle obtenido por el adjudicatario de la 
+herramienta CLARA del CCN para determinar el cumplimiento con las 
+características de seguridad técnicas definidas en el ENS para una categorización 
+del sistema con nivel MEDIO.  
+
+--- página 11 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+La Gerencia de Área de Ciberseguridad y Privacidad considerará seguro un 
+equipo cuando el informe indique un cumplimiento con las características de 
+seguridad técnicas definidas en el ENS para una categorización del sistema con 
+nivel MEDIO de un 65% o superior. 
+7.6. En el caso de que los equipos utilicen tecnologías de comunicación inalámbrica, el 
+adjudicatario deberá cumplir con los siguientes requisitos: 
+7.6.1. El adjudicatario debe minimizar, en lo posible, el uso de redes inalámbricas 
+frente a redes cableadas, dado que por el diseño de especificaciones son más 
+inseguras. 
+7.6.2. La red inalámbrica proporcionará comunicaciones cifradas.  
+7.6.3. La red inalámbrica deberá estar provista de métodos de autenticación como 
+contraseñas, u otros mecanismos seguros de autenticación (firmas digitales, 
+entre otros), para estar protegida de modificaciones o usos no autorizados. 
+7.6.4. El adjudicatario debe incluir este equipamiento inalámbrico dentro de los 
+procesos de gestión del riesgo y gestión de las vulnerabilidades. 
+ 
+8. En relación con la Seguridad relativa a terceras partes y a recursos humanos, el 
+adjudicatario deberá cumplir los siguientes requisitos: 
+8.1. Deberán realizarse evaluaciones de los riesgos para la seguridad de la información de 
+los proveedores para las terceras partes que accedan, procesen, recojan, creen o 
+almacenen información del Grupo Renfe. 
+8.2. Todo el personal del adjudicatario deberá conocer las políticas, estándares y procesos 
+sobre seguridad de la información que resulten de aplicación. Además, dicho 
+personal, deberá estar formado y concienciado en materia de seguridad de la 
+información. 
+8.3. Los empleados, contratistas, agentes y otras terceras partes implicadas en el proyecto 
+deberán, sobre sus responsabilidades, recibir formación, al menos con carácter anual 
+o bien mediante acciones de concienciación en aquellos momentos que el 
+Adjudicatario considere necesario, para garantizar la seguridad y la protección de los 
+recursos de información del Grupo RENFE. 
+8.4. Todos los usuarios del adjudicatario que vayan a acceder a las redes o sistemas de 
+información del Grupo Renfe, o vayan a acceder a información de Renfe, deben estar 
+dados de alta en la gestión de identidad del Grupo Renfe. Para ello, deberán 
+proporcionar al responsable del proyecto de Renfe los siguientes datos:  
+a. Nombre y apellidos. 
+b. DNI. 
+c. Correo electrónico profesional. 
+d. Teléfono móvil. 
+
+--- página 12 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+ 
+9. Relativo a los aspectos de Cumplimiento Normativo de Seguridad: 
+9.1. El adjudicatario se asegurará de que los servicios prestados en virtud del presente PCP, 
+así como los sistemas de información que los sustentan, se presten con un 
+compromiso de cumplimiento de los requisitos de seguridad establecidos en el 
+Esquema Nacional de Seguridad y, como mínimo, de todos los requisitos adicionales 
+que se detallan en el anexo. 
+9.2. El adjudicatario deberá garantizar que los productos con elementos digitales (PDE) 
+incluidos en el alcance del servicio cumplen con las disposiciones establecidas en el 
+Reglamento Europeo de Ciberresiliencia (CRA), siendo responsable de su adecuada 
+gestión durante la ejecución del mismo y del conocimiento de los plazos y 
+obligaciones aplicables. 
+• Gestión de vulnerabilidades e incidentes de seguridad: Desde septiembre de 
+2026 deberá acreditar que el fabricante cumple con las obligaciones de 
+notificación relativas a vulnerabilidades explotadas activamente e incidentes 
+graves ante la autoridad competente. Asimismo, deberá garantizar que 
+dichas situaciones sean comunicadas al Grupo Renfe, junto con la 
+información necesaria para la evaluación del impacto y la adopción de las 
+medidas oportunas.  
+• Medidas técnicas y organizativas mínimas: El adjudicatario deberá asegurar, 
+como mínimo, la implementación de las siguientes medidas: 
+o Parcheo regular y seguro de los productos. 
+o Configuración segura de sistemas y dispositivos. 
+o Mantenimiento de documentación técnica actualizada. 
+o Inventario completo de activos. 
+o Segmentación adecuada de la red. 
+o Gestión de identidades y control de accesos. 
+o Administración remota segura. 
+9.3. Debe contemplarse el compromiso de devolución/destrucción (a elección del Grupo 
+Renfe) de la información confidencial recabada durante la ejecución del servicio. 
+9.3.1. Si por la naturaleza del proyecto, Grupo Renfe requiere del borrado y destrucción 
+de cualquier soporte de información englobado al alcance del servicio prestado; 
+el adjudicatario deberá aplicar un procedimiento seguro de borrado y 
+destrucción conforme a lo indicado en el Esquema Nacional de Seguridad. 
+9.3.2.  Asimismo, para cada borrado/destrucción realizado, el adjudicatario deberá 
+entregar a Grupo Renfe un certificado recogiendo al menos los siguientes 
+campos: 
+a) Fecha recogida material. 
+
+--- página 13 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+b) Personal proveedor encargado de la recogida y transporte. 
+c) Procedimiento detallado empleado en el borrado/destrucción 
+realizado. 
+10. Relativo a los aspectos de Cumplimiento Normativo de Privacidad: 
+10.1. El adjudicatario aplicará las medidas técnicas y organizativas de conformidad con la 
+legislación vigente en materia de protección de datos de carácter personal 
+(Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 
+2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento 
+de datos personales y a la libre circulación de estos datos –RGPD y Ley Orgánica 
+3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los 
+derechos digitales –LOPDGDD-).  
+10.2. El adjudicatario deberá cumplir con todas las exigencias de la cláusula relativa a 
+protección de datos en la que se establece el encargo de tratamiento conforme a lo 
+dispuesto en los artículos 28 del RGPD y 28 y siguientes de la LOPD-GDD. Dichas 
+referencias esenciales serán las siguientes:  
+10.2.1. Las condiciones de subcontratación de servicios por parte del adjudicatario, 
+que deberán estar sujetos a las mismas obligaciones que dicho adjudicatario 
+(28.2 del RGPD).  
+10.2.2. Establecer la posibilidad de auditar al adjudicatario, así como establecer los 
+términos en los que las citadas auditorías se celebren (periodicidad mínima, 
+asunción de costes, plazos de preaviso, etc.) (Artículo 28.3.h).  
+10.2.3. El compromiso de soporte y asistencia al Grupo Renfe en la aplicación de 
+medidas de seguridad (artículo 28.3.c).  
+10.2.4. Obligaciones específicas en materia de comunicación de brechas de seguridad 
+(artículo 28.3.f).  
+10.2.5. Soporte y comunicación ante posibles recepciones de derechos por parte de 
+titulares de datos al adjudicatario (artículo 28.3.e).  
+10.3. Siempre que el Grupo Renfe lo considere necesario, podrá remitir al adjudicatario 
+Instrucciones Documentadas relacionadas con el encargo del tratamiento de datos 
+que tiene origen en esta licitación. El licitador, una vez resulte adjudicatario, se 
+compromete a emitir acuse de recibo de cada una de las Instrucciones 
+Documentadas que en este sentido pueda recibir del Grupo Renfe.  
+10.4. Con independencia del análisis de riesgos de seguridad conforme al artículo 14 del 
+ENS según ya requerido, el adjudicatario deberá aportar expresamente una relación 
+de los factores de riesgo de privacidad que afectan a los derechos y libertades del 
+interesado y qué medidas técnicas y/o organizativas ha implementado para mitigar o 
+evitar tales riesgos.  
+10.5. El adjudicatario identificará los datos de carácter personal tratados, así como las 
+categorías de interesados, y aportará la descripción completa del ciclo de vida de los 
+datos personales que trate el adjudicatario por cuenta del GRUPO RENFE. En 
+concreto se han de describir las distintas fases del tratamiento y, siempre que resulte 
+de aplicación, se describirán las tecnologías y/o sistemas de información que 
+intervienen en cada una de ellas. Las referidas fases serán las siguientes:  
+a) El momento en que el encargado realiza la captura o registro de datos 
+personales;  
+
+--- página 14 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+b) Los métodos utilizados por el encargado para el almacenamiento y clasificación 
+de los datos personales;  
+c) El momento en el que el encargado vaya a tratar los datos personales con una o 
+varias finalidades concretas;  
+d) En su caso, las comunicaciones y/o transferencias de datos de carácter personal 
+que el encargado vaya a realizar a terceras entidades;  
+e) El momento en el que el encargado vaya a destruir o devolver los datos 
+personales; y  
+f) El plazo de conservación de los datos personales en sus sistemas de información 
+y/o registros.  
+A modo de ejemplo, para facilitar esta información, se puede utilizar la siguiente tabla 
+que dispone la AEPD:  
+  
+Captura Clasificación/ Almacenamiento Uso/ Tratamiento Comunicación o Transferencia Destrucción 
+  ELEMENTOS 
+Actividades del 
+proceso 
+  
+        
+Datos tratados           
+Intervinientes 
+involucrados           
+Tecnologías 
+intervinientes           
+10.6. En su caso, el adjudicatario habrá de informar de la identidad del Delegado de 
+Protección de Datos (DPD) y de información de contacto.  
+10.7. El licitador, una vez resulte adjudicatario facilitará copia de la entrada en el Registro 
+de Actividades de Tratamiento (RAT) que se elabore en cumplimiento del art. 30.2 
+del RGPD que, al menos, contenga:  
+a) el nombre y los datos de contacto del encargado o encargados y de cada 
+responsable por cuenta del cual actúe el encargado;  
+b) las categorías de tratamientos efectuados por cuenta de cada responsable;  
+c) en su caso, las transferencias de datos personales a un tercer país u organización 
+internacional, incluida la identificación de dicho tercer país u organización 
+internacional y la documentación de garantías adecuadas en el caso de las 
+transferencias indicadas en el artículo 49, apartado 1, párrafo segundo del 
+RGPD;  
+d) una descripción general de las medidas técnicas y organizativas de seguridad.  
+10.8. El adjudicatario deberá prestar los servicios de tratamiento de datos en el EEE o en 
+países, territorios u organizaciones internacionales amparados por una decisión de 
+adecuación. Cualquier transferencia internacional de datos deberá cumplir lo 
+dispuesto en el Capítulo V del RGPD. En caso contrario, deberá contar con 
+autorización previa de Renfe. Este requisito será especialmente aplicable a la 
+ubicación de los centros de datos y a las infraestructuras cloud utilizadas para el 
+procesamiento o almacenamiento de datos personales. 
+
+--- página 15 ---
+Dirección General de Innovación, Sostenibilidad y  
+Transformación Digital 
+Gerencia de Área de Administración y Gestión 
+ 
+ 
+PLIEGO DE CONDICIONES PARTICULARES   EX 2026 05008  
+ANEXO I ESPECIFICACIONES TÉCNICAS 
+ 
+  
+10.9. Descripción suficientemente detallada de la formación que en materia de protección 
+de datos hayan recibido los empleados del adjudicatario que vayan a tratar datos 
+personales que sean responsabilidad del GRUPO RENFE. En caso de que el 
+adjudicatario no esté en posición de justificar este punto, se compromete a iniciar la 
+formación requerida en un plazo máximo de dos meses desde la fecha de la 
+adjudicación.    
+10.10. El adjudicatario, con la mayor brevedad posible, remitirá a las personas designadas 
+por el Grupo Renfe, el listado de todas aquellas entidades subcontratadas que vayan 
+a tratar datos personales que sean responsabilidad Grupo Renfe y actúan bajo el rol 
+de subencargado del tratamiento. Dicha información la remitirá de acuerdo con el 
+siguiente formato:  
+DENOMINACIÓN DEL 
+SUBENCARGADO 
+PAIS EN EL QUE SE 
+TRATAN LOS DATOS 
+FINALIDAD DE TRATAMIENTO 
+DATOS PERSONALES QUE SE 
+LE SUBENCARGA 
+COMENTARIOS 
+      
+        
+        
+ 
+ 
+ 

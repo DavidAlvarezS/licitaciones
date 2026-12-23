@@ -1,0 +1,939 @@
+
+
+--- página 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA  
+ “PUESTA A DISPOSICIÓN, MANTENIMIENTO Y SOPORTE DE LA 
+PLATAFORMA DE COORDINACIÓN DE ACTIVIDADES 
+EMPRESARIALES” 
+EXPEDIENTE PCO.001.2026.00831  
+  
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 2 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1. OBJETO DEL CONTRATO 3 
+2. ALCANCE 3 
+3. CARACTERÍSTICAS GENERALES Y CONDICIONES DE SERVICIO 5 
+CLÁUSULAS DE SEGURIDAD 10 
+ 
+ 
+ 
+ 
+ 
+ 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 3 ---
+ 
+ 
+ 
+1. OBJETO DEL CONTRATO  
+ 
+El objeto del presente contrato es la contratación del servicio de puesta a disposición, 
+mantenimiento y soporte de una plataforma de coordinación de actividades empresariales (CAE) 
+en modalidad SaaS, destinada a la gestión documental de la coordinación de actividades 
+empresariales de la Diputación Provincial de A Coruña, conforme a las necesidades organizativas 
+y operativas de la Sección de Prevención de Riesgos Laborales. 
+El contrato tiene como finalidad disponer de una herramienta de software alojada, administrada y 
+mantenida íntegramente en la infraestructura en la nube (cloud) del adjudicatario, sin requerir 
+instalación, despliegue ni alojamiento en los servidores de la Diputación, que permita gestionar de 
+forma ágil y eficaz el intercambio de documentación con las empresas contratadas y los 
+profesionales autónomos que prestan servicios en las instalaciones provinciales, garantizando la 
+continuidad de la gestión documental de la coordinación de actividades empresariales. 
+La Diputación Provincial de A Coruña realiza la gestión documental de la coordinación de 
+actividades empresariales a través de una plataforma en línea desde el año 2019. En la 
+actualidad figuran registradas en la plataforma activa alrededor de 277 empresas contratistas y 
+profesionales autónomos. La conservación del histórico documental que determine la Diputación 
+deberá garantizarse mediante su migración e integración completa en la nueva solución, de 
+acuerdo con lo establecido en el apartado 3.4.  
+ 
+2. ALCANCE 
+El objeto del contrato comprende la puesta a disposición, configuración, puesta en marcha en 
+modalidad SaaS, migración del histórico de datos, mantenimiento integral y soporte técnico de la 
+plataforma informática de gestión documental para la Coordinación de Actividades Empresariales 
+(CAE). 
+Todas las prestaciones descritas en el presente pliego tienen el carácter de prescripciones 
+técnicas mínimas de obligado cumplimiento para todas las empresas licitadoras, constituyendo 
+requisitos indispensables para la admisión de sus ofertas. 
+ 
+2.1. Prestaciones mínimas obligatorias 
+Las empresas licitadoras deberán garantizar, como requisito técnico indispensable para la 
+admisión de su oferta, la prestación de los siguientes servicios: 
+● Modalidad de prestación SaaS y arquitectura: La solución se prestará íntegramente en 
+modalidad Software as a Service (SaaS) en la nube del proveedor, incluyendo dentro del 
+alcance del contrato el derecho de uso, el alojamiento (hosting), la administración de la 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 4 ---
+ 
+ 
+infraestructura, las copias de seguridad y el mantenimiento evolutivo, adaptativo y 
+correctivo. El acceso se realizará exclusivamente mediante navegador web estándar, sin 
+necesidad de instalar software cliente ni complementos locales en los equipos de la 
+Diputación o de las empresas externas. 
+● Capacidad y gestión de usuarios: La plataforma deberá permitir gestionar, como mínimo, el 
+volumen actual de información, compuesto aproximadamente por 277 empresas contratistas y 
+profesionales autónomos y 1.500 personas trabajadoras. Las empresas tienen un número medio de 
+6 personas trabajadoras, pero se debe de poder gestionar empresas con más de 100 personas 
+trabajadoras. Deberá disponer de capacidad suficiente para el crecimiento del censo durante la 
+vigencia del contrato. El número total de usuarios de la plataforma será ilimitado.  
+● Interfaz e identificación visual: Acceso mediante nombre de usuario y contraseña o 
+certificado electrónico, con una interfaz intuitiva y una identificación preferente mediante 
+códigos de colores de los estados de la documentación (en espera, revisado, validado, 
+rechazado, etc.). 
+● Información de riesgos y cumplimiento normativo: Cumplimiento de los artículos 7 y 8 
+del R.D. 171/2004, de 30 de enero, por el que se desarrolla el artículo 24 de la Ley 
+31/1995, de Prevención de Riesgos Laborales. La plataforma deberá permitir visualizar y 
+descargar de forma clara la documentación relativa a riesgos, medidas preventivas y de 
+emergencia de los centros provinciales, incluyendo apartados adicionales para 
+instrucciones específicas (ej. acceso a cubiertas, espacios confinados). 
+● Gestión por perfiles de usuario y autonomía de administración: Creación sencilla y 
+autónoma de nuevas empresas, credenciales de acceso (usuario y contraseña) y perfiles 
+adaptados directamente por parte del personal propio de la Diputación, sin requerir 
+intervención técnica ni tramitación previa por parte del adjudicatario. La plataforma incluirá 
+explícitamente los perfiles de Administradores (Sección de PRL), Vigilantes (control de 
+accesos) y Empresas externas. 
+● Gestión documental modular: Asignación de caducidades, grados de criticidad, 
+modulación de requisitos según la actividad e inclusión obligatoria de una breve 
+descripción explicativa de la documentación requerida en cada apartado. 
+● Disponibilidad y almacenamiento: Almacenamiento de toda la documentación gestionada 
+durante la vigencia del contrato y acceso web 24 horas al día, 365 días al año, desde cualquier 
+dispositivo con conexión a Internet. La plataforma deberá permitir la extracción periódica y la 
+devolución íntegra de datos y documentos en formatos abiertos y estándar, conforme al apartado 
+3.3, así como el borrado certificado una vez confirmada su correcta recepción.  
+● Trazabilidad y trazado de actividad: Registro de toda la actividad con fecha, hora y 
+usuario que descargue documentación de riesgos o seguridad facilitada por la Diputación. 
+● Intercomunicación y notificaciones automáticas: Canal directo de comunicación y 
+sistema de alertas automáticas por correo electrónico relativas a peticiones de 
+documentación, caducidad, rechazos y actualizaciones de estado tanto para empresas 
+externas como para administradores/gestores internos. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 5 ---
+ 
+ 
+● Atención a usuarios: Soporte técnico multicanal (teléfono y correo electrónico) en horario 
+laboral para la resolución de dudas e incidencias. 
+● Formación: Capacitación dirigida al personal de la Diputación Provincial de A Coruña 
+usuario de la plataforma CAE y al personal de la empresa encargada del control de 
+accesos a los edificios provinciales. 
+● Migración e integración del histórico de datos (Plataforma actual OHS CAE): Inclusión 
+obligatoria, dentro del alcance y precio del contrato, de la migración e integración del 
+histórico de datos, documentos y registros de la solución saliente OHS CAE. La migración 
+deberá garantizar la integridad y correcta vinculación de la información, incluyendo el 
+censo activo actual, compuesto aproximadamente por 277 empresas y 1.500 personas 
+trabajadoras, así como el histórico adicional que determine la Diputación. 
+ 
+3. CARACTERÍSTICAS GENERALES Y CONDICIONES DE SERVICIO 
+3.1. Plataforma y gestión documental 
+La plataforma deberá permitir la gestión integral de la documentación asociada a la coordinación 
+de actividades empresariales, conforme a las necesidades operativas de la Sección de 
+Prevención de Riesgos Laborales de la Diputación Provincial de A Coruña. 
+Deberá permitir la creación y gestión de empresas, trabajadores/as y centros de trabajo, así 
+como la definición de perfiles y permisos de acceso. Como mínimo, deberán configurarse los 
+siguientes perfiles diferenciados: 
+ 
+Perfil de Usuario Destinatarios Funcionalidades Principales  
+Administradores Personal de la Sección de 
+Prevención de Riesgos 
+Laborales. 
+Gestión completa de la 
+documentación. El sistema 
+enviará avisos por correo 
+electrónico a los gestores 
+conforme se produzcan cambios 
+en el estado documental (subida 
+de nueva documentación, 
+validación por otro 
+administrador, etc.). 
+Vigilantes Personal que efectúa el control 
+de accesos a los centros 
+(vigilantes de seguridad o 
+Comprobación ágil y sencilla del 
+estado de validación 
+documental de las empresas y 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 6 ---
+ 
+ 
+Perfil de Usuario Destinatarios Funcionalidades Principales  
+responsables de centro). trabajadores que accedan a los 
+edificios provinciales. 
+Empresas 
+Externas 
+Empresas contratistas y 
+profesionales autónomos. 
+Carga de documentación, 
+consulta de requisitos, 
+recepción de avisos y descarga 
+de información de riesgos y 
+seguridad. 
+ 
+La plataforma deberá permitir asignar caducidades y grados de criticidad a los documentos, así 
+como modular los requisitos documentales en función de la actividad desarrollada. Asimismo, en 
+cada apartado documental existirá una breve descripción explicativa de la documentación 
+requerida. 
+3.2. Acceso, interfaz y comunicación 
+El acceso de las empresas externas se realizará mediante nombre de usuario y contraseña o 
+certificado electrónico. La interfaz deberá ser intuitiva y facilitar la identificación visual del estado 
+de la documentación (en espera, revisado, validado, rechazado) mediante un código de colores 
+fácilmente reconocible. 
+Para dar cumplimiento a los artículos 7 y 8 del R.D. 171/2004 de CAE, la plataforma permitirá 
+visualizar y descargar de forma clara y sencilla la documentación relativa a la información de 
+riesgos, medidas preventivas y medidas de emergencia propias de los centros de la Diputación. 
+Permitirá disponer de apartados adicionales para incluir información que la Diputación necesite 
+transmitir a las empresas externas (instrucciones para trabajos en determinados espacios, 
+accesos a cubiertas, etc.). 
+La plataforma facilitará la comunicación bidireccional entre el personal administrador y las 
+empresas externas, e incluirá alertas automáticas por correo electrónico relativas a solicitudes de 
+documentación, caducidad, rechazo de documentos y actualizaciones de estado. 
+Servicio de atención a usuarios: La empresa adjudicataria prestará servicio de atención 
+telefónica y soporte por correo electrónico para resolver dudas relativas al funcionamiento de la 
+plataforma: 
+● Canales mínimos: Telefónico y correo electrónico. 
+● Horario de atención: De 9:00 a 14:30 horas, de lunes a viernes. 
+● Tiempo máximo de resolución de incidencias (SLA): 48 horas. La oferta deberá identificar 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 7 ---
+ 
+ 
+el procedimiento de registro, clasificación, seguimiento y comunicación de incidencias, así 
+como el momento a partir del cual se computa el plazo de resolución.  
+Seguimiento de Acuerdos de Nivel de Servicio (ANS/SLA): El adjudicatario deberá emitir un 
+informe de cumplimiento de los ANS/SLA (disponibilidad de la plataforma, tiempos de atención y 
+tiempos máximos de resolución de incidencias) con periodicidad trimestral, tomando como 
+referencia los trimestres de ejecución del contrato, de conformidad con lo establecido en la 
+cláusula 20 del apartado de Cláusulas de Seguridad del presente pliego.  
+ 
+3.3. Disponibilidad, almacenamiento y trazabilidad 
+La plataforma permitirá el almacenamiento de toda la documentación gestionada durante la vigencia 
+del contrato y estará disponible 365 días al año, 24 horas al día, con acceso vía Internet desde 
+cualquier dispositivo con conexión mediante navegador web estándar, sin perjuicio de las ventanas de 
+mantenimiento o actualización planificadas que se notifiquen previamente a la Diputación conforme a 
+las cláusulas de seguridad.  
+El sistema mantendrá el registro y trazabilidad de toda la actividad realizada, permitiendo obtener 
+informes detallados indicando día, hora y usuario que descargue la información de riesgos, medidas 
+preventivas, medidas de emergencia y cualquier otra información de seguridad. 
+Titularidad de la información: La Diputación Provincial de A Coruña, en su calidad de responsable 
+del tratamiento, es la única y exclusiva propietaria de todos los datos, documentos, metadatos, 
+registros de actividad e histórico almacenados en la plataforma. La empresa adjudicataria actuará 
+exclusivamente como encargada del tratamiento y no podrá retener, limitar ni condicionar el acceso o 
+la devolución de dicha información bajo ningún concepto. 
+Extracción periódica durante la ejecución: Durante toda la vigencia del contrato, la plataforma 
+deberá permitir a la Diputación Provincial la extracción y descarga periódica de una copia de sus datos 
+y documentos alojados en la nube en formatos abiertos y estándar, sin coste adicional y sin requerir 
+intervención técnica del proveedor. 
+Portabilidad y reversibilidad al finalizar el contrato: Con el fin de garantizar la continuidad del 
+servicio y la libre concurrencia ante una eventual futura contratación o cambio de plataforma, la 
+empresa adjudicataria estará obligada a facilitar la portabilidad íntegra de la información, sin coste 
+adicional alguno para la Diputación, entregando los archivos adjuntos en sus formatos originales y 
+los datos, listados, mapeos y registros en formatos abiertos y estándar (tales como CSV, Excel, 
+JSON o XML) que permitan su tratamiento y reutilización en otra plataforma. A la finalización del 
+contrato (por vencimiento, resolución o requerimiento previo en fase de transición con un nuevo 
+adjudicatario), la empresa adjudicataria entregará, en un plazo máximo de 15 días hábiles desde 
+el requerimiento de la Diputación: 
+➔ La totalidad de los archivos adjuntos (documentación de empresas, trabajadores, 
+maquinaria y centros) en sus formatos originales, organizados en una estructura lógica de 
+carpetas. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 8 ---
+ 
+ 
+➔ Un fichero estructurado en formato abierto y estándar (CSV, Excel, JSON o XML) que 
+mapee de forma inequívoca cada documento con su ubicación en la jerarquía de carpetas, 
+empresa, trabajador/equipo asociado, tipo de documento, estado de validación, fecha de 
+subida y fecha de caducidad. 
+➔ Una copia completa de las tablas de datos e informes estándar (contratas, personal, 
+maquinaria, usuarios, centros y registros de trazabilidad/descargas de información 
+preventiva) en formato abierto y operable (CSV o equivalente), acompañada de su 
+diccionario de datos o descripción de estructura para facilitar su importación en cualquier 
+plataforma de terceros. 
+➔ Los metadatos, identificadores y relaciones necesarios para que la información pueda importarse y 
+reutilizarse en otra plataforma sin pérdida de significado ni dependencia de la solución contratada.  
+El adjudicatario prestará, sin coste adicional, el soporte técnico necesario durante el periodo de 
+transición para resolver dudas sobre la estructura de los ficheros exportados y asegurar la 
+correcta recepción e integridad de la información por parte de la Diputación. 
+Borrado certificado: Una vez finalizada la exportación definitiva y confirmada por la Diputación la 
+integridad y correcta recepción de los datos, el proveedor procederá al borrado seguro e 
+irreversible de toda la información almacenada en el entorno cloud, incluidas copias de seguridad, 
+réplicas y datos residuales, en un plazo máximo de un mes, entregando el correspondiente 
+certificado de destrucción emitido por el adjudicatario o por el proveedor de infraestructura 
+subyacente. 
+ 
+3.4. Migración e integración del histórico de datos. 
+La migración completa e integración de los datos y documentos procedentes de la plataforma 
+actualmente utilizada (OHS CAE) tiene carácter obligatorio para todos los licitadores. 
+En su calidad de propietaria de la información y responsable del tratamiento, la Diputación 
+Provincial de A Coruña facilitará al adjudicatario el acceso y la entrega de los datos e historial 
+extraídos de la plataforma saliente, en igualdad de condiciones para todas las ofertas. 
+A efectos orientativos y de delimitación del alcance, la plataforma actual permite extraer los 
+archivos adjuntos junto con un fichero estructurado en Excel que mapea cada documento en su 
+jerarquía de carpetas, además de los informes estándar de contratas, personal y maquinaria, 
+correspondiendo el censo activo actual a alrededor de 277 empresas y aproximadamente 1.500 
+personas trabajadoras.  
+Los licitadores deberán incluir en su oferta técnica una descripción del procedimiento de migración 
+propuesto, indicando calendario estimado, mecanismos de control de integridad y procedimiento 
+de validación.  
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 9 ---
+ 
+ 
+El adjudicatario realizará las tareas necesarias para adaptar, transformar y cargar los datos y 
+documentos en su plataforma, asegurando su operabilidad y correcta vinculación conforme al plan 
+aprobado por la Diputación.  
+La puesta en marcha de la plataforma y la migración del histórico deberán completarse en un 
+plazo máximo de un mes desde la fecha de inicio efectivo de la prestación, salvo que concurran 
+causas técnicas justificadas que impidan su cumplimiento y sean expresamente autorizadas por la 
+Diputación. 
+La aceptación de la migración quedará condicionada a la superación de las pruebas de integridad 
+y validación realizadas por la Sección de Prevención de Riesgos Laborales de la Diputación, 
+comprobando la correspondencia del censo y documentos migrados respecto a los ficheros 
+entregados, la correcta vinculación y apertura de los archivos adjuntos y el funcionamiento 
+operativo del servicio sin interrupciones.  
+El adjudicatario deberá subsanar, sin coste adicional, los errores o deficiencias detectados en las 
+pruebas. La migración no se considerará aceptada hasta que se hayan superado 
+satisfactoriamente las pruebas y la Diputación haya formalizado la correspondiente acta de 
+conformidad. 
+3.5. Formación 
+La empresa adjudicataria impartirá formación al personal de la Diputación Provincial de A Coruña 
+usuario de la plataforma CAE y al personal de la empresa que presta el servicio de control de accesos 
+a los edificios provinciales. 
+La formación inicial, de 6 horas, se impartirá presencialmente en las instalaciones que determine 
+la Diputación Provincial de A Coruña. 
+CLÁUSULAS DE SEGURIDAD  
+ 
+Las siguientes cláusulas de seguridad son de obligado cumplimiento en la ejecución del presente 
+contrato, conforme a la normativa STIC-NOR-28 de la Diputación Provincial de A Coruña: 
+ 
+1. Marco de referencia para la gestión de la ciberseguridad 
+La empresa adjudicataria: 
+● Cumplirá las directrices establecidas en la Política de Seguridad de la Información de la 
+Diputación Provincial de A Coruña y su normativa asociada. 
+● Aplicará una metodología formal de gestión de la ciberseguridad basada en políticas, 
+normas y procedimientos, cubriendo todas las fases del ciclo de vida del servicio 
+contratado, con un enfoque basado en el riesgo. 
+● Designará, conforme al artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se 
+regula el Esquema Nacional de Seguridad, un Punto de Contacto (POC) para la seguridad 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 10 ---
+ 
+ 
+del servicio, responsable de coordinar la gestión de la seguridad y de canalizar las 
+comunicaciones con la Diputación. 
+● Identificará los controles de ciberseguridad que aplicará al servicio, garantizando que su 
+implantación no degrade el rendimiento ni la disponibilidad de este. 
+● Asegurará la formación y capacitación del personal involucrado en la prestación del 
+servicio en materia de seguridad, ENS, ciberseguridad y normativa aplicable. 
+● Realizará un chequeo inicial de cumplimiento de los requisitos de seguridad antes de la 
+puesta en producción, documentando los resultados para su validación por la Diputación. 
+ 
+2. Análisis de riesgos 
+Cuando la Diputación lo determine, en función del impacto del servicio o sistema, la empresa 
+adjudicataria deberá realizar un análisis de riesgos conforme al artículo 14 del ENS utilizando la 
+metodología MAGERIT o equivalente aceptada, incluyendo: 
+ 
+● Identificación y valoración de activos. 
+● Riesgo inicial. 
+● Amenazas relevantes. 
+● Controles de seguridad propuestos. 
+● Riesgo residual obtenido tras aplicar los controles. 
+ 
+El análisis realizado formará parte de la evaluación del riesgo del sistema de la Diputación. El 
+adjudicatario deberá colaborar e implementar bajo el alcance del contrato, aquello que le sea de 
+aplicación. 
+ 
+ 
+3. Auditorías y supervisión 
+La Diputación (o un tercero designado) podrá realizar auditorías o revisiones de seguridad cuando 
+el servicio contratado tenga impacto en la seguridad de los sistemas de información o en la 
+continuidad del servicio. 
+La empresa adjudicataria deberá: 
+● proporcionar información, registros y evidencias, 
+● colaborar en las pruebas técnicas, 
+● custodiar los registros relevantes, 
+● y no divulgar resultados de auditoría ni vulnerabilidades detectadas. 
+ 
+4. Incidentes de seguridad 
+La empresa adjudicataria deberá establecer un proceso formal de gestión de incidentes de 
+seguridad, habilitando los procedimientos y mecanismos oportunos para la notificación y reporte 
+de incidentes que puedan comprometer la seguridad de la información clasificada o afectar la 
+confidencialidad, integridad o disponibilidad a las autoridades pertinentes (CCN-CERT o INCIBE) y 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 11 ---
+ 
+ 
+también a la Diputación de A Coruña dentro de las 24 horas de la detección del incidente. Todo el 
+personal involucrado en los trabajos deberá ser formado en estos procedimientos. 
+ 
+El adjudicatario deberá presentar un plan de respuesta a incidentes de seguridad que incluya los 
+procedimientos a seguir en caso de brechas de seguridad, la identificación de los roles y 
+responsabilidades, los mecanismos de comunicación y los procedimientos de recuperación A su 
+vez, el adjudicatario deberá colaborar con la Diputación en la resolución de incidentes de 
+seguridad que afecten a los productos y/o servicios objeto del contrato, a fin de calibrar el impacto 
+del incidente y definir las medidas necesarias de contención, mitigación, respuesta y recuperación. 
+ 
+5. Reversibilidad y finalización 
+Al finalizar el contrato, el adjudicatario deberá: 
+● devolver o eliminar la información tratada, 
+● entregar certificado de eliminación cuando proceda, 
+● revocar accesos y credenciales, 
+● entregar documentación técnica actualizada. 
+ 
+6. Seguridad en la cadena de suministro 
+No podrá subcontratarse ninguna parte del servicio sin autorización previa y por escrito de la 
+Diputación. El adjudicatario garantizará que todos los productos, servicios, componentes y 
+proveedores implicados en la prestación del servicio cumplen los requisitos de seguridad 
+establecidos en este documento. Asimismo, deberá asegurar que ningún elemento de la cadena 
+de suministro introduce vulnerabilidades, accesos no autorizados, código malicioso o 
+dependencias inseguras en los sistemas de la Diputación. 
+ 
+7. Cumplimiento del Esquema Nacional de Seguridad 
+La exigencia de las medidas recogidas en este apartado se realizará conforme a los principios de 
+necesidad, adecuación y proporcionalidad al objeto del contrato, sin imponer obligaciones técnicas 
+que no guarden relación directa con el servicio prestado. 
+ 
+El adjudicatario deberá garantizar el cumplimiento de los requisitos establecidos en el Esquema 
+Nacional de Seguridad (ENS), aprobado por el Real Decreto 311/2022, adecuados al nivel exigido 
+por la Diputación Provincial de A Coruña, que actualmente corresponde al Nivel Medio. 
+A estos efectos, el adjudicatario deberá acreditar que dispone de un sistema de seguridad de la 
+información adecuado al ENS. 
+ 
+Dicha acreditación podrá realizarse mediante la aportación de un certificado de conformidad con el 
+ENS en vigor, cuando proceda, o mediante otros medios de prueba equivalentes, tales como 
+certificaciones en normas de seguridad de la información reconocidas (por ejemplo, ISO/IEC 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 12 ---
+ 
+ 
+27001), siempre que permitan acreditar un nivel de seguridad equivalente y sean coherentes con 
+el objeto del contrato. 
+ 
+En todo caso, la aportación de certificaciones alternativas no exime al adjudicatario del 
+cumplimiento efectivo de las obligaciones derivadas del Esquema Nacional de Seguridad ni de la 
+aplicación de las medidas de seguridad que resulten exigibles durante la ejecución del contrato. 
+ 
+Asimismo, el adjudicatario garantizará que cualquier infraestructura, servicio o tecnología utilizada 
+para la ejecución del contrato cumple el nivel ENS requerido por la Diputación. 
+ 
+8. Información sobre arquitectura y dependencias 
+El adjudicatario deberá proporcionar, cuando proceda, información suficiente para evaluar la 
+seguridad del servicio, incluyendo: 
+ 
+● diagrama lógico de arquitectura, 
+● componentes y dependencias técnicas, 
+● puntos de integración con sistemas de la Diputación, 
+● requisitos de conectividad y comunicaciones. 
+ 
+Esta información se entregará antes del inicio del servicio y cuando existan cambios relevantes. 
+ 
+9. Ubicación y tratamiento de la información 
+El adjudicatario deberá informar previamente de la ubicación donde se almacenarán o procesarán 
+los datos, incluyendo sistemas principales, copias de seguridad y registros. 
+No se permitirá el traslado de información a ubicaciones distintas sin autorización expresa de la 
+Diputación. 
+Cuando proceda, deberán respetarse los requisitos de residencia en la Unión Europea y las 
+restricciones derivadas de la normativa sectorial. 
+ 
+10. Seguridad física 
+Cuando la prestación del servicio implique presencia del personal del adjudicatario en 
+instalaciones de la Diputación, este deberá cumplir las normas de acceso físico, identificación, 
+acompañamiento y uso de acreditaciones establecidas por la Diputación. 
+No se permitirá la entrada de equipos no autorizados ni la retirada de información o dispositivos 
+sin permiso expreso. 
+ 
+11. Restricciones de seguridad 
+Queda expresamente prohibido: 
+● establecer conexiones no autorizadas con la red de la Diputación, 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 13 ---
+ 
+ 
+● desplegar software o herramientas no autorizadas, 
+● crear túneles cifrados paralelos o accesos alternativos, 
+● almacenar información de la Diputación en equipos no autorizados, 
+● utilizar dispositivos personales para la prestación del servicio. 
+ 
+12. Uso de sistemas de Inteligencia Artificial 
+Cuando el contratista utilice sistemas de Inteligencia Artificial, deberá cumplir íntegramente la 
+normativa aplicable, en particular el Reglamento de Inteligencia Artificial de la Unión Europea 
+(RIA), el Reglamento General de Protección de Datos (RGPD) y la normativa vigente en materia 
+de propiedad intelectual y ciberseguridad. Asimismo, asumirá plena responsabilidad por los 
+resultados obtenidos mediante dichos sistemas, así como por cualesquiera daños, perjuicios o 
+infracciones derivados de su uso. 
+ 
+13. Consecuencias del incumplimiento 
+El incumplimiento de cualquiera de las obligaciones establecidas en la presente sección o en los 
+anexos que forman parte de este documento se considerará incumplimiento contractual grave, 
+pudiendo dar lugar a la resolución del contrato, así como a la exigencia de responsabilidades 
+económicas o jurídicas al adjudicatario por los daños y perjuicios que pudieran derivarse. 
+ 
+14. Cláusulas de Confidencialidad 
+El proveedor mantendrá absoluta confidencialidad sobre toda la información a la que acceda  
+durante la ejecución del contrato, incluyendo información técnica, operativa, organizativa, 
+económica o de cualquier otra naturaleza de la Diputación Provincial de A Coruña. 
+La información no podrá divulgarse, reproducirse ni utilizarse para fines distintos a los previstos en 
+el contrato. El personal del adjudicatario y, en su caso, subcontratistas, deberá estar sujeto a 
+compromisos de confidencialidad. 
+Estas obligaciones continuarán vigentes tras la finalización del contrato. 
+ 
+15. Cláusulas de Seguridad de la Información para servicios TIC 
+El adjudicatario deberá: 
+● Control de accesos: 
+○ Utilizar mecanismos de autenticación robusta. 
+○ Evitar cuentas genéricas o compartidas. 
+○ Mantener registros de acceso y aplicar el principio de mínimo privilegio. 
+○ Habilitar MFA cuando el servicio lo permita. 
+○ Asegurar que los protocolos de autenticación empleados utilizan cifrados seguros: 
+TLS 1.2 o superior, firmas criptográficas SHA-256 o superior, cifrado AES-256 o 
+mecanismos equivalentes aprobados por CCN. 
+● Gestión de identidades. Solicitar la creación o revocación de cuentas de acceso siguiendo 
+los procedimientos establecidos por la Diputación y garantizar la no reutilización de 
+credenciales entre sistemas. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 14 ---
+ 
+ 
+ 
+● Bastionado. Aplicar configuraciones seguras de acuerdo con las guías de bastionado del 
+CCN-STIC o, en su defecto, estándares equivalentes reconocidos. 
+se eliminarán servicios innecesarios, se deshabilitarán cuentas por defecto y se aplicarán 
+configuraciones reforzadas antes de la puesta en producción. 
+● Seguridad en tránsito y almacenamiento: 
+○ Utilizar canales cifrados para cualquier transmisión de información; proteger la 
+información en reposo mediante mecanismos de cifrado cuando sea sensible o así 
+se requiera contractualmente. 
+○ Toda transmisión de información deberá utilizar: TLS 1.2 o superior, 
+recomendándose TLS 1.3. Protocolos seguros: HTTPS, SFTP / FTPS, SSH v2, 
+IPSec para túneles o enlaces remotos, SMTP con STARTTLS. 
+○ Se evitará el uso de protocolos, algoritmos o configuraciones criptográficas 
+obsoletas o consideradas inseguras conforme a las recomendaciones vigentes del 
+CCN-CERT u organismos equivalentes. En particular, deberán emplearse 
+protocolos y mecanismos criptográficos robustos y soportados, salvo autorización 
+expresa de la Diputación por razones técnicas justificadas. 
+○ La información en reposo deberá protegerse mediante: AES-256, XTS-AES, o 
+mecanismos equivalentes aprobados por CCN. 
+● Seguridad en estaciones y herramientas del proveedor. Mantener actualizado todo 
+software utilizado para prestar el servicio, incluyendo sistema operativo, aplicaciones de 
+gestión, antivirus y herramientas administrativas. No se permitirá salvo autorización 
+expresa el uso de equipos no corporativos. 
+● Gestión de vulnerabilidades. Aplicar parches y actualizaciones de seguridad en plazos 
+razonables según criticidad; notificar inmediatamente a la Diputación cualquier 
+vulnerabilidad grave detectada en sistemas relacionados con el servicio. 
+● Seguridad en las comunicaciones. No se permitirá salvo autorización expresa la conexión a 
+redes, servicios o sistemas de la Diputación. Toda interconexión deberá cumplir los 
+requisitos técnicos de bastionado definidos por la Diputación. 
+● Protección frente a código malicioso. Mantener sistemas antimalware actualizados y 
+activos en todos los equipos que intervengan en la prestación del servicio. 
+● Registros y trazabilidad. Mantener trazas de las actividades realizadas por el personal del 
+proveedor; conservar registros de operaciones relevantes; y ponerlas a disposición de la 
+Diputación cuando sean necesarias para auditorías, investigaciones o resolución de 
+incidencias. 
+Los registros generados por el servicio deberán estar en formatos compatibles con 
+sistemas de monitorización o SIEM utilizados por la Diputación, incluyendo información 
+suficiente para la detección y análisis de incidentes. El adjudicatario garantizará su 
+integridad y disponibilidad durante el plazo requerido. 
+● Segregación de entornos. Garantizar la separación entre entornos de desarrollo, pruebas y 
+producción, evitando la copia o uso de datos reales en entornos no productivos salvo 
+autorización expresa. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 15 ---
+ 
+ 
+● Manipulación de información. No copiar, extraer ni almacenar información de la Diputación 
+fuera de sus instalaciones o sistemas autorizados. No se permitirá salvo autorización 
+expresa el uso de dispositivos extraíbles sin autorización. 
+● Interconexión de sistemas. No establecer conexiones con la red interna ni instalar software 
+o herramientas sin autorización. 
+● Acuerdos de Nivel de Servicio (ANS/SLA). En aquellos contratos que contemplen un 
+Acuerdo de Nivel de Servicio (ANS/SLA) relacionado con la disponibilidad de los servicios 
+prestados por la Diputación, deberá consultarse el Análisis de Impacto en el Negocio (BIA) 
+más reciente para tener en cuenta los requisitos de disponibilidad de los servicios 
+afectados. El BIA está contenido en el documento “DAC STIC-DRP-1 Análisis de Impacto”. 
+ 
+Asimismo, los acuerdos de nivel de servicio deberán incorporar, cuando el tipo de servicio 
+lo requiera, los tiempos máximos de recuperación del servicio (RTO) y los tiempos 
+máximos admisibles de pérdida de información (RPO), garantizando su alineación con el 
+Plan de Continuidad y Recuperación de la Diputación Provincial de A Coruña. 
+ 
+16. Cláusulas para servicios de Mantenimiento de Sistemas e Infraestructuras TIC 
+El proveedor deberá ejecutar todas las tareas de mantenimiento de los sistemas de información y 
+comunicaciones de la Diputación Provincial de A Coruña respetando los requisitos técnicos y de 
+seguridad establecidos en el Esquema Nacional de Seguridad (ENS – RD 311/2022), en este 
+contrato y en las normas internas de seguridad de la Diputación. 
+ 
+Las obligaciones establecidas en este anexo serán de aplicación tanto para tareas presenciales 
+como remotas, así como para actuaciones planificadas, correctivas, preventivas o de soporte 
+técnico. 
+El adjudicatario deberá realizar las tareas de mantenimiento técnico —correctivo, preventivo o 
+evolutivo— cumpliendo los requisitos técnicos y de seguridad establecidos por la Diputación y el 
+ENS. 
+ 
+El adjudicatario deberá: 
+1. Acceso autorizado a sistemas. Utilizar exclusivamente las cuentas autorizadas y respetar el 
+principio de mínimo privilegio. No crear usuarios, claves o canales alternativos sin autorización. 
+2. Autorización previa de intervenciones. Toda intervención técnica deberá ser comunicada y 
+autorizada previamente por la Diputación. 
+3. Registro de intervenciones. Documentar todas las actuaciones indicando fecha, técnico, 
+sistemas afectados y tareas realizadas. 
+4. Herramientas y equipamiento del proveedor. Utilizar únicamente herramientas autorizadas, 
+correctamente actualizadas y protegidas. No se permitirá, salvo autorización expresa, el uso de 
+dispositivos personales. 
+5. Modificación de configuraciones. No alterar configuraciones de seguridad, reglas de firewall, 
+sistemas de registro o políticas internas sin autorización expresa. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 16 ---
+ 
+ 
+6. Planificación de cortes o ventanas técnicas. La aplicación de parches, actualizaciones o 
+cambios estructurales requerirá coordinación con la Diputación, evitando impactos no planificados. 
+7. Soportes técnicos y documentación. Toda documentación generada formará parte del 
+patrimonio de la Diputación y deberá ser entregada y mantenida actualizada. 
+8. Acceso presencial. El proveedor cumplirá las normas de acceso físico e identificación definidas 
+por la Diputación. 
+9. Herramientas de diagnóstico o análisis. La ejecución de herramientas de escaneo, auditoría o 
+análisis de red requerirá autorización expresa. 
+ 
+17. Cláusulas para adquisición de software conectado a la red 
+El adjudicatario deberá garantizar que cualquier hardware, software o componente tecnológico 
+suministrado para su integración en la red o sistemas de la Diputación cumple los requisitos de 
+seguridad establecidos por el ENS y la normativa interna de la Diputación. Para ello, el 
+adjudicatario, priorizará, cuando sea posible, el uso del Catálogo de Productos y Servicios de 
+Seguridad de las Tecnologías de la Información y Comunicación (CPSTIC) del CCN, para 
+seleccionar productos o servicios suministrados por un tercero que formen parte de la arquitectura 
+de seguridad del sistema. 
+En caso de no existir productos adecuados, podrán utilizarse soluciones equivalentes que 
+acrediten un nivel de seguridad adecuado conforme al ENS. 
+ 
+1. Requisitos de seguridad del producto 
+El adjudicatario deberá asegurar que: 
+● El producto se entrega libre de código malicioso, funcionalidades no autorizadas o 
+vulnerabilidades conocidas. 
+● El firmware y software incorporado están actualizados y se encuentran en versiones 
+soportadas por el fabricante. 
+● Se aplican configuraciones seguras por defecto, eliminando servicios no necesarios y 
+cuentas por defecto. 
+● El fabricante permite la aplicación de parches y actualizaciones de seguridad durante el 
+ciclo de vida del producto. 
+ 
+2. Información técnica para su integración 
+Antes de la instalación, el adjudicatario entregará: 
+● documentación técnica y de seguridad del producto, 
+● listado de puertos, protocolos y servicios utilizados, 
+● requisitos de red y dependencias, 
+● descripción de configuraciones recomendadas. 
+No se permitirá conectar ningún equipo o instalar software sin esta información y sin autorización 
+previa de la Diputación. 
+ 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 17 ---
+ 
+ 
+3. Gestión de vulnerabilidades 
+El adjudicatario deberá: 
+● informar sobre vulnerabilidades críticas del producto tan pronto como sean conocidas, 
+● proporcionar parches o medidas de mitigación en plazo razonable y sin coste adicional, 
+● comunicar la fecha de fin de soporte del fabricante. 
+ 
+4. Software incluido y licencias 
+Todo software preinstalado deberá ser legítimo, licenciado y estrictamente necesario para el 
+funcionamiento del dispositivo. 
+El adjudicatario aportará las licencias y claves correspondientes, así como la documentación 
+asociada. 
+ 
+5. Validación y aceptación del producto 
+La Diputación podrá realizar pruebas de funcionamiento, integración y seguridad antes de aceptar 
+el producto. 
+El equipo o software no se considerará aceptado hasta superar dichas validaciones. 
+  
+6. Borrado seguro de información en dispositivos con almacenamiento interno 
+ 
+Cuando el hardware suministrado incorpore memoria interna o almacenamiento no volátil (p. ej., 
+impresoras multifunción, equipos de digitalización o dispositivos conectados a la red), el 
+adjudicatario deberá garantizar que el dispositivo dispone de funcionalidades de borrado seguro 
+de la información almacenada, así como acreditar su existencia mediante declaración escrita. 
+ 
+18. Cláusulas de desarrollo seguro de software/APIs 
+El adjudicatario deberá cumplir la normativa de desarrollo y programación segura aprobada por la  
+Diputación, así como las instrucciones y directrices que, en su caso, le sean facilitadas durante la 
+ejecución del contrato. 
+ 
+19. Cláusulas para acceso remoto seguro 
+Cuando el adjudicatario requiera acceso remoto a sistemas, redes o aplicaciones de la Diputación, 
+este deberá realizarse de forma controlada, garantizando la integridad, autenticidad y trazabilidad 
+de las conexiones. 
+1. Autenticación y control de acceso 
+El adjudicatario deberá: 
+● Utilizar autenticación multifactor (MFA) obligatoria. 
+● No utilizar cuentas genéricas o compartidas. 
+● Registrar la identidad del técnico/proveedor que accede. 
+● Aplicar el principio de mínimo privilegio. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 18 ---
+ 
+ 
+ 
+2. Acceso remoto autorizado 
+Todo acceso remoto deberá: 
+● Realizarse exclusivamente mediante los mecanismos autorizados por la Diputación. 
+● Mantener un canal cifrado en todo momento. 
+● Utilizar equipos corporativos o autorizados expresamente. 
+ 
+3. Supervisión y registros 
+El adjudicatario deberá: 
+● Registrar todas las sesiones de acceso remoto. 
+● Mantener logs que permitan identificar usuario, fecha, sistemas accedidos y acciones 
+realizadas. 
+ 
+4. Restricciones 
+Queda prohibido: 
+● Crear túneles alternativos o conexiones paralelas no autorizadas. 
+● Transferir información fuera de los sistemas de la Diputación sin permiso. 
+● Instalar software o herramientas no autorizadas. 
+ 
+5. Revocación de accesos 
+El adjudicatario deberá comunicar inmediatamente: 
+● Altas y bajas de personal. 
+● Cambios de función que afecten a su acceso. 
+● Cualquier situación que afecte a la seguridad del acceso remoto. 
+ 
+20. Cláusulas de seguimiento y reporte de Acuerdos de Nivel de Servicio (ANS/SLA) 
+El adjudicatario deberá adjuntar un informe de cumplimiento de ANS/SLA con carácter trimestral, 
+tomando como referencia los trimestres de ejecución del contrato. El informe incluirá, como 
+mínimo, la siguiente información para cada indicador de nivel de servicio definido en el contrato: 
+● Identificación del indicador (nombre, descripción y referencia contractual). 
+● Valor objetivo comprometido y valor real obtenido durante el período. 
+● Resultado de cumplimiento (cumplido / incumplido / en margen de tolerancia). 
+● En caso de incumplimiento: causa raíz identificada, impacto producido y medidas 
+correctoras aplicadas o previstas, con plazo estimado de resolución. 
+El informe se entregará en formato electrónico, a través del canal que designe la Diputación. El 
+formato concreto del informe podrá ser acordado entre las partes al inicio del contrato. 
+ 
+21. Cláusulas para Servicios Cloud (SaaS) 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 19 ---
+ 
+ 
+El adjudicatario deberá prestar los servicios cloud contratados garantizando el cumplimiento de los  
+requisitos establecidos en el Esquema Nacional de Seguridad (ENS), así como las obligaciones  
+específicas recogidas en este anexo para infraestructuras, plataformas o soluciones en la nube. 
+Se consideran servicios cloud los que impliquen alojamiento, tratamiento, procesamiento, gestión 
+o acceso a información o sistemas en infraestructuras externas a la Diputación, ya sean públicas, 
+privadas, híbridas o administradas por terceros. 
+ 
+1. Localización y soberanía del dato 
+● Los datos deberán residir exclusivamente en centros de datos ubicados en la Unión 
+Europea, salvo autorización expresa de la Diputación. 
+● El proveedor deberá indicar la ubicación geográfica exacta de los CPD que alojarán los 
+datos y servicios. 
+● No se permitirán movimientos de datos a otras regiones sin autorización previa y por 
+escrito. 
+2. Controles específicos de seguridad cloud 
+El adjudicatario deberá garantizar: 
+● Aislamiento entre tenants en entornos multicliente, evitando fugas o accesos cruzados 
+entre organizaciones. 
+● Seguridad de las APIs utilizadas para la gestión del servicio, aplicando autenticación 
+robusta, control de acceso granular y limitación de uso. 
+● Protección de metadatos y logs generados por el servicio, tratándose como información de 
+la Diputación. 
+● Cifrado de datos en reposo y en tránsito, utilizando estándares robustos y gestionando las 
+claves conforme a lo autorizado por la Diputación. 
+● Identidades y accesos separados entre personal de la Diputación y del proveedor. 
+● Segregación adecuada de redes y entornos, cumpliendo las recomendaciones del CCN 
+para arquitecturas cloud seguras. 
+3. Gestión de claves y cifrado 
+● El proveedor no podrá acceder a claves de cifrado gestionadas por la Diputación. 
+● las claves deberán almacenarse en módulos criptográficos seguros o servicios 
+equivalentes. 
+4. Gestión de copias de seguridad 
+● El adjudicatario deberá garantizar la realización de copias de seguridad periódicas y su 
+almacenamiento en zonas geográficas previamente autorizadas. 
+● Las copias deberán cumplir la misma clasificación, cifrado y protección que los datos 
+originales. 
+● El proveedor garantizará la restauración de la información en los plazos requeridos por la 
+criticidad del servicio. 
+5. Continuidad y recuperación ante desastres (DRP) 
+● El proveedor deberá disponer de procedimientos de continuidad cloud, incluyendo 
+recuperación ante desastres en entornos distribuidos. 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29
+
+--- página 20 ---
+ 
+ 
+● Se garantizarán los tiempos de actividad (SLA) y, cuando proceda, los RTO/RPO 
+acordados. 
+● La Diputación podrá exigir pruebas periódicas de recuperación. 
+6. Requisitos para la finalización del servicio cloud 
+Al finalizar el contrato, el proveedor deberá: 
+● Garantizar la reversibilidad completa del servicio, incluyendo datos, configuraciones, 
+metadatos y registros necesarios. 
+● Facilitar los datos en formato estándar e interoperable, sin costes adicionales distintos de 
+los establecidos contractualmente. 
+● Garantizar la borrado seguro de todos los datos residuales del entorno cloud, incluidos 
+replicados y copias distribuidas. 
+● Entregar, cuando proceda, certificado de destrucción emitido por el proveedor cloud o por 
+la plataforma subyacente. 
+ 
+ 
+https://sede.dacoruna.gal/valdoc?c=97d9039e2acaa29b53b422ca15103954f98a2759
+Validación de documentos:
+https://sede.dacoruna.gal/valdoc
+Código:
+97d9039e2acaa29b53b422ca15103954f98a2759
+LEONARDO CURROS BERMUDEZ
+Data e hora: 30/11/2026 12:29

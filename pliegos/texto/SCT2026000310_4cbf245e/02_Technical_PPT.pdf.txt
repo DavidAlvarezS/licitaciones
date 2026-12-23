@@ -1,0 +1,260 @@
+
+
+--- página 1 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+1/7
+Referencias del documento: 
+Expediente nº.- 265/2026/MC-ADJ
+RCC nº.- SCT2026000310
+Procedimiento.- MC-ADJ Preparación, gestión y adjudicación del contrato 
+Unidad tramitadora.- Serv. de Sop. a Presi. y Distritos
+Documento firmado electrónicamente por: 
+Modelo.- P2_PPT_1F
+ASUNTO: EXPEDIENTE 265/2026/MC-ADJ RELATIVO A CONTRATO MIXTO DE SUMINISTRO Y 
+SERVICIOS PARA LA ADQUISICIÓN DE LICENCIAS DE USO DE SOFTWARE (SAAS) E 
+IMPLANTACIÓN, MANTENIMIENTO TÉCNICO Y DESARROLLO EVOLUTIVO DEL APLICATIVO DE LA 
+AGENDA MUNICIPAL DE EVENTOS. PROCEDIMIENTO ABIERTO ORDINARIO.  TRAMITACIÓN 
+ANTICIPADA. 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS
+I. OBJETO
+El objeto del contrato estará conformado por las siguientes prestaciones 
+a) Derecho de las licencias de uso de un sistema informático para la gestión de la agenda 
+municipal de eventos. Debe tratarse de una solución ya disponible en el mercado y no 
+de un desarrollo a medida. Todo ello, sin perjuicio de que puedan realizarse mejoras 
+poco significativas para adecuarse a las funcionalidades mínimas exigidas y del 
+mantenimiento evolutivo que se considera mayor valor de la inversión
+El sistema informático debe contar además de con un aplicativo de registro de eventos, 
+con un aplicativo dirigido a la ciudadanía que permita la visualización y el seguimiento 
+de los eventos grabados. 
+b) Servicio de cloud (nube) según el paradigma de software como servicio, SaaS (software 
+as a service), para el aplicativo de registro de eventos que se pretende contratar 
+ Este servicio, debe contemplar 
+• Servicio de hosting en cloud de sistemas y gestión externalizada durante la vigencia del 
+contrato, incluyendo servicios tecnológicos integrales de Centro de Proceso de Datos y 
+comunicaciones seguras entre éste y la red corporativa del Ayuntamiento. 
+• Servicios de mantenimiento y actualización continua del sistema informático.  
+• Servicios de monitorización y auditoría del sistema.  
+• Servicios de seguridad de la información, incluyendo el sistema de backup de los datos. 
+• Acceso por parte de los responsables municipales del contrato, en caso de ser solicitado, a 
+la base de datos que se vaya generando con el inventario de eventos. 
+c) Servicios de mantenimiento correctivo de ambos aplicativos.
+
+--- página 2 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+2/7
+d) Formación sobre el funcionamiento de la plataforma tecnológica y sus evoluciones. 10 
+horas de formación inicial y hasta 20 horas adicionales de formación a lo largo de la 
+ejecución del contrato, a determinar por la Administración. 
+e) Comunicaciones e incidencias 
+Será obligatorio que el servicio proporcionado por el adjudicatario disponga de un registro 
+operativo de las peticiones o notificaciones realizadas por el Ayuntamiento. A todos los 
+efectos este registro deberá ser también el registro de incidencias y peticiones, y deberá 
+cumplir las premisas establecidas en la normativa de protección de datos. 
+II. FUNCIONALIDADES DEL APLICATIVO DE REGISTRO DE EVENTOS 
+II.A. FUNCIONALIDADES OBLIGATORIAS 
+1. Instalación en la nube.  
+2. Acceso mediante usuario y contraseña. Mínimo: 150 usuarios. Se deberá integrar el 
+portal con el sistema de gestión de identidades (SGDI) corporativo, siendo este 
+accesible desde red pública, mediante protocolo SAML (otros protocolos soportados 
+son OAuth2, Radius, Proxy, LDAP y SCIM). Deberá asimismo habilitarse la posibilidad 
+de generarse usuarios para personal externo al Ayuntamiento. 
+3. Posibilidad de creación de distintos perfiles o roles en función de los permisos para la 
+edición y consulta de la información que en cada caso se requieran. Habilitación de 
+usuarios municipales (administradores), para la creación de los usuarios y gestión de 
+permisos.   
+4. Registro de cada evento que se pretenda desarrollar en el espacio público con al menos 
+la siguiente información:
+• Descripción del evento 
+• Categorización de la actividad por tipologías editables. o Fecha y hora de comienzo 
+y finalización del evento 
+• Ubicación del evento mediante su georeferenciación, pudiendo quedar reflejada 
+mediante punto,  polígono, línea/ruta o vincularse a un espacio ya predefinido en 
+el mapa por los servicios municipales. 
+• Información adicional: Campo abierto para advertir de cuestiones que puedan ser 
+relevantes en la comunicación del evento 
+• Servicio u ente promotor 
+5. Representación gráfica de las actividades en el mapa del municipio. Deberán ofrecerse 
+diferentes opciones de visualización de mapas. 
+6. Posibilidad de adjuntar archivos asociados a cada registro, con limitaciones de tamaño 
+adecuadas. 
+
+--- página 3 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+3/7
+7. Posibilidad de editar/modificar la información registrada sobre un evento. La 
+capacidad de almacenamiento de la información debe ser la suficiente para registrar 
+la totalidad de los eventos que sea necesario grabar en el aplicativo. 
+8. Trazabilidad de la creación y modificación de cada registro  
+9. Herramienta de consulta, con filtro por fechas, lugares y categorías.  
+10. Exportación de datos espaciales y tablas anexas al sistema de información geográfica 
+municipal. 
+11. Posibilidad de interacción con otras aplicaciones para la recepción de información 
+procedente de otras bases de datos y/o la exportación de datos a otras herramientas 
+informáticas. La herramienta deberá disponer de una API estándar, documentada y 
+segura, preferentemente basada en servicios REST y formatos interoperables como 
+JSON, que permita publicar y consultar de forma estructurada la información de los 
+eventos. Esta API deberá incorporar mecanismos de autenticación, autorización, 
+control de acceso, trazabilidad y limitación de peticiones, permitiendo que terceros 
+autorizados consuman la información de manera segura, organizada y conforme al 
+modelo de datos establecido por el Ayuntamiento.
+12. Formato y colores compatibles con los manuales de estilo y la imagen corporativa del 
+Ayuntamiento. Crear entornos cromáticos diferentes para los eventos municipales y 
+los de otras entidades. 
+13. Posibilidad de duplicar eventos ya creados o establecer frecuencia de repetición para 
+eventos de celebración recurrente o periódica 
+II.B. OTRAS FUNCIONALIDADES: No serán exigidas, salvo que se incluyan en la oferta del 
+licitador 
+14. Emisión de informes: El aplicativo debe permitir la emisión de informes en distintos 
+formatos a partir de la información registrada en el mismo. A título de ejemplos: o 
+Número de eventos grabados por categoría durante un período determinado o 
+Número de eventos registrados en un ámbito territorial determinado. 
+15. Posibilidad de validar de forma previa a la publicación, eventos registrados por agentes 
+externos al Ayuntamiento 
+16. Gestión de aforos y venta de entradas a través del aplicativo. Vinculada con esta 
+funcionalidad, posibilidad de establecer perfilados de asistentes confirmados. 
+17. Generación automatizada de trípticos (u otros formatos alternativos) que puedan ser 
+empleados para la comunicación de los eventos más relevantes de la programación a 
+través de canales digitales o analógicos. 
+
+--- página 4 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+4/7
+III. FUNCIONALIDADES DEL APLICATIVO DIRIGIDO A LA CIUDADANÍA PARA LA VISUALIZACIÓN 
+Y SEGUIMIENTO DE EVENTOS 
+III.A.  FUNCIONALIDADES OBLIGATORIAS 
+18. Debe ofrecerse una versión app y otra de escritorio con las mismas funcionalidades. 
+19. La navegación por el aplicativo debe resultar sencilla e intuitiva 
+20. El aplicativo debe cumplir con los requisitos de accesibilidad y usabilidad especificados 
+en el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios 
+web y aplicaciones para dispositivos móviles del sector público. 
+21. Posibilidad de utilizar herramientas de búsqueda mediante la aplicación de filtros para, 
+al menos, los siguientes criterios: 
+• Tipos de evento 
+• Fecha 
+• Lugar 
+• Promotor 
+22. Formato y colores compatibles con los manuales de estilo y la imagen corporativa del 
+Ayuntamiento. Crear entornos cromáticos diferentes para los eventos municipales y 
+los de otras entidades. 
+23. Posibilidad de búsqueda de eventos en el mapa de la ciudad 
+III.B. OTRAS FUNCIONALIDADES: No serán exigidas, salvo que se incluyan en la oferta del 
+licitador 
+24. Posibilidad de confirmar asistencia y/o comprar entrada desde el aplicativo 
+25. Posibilidad de compartir eventos a través de redes sociales 
+26. Posibilidad de valorar los eventos una vez hayan sido celebrados 
+27. Integración con aplicaciones de calendario, con la posibilidad de generar alertas. 
+28. Posibilidad de actuar en el rol de promotor, mediante el registro de eventos 
+organizados por la entidad o persona usuaria. En cualquier caso, la efectiva publicación 
+de estos eventos deberá darse el correspondiente visto bueno por parte de la 
+Administración, por lo que el sistema debe permitir dicha posibilidad. En cualquier 
+caso, la herramienta de visualización debe permitir diferenciar estos eventos de los 
+registrados a través del aplicativo municipal. 
+IV. EQUIPO DE TRABAJO
+
+--- página 5 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+5/7
+La empresa contratista deberá contar con un equipo multidisciplinar adecuado y suficiente, que 
+permita realizar con garantías la implantación del sistema de información. En la propuesta 
+deberá detallarse el número de integrantes del equipo de trabajo, cualificación, experiencia, 
+grado de dedicación al proyecto y cómo estarán organizados. 
+V. PLANIFICACIÓN Y METODOLOGÍA 
+Una vez formalizado el contrato, y en el plazo máximo de 5 días naturales, se revisará el plan 
+propuesto y se elaborará el plan de trabajo definitivo. Dicho plan, deberá ajustarse a los 
+siguientes plazos y condicionantes, sin perjuicio de que por común acuerdo entre el 
+Ayuntamiento y la empresa adjudicataria se considere una modificación del mismo con el 
+objetivo de una mejor garantía en los resultados del proyecto: 
+• Reunión de lanzamiento e inicio de las tareas de implantación relativas al suministro 
+del sistema (día laborable siguiente a la firma del contrato). 
+• Aprobación del Plan de trabajo (5 días naturales desde la firma del contrato). 
+El trabajo se desarrollará siguiendo los procedimientos y estándares que se acuerden entre el 
+Ayuntamiento y la adjudicataria en la reunión de lanzamiento del proyecto. En el calendario de 
+implementación se debe prever una formación a los potenciales usuarios y usuarias de al menos 
+10 horas y la elaboración de un manual de la plataforma, que deberá permanecer en todo 
+momento actualizado. 
+De cualquier manera, toda la documentación relativa a incidencias, tareas, protocolos de 
+actuación, etc., se debe almacenar y mantener actualizada de manera que se asegure tanto la 
+calidad del trabajo como el traspaso de conocimiento. Asimismo, se deberá mantener un 
+registro histórico de los cambios producidos en la documentación con una breve explicación de 
+la causa que originó los mismos. 
+La empresa adjudicataria deberá entregar toda la documentación final en formato electrónico. 
+El resultado de la planificación empleada debe llevar a la puesta en producción del aplicativo en 
+el plazo de dos meses desde la formalización del contrato. Para la puesta en producción del 
+aplicativo, la herramienta debe contar las funcionalidades 1 a 12, enumeradas en el apartado II. 
+VI. ATENCIÓN A INCIDENCIAS 
+Las incidencias que se produzcan como consecuencia de un funcionamiento inadecuado del 
+aplicativo y que no estén relacionadas con la incorporación de mejoras en relación con las 
+funcionalidades disponibles en el momento de la puesta en producción de la herramienta, 
+deberán ser atendidas y subsanadas en un plazo no superior al previsto en los Acuerdo de Nivel 
+de Servicio previstos para este contrato, salvo que por la complejidad de la intervención 
+requerida sea necesario disponer de un plazo mayor, cuestión que en su caso deberá ser 
+apreciada por la persona responsable del contrato. 
+VII. DESARROLLO DE MEJORAS Y ACTUALIZACIÓN DEL APLICATIVO 
+Se dispone de una bolsa obligatoria de 600 horas de consultoría informática destinada 
+exclusivamente al desarrollo evolutivo del aplicativo, mediante la incorporación de nuevas 
+funcionalidades, mejoras, adaptaciones tecnológicas, integraciones y demás actuaciones que 
+incrementen sus prestaciones o capacidades funcionales.
+
+--- página 6 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+6/7
+La bolsa estará constituida por las 600 horas obligatorias durante la vigencia inicial del contrato 
+y por las que, en su caso, resulten de la oferta de la adjudicataria y/o de una eventual 
+modificación contractual.
+El consumo de horas correspondiente a cada actuación evolutiva deberá ser previamente 
+propuesto por la adjudicataria y validado por la persona responsable del contrato.
+Las actuaciones de mantenimiento preventivo o correctivo, soporte técnico ordinario y atención 
+y resolución de incidencias no consumirán horas de esta bolsa.
+VIII. CONDICIONES TÉCNICAS Y DE SEGURIDAD 
+La empresa cumplirá con el Real Decreto 311/2022, de 3 de mayo, por el que se regula el 
+Esquema Nacional de Seguridad en el ámbito de la Administración electrónica, al menos en 
+categoría MEDIA o ALTA. Podrá solicitase el cumplimiento de este requisito, mediante 
+certificación oficial válida o auditoría externa conforme al RD 311/2022, con carácter previo a la 
+formalización del contrato y/o durante la ejecución del mismo. 
+Se realizarán copias de respaldo diarias y de restauración de los datos cuando sea necesario. 
+• Mínimo de 2 copias de seguridad con una retención de 30 días. 
+• Al menos 1 de las copias se guardará en un servidor donde no se ejecute el sistema. 
+• Tecnología de almacenamiento de copias en Cloud. 
+• Almacenamiento dinámico de hasta 10 GB. 
+El contratista debe proponer una o varias soluciones para realizar copias de seguridad diarias de 
+los datos y documentos y para la recuperación de datos bien parciales o totales y deben estar 
+ajustadas a tiempos mínimos. La recuperación de datos puede ser desde copia de seguridad 
+junto con los archivos de logs para una recuperación completa. 
+IX. OBLIGACIONES A CONSIDERAR POR EL CONTRATISTA EN LA EJECUCIÓN DEL CONTRATO 
+La contratista deberá cumplir con las siguientes obligaciones 
+a. Establecer los procedimientos de trabajo y coordinación necesarios para la correcta 
+ejecución del contrato 
+b. Establecer los mecanismos de planificación y seguimiento de la prestación de los 
+servicios. 
+c. Garantizar la distribución de recursos necesaria para la atención a los posibles cambios 
+en las necesidades de respuesta a los servicios a prestar. 
+d. Establecer los mecanismos que permitan un seguimiento más ágil por parte del 
+Ayuntamiento, así como la información actualizada en cada momento de la situación 
+de ejecución de las actividades. 
+e. Habilitar un mecanismo para mantener informados a todos los interesados del estado 
+de los trabajos relacionados con cada procedimiento en cada momento, en particular 
+a las unidades responsables de cada procedimiento. 
+f. Establecer un sistema de copias de seguridad que permita la recuperar la información 
+almacenada, en caso de caída de los sistemas o pérdidas de información. 
+
+--- página 7 ---
+Este documento, emitido por el Ayuntamiento de Santa Cruz de Tenerife, incorpora firma electrónica 
+reconocida. Su autenticidad se puede comprobar introduciendo el código 16343063425074740737 en la 
+siguiente dirección: https://sede.santacruzdetenerife.es/validacion 
+7/7
+g. Facilitar a la Administración a la finalización del contrato las bases de datos de los 
+eventos registrados durante su ejecución. 
+
+--- página 8 ---

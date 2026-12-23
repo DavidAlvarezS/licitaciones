@@ -1,0 +1,357 @@
+
+
+--- página 1 ---
+ 
+PPT/1 de 9 
+General 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA 
+DE AUTOMATIZACIÓN Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN 
+ENTORNO MICROSOFT 365. 
+ 
+ 
+ 
+PROCEDIMIENTO DE LICITACIÓN: ABIERTO SIMPLIFICADO 
+ 
+ 
+
+--- página 2 ---
+ 
+PPT/2 de 9 
+General 
+ÍNDICE: 
+1. Objeto ............................................................................................................................ 3 
+2. Alcance .......................................................................................................................... 3 
+3. Situación actual .............................................................................................................. 3 
+4. Características generales de la solución ........................................................................ 3 
+5. Suministro de licencias ................................................................................................... 4 
+6. Requisitos funcionales ................................................................................................... 4 
+6.1. Gestión de plantillas e identidad corporativa ........................................................... 4 
+6.2. Parametrización con Microsoft Entra ID .................................................................. 5 
+6.3. Reglas de asignación de firmas .............................................................................. 5 
+6.4. Respuestas, reenvíos y control de duplicados ......................................................... 5 
+6.5. Buzones compartidos y delegación ......................................................................... 5 
+6.6. Integración con Microsoft 365 ................................................................................. 6 
+6.7. Portal de administración .......................................................................................... 6 
+7. Implantación, configuración y puesta en producción ...................................................... 6 
+8. Formación ...................................................................................................................... 7 
+9. Acuerdo del nivel de servicio y disponibilidad ................................................................. 7 
+10. Punto de contacto ....................................................................................................... 8 
+11. Devolución del servicio ............................................................................................... 8 
+12. Propiedad Intelectual y Confidencialidad .................................................................... 9 
+
+--- página 3 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/3 de 9 
+General 
+1. OBJETO 
+El objeto de este Pliego es establecer las condiciones técnicas para la contratación del 
+suministro de licencias y de los servicios de implantación, configuración, puesta en producción, 
+mantenimiento, actualización, asistencia y soporte técnico de una plataforma de 
+automatización y gestión centralizada de firmas corporativas en el entorno Microsoft 365 de 
+EMACSA, durante toda la vigencia del contrato. 
+ 
+2. ALCANCE 
+El alcance comprende todas s las personas usuarias de EMACSA que están utilizando la 
+plataforma Microsoft 365, más concretamente el buzón de correo Outlook y deban utilizar una 
+firma corporativa. Comprende, también los buzones compartidos, funcionales o delegados que 
+EMACSA determine durante la ejecución. 
+ 
+3. SITUACIÓN ACTUAL 
+La firma corporativa de correo regulada en este pliego es un bloque de identidad visual y 
+texto legal incorporado a los mensajes. No constituye una firma electrónica basada en 
+certificado ni acredita por sí misma la identidad o integridad criptográfica del mensaje. 
+EMACSA dispone actualmente de un mecanismo de generación de firmas interno basado 
+en scripts que utilizan información del directorio corporativo.  
+Este modelo está orientado al cliente Outlook clásico y a equipos que reciben y ejecutan 
+las directivas y scripts corporativos. La evolución hacia Exchange Online, Nuevo Outlook, 
+Outlook en la Web y Outlook para dispositivos móviles ha provocado que la configuración deba 
+actualizarse. 
+ 
+4. CARACTERÍSTICAS GENERALES DE LA SOLUCIÓN 
+La solución planteada debe cumplir los siguientes requisitos: 
+• Servicio centralizado, administrable mediante interfaz web y compatible con el 
+tenant Microsoft 365 de EMACSA. 
+• La solución deberá garantizar la aplicación de las firmas corporativas en los mensajes 
+enviados desde Outlook clásico para Windows, Nuevo Outlook para Windows, 
+Outlook en la Web y Outlook para iOS y Android.  
+• Arquitectura que permita la inserción automática de la firma corporativa durante la 
+redacción del mensaje, de forma que la persona usuaria pueda visualizarla antes de su 
+
+--- página 4 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/4 de 9 
+General 
+envío. También debe permitir incluir la firma después del envío cuando EMACSA 
+considere la obligatoriedad. 
+• No deberá requerir la instalación manual individual de la firma en cada puesto o 
+dispositivo. 
+• La administración habitual de plantillas, reglas, usuarios y grupos deberá poder 
+realizarla personal autorizado de EMACSA sin intervención del adjudicatario. 
+• La solución deberá mantener compatibilidad con los cambios ordinarios de Microsoft 
+365 durante la vigencia contractual. 
+• Deberá disponer de alta disponibilidad, monitorización y mecanismos 
+documentados de continuidad. 
+• La oferta deberá describir con claridad el recorrido del mensaje, los componentes 
+que procesan correo y el comportamiento ante indisponibilidad. 
+• La disponibilidad del servicio de firmas contratado no debe afectar a la disponibilidad 
+del servicio de correo de Microsoft 365. 
+ 
+5. SUMINISTRO DE LICENCIAS 
+• El adjudicatario suministrará todas las licencias, suscripciones, complementos y 
+derechos de uso necesarios para prestar el servicio completo. 
+• Las licencias se asociarán al tenant o a la organización de EMACSA cuando el modelo 
+del fabricante lo permita. EMACSA mantendrá acceso administrativo durante la 
+vigencia. 
+• La finalización del contrato no deberá provocar la renovación automática de 
+suscripciones más allá de lo autorizado por EMACSA. 
+ 
+6. REQUISITOS FUNCIONALES 
+6.1. GESTIÓN DE PLANTILLAS E IDENTIDAD CORPORATIVA 
+• Editor central de plantillas HTML o mecanismo equivalente, con vista previa y sin 
+necesidad de programación para tareas habituales. 
+• Gestión de logotipos, imágenes, tipografías seguras, colores, enlaces, iconos, textos 
+legales y avisos medioambientales. 
+• Diseño adaptable a escritorio y móvil, evitando desbordamientos y degradaciones 
+graves en los clientes incluidos. 
+• Múltiples plantillas y variantes de firma completa, firma abreviada, respuesta y 
+reenvío. 
+• Activación y retirada programable de elementos temporales, campañas o banners 
+corporativos. 
+• Control de versiones o mecanismo que permita identificar la plantilla activa, fecha de 
+publicación y administrador responsable. 
+• Posibilidad de clonar, probar y previsualizar una plantilla antes de publicarla. 
+• Tratamiento configurable de atributos vacíos para ocultar etiquetas, separadores, 
+iconos o líneas incompletas. 
+
+--- página 5 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/5 de 9 
+General 
+6.2. PARAMETRIZACIÓN CON MICROSOFT ENTRA ID 
+• La solución utilizará Microsoft Entra ID como fuente principal de identidad y deberá 
+permitir incorporar a las firmas, como mínimo, los siguientes atributos cuando estén 
+disponibles: Nombre, apellidos, correo, teléfono fijo, teléfono móvil, extensión, cargo 
+y departamento. 
+• EMACSA podrá forzar o solicitar una resincronización cuando resulte necesario. 
+• La solución permitirá definir valores alternativos, textos fijos o reglas de ocultación. 
+• La solución no modificará los atributos de Entra ID salvo autorización expresa de 
+EMACSA. 
+6.3. REGLAS DE ASIGNACIÓN DE FIRMAS 
+• Reglas por usuario, grupo, departamento, ubicación, dominio o dirección del 
+remitente. 
+• Reglas por tipo o dominio del destinatario, diferenciando al menos destinatarios 
+internos y externos. 
+• Exclusiones expresas y prioridades entre reglas, con prevención de conflictos. 
+• Aplicación diferenciada a mensajes nuevos, respuestas y reenvíos. 
+• Posibilidad de asignar más de una plantilla a un usuario cuando EMACSA autorice su 
+elección. 
+• Mecanismo de prueba o simulación que informe qué regla y plantilla se aplicarían a 
+un caso concreto. 
+6.4. RESPUESTAS, REENVÍOS Y CONTROL DE DUPLICADOS 
+• Inserción de la firma en una posición coherente respecto del contenido nuevo de 
+respuestas y reenvíos. 
+• Posibilidad de utilizar una firma abreviada en conversaciones posteriores. 
+• Prevención de la acumulación reiterada de firmas y avisos legales en una misma 
+conversación. 
+• Reglas diferentes según sea el primer mensaje, una respuesta o un reenvío. 
+6.5. BUZONES COMPARTIDOS Y DELEGACIÓN 
+• Aplicación de la firma correspondiente a un buzón compartido o funcional cuando el 
+mensaje se envíe desde dicho buzón. 
+• La solución deberá tratar los escenarios “Enviar como” y “Enviar en nombre de” 
+soportados por Exchange Online. La oferta describirá para cada escenario y modo de 
+funcionamiento qué identidad se utiliza para seleccionar la regla, la plantilla y los 
+atributos de la firma. 
+• La firma podrá utilizar los datos del usuario remitente, del buzón representado o una 
+combinación de ambos, según las capacidades de la solución. El comportamiento 
+concreto se configurará de acuerdo con EMACSA y deberá mantenerse de forma 
+coherente para cada escenario declarado como soportado. 
+• La oferta especificará si los buzones compartidos consumen licencia y en qué 
+condiciones. 
+
+--- página 6 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/6 de 9 
+General 
+6.6. INTEGRACIÓN CON MICROSOFT 365 
+• Integración soportada con Exchange Online y Microsoft Entra ID mediante interfaces 
+y mecanismos vigentes del fabricante.  
+• Autenticación moderna mediante OAuth 2.0 o mecanismo equivalente; no se 
+admitirán cuentas de servicio con contraseña estática para el acceso ordinario 
+cuando exista alternativa moderna.  
+• Despliegue centralizado de complementos desde las herramientas de 
+administración de Microsoft 365, cuando sean necesarios.  
+• Configuración documentada de conectores, reglas de flujo, aplicaciones 
+empresariales, permisos y consentimientos. 
+• La plataforma deberá preservar las cabeceras y propiedades necesarias para la 
+entrega, trazabilidad y controles antispam, salvo modificaciones justificadas. 
+• La solución no podrá utilizar el contenido procesado para publicidad, entrenamiento 
+de modelos o finalidades ajenas al contrato. 
+6.7. PORTAL DE ADMINISTRACIÓN  
+La solución deberá permitir su gestión a través de un portal web que dispondrá, al menos 
+de las siguientes características: 
+• Portal central de administración accesible únicamente a usuarios autorizados.  
+• Autenticación multifactor para cuentas administrativas y control de acceso basado 
+en roles diferenciados, al menos, para administración global, gestión de plantillas, 
+consulta/auditoría y soporte. 
+• Búsqueda, filtrado y exportación de registros en formato reutilizable. 
+• Diagnóstico de la regla y plantilla aplicadas a un usuario o mensaje, respetando la 
+minimización de datos. 
+• Alertas por fallo de sincronización, conectores, procesamiento o aplicación de 
+firmas. 
+• Posibilidad de suspender temporalmente reglas, grupos o funciones opcionales sin 
+eliminar su configuración. 
+• Gestión de cambios con trazabilidad, pruebas previas y reversión. 
+ 
+7. IMPLANTACIÓN, CONFIGURACIÓN Y PUESTA EN PRODUCCIÓN 
+El adjudicatario en coordinación con EMACSA ejecutará un proyecto de implantación de 
+la solución. En el marco de este proyecto, se realizarán como mínimo, las siguientes 
+actuaciones: 
+• Reunión de arranque para verificar el inventario de clientes, buzones, dominios, 
+plantillas y atributos; identificación de dependencias y riesgos. En este marco se 
+abordarán la arquitectura, el flujo de correo, los permisos, el modelo de reglas, el 
+tratamiento de datos y la contingencia.  
+• Alta del servicio, integración Entra/Exchange, conectores, reglas, complementos, 
+
+--- página 7 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/7 de 9 
+General 
+roles y sincronización.  
+• Migración o recreación de la firma corporativa, avisos legales y variantes acordadas.  
+• Despliegue a grupo controlado y ejecución de pruebas en todos los clientes incluidos.  
+• Despliegue progresivo, retirada controlada de la solución actual y activación de 
+reglas definitivas. 
+• Seguimiento reforzado, corrección de defectos y transferencia de conocimiento.  
+El adjudicatario deberá entregar al cierre de la implantación un documento final de proyecto con 
+los requisitos validados, la configuración aplicada, incidencias/correcciones y acta de puesta en 
+producción. 
+La duración máxima hasta la implantación no deberá superar los 90 días naturales desde la 
+formalización del contrato. Tras la implantación quedará el mantenimiento y soporte durante la 
+vigencia contractual. 
+ 
+8. FORMACIÓN 
+Una vez realizada la implantación, el licitador impartirá la formación de la plataforma a 
+miembros del departamento de Sistemas y Telecomunicaciones de EMACSA. 
+La formación deberá proporcionar al personal de EMACSA los conocimientos necesarios 
+para administrar de forma autónoma la plataforma. Debe incluir gestión de usuarios y grupos, 
+creación y modificación de plantillas y configuración de reglas de aplicación de firmas. Debe 
+contemplar también la gestión de incidencias básicas, consulta de registros y supervisión del 
+correcto funcionamiento de la solución. 
+ 
+9. ACUERDO DEL NIVEL DE SERVICIO Y DISPONIBILIDAD 
+La solución contratada deberá garantizar una disponibilidad mensual del servicio de al 
+menos un 99% del tiempo, excluyendo las ventanas de mantenimiento previamente 
+comunicadas. 
+El adjudicatario deberá prestar al personal autorizado de EMACSA soporte técnico y 
+funcional sobre la plataforma objeto del contrato. Este soporte incluirá el mantenimiento y 
+actualización de la plataforma, así como la asistencia sobre plantillas, reglas e integración con 
+Microsoft 365. Cuando resulte necesario, incluirá también el escalado y seguimiento ante el 
+fabricante. El adjudicatario responderá a las solicitudes de EMACSA conforme a los siguientes 
+niveles de servicio: 
+• Tiempo de respuesta: Es el tiempo máximo que podrá transcurrir desde la 
+comunicación de una incidencia o solicitud hasta la comprobación por parte del 
+adjudicatario de la avería, dejando registro de esta. 
+
+--- página 8 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/8 de 9 
+General 
+• Tiempo de solución: Es el tiempo máximo que podrá transcurrir desde la comunicación 
+de una incidencia o solicitud hasta su resolución o, cuando la resolución definitiva 
+dependa del fabricante, hasta la implantación de una solución provisional o medida de 
+restablecimiento aceptable para EMACSA. El adjudicatario mantendrá el seguimiento de 
+la incidencia hasta su cierre definitivo. 
+EMACSA establece los siguientes niveles mínimos de servicio: 
+PETICIÓN TIEMPO DE 
+RESPUESTA 
+TIEMPO DE 
+SOLUCIÓN 
+Resolución de incidencias  24 horas 48 horas 
+Contratación de nuevas licencias 24 horas 72 horas 
+Resolución de dudas 24 horas 72 horas 
+Tabla 1. Acuerdo de nivel de servicio 
+Cualquier incumplimiento de los niveles de servicios acordados será motivo de 
+penalización tal y como se describe en el PCAP. 
+El adjudicatario semestralmente deberá entregar un informe de cumplimiento del SLA 
+que deberá contener el listado de contactos que se ha iniciado a través de EMACSA, el tiempo de 
+atención del mismo y el estado de resolución, indicando si se ha cumplido o no el SLA 
+establecido. 
+ 
+10. PUNTO DE CONTACTO 
+El licitador deberá ofrecer un punto de contacto y EMACSA establecerá otro. Ambos 
+puntos de contacto constituirán un canal de comunicación entre ambas partes para la 
+coordinación del servicio y la transmisión de cualquier información relevante relacionada con la 
+ejecución del contrato. Este canal permitirá comunicar los cambios en la plataforma, 
+mantenimientos programados o cualquier otra circunstancia que pueda afectar al servicio. 
+ 
+11. DEVOLUCIÓN DEL SERVICIO 
+El adjudicatario deberá informar un mes antes de la finalización del contrato, del proceso 
+de traspaso de las tareas a quien asuma esa función.  
+El adjudicatario debe garantizar la correcta transferencia de información y de activos, 
+para lo cual facilitará toda la información técnica y administrativa necesaria. 
+
+--- página 9 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UNA PLATAFORMA DE AUTOMATIZACIÓN 
+Y GESTIÓN CENTRALIZADA DE FIRMAS CORPORATIVAS EN UN ENTORNO MICROSOFT 365. 
+ 
+PPT/9 de 9 
+General 
+La devolución incluirá la asistencia necesaria para retirar o deshabilitar de forma segura 
+los conectores, reglas de flujo, aplicaciones empresariales, consentimientos y complementos 
+implantados, garantizando que el proceso no interrumpa el funcionamiento ordinario del correo 
+electrónico de EMACSA. 
+ 
+12. PROPIEDAD INTELECTUAL Y CONFIDENCIALIDAD 
+Sin perjuicio de lo señalado en el presente Pliego Prescripciones Técnicas, todos los 
+documentos y resultados de los trabajos realizados durante la ejecución del contrato serán 
+propiedad de EMACSA, que podrá ejercer el derecho de explotación, sin que el adjudicatario 
+pueda facilitar el trabajo a terceros. Dicho derecho de explotación comprenderá la reproducción, 
+distribución, divulgación, comunicación pública y transformación. La empresa adjudicataria 
+renuncia expresamente a cualquier derecho sobre los trabajos realizados que como 
+consecuencia de la ejecución del presente contrato pudieran corresponderle, ya que éstos 
+pertenecen en exclusiva a EMACSA, y no podrá hacer uso o divulgación de los documentos o 
+productos elaborados, total ni parcialmente. 
+Se deberá entregar a EMACSA los documentos que permitan interpretar, utilizar y 
+mantener los sistemas implantados, de una manera fácil y ágil. 
+El adjudicatario del servicio objeto de concurso viene obligado a: 
+• Respetar el buen nombre y prestigio de EMACSA. 
+• Mantener absoluta confidencialidad y reserva sobre cualquier dato que pudiera 
+conocer con ocasión del cumplimiento del contrato, especialmente los de carácter 
+personal, que no podrá copiar o utilizar con fin distinto al que figura en este pliego, ni 
+tampoco ceder a otros ni siquiera a efectos de conservación. 
+• Cumplir la legislación vigente, con especial interés, las referidas a la protección de 
+datos de carácter personal y la seguridad de los ficheros automatizados que 
+contengan datos de carácter personal. 
+• Implementar cuantas medidas sean necesarias para el cumplimiento de la 
+legislación vigente, con especial interés, las referidas a la protección de datos de 
+carácter personal y la seguridad de los ficheros automatizados que contengan datos 
+de carácter personal. 
+ 
+En todo caso, el adjudicatario será el responsable de cuantos daños y perjuicios se deriven del 
+incumplimiento de estas obligaciones. 
+Córdoba, a fecha de firma electrónica. 
+ 
+ Juan Carlos Albalá Pedrajas 
+ Responsable DESARROLLO Y TRANSFORMACIÓN DIGITAL 

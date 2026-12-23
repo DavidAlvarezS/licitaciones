@@ -1,0 +1,993 @@
+
+
+--- página 1 ---
+Pliego. Prescripciones Técnicas
+  
+1 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+PRESCRIPCIONES TÉCNICAS 
+ 
+CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO, SOPORTE TÉCNICO Y 
+PRESERVACIÓN DIGITAL DEL SISTEMA DE GESTIÓN ARCHIVÍSTICA DEL 
+ARCHIVO HISTÓRICO-MUSEO DE SELAE 
+EXPEDIENTE DE CONTRATACIÓN Nº 26/407 
+ 
+ÍNDICE 
+1. ANTECEDENTES ......................................................................................................... 2 
+2. DEFINICIONES ........................................................................................................... 2 
+3. OBJETO DEL CONTRATO ............................................................................................. 3 
+4. SERVICIOS DE MANTENIMIENTO CORRECTIVO DE SOFTWARE Y SOPORTE TÉCNICO Y 
+SUMINISTRO DE ACTUALIZACIÓN DE VERSIONES DE SOFTWARE ................................... 5 
+5. CLÁUSULAS DE SEGURIDAD DE LA INFORMACIÓN ................................................... 17 
+ 
+ 
+
+--- página 2 ---
+Pliego. Prescripciones Técnicas
+  
+2 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+1. ANTECEDENTES 
+La Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. (en adelante “SELAE” o la 
+“Sociedad”) tiene por objeto la gestión, explotación y comercialización de la actividad del 
+juego en sus distintas modalidades, como por ejemplo, los juegos propiamente dichos, 
+loterías, apuestas, rifas y concursos, tanto los realizados a través de medios presenciales 
+como a través de canales electrónicos, informáticos, telemáticos, interactivos, 
+audiovisuales o cualesquiera otros que se pudieran crear o establecer en el futuro. 
+SELAE, a través de su Archivo Histórico-Museo, dispone de una plataforma integral para la 
+gestión archivística, el archivo electrónico, la difusión de fondos documentales y la 
+preservación digital de los documentos custodiados. 
+Dicha plataforma constituye una herramienta esencial para el desarrollo de las funciones 
+de gestión documental, descripción archivística, acceso a la información, publicación de 
+contenidos y preservación a largo plazo de los activos digitales conservados por el Archivo 
+Histórico-Museo. 
+Con el ﬁn de garantizar la continuidad operativa del sistema, mantener las condiciones de 
+seguridad y disponibilidad exigibles, asegurar la corrección de incidencias y disponer de 
+las actualizaciones tecnológicas necesarias, resulta imprescindible contratar los servicios 
+de mantenimiento, soporte técnico especializado y preservación digital de la solución 
+actualmente implantada. 
+Asimismo, la prestación contratada permitirá asegurar la conservación, integridad, 
+autenticidad, accesibilidad y reutilización de la información archivística gestionada por 
+SELAE, de conformidad con la normativa vigente y las buenas prácticas en materia de 
+gestión documental y preservación digital. 
+2. DEFINICIONES 
+A efectos de lo establecido en el presente Pliego, los siguientes términos tendrán el alcance 
+que a continuación se expone: 
+ Software: programa o programas de ordenador objeto del contrato, esto es, el 
+programa de gestión archivística ODILO A3W-AE y sus módulos, entendido como 
+toda secuencia de instrucciones o indicaciones destinadas a ser utilizadas, 
+directa o indirectamente, en un sistema informático para realizar una función o 
+tarea o para obtener un resultado determinado, cualquiera que fuere su forma de 
+expresión o ﬁjación. Esta deﬁnición comprenderá también la documentación 
+preparatoria correspondiente. 
+ Solución: conjunto formado por el Software, los módulos y licencias indicados en 
+el apartado 3.1, junto con su conﬁguración, parametrizaciones e integraciones 
+con otros sistemas de SELAE. 
+ Usuario: las personas designadas por SELAE para trabajar en la aplicación. 
+ Incidencia: cualquier error, anomalía o interrupción que afecte al correcto 
+funcionamiento del sistema. 
+
+--- página 3 ---
+Pliego. Prescripciones Técnicas
+  
+3 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Consulta: solicitud de asesoramiento o información relativa al funcionamiento de 
+la aplicación. 
+ Mantenimiento preventivo: actuaciones destinadas a evitar incidencias y 
+garantizar el correcto funcionamiento del sistema. 
+ Mantenimiento correctivo: conjunto de acciones destinadas a identiﬁcar y 
+resolver cualquier incidencia respetando los acuerdos de nivel de servicio. 
+ Actualización de versiones de Software: suministro de los “parches”, mejoras de 
+producto, actualizaciones y nuevas versiones del Software para mantener el buen 
+funcionamiento y, en lo posible, adelantarse a Incidencias que puedan aparecer, 
+así como mejorar su rendimiento y mantener a SELAE en el uso de las versiones 
+más actuales del Software en cada momento. Quedan, asimismo, incluidos 
+dentro de este servicio los pagos que el fabricante pudiera solicitar para mantener 
+vigentes las licencias del Software objeto del contrato. 
+ Actualización menor: actualización de la Solución que se aplica sobre la 
+instalación existente, sin necesidad de reinstalar el Software ni de migrar la 
+información, tales como parches, correcciones, actualizaciones de seguridad o 
+versiones de mantenimiento o menores dentro de la misma versión principal. 
+ Actualización mayor: actualización que requiere la reinstalación total o parcial 
+de la Solución y, en su caso, la migración de datos, metadatos, objetos digitales y 
+conﬁguración. Comprende tanto el cambio de versión principal del Software 
+como la reinstalación de la Solución motivada por la renovación de la 
+infraestructura tecnológica sobre la que se ejecuta (servidores, sistema operativo, 
+base de datos, servidor de aplicaciones u otros componentes) por obsolescencia 
+tecnológica, ﬁn de soporte de sus fabricantes o requisitos de seguridad. 
+ Soporte técnico de Software: servicio destinado a resolver consultas 
+relacionadas con el uso y funcionalidades del Software y atender las Incidencias 
+del mismo incluyendo el análisis de sus factores, su resolución y la adopción de 
+las medidas oportunas para el restablecimiento del funcionamiento normal del 
+Software. A tales efectos, el objeto del contrato incluye la entrega de los 
+desarrollos especíﬁcos que el fabricante realice para subsanar una Incidencia de 
+Software o, en su caso, la entrega a SELAE de los desarrollos ya elaborados por el 
+fabricante para resolver las Incidencias del Software. 
+ Tiempo máximo de respuesta: periodo que transcurre desde que SELAE reporta 
+una incidencia al adjudicatario hasta que este comienza a trabajar en su 
+diagnóstico y resolución. 
+ Tiempo máximo de resolución: periodo que transcurre desde que SELAE reporta 
+una incidencia, hasta que la misma sea resuelta. 
+3. OBJETO DEL CONTRATO 
+El objeto del presente contrato es la prestación de los servicios de mantenimiento, soporte 
+técnico especializado, actualización tecnológica y preservación digital de la plataforma de 
+gestión archivística utilizada por el Archivo Histórico-Museo de SELAE: el programa de 
+gestión archivística ODILO A3W-AE. 
+
+--- página 4 ---
+Pliego. Prescripciones Técnicas
+  
+4 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+La prestación tendrá por ﬁnalidad garantizar la continuidad operativa del sistema, la 
+resolución de incidencias, la actualización funcional de la aplicación y el soporte 
+especializado a los usuarios. 
+Asimismo, SELAE, se reserva un presupuesto no garantizado, por si durante la ejecución 
+del desarrollo del contrato fuera necesaria el desarrollo de algún SW especíﬁco como, por 
+ejemplo, un interfaz con otras plataformas. 
+La duración del contrato será de doce (12) meses a contar desde la fecha de formalización 
+del contrato o desde la fecha que se establezca en el correspondiente documento 
+contractual, sin perjuicio de las prórrogas que, en su caso, se prevean en el Cuadro 
+Resumen. 
+El objeto del contrato incluye las prestaciones que se detallan en los apartados siguientes. 
+ 
+3.1. Alcance del servicio 
+El servicio comprenderá el mantenimiento y soporte de los componentes actualmente 
+implantados: 
+ Módulo de archivo físico. 
+ Módulo de archivo electrónico. 
+ Módulo de portal de difusión web y acceso controlado (OPAC). 
+ Repositorio OAI-PMH. 
+ Módulo de preservación digital. 
+ Licencias de usuario activas: dos licencias. 
+Asimismo, se incluirán todas las actualizaciones correctivas, adaptativas y evolutivas 
+disponibles durante la vigencia del contrato para los módulos contratados. 
+ 
+3.2. Servicios de acompañamiento funcional 
+El servicio incluirá: 
+ Asesoramiento especializado. 
+ Hasta tres sesiones anuales de consultoría. 
+ Asistencia en el uso de las funcionalidades implantadas. 
+ Asistencia relacionada con la conﬁguración del repositorio OAI-PMH. 
+ Conﬁguración de una búsqueda compleja anual. 
+ Acceso a materiales y recursos formativos. 
+ 
+
+--- página 5 ---
+Pliego. Prescripciones Técnicas
+  
+5 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+3.3. Servicios de preservación digital 
+El adjudicatario deberá garantizar: 
+ El mantenimiento operativo del sistema de preservación digital. 
+ La actualización del plan de preservación. 
+ El seguimiento de riesgos de preservación. 
+ El control de formatos admitidos. 
+ El mantenimiento de comunidades designadas y bases de conocimiento. 
+ La generación de informes especializados cuando proceda. 
+ Hasta tres sesiones anuales de seguimiento técnico. 
+Las sesiones previstas en los apartados 3.2 y 3.3 se realizarán a petición de SELAE, en 
+modalidad presencial o remota, en las fechas acordadas entre ambas partes. Las sesiones 
+no solicitadas por SELAE durante una anualidad no serán acumulables a la siguiente. El 
+adjudicatario documentará cada sesión mediante un acta o informe que recoja los asuntos 
+tratados, las conclusiones y, en su caso, las acciones acordadas. 
+ 
+3.4. Transferencia de conocimiento 
+El adjudicatario facilitará el uso eﬁciente de la plataforma mediante: 
+ Asesoramiento continuado. 
+ Resolución de consultas especializadas. 
+ Acceso a contenidos formativos. 
+ Información sobre nuevas funcionalidades. 
+ Apoyo técnico y funcional en la utilización del sistema. 
+ 
+4. SERVICIOS DE MANTENIMIENTO CORRECTIVO DE SOFTWARE Y SOPORTE 
+TÉCNICO Y SUMINISTRO DE ACTUALIZACIÓN DE VERSIONES DE SOFTWARE 
+El adjudicatario deberá prestar los servicios con los acuerdos de nivel de servicio descritos 
+a continuación. 
+4.1. Mantenimiento de la aplicación 
+El adjudicatario deberá proporcionar: 
+ Corrección de incidencias y errores detectados. 
+ Diagnóstico y resolución de problemas técnicos. 
+ Aplicación de parches de seguridad. 
+ Actualización del software incluido en la solución. 
+ Adaptaciones derivadas de cambios normativos o tecnológicos. 
+ Seguimiento y control de incidencias. 
+
+--- página 6 ---
+Pliego. Prescripciones Técnicas
+  
+6 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+Asimismo, el adjudicatario realizará las siguientes actuaciones de mantenimiento 
+preventivo, cuyo resultado se recogerá en los informes de seguimiento previstos en el 
+apartado 4.10: 
+ Revisión periódica del estado de la Solución: registros de errores, rendimiento, 
+ocupación de almacenamiento y ejecución de tareas programadas. 
+ Veriﬁcación periódica de la integridad de los objetos digitales preservados 
+mediante la comprobación de sus sumas de veriﬁcación. 
+ Comunicación a SELAE de las vulnerabilidades conocidas que afecten a la 
+Solución o a sus componentes de terceros, junto con las medidas de mitigación 
+recomendadas. 
+ Recomendaciones de ajuste de conﬁguración o de infraestructura para prevenir 
+incidencias. 
+ 
+4.2. Soporte técnico y funcional 
+El servicio incluirá: 
+ Atención a consultas funcionales. 
+ Asistencia remota al personal autorizado. 
+ Acceso al sistema de gestión de incidencias. 
+ Acceso a documentación técnica y funcional. 
+ Seguimiento del estado de incidencias y solicitudes. 
+ 
+4.3. Gestión de incidencias 
+El adjudicatario dispondrá de una herramienta que permita: 
+ Registrar incidencias. 
+ Consultar su estado. 
+ Incorporar documentación asociada. 
+ Mantener un histórico de actuaciones. 
+ Facilitar el cierre documentado de cada incidencia. 
+Las incidencias podrán comunicarse mediante: 
+ Portal de soporte. 
+ Correo electrónico. 
+ Atención telefónica. 
+Las consultas o Incidencias que se produzcan podrán ser identiﬁcadas por el adjudicatario, 
+por el fabricante o bien por SELAE. En el caso de que el adjudicatario no pudiera resolver 
+una Incidencia del Software objeto del contrato, deberá encargarse de abrir la misma con 
+el fabricante y de realizar el proceso de seguimiento con él hasta conseguir su resolución. 
+
+--- página 7 ---
+Pliego. Prescripciones Técnicas
+  
+7 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ 
+4.4. Acuerdos de nivel de servicio (ANS) 
+Para proceder a su resolución, las incidencias serán clasiﬁcadas por SELAE, atendiendo a 
+su naturaleza y urgencia una vez valorados los elementos afectados, según los siguientes 
+niveles: 
+Incidencias urgentes 
+Aquellas que provoquen una interrupción total del servicio. Se trata de Incidencias 
+en las que el Software se detuvo o sufrió un impacto tan grave que no es posible 
+seguir trabajando de manera razonable, sufriendo una pérdida total del servicio. La 
+situación es una emergencia, ya que interrumpe procesos críticos de negocio. 
+ Tiempo máximo de respuesta: 2 horas. 
+ Tiempo máximo de resolución: 8 horas. 
+Incidencias altas 
+Aquellas que afecten gravemente a una o varias funcionalidades esenciales. Se 
+trata de Incidencias que afectan de manera importante a la disponibilidad o al 
+rendimiento del Software: existen importantes funcionalidades del Software que no 
+están disponibles, sin una alternativa aceptable, o que se encuentran deterioradas 
+o con su funcionalidad limitada, con impacto signiﬁcativo en la prestación del 
+servicio para procesos críticos de negocio. 
+ Tiempo máximo de respuesta: 8 horas. 
+ Tiempo máximo de resolución: 24 horas. 
+Incidencias normales 
+Aquellas que permitan continuar trabajando con limitaciones. Se trata de 
+Incidencias que afectan de manera leve o no importante a la ejecución de procesos 
+de negocio. El impacto es un inconveniente que puede requerir una solución 
+alternativa para restablecer la funcionalidad. 
+ Tiempo máximo de respuesta: 24 horas. 
+ Tiempo máximo de resolución: 72 horas. 
+Incidencias bajas 
+Aquellas de carácter menor que no impidan el funcionamiento normal. 
+ Tiempo máximo de respuesta: 24 horas. 
+ Tiempo máximo de resolución: 96 horas. 
+Las consultas funcionales serán atendidas dentro de los plazos establecidos para las 
+incidencias normales. 
+
+--- página 8 ---
+Pliego. Prescripciones Técnicas
+  
+8 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+Para el cómputo de los tiempos establecidos en este apartado se aplicarán las siguientes 
+reglas: 
+ Los tiempos se computarán dentro del horario de prestación del servicio deﬁnido 
+en el apartado 4.5, a partir del registro de la incidencia en la herramienta de gestión 
+o de su comunicación por cualquiera de los canales previstos en el apartado 4.3. 
+ El cómputo quedará suspendido mientras la resolución dependa de información, 
+accesos o actuaciones a cargo de SELAE, siempre que el adjudicatario lo haya 
+comunicado de forma justiﬁcada a través de la herramienta de gestión. 
+ Se considerará resuelta la incidencia cuando se restablezca el funcionamiento 
+afectado, incluso mediante una solución provisional aceptada por SELAE. En este 
+caso, el adjudicatario deberá aportar la solución deﬁnitiva en el plazo que se 
+acuerde con SELAE, que no podrá exceder de treinta días naturales salvo causa 
+justiﬁcada. 
+ El cierre de la incidencia requerirá la conformidad de SELAE. El adjudicatario podrá 
+proponer la reclasiﬁcación de una incidencia, pero la decisión corresponderá a 
+SELAE. 
+ 
+4.5. Horario de prestación del servicio 
+El servicio de soporte técnico se prestará, como mínimo, de lunes a viernes, de 8:00 a 18:00 
+horas (horario peninsular), excepto los días festivos de ámbito nacional, autonómico de la 
+Comunidad de Madrid y local de la ciudad de Madrid. 
+El sistema de recepción de incidencias mediante portal web y correo electrónico deberá 
+permanecer disponible permanentemente. 
+ 
+4.6. Actualizaciones y evolución tecnológica 
+El adjudicatario pondrá a disposición de SELAE todas las actualizaciones publicadas para 
+la plataforma durante la vigencia del contrato. 
+Las actualizaciones podrán comprender: 
+ Correcciones de errores. 
+ Mejoras funcionales. 
+ Actualizaciones de seguridad. 
+ Adaptaciones normativas. 
+ Mejoras de interoperabilidad. 
+Su implantación se realizará de forma coordinada con SELAE. 
+ 
+Actualización periódica de la Solución 
+
+--- página 9 ---
+Pliego. Prescripciones Técnicas
+  
+9 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+Sin perjuicio de lo anterior, SELAE podrá solicitar, una vez por cada anualidad de vigencia 
+del contrato, incluidas, en su caso, sus prórrogas, la actualización de la Solución (el 
+Software y los módulos contratados) a la última versión estable publicada por el fabricante 
+o a aquella otra versión que SELAE determine, previa consulta con el adjudicatario. Esta 
+actualización se considerará incluida en el precio del contrato y no supondrá coste 
+adicional alguno para SELAE. 
+En función de su alcance, la actualización podrá ser de uno de los siguientes tipos, 
+conforme a las deﬁniciones del apartado 2. El adjudicatario identiﬁcará el tipo en el análisis 
+previo y SELAE lo conﬁrmará: 
+ Actualización menor (sin reinstalación): se aplicará sobre la instalación 
+existente, conservando la infraestructura, la conﬁguración y la información de la 
+Solución. 
+ Actualización mayor (con reinstalación): requerirá la reinstalación total o parcial 
+de la Solución y la migración de la información, ya sea por cambio de versión 
+principal del Software o por la renovación de la infraestructura tecnológica de 
+SELAE por obsolescencia, ﬁn de soporte o requisitos de seguridad. Este último 
+supuesto incluye la reinstalación completa de la Solución sobre la nueva 
+infraestructura. 
+La reinstalación por renovación de infraestructura podrá ser solicitada por SELAE en 
+cualquier momento de la vigencia del contrato y, cuando se produzca, computará como la 
+actualización anual de la anualidad correspondiente. En este supuesto, la Solución se 
+instalará en la última versión estable compatible con la nueva infraestructura, salvo que 
+SELAE determine otra. 
+Cualquiera que sea su tipo, la actualización anual comprenderá, como mínimo, las 
+siguientes actuaciones: 
+ Análisis previo de la versión de destino, incluyendo las novedades funcionales, los 
+cambios técnicos, los requisitos de infraestructura, las posibles 
+incompatibilidades con la conﬁguración, parametrizaciones e integraciones 
+existentes y la determinación de si se trata de una actualización menor o mayor. 
+ Elaboración de un plan de actualización que recoja, al menos, el calendario, las 
+tareas y responsables, los riesgos identiﬁcados, la duración estimada de la 
+intervención y el plan de vuelta atrás. 
+ Realización, con carácter previo a la intervención, de una copia de seguridad 
+completa de los datos, metadatos, objetos digitales y conﬁguración de la 
+Solución. 
+ Ejecución de la actualización, validándola previamente en un entorno de pruebas 
+cuando SELAE disponga del mismo. 
+ Veriﬁcación posterior del correcto funcionamiento de todos los módulos 
+indicados en el apartado 3.1 y de la integridad de la información, conforme a lo 
+previsto en el apartado 4.8. 
+ Actualización de la documentación técnica y funcional y entrega de las notas de la 
+nueva versión. 
+
+--- página 10 ---
+Pliego. Prescripciones Técnicas
+  
+10 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Sesión informativa dirigida a los usuarios de SELAE sobre las novedades y 
+cambios funcionales incorporados. 
+ 
+En el caso de una actualización mayor, el adjudicatario deberá realizar, además, las 
+siguientes actuaciones: 
+ Deﬁnición de los requisitos técnicos de la nueva infraestructura 
+(dimensionamiento, sistema operativo, base de datos, servidor de aplicaciones y 
+demás componentes de terceros soportados por el fabricante), con antelación 
+suﬁciente para que SELAE pueda provisionarla. 
+ Instalación y conﬁguración completa de la Solución sobre la infraestructura de 
+destino, incluyendo parametrizaciones, perﬁles y permisos de usuarios, licencias, 
+certiﬁcados e integraciones existentes (portal de difusión OPAC, repositorio OAI-
+PMH, servicios de autenticación y demás sistemas de SELAE). 
+ Migración íntegra de datos, metadatos, descripciones archivísticas, registros de 
+autoridad, objetos digitales y conﬁguración, veriﬁcando su completitud e integridad 
+mediante recuentos y comprobación de las sumas de veriﬁcación (checksums) de 
+los objetos digitales, y entrega del correspondiente informe de migración. 
+ Conservación de la información de preservación digital (planes de preservación, 
+eventos y metadatos de preservación) y de la trazabilidad de las operaciones 
+realizadas con anterioridad. 
+ Aplicación de las medidas de bastionado y seguridad exigida por SELAE en el marco 
+del Esquema Nacional de Seguridad. 
+ Realización, junto con SELAE, de pruebas funcionales y de integración previas al 
+paso a producción, y acompañamiento técnico durante el arranque. 
+ Coordinación con SELAE para mantener operativo el entorno anterior, sin 
+modiﬁcaciones, hasta la aceptación de la nueva instalación, como mecanismo de 
+vuelta atrás. 
+ Documentación de la instalación resultante: arquitectura, conﬁguración y 
+procedimientos de operación, copia de seguridad y recuperación. 
+Corresponderá a SELAE la provisión de la nueva infraestructura, salvo que se acuerde otra 
+cosa, y al adjudicatario la instalación, conﬁguración y migración de la Solución sobre ella, 
+así como la veriﬁcación de su correcto funcionamiento. 
+El plan de actualización deberá presentarse a SELAE con una antelación mínima, respecto 
+a la fecha prevista de intervención, de quince días hábiles en el caso de una actualización 
+menor y de treinta días hábiles en el caso de una actualización mayor, y su ejecución 
+requerirá la aprobación expresa de SELAE. La intervención se planiﬁcará y comunicará de 
+conformidad con lo dispuesto en el apartado 4.7. En las actualizaciones mayores, el paso 
+a producción se realizará en la ventana de intervención acordada con SELAE, minimizando 
+la indisponibilidad del servicio. 
+SELAE podrá aplazar o no solicitar la actualización anual cuando lo considere conveniente 
+por razones técnicas, organizativas o de seguridad, sin que ello afecte al resto de 
+prestaciones del contrato. 
+
+--- página 11 ---
+Pliego. Prescripciones Técnicas
+  
+11 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+Las actualizaciones mayores deberán planiﬁcarse de forma que el paso a producción y el 
+periodo de estabilización previsto en el apartado 4.15 concluyan dentro de la vigencia del 
+contrato. Si, por causas no imputables a SELAE, el periodo de estabilización no hubiera 
+concluido a la ﬁnalización del contrato, las obligaciones del adjudicatario relativas a la 
+estabilización, la corrección de incidencias y la vuelta atrás subsistirán hasta la emisión 
+del certiﬁcado de aceptación. 
+La actualización anual se considerará ﬁnalizada una vez superado el procedimiento de 
+aceptación previsto en el apartado 4.15. 
+ 
+4.7. Disponibilidad del servicio 
+Las actuaciones de mantenimiento deberán planiﬁcarse de forma que minimicen las 
+interrupciones del servicio. 
+Las intervenciones programadas que puedan afectar a la disponibilidad del sistema 
+deberán comunicarse con una antelación mínima de cinco días hábiles, salvo situaciones 
+de emergencia o incidencias de seguridad. 
+ 
+4.8. Compatibilidad e integridad de la información 
+Las actualizaciones o modiﬁcaciones realizadas sobre la plataforma no podrán 
+comprometer: 
+ La integridad de los datos y metadatos. 
+ La estructura de las descripciones archivísticas. 
+ Los objetos digitales preservados. 
+ Las funcionalidades operativas. 
+ Los mecanismos de interoperabilidad existentes. 
+ La accesibilidad de la información. 
+Cualquier actuación susceptible de afectar a estos elementos deberá ser previamente 
+comunicada y autorizada por SELAE. 
+ 
+4.9. Equipo de trabajo 
+El adjudicatario deberá disponer de personal cualiﬁcado y suﬁciente para la adecuada 
+prestación de los servicios. 
+Asimismo, designará una persona Responsable del servicio que actuará como 
+interlocutora única ante SELAE y, en particular, ante la persona responsable del contrato 
+designada por SELAE. 
+
+--- página 12 ---
+Pliego. Prescripciones Técnicas
+  
+12 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+El equipo adscrito al contrato contará, como mínimo, con los siguientes perﬁles, que 
+podrán ser desempeñados por una misma persona cuando reúna la cualiﬁcación 
+requerida: 
+ Responsable del servicio: responsable de la planiﬁcación, el seguimiento y la 
+coordinación de los servicios por parte del adjudicatario. 
+ Técnico de soporte y sistemas: con experiencia acreditada en la instalación, 
+administración, actualización y migración de la Solución. 
+ Especialista en gestión archivística y preservación digital: con conocimientos 
+de los estándares de descripción archivística y preservación digital indicados en el 
+apartado 4.11. 
+ 
+4.10. Seguimiento y control del contrato 
+El adjudicatario deberá facilitar, cuando le sean requeridos: 
+ Relación de incidencias abiertas y cerradas. 
+ Estado de las actuaciones de soporte. 
+ Información sobre actualizaciones realizadas. 
+ Situación de los servicios de preservación digital. 
+ Informes de actividad. 
+SELAE podrá convocar reuniones de seguimiento para veriﬁcar la correcta ejecución del 
+contrato. 
+Sin perjuicio de lo anterior, el adjudicatario remitirá a SELAE un informe trimestral de 
+servicio que incluya, como mínimo, las incidencias y consultas registradas por nivel de 
+prioridad, los tiempos de respuesta y resolución alcanzados, los incumplimientos de los 
+acuerdos de nivel de servicio y su causa, las actuaciones de mantenimiento preventivo 
+realizadas, las sesiones celebradas y las actualizaciones previstas o realizadas. Al inicio 
+del contrato se celebrará una reunión de arranque para acordar los interlocutores, los 
+canales de comunicación y el calendario de seguimiento. 
+El incumplimiento de los acuerdos de nivel de servicio dará lugar a la aplicación de las 
+penalidades que, en su caso, se establezcan en el Cuadro Resumen. 
+ 
+4.11. Conformidad con la política archivística de SELAE 
+Todos los trabajos realizados deberán ajustarse a los procedimientos y criterios 
+archivísticos establecidos por SELAE. 
+Las actuaciones deberán respetar las normas, estándares y recomendaciones nacionales 
+e internacionales aplicables en materia de gestión documental, descripción archivística, 
+archivo electrónico y preservación digital. 
+
+--- página 13 ---
+Pliego. Prescripciones Técnicas
+  
+13 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+En particular, se tendrán en cuenta, en lo que resulte de aplicación: 
+ Norma ISO 15489-1:2016 de gestión de documentos y Normas Técnicas de 
+Interoperabilidad de Documento electrónico, Expediente electrónico y Política de 
+gestión de documentos electrónicos. 
+ Normas de descripción archivística ISAD(G) e ISAAR(CPF) y Modelo Conceptual de 
+Descripción Archivística (NEDA-MC). 
+ Modelo de referencia OAIS (ISO 14721) y diccionario de metadatos de preservación 
+PREMIS. 
+ Esquemas de intercambio EAD, EAC-CPF, METS y Dublin Core, así como el 
+protocolo OAI-PMH. 
+ 
+4.12. Reversibilidad y continuidad del servicio 
+A la ﬁnalización del contrato, por cualquier causa, el adjudicatario deberá garantizar la 
+recuperación íntegra de la información gestionada. 
+A tal efecto deberá: 
+ Facilitar la exportación completa de datos, metadatos y objetos digitales. 
+ Entregar la documentación técnica necesaria para asegurar la continuidad del 
+servicio. 
+ Colaborar en los procesos de migración a una nueva plataforma, si fuera necesario. 
+ Garantizar la recuperación de la información en formatos abiertos o ampliamente 
+reconocidos. 
+La ﬁnalización del contrato no implicará pérdida alguna de información ni limitación de 
+acceso a los datos propiedad de SELAE. 
+La exportación se realizará sin coste adicional para SELAE, en formatos estándar que 
+preserven la estructura jerárquica y las relaciones de la información (como EAD y EAC-CPF 
+para las descripciones y registros de autoridad, y METS/PREMIS para la información de 
+preservación), e incluirá los objetos digitales en su formato original junto con sus sumas de 
+veriﬁcación. El adjudicatario entregará la exportación, acompañada de un informe que 
+acredite su completitud, en el plazo de treinta días naturales desde la solicitud de SELAE, 
+que podrá formularse durante los tres últimos meses de vigencia del contrato o tras su 
+ﬁnalización. 
+ 
+4.13. Entregables 
+Durante la ejecución del contrato el adjudicatario deberá poner a disposición de SELAE: 
+ Registro de incidencias y actuaciones realizadas. 
+ Informes de seguimiento cuando sean requeridos. 
+ Informe trimestral de servicio previsto en el apartado 4.10. 
+
+--- página 14 ---
+Pliego. Prescripciones Técnicas
+  
+14 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Actas o informes de las sesiones de consultoría y de seguimiento técnico. 
+ Documentación de nuevas versiones y actualizaciones. 
+ Plan de actualización y, en el caso de actualizaciones mayores, informe de 
+migración. 
+ Informes relacionados con la preservación digital. 
+ Documentación técnica necesaria para garantizar la continuidad del servicio. 
+ En su caso, exportación de la información e informe de completitud previstos en el 
+apartado 4.12. 
+4.14. Recepción y conformidad de los servicios 
+La correcta ejecución de los trabajos será veriﬁcada por la persona responsable del 
+contrato designada por SELAE. 
+La conformidad de los servicios de prestación continuada (mantenimiento, soporte 
+técnico y funcional y gestión de incidencias) se otorgará por cada periodo de facturación, 
+previa comprobación del informe de servicio y del cumplimiento de los acuerdos de nivel 
+de servicio, y requerirá veriﬁcar que las prestaciones del periodo se han realizado 
+adecuadamente y que la plataforma permanece plenamente operativa. Las actuaciones 
+de carácter puntual, como las actualizaciones, las sesiones y los informes, se aceptarán 
+conforme al procedimiento del apartado 4.15. 
+4.15. Procedimiento de aceptación de los servicios 
+El procedimiento de aceptación de los servicios se llevará a cabo con arreglo a lo dispuesto 
+a continuación: 
+ Una vez el adjudicatario haya concluido cada una de las actuaciones de carácter 
+puntual previstas en el presente pliego, en particular la implantación de 
+actualizaciones y nuevas versiones del Software, las sesiones de acompañamiento 
+funcional y de seguimiento de la preservación digital y la entrega de la 
+documentación técnica correspondiente, y lo haya comunicado por escrito a 
+SELAE, ésta realizará las pruebas o comprobaciones de aceptación en el plazo 
+máximo de treinta días naturales desde dicha comunicación. Las pruebas serán 
+realizadas por personal interno de SELAE, si bien se podrá requerir el apoyo puntual 
+del adjudicatario. 
+ Las pruebas de aceptación se considerarán satisfactorias si no existen defectos 
+que impidan el correcto funcionamiento de la plataforma de gestión archivística y 
+si todas las prestaciones requeridas han sido correctamente ejecutadas. En este 
+caso, SELAE emitirá el correspondiente certiﬁcado de aceptación. La emisión del 
+certiﬁcado de aceptación en ningún caso limita o perjudica los servicios de 
+mantenimiento correctivo o soporte técnico previstos en las presentes 
+Prescripciones Técnicas ni cualquier otro derecho o acción de SELAE con respecto 
+a las deﬁciencias o Incidencias que puedan detectarse o producirse con 
+posterioridad a dicha aceptación. 
+ En el caso de que se emita certiﬁcado de rechazo, el adjudicatario dispondrá de 15 
+días naturales para subsanar las deﬁciencias detectadas. Una vez subsanadas las 
+deﬁciencias, SELAE deberá realizar en el plazo máximo de 15 días naturales las 
+
+--- página 15 ---
+Pliego. Prescripciones Técnicas
+  
+15 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+pruebas de comprobación a ﬁn de emitir el certiﬁcado de aceptación. En caso de 
+no subsanarse las deﬁciencias en el plazo indicado, SELAE procederá a emitir un 
+nuevo certiﬁcado de rechazo. En caso de emitirse 3 certiﬁcados de rechazo, SELAE 
+podrá instar la resolución del contrato con arreglo a lo previsto en el apartado 48 
+del Cuadro Resumen. 
+ En el caso de no emitirse el certiﬁcado de aceptación o rechazo en el plazo de 
+treinta días naturales desde la comunicación de la ﬁnalización de la actuación, ésta 
+se entenderá aceptada. Esta aceptación tácita no será de aplicación a las 
+actualizaciones mayores, cuya aceptación requerirá en todo caso certiﬁcado 
+expreso de SELAE. 
+ Una vez emitido por SELAE el certiﬁcado de aceptación, el adjudicatario podrá 
+facturar los trabajos de desarrollos especíﬁcos y de carácter puntual solicitados. 
+ 
+Aceptación de la actualización periódica de la Solución 
+Sin perjuicio de lo anterior, la actualización de la Solución prevista en el apartado 4.6 será 
+objeto de aceptación especíﬁca, en función de su tipo, con arreglo a lo siguiente: 
+ Actualización menor: se aplicará el procedimiento general descrito en este 
+apartado. El plazo para la realización de las pruebas de aceptación se computará 
+desde que el adjudicatario comunique por escrito la ﬁnalización de la intervención 
+y entregue la documentación técnica y funcional actualizada y las notas de la nueva 
+versión. 
+ Actualización mayor: dado que implica la reinstalación de la Solución y la 
+migración de la información, su aceptación se realizará en dos fases sucesivas: una 
+validación previa al paso a producción y una aceptación deﬁnitiva tras un periodo 
+de estabilización en producción, conforme a lo indicado a continuación. 
+ 
+Fase 1. Validación previa y autorización del paso a producción 
+Finalizadas la instalación, la conﬁguración y la migración sobre la infraestructura de 
+destino, el adjudicatario entregará a SELAE el informe de migración y la documentación de 
+la instalación resultante. SELAE, con el apoyo del adjudicatario, realizará las pruebas 
+funcionales, de integración y de veriﬁcación de la migración, que se considerarán 
+superadas cuando se cumplan, como mínimo, los siguientes criterios: 
+ Correcto funcionamiento de todos los módulos indicados en el apartado 3.1 en la 
+versión e infraestructura de destino. 
+ Completitud de la migración, acreditada mediante la coincidencia de los recuentos 
+de registros, descripciones archivísticas, registros de autoridad y objetos digitales 
+entre el entorno de origen y el de destino. 
+ Integridad de los objetos digitales migrados, acreditada mediante la coincidencia 
+de sus sumas de veriﬁcación (checksums). 
+ Conservación de la información de preservación digital (planes, eventos y 
+metadatos de preservación) y de la trazabilidad de las operaciones anteriores. 
+
+--- página 16 ---
+Pliego. Prescripciones Técnicas
+  
+16 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Correcto funcionamiento de las integraciones existentes, en particular el portal de 
+difusión OPAC, el repositorio OAI-PMH y los servicios de autenticación. 
+ Mantenimiento de la conﬁguración, parametrizaciones, perﬁles y permisos de 
+usuario. 
+ Aplicación de las medidas de bastionado y seguridad exigidas por SELAE en el 
+marco del Esquema Nacional de Seguridad. 
+ Entrega de la documentación prevista en el apartado 4.6. 
+Superadas las pruebas, SELAE autorizará el paso a producción, que se realizará en la 
+ventana de intervención acordada. En ningún caso podrá realizarse el paso a producción 
+sin dicha autorización expresa. Si las pruebas no se superan, se aplicará el régimen de 
+subsanación y rechazo previsto con carácter general en este apartado, sin que se produzca 
+el paso a producción. 
+Fase 2. Estabilización y aceptación deﬁnitiva 
+Tras el paso a producción se iniciará un periodo de estabilización de treinta días naturales, 
+que sustituirá al plazo general de pruebas de aceptación. Durante dicho periodo, el 
+adjudicatario prestará acompañamiento técnico y atenderá con carácter prioritario las 
+incidencias derivadas de la actualización, que se resolverán dentro de los tiempos 
+establecidos en el apartado 4.4 y sin coste adicional para SELAE. 
+Finalizado el periodo de estabilización sin incidencias urgentes o altas derivadas de la 
+actualización pendientes de resolución, SELAE emitirá el certiﬁcado de aceptación de la 
+actualización mayor. Si durante el periodo se produjera alguna de estas incidencias, SELAE 
+podrá prolongar el periodo de estabilización hasta un máximo de treinta días naturales 
+adicionales a contar desde su resolución. 
+Vuelta atrás y conservación del entorno anterior 
+El entorno anterior se mantendrá operativo y sin modiﬁcaciones hasta la emisión del 
+certiﬁcado de aceptación de la actualización mayor, correspondiendo a SELAE decidir el 
+momento de su retirada. 
+Si durante el periodo de estabilización se detectaran defectos graves que comprometan la 
+continuidad del servicio o la integridad de la información y que no puedan resolverse dentro 
+de los tiempos establecidos en el apartado 4.4, SELAE podrá ordenar la ejecución del plan 
+de vuelta atrás. En tal caso, el adjudicatario restituirá el servicio sobre el entorno anterior, 
+garantizando la integridad de la información y la incorporación de las altas y 
+modiﬁcaciones realizadas desde el paso a producción conforme al procedimiento deﬁnido 
+en el plan de vuelta atrás, sin coste adicional para SELAE. Asimismo, SELAE emitirá el 
+correspondiente certiﬁcado de rechazo, con los efectos previstos con carácter general en 
+este apartado. 
+ 
+4.16. Otras obligaciones del adjudicatario 
+Adicionalmente a las obligaciones previstas en la Cláusula 29 de las Condiciones 
+Particulares, el adjudicatario deberá: 
+
+--- página 17 ---
+Pliego. Prescripciones Técnicas
+  
+17 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Centralizar y coordinar las actividades de interlocución con el fabricante del 
+Software, cuando el adjudicatario no sea el propio fabricante. 
+ Informar de la fecha de ﬁn de soporte por parte del fabricante del Software objeto 
+de mantenimiento. 
+ Informar de la aparición de nuevas versiones del Software y de la fecha de ﬁn de 
+soporte de las versiones anteriores. 
+ Cuando la solución de una Incidencia requiera la actualización a la versión que 
+recomiende y proporcione el fabricante, proponerla a SELAE y ejecutarla, previa 
+autorización de ésta, conforme a lo previsto en los apartados 4.6, 4.7 y 4.8. 
+ Identiﬁcar, mitigar e informar a SELAE de los riesgos que puedan poner en peligro 
+los servicios e informar de los defectos (bugs) conocidos por el fabricante. 
+ 
+5. CLÁUSULAS DE SEGURIDAD DE LA INFORMACIÓN 
+5.1. Aspectos generales 
+En lo que sigue se entenderá que CONTRATO se reﬁere al adjudicado como consecuencia 
+del presente procedimiento de licitación. 
+A los efectos de esta normativa, se entenderá por TRABAJADOR del ADJUDICATARIO 
+cualquier persona empleada por el ADJUDICATARIO, o por uno de sus subcontratistas, 
+designada por el ADJUDICATARIO para la ejecución de los trabajos objeto de este 
+CONTRATO. 
+El ADJUDICATARIO está obligado, con respecto al personal que asigne para la ejecución de 
+los trabajos, a informar de las obligaciones de estas cláusulas y la documentación que se 
+anexe, informar de sus responsabilidades personales en el cumplimiento de las normas y 
+a realizar las acciones necesarias para concienciar regularmente acerca de su papel y 
+responsabilidad para que la seguridad del sistema y de los servicios prestados alcance los 
+niveles exigidos. 
+El ADJUDICATARIO podrá prestar los servicios, total o parcialmente, desde sus propias 
+instalaciones mediante acceso remoto conforme a lo previsto en el apartado 5.4. En tal 
+caso, el trabajo se realizará en áreas con acceso controlado de manera que solamente 
+personal autorizado pueda acceder a las mismas. 
+El TRABAJADOR del ADJUDICATARIO que trabaje de manera habitual en las instalaciones 
+de SELAE podrá recibir una tarjeta de acceso individual para externos. Esa tarjeta debe 
+permanecer en todo momento en poder de dicho trabajador. Compartir o prestar la tarjeta 
+a otra persona, aunque sea del ADJUDICATARIO o de SELAE, está prohibido. El extravío de 
+dicha tarjeta debe comunicarse a SELAE tan pronto como se sepa del mismo, expresando 
+el máximo de detalles al respecto (fecha/hora estimada del extravío, lugar, circunstancias, 
+etc.). Esta tarjeta debe devolverse a SELAE al dejar de ser precisa por ﬁn del CONTRATO o 
+de las tareas del mismo que la requieran, ﬁn de la participación del TRABAJADOR del 
+ADJUDICATARIO en el CONTRATO, etc. 
+
+--- página 18 ---
+Pliego. Prescripciones Técnicas
+  
+18 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+En la medida en que el TRABAJADOR del ADJUDICATARIO haga uso de información, 
+equipamiento informático, redes de datos o locales de SELAE estará sujeto a la normativa 
+de seguridad de SELAE aquí prevista. En caso de que durante la ejecución del contrato sea 
+necesario actualizar la citada normativa, la misma será de obligado cumplimiento para el 
+ADJUDICATARIO. 
+5.2. Requisitos técnicos y de seguridad 
+En el ámbito de las prestaciones a su cargo, y en colaboración con SELAE como 
+responsable de la infraestructura sobre la que se ejecuta la Solución, el adjudicatario 
+garantizará durante toda la vigencia del contrato: 
+ La disponibilidad del sistema. 
+ La integridad de la información. 
+ La autenticidad de los documentos electrónicos. 
+ La conﬁdencialidad de los datos tratados. 
+ La trazabilidad de las operaciones realizadas. 
+ La deﬁnición, junto con SELAE, de la política de copias de seguridad de la 
+Solución y la veriﬁcación periódica de su restauración. 
+ La existencia de mecanismos de recuperación ante incidentes. 
+La Solución deberá continuar siendo compatible con los principios y requisitos 
+establecidos en el Esquema Nacional de Seguridad (Real Decreto 311/2022, de 3 de mayo), 
+en la categoría que SELAE determine para el sistema, y en el Esquema Nacional de 
+Interoperabilidad (Real Decreto 4/2010, de 8 de enero) y sus Normas Técnicas de 
+Interoperabilidad. 
+5.3. Identiﬁcación y autenticación 
+La tarjeta de acceso individual prevista en el apartado 5.1 podrá incorporar un certiﬁcado 
+digital para autenticación en el acceso a red, en cuyo caso le serán de aplicación las 
+condiciones de uso, custodia y devolución establecidas en dicho apartado. El 
+TRABAJADOR del ADJUDICATARIO habrá de custodiar la tarjeta a salvo del calor y otros 
+elementos y, en caso de robo o extravío, notiﬁcará el hecho tan pronto como lo conozca 
+avisando al teléfono 91 348 9777. 
+5.4. Control de acceso lógico 
+Cuando el servicio se preste desde locales proporcionados por el ADJUDICATARIO, éste 
+adoptará las medidas precisas para asegurar que sólo los TRABAJADORES del 
+ADJUDICATARIO designados tienen acceso a los activos de SELAE. 
+El acceso remoto a los sistemas de SELAE para la prestación de los servicios se realizará 
+exclusivamente a través de los mecanismos que SELAE habilite y con sujeción a las 
+siguientes condiciones: 
+ Uso de cuentas nominativas e individuales, con autenticación multifactor, sin que 
+esté permitido compartir credenciales. 
+ Asignación de los privilegios mínimos necesarios para cada actuación y por el 
+tiempo imprescindible. 
+
+--- página 19 ---
+Pliego. Prescripciones Técnicas
+  
+19 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+ Autorización previa de SELAE para cada intervención, salvo en la atención de 
+incidencias urgentes conforme al procedimiento que se acuerde. 
+ Registro de las sesiones y actuaciones realizadas, que podrán ser supervisadas por 
+SELAE. 
+5.5. Protección de la información 
+SELAE tiene un esquema de clasiﬁcación de la información en tres niveles: PÚBLICA, 
+DIFUSIÓN INTERNA y CONFIDENCIAL. El ADJUDICATARIO, en la realización de su trabajo, 
+podrá recibir información de DIFUSIÓN INTERNA o CONFIDENCIAL. A falta de 
+especiﬁcación sobre la naturaleza y clasiﬁcación recibida, el TRABAJADOR del 
+ADJUDICATARIO tratará toda información no expresamente etiquetada de otra manera 
+como CONFIDENCIAL. 
+Los TRABAJADORES del ADJUDICATARIO utilizarán la información no PÚBLICA 
+exclusivamente para los ﬁnes del contrato. 
+La información no PÚBLICA de SELAE solamente se podrá extraer de las instalaciones de 
+SELAE con autorización del Responsable de Seguridad de la Información de SELAE, que 
+ﬁjará las protecciones a utilizar. Se previene al adjudicatario de que esas protecciones en 
+casi todos los casos incluirán el cifrado de la información y la implantación de medidas de 
+seguridad básica (actualización, antivirus, cortafuegos, etc.). 
+Al terminar el contrato, el adjudicatario devolverá toda la documentación, programas, 
+datos y otros elementos entregados por SELAE, cualquiera que sea la causa de la 
+ﬁnalización, no pudiendo en ningún caso conservar copia de los mismos. Opcionalmente, 
+con autorización, podrá proceder a la destrucción segura de la información entregada en 
+vez de devolverla. 
+Esta obligación se extiende igualmente a los documentos y programas elaborados por los 
+TRABAJADORES del ADJUDICATARIO durante el contrato que constituyan entregables del 
+contrato, tanto las versiones deﬁnitivas como las de trabajo, así como otros documentos, 
+informaciones y programas de soporte, salvo las excepciones que expresamente se hayan 
+previsto en el contrato, pudiendo conservarse únicamente aquellas necesarias para la 
+gestión interna y del contrato. 
+El TRABAJADOR del ADJUDICATARIO almacenará la información en los almacenes que se 
+indiquen a ﬁn de que SELAE pueda asegurar la existencia de copias de seguridad 
+apropiadas. 
+Cuando por la naturaleza del trabajo se realice éste en equipamiento del ADJUDICATARIO, 
+éste implantará las medidas apropiadas para asegurar la disponibilidad, integridad y 
+conﬁdencialidad de la información. 
+El ADJUDICATARIO mantendrá en todo momento las medidas de carácter técnico y 
+organizativo necesarias para garantizar la disponibilidad, integridad y conﬁdencialidad de 
+la información, datos, ﬁcheros o programas que le sean entregados o facilitados por SELAE, 
+o a los que tenga acceso para la realización de los trabajos, proyectos, servicios y/o pedidos 
+que, en cada caso, le hubieran sido encargados por SELAE. 
+
+--- página 20 ---
+Pliego. Prescripciones Técnicas
+  
+20 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+5.6. Propiedad de la información y de los metadatos 
+Toda la información gestionada mediante la plataforma será propiedad exclusiva de SELAE. 
+Esta titularidad comprenderá, entre otros: 
+ Los documentos electrónicos. 
+ Los objetos digitales. 
+ Las descripciones archivísticas. 
+ Los metadatos. 
+ Los registros de autoridad. 
+ Los cuadros de clasiﬁcación. 
+ Los vocabularios controlados. 
+ Los índices y estructuras de información. 
+La prestación de los servicios contratados no otorgará al adjudicatario ningún derecho 
+sobre dichos elementos. 
+5.7. Conﬁdencialidad 
+El adjudicatario y el personal adscrito al contrato deberán mantener absoluta 
+conﬁdencialidad sobre toda la información a la que tengan acceso durante la ejecución de 
+los trabajos. 
+El ADJUDICATARIO guardará el debido secreto acerca de toda la información conﬁdencial, 
+destinándola exclusivamente a la ejecución y prestación de los servicios objeto de este 
+contrato, no pudiendo hacer uso de la misma para la consecución de cualesquiera otros 
+ﬁnes, directos y/o indirectos, propios y/o de terceros, lucrativos y/o de forma onerosa, total 
+y/o parcialmente, salvo que, de forma previa a la realización de cualesquiera otros usos de 
+la "información conﬁdencial" distintos a los previstos en el presente contrato, el 
+ADJUDICATARIO ponga esta circunstancia en conocimiento de SELAE quien, en su caso, 
+deberá autorizarlo expresamente y por escrito. 
+Esta obligación subsistirá incluso después de la ﬁnalización del contrato, durante el plazo 
+indicado en la cláusula 35.5 de las Condiciones Particulares. 
+5.8. Protección de datos personales 
+Cuando la prestación implique acceso a datos personales, el adjudicatario actuará 
+conforme a lo dispuesto en: 
+ Reglamento (UE) 2016/679 (RGPD). 
+ Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los 
+derechos digitales. 
+ Demás normativa aplicable. 
+El adjudicatario adoptará todas las medidas técnicas y organizativas necesarias para 
+garantizar la adecuada protección de los datos. 
+
+--- página 21 ---
+Pliego. Prescripciones Técnicas
+  
+21 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+A tal efecto, el adjudicatario tendrá la condición de encargado del tratamiento y suscribirá 
+con SELAE el correspondiente acuerdo de encargo del tratamiento conforme al artículo 28 
+del RGPD, en los términos previstos en las Condiciones Particulares. 
+5.9. Uso de recursos de SELAE 
+Se prohíbe el uso del equipamiento, las redes y otros recursos de SELAE con otros ﬁnes que 
+los del CONTRATO. 
+Si, por conveniencia de SELAE, se proporcionaran a los TRABAJADORES del 
+ADJUDICATARIO canales de comunicación externos para acceso a sistemas propios de 
+gestión del adjudicatario, se hará un uso prudente y limitado de dicha capacidad. 
+En todo caso, se prohíbe completamente el uso de los recursos de SELAE para actividades 
+ilícitas, ilegales o no autorizadas que infrinjan los derechos de SELAE o de terceros. 
+Una vez concluida la realización de los trabajos que en cada caso se le encomienden, el 
+ADJUDICATARIO procederá a devolver a SELAE todos los recursos que le fueron entregados 
+para el desarrollo de sus funciones y ejecución de sus obligaciones en buen estado y de 
+forma completa. 
+El TRABAJADOR del ADJUDICATARIO no utilizará sobre datos, equipamiento o redes de 
+SELAE herramientas para detección de vulnerabilidades u otros problemas de seguridad 
+salvo cuando la naturaleza del contrato lo contemple expresamente y con las limitaciones 
+que se le indiquen. Del mismo modo, no buscará activamente por otros medios dichas 
+deﬁciencias. 
+5.10. Medidas de seguridad 
+Se prohíbe la desactivación de los mecanismos de seguridad deﬁnidos. 
+Todo puesto de trabajo conectado a las redes de SELAE dispondrá de programa antivirus 
+activado y actualizado. En caso de tratarse de equipamiento proporcionado por SELAE, 
+ésta se encargará de adquirir e instalar dicho antivirus. En los demás casos, correrá por 
+cuenta del ADJUDICATARIO. 
+No se permite el uso de ningún dispositivo que de forma general permita el 
+almacenamiento o procesamiento de información, ni su conexión a las redes de SELAE, 
+excepto en los casos en que la propia deﬁnición del servicio incluya infraestructuras 
+provistas por el proveedor externo. 
+5.11. Tratamiento de incidentes de seguridad 
+Incidente de seguridad es una situación en la que se hayan dañado o puedan dañarse la 
+conﬁdencialidad, integridad o disponibilidad de los servicios o los datos como, por 
+ejemplo, hallar cuentas sin contraseñas, aplicaciones o áreas de información con 
+permisos de acceso excesivos, alteraciones impropias de la información, etc. 
+El adjudicatario informará a SELAE tan pronto como sea posible, pero en cualquier caso en 
+el plazo máximo de cinco días hábiles desde que haya sido conocedor de la circunstancia, 
+de todo incidente de seguridad que haya sufrido en su equipamiento o red con posible 
+
+--- página 22 ---
+Pliego. Prescripciones Técnicas
+  
+22 
+Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A. 
+C/ Poeta Joan Maragall, 53. 28020 Madrid. Teléfono 902 11 23 13. Fax 91 596 25 60 
+Inscrita en el Registro Mercantil de Madrid, al T. 28078, F. 202, S. 8ª, H. M-505970, NIF A-86171964 
+impacto en la información o activos de SELAE. Cuando el incidente constituya una 
+violación de la seguridad de los datos personales, la notiﬁcación se realizará sin dilación 
+indebida, de forma que SELAE pueda cumplir los plazos establecidos en el artículo 33 del 
+RGPD. 
+Los TRABAJADORES del ADJUDICATARIO, tanto en las instalaciones de SELAE como con 
+acceso remoto a sus sistemas, informarán a SELAE tan pronto como detecten un incidente 
+de seguridad en el equipamiento utilizado. 
+Los TRABAJADORES del ADJUDICATARIO colaborarán en el análisis y diagnóstico de los 
+incidentes de seguridad en que se vea involucrado el equipamiento que utilicen. 
+La notiﬁcación del incidente se realizará al Departamento de Seguridad de la Información 
+por el medio más rápido y seguro disponible. A este ﬁn, está disponible la dirección 
+incidentes.seginf@selae.es con clave PGP que se puede descargar de los servidores 
+habituales y tiene por identiﬁcador 0xF8D360CA. 
+El ADJUDICATARIO deberá notiﬁcar con carácter urgente al Departamento de Seguridad de 
+la Información la sospecha o detección de una debilidad en los sistemas, un error de 
+conﬁguración o una circunstancia similar en el desarrollo de las tareas del contrato y que 
+pudiera afectar a la seguridad de los sistemas de información de SELAE. 
+5.12. Registro y auditoría 
+A efectos de detección de intrusiones y protección de la conﬁdencialidad, integridad y 
+disponibilidad de la información y los servicios, SELAE monitoriza las redes, servidores y 
+otros elementos de la red. Esta monitorización recoge y almacena detalles de las 
+operaciones y comunicaciones. El acceso a esta información está restringido, pero se hace 
+uso de ella tanto en tiempo real como posteriormente para investigación o análisis 
+estadístico. El ADJUDICATARIO reconoce, en nombre propio y de sus TRABAJADORES, esta 
+circunstancia. 
+El ADJUDICATARIO prestador de servicios a SELAE desde servidores propios o contratados 
+a terceros mantendrá registros de actividad para la detección de actividades irregulares de 
+cualquier origen. El ADJUDICATARIO utilizará esos registros para la detección de 
+intrusiones a sus sistemas o accesos no autorizados, incluidos los de su propio personal. 
+5.13. Veriﬁcación 
+El ADJUDICATARIO acreditará a petición de SELAE el cumplimiento de la normativa de 
+seguridad exigida en este CONTRATO. Esta acreditación tendrá lugar mediante los medios 
+escogidos por SELAE, incluidos visitas, entrevistas, inspección de evidencias, etc. La 
+acreditación podrá realizarse también a partir del testimonio de un tercero (auditor, por 
+ejemplo). Es potestad de SELAE determinar si el alcance y detalle de dicho testimonio es 
+suﬁciente para sus ﬁnes. 
+A tal efecto, el ADJUDICATARIO deberá facilitar cuantos datos e informaciones resulten 
+necesarios para determinar de forma efectiva el cumplimiento de esta normativa. 

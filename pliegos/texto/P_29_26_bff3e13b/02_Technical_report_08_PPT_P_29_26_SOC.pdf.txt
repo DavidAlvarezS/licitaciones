@@ -1,0 +1,364 @@
+
+
+--- página 1 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DE UN CENTRO DE 
+OPERACIONES DE SEGURIDAD (SOC) PARA LA SOCIEDAD CANARIA DE FOMENTO 
+ECONÓMICO S.A. 
+1. OBJETO DEL CONTRATO 
+El objeto del contrato es la prestación de un servicio gestionado de Centro de Operaciones de 
+Seguridad (SOC, Security Operations Center) para monitorizar, detectar, analizar y notificar 
+alertas tempranas ante eventos de seguridad informática y amenazas cibernéticas que 
+afecten a la Sociedad Canaria de Fomento Económico S.A. (Proexca). 
+2. ALCANCE 
+2.1 Servicios incluidos en el precio 
+El servicio será prestado por un MSSP (Managed Security Service Provider) mediante un SOC 
+o vSOC (SOC virtual, remoto o basado en la nube) e incluirá: 
+● Definición de casos de uso en base a las necesidades de Proexca: casos 
+estándar, y ajuste o modificación de los mismos. 
+● Enriquecimiento de la información (MITRE ATT&CK, CVE, Threat Intelligence, 
+etc.). 
+● Definición de reglas de correlación y de dashboards. 
+● Monitorización, operación y gestión 24x7x365 (SOC niveles 1 y 2). 
+● Registro de incidentes accesible por Proexca mediante gestión de tickets. 
+● Informes periódicos y notificaciones por correo electrónico y, para incidentes 
+de criticidad Alta y Crítica, por vía telefónica. 
+2.2 Precio 
+El precio de la cuota mensual incluirá todos los gastos necesarios para los servicios del 
+apartado 2.1: licencias, recursos, comunicaciones, almacenamiento y arquitectura. El 
+incumplimiento de cualquier prescripción técnica obligatoria de este pliego supondrá la 
+exclusión de la oferta. 
+2.3 Entorno a monitorizar 
+Elemento Cantidad 
+Firewalls perimetrales Fortinet 4 
+Endpoints con WatchGuard Endpoint Security 
+360 
+125 
+Controladores de dominio / Active Directory 4 
+
+--- página 2 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+ 
+Cualquier fuente no listada se incorporará únicamente por acuerdo entre las partes y sin coste 
+adicional mientras no se supere el volumen de ingesta del apartado 4.2. 
+3. REQUISITOS DE LA EMPRESA 
+3.1 Solvencia y referencias 
+La solvencia económica y técnica será la establecida en el pliego administrativo de la licitación. 
+Adicionalmente, la empresa aportará al menos 3 referencias de servicios de SOC gestionado 
+con alcance equivalente, prestados en los últimos 5 años a organizaciones con más de 50 
+usuarios. 
+3.2 Certificaciones y acreditaciones 
+El licitador acreditará, a la fecha de fin del plazo de presentación de ofertas: 
+• Certificado de conformidad con el ENS en categoría MEDIA. 
+• Pertenecía a la Red Nacional de SOC con nivel Gold. 
+• Certificación como SOC avanzado y alineación con la guía CCN-STIC-896 (o proceso de 
+certificación en curso). 
+• Inscripción en la lista de miembros del Foro CSIRT.es. 
+• Capacidad técnica sobre Fortinet y WatchGuard: partner WatchGuard Gold y Fortinet 
+Advanced o superior, o al menos técnicos con certificación vigente del fabricante en 
+cada tecnología. 
+4. REQUISITOS TÉCNICOS DEL SERVICIO 
+4.1 Capacidades generales 
+El servicio deberá detectar las amenazas que puedan afectar a la seguridad de Proexca. 
+4.2 Servicios básicos 
+• Recolección y normalización de logs. 
+• Archivado de logs: conservación protegida y accesible durante al menos 1 año, con 
+un mínimo de 2 meses en caliente. 
+• Detección y alerta de anomalías, y notificación de alertas con contexto y eventos 
+asociados. 
+• Correlación de eventos. 
+• Informes automatizados y personalizables. 
+• Asignación de riesgo y nivel de riesgo a los eventos. 
+• Acceso de Proexca a la plataforma para la búsqueda de logs. 
+
+--- página 3 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+• Ingesta de 100 EPS de media sostenida, con tolerancia sin coste a picos de hasta 200 
+EPS.  
+ 
+4.3 Integración 
+El adjudicatario integrará los sistemas de seguridad, servidores, aplicaciones y demás 
+elementos acordados con Proexca, y configurará los elementos del apartado 2.3 para que 
+envíen sus logs al SIEM del SOC. Cualquier cambio de configuración en los sistemas de Proexca 
+requerirá su autorización previa. 
+La integración con el Directorio Activo de Microsoft permitirá detectar, como mínimo: 
+• Pass-the-Hash. 
+• Escalada de privilegios. 
+• Fuerza bruta. 
+• Golden Ticket y Kerberoasting. 
+• Creación y modificación masiva de usuarios. 
+• Asignaciones de privilegios elevados (Administradores del dominio, administradores 
+locales, administradores DNS, etc.). 
+• Modificación o borrado de logs. 
+• Eventos críticos de AD (inicios de sesión, cambios de políticas, creación y borrado de 
+cuentas, escalado de privilegios, etc.), con detección de comportamientos anómalos 
+y patrones sospechosos. 
+• Otras técnicas de ataque de uso activo. 
+ 
+4.4 Detección y alerta temprana 
+• Los eventos se procesarán combinando la capacidad analítica del SIEM y el cruce con 
+proveedores de inteligencia de amenazas. 
+• Se notificarán las alertas al SOC y al personal de Proexca que se designe. 
+• Los casos de uso se ajustarán para reducir falsos positivos. 
+ 
+4.5 Plataforma 
+El adjudicatario ofrecerá a Proexca: 
+• Dashboard web con logs, detecciones, alertas, vulnerabilidades, etc. 
+• Herramienta de tickets con acceso al seguimiento de la actuación de los técnicos. 
+• Acceso a los logs de uso de la propia plataforma (accesos, modificaciones, etc.). 
+• Consola web con búsqueda sencilla e intuitiva sobre los logs de Proexca. 
+• Acceso completo en modo lectura a las soluciones implantadas. 
+
+--- página 4 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+• Formación de al menos una jornada para dos técnicos de Proexca. 
+• Soporte técnico en la configuración y gestión de la plataforma. 
+• Si Proexca lo solicita, informe analizado por el técnico asignado con alertas recibidas, 
+estado de los elementos, incidencias y acciones, tickets (estado y tiempos) y 
+recomendaciones de mejora. 
+4.6 Informes y reuniones 
+La información mensual estará disponible para el responsable técnico de Proexca antes del 
+día 10 de cada mes, en informes o a través de una consola que permita generarlos. Incluirá 
+como mínimo: 
+• Resumen ejecutivo: situación de seguridad del mes, principales amenazas y nivel de 
+riesgo, tendencias frente a meses anteriores, recomendaciones estratégicas y 
+tácticas, y volumetría de la ingesta. 
+• Resumen de incidentes: total por criticidad (alta, media, baja); descripción de los 
+principales (fecha y hora, tipo de amenaza, activos afectados, respuesta y 
+contención); MTTD y MTTR; estado (cerrados, en análisis, escalados). 
+• Actividad anómala: eventos fuera del comportamiento normal (usuarios 
+privilegiados, modificaciones de GPO, intentos de acceso) y alertas de autenticación, 
+cuentas y políticas de dominio. 
+• Eventos y alertas: estadísticas del SIEM, alertas y su correlación, IOC detectados, uso 
+de reglas por firma y por comportamiento. 
+• Mejora continua: cambios en casos de uso, actualizaciones, nuevas fuentes, ajustes 
+de normalización y cambios sugeridos de configuración, cobertura o infraestructura. 
+Proexca podrá solicitar las reuniones que considere necesarias con el equipo asignado y con 
+el responsable del servicio. 
+5. NIVELES DE SERVICIO (SLA) 
+5.1 Definiciones 
+• Inicio del cómputo: momento en que el SOC genera o detecta la alerta 
+correspondiente. 
+• Clasificación: la propone el SOC según la tabla siguiente y la confirma Proexca. Ante 
+desacuerdo, prevalece la criticidad más alta hasta su análisis. 
+• Notificación: comunicación efectiva a Proexca; para Alta y Crítica será por teléfono y 
+correo electrónico. 
+• Contención y recomendaciones: acciones de contención que el SOC pueda ejecutar 
+o recomendar de forma documentada. La remediación definitiva sobre los sistemas 
+de Proexca depende de Proexca, salvo que se contraten horas de intervención. 
+• No se computan los tiempos no imputables al adjudicatario. 
+
+--- página 5 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+ 
+5.2 Tabla de SLA 
+Tipo Categoría Detalle Valor 
+Incidentes Baja Detecciones potencialmente 
+inapropiadas sin riesgo 
+inminente 
+Incluidas en el informe mensual / 
+portal de autoservicio 
+Incidentes Media Riesgo para los sistemas sin 
+afectación inmediata 
+Notificación ≤ 8 h laborables; 
+contención y recomendaciones ≤ 
+24 h laborables 
+Incidentes Alta Riesgo inmediato o indicio de 
+compromiso 
+Notificación ≤ 4 h naturales; 
+contención y recomendaciones ≤ 
+8 h naturales 
+Incidentes Crítica Incidente confirmado que 
+afecta a los sistemas 
+Notificación ≤ 2 h naturales; 
+contención y recomendaciones ≤ 
+4 h naturales 
+Disponibilid
+ad 
+Plataforma Disponibilidad mensual de la 
+plataforma 
+≥ 99,9 % 
+Disponibilid
+ad 
+Monitorizaci
+ón 
+Monitorización del SOC 24x7x365 
+Cambios Configuració
+n 
+Cambios en el servicio de 
+detección de alertas 
+≤ 24 h naturales 
+5.3 Penalizaciones 
+Las penalizaciones son proporcionales a la gravedad y se descontarán de la factura mensual 
+siguiente: 
+Incumplimiento Penalidad 
+Plazo de notificación o contención de incidente 
+Crítico 
+5 % de la cuota mensual por cada 
+incumplimiento 
+Plazo de notificación o contención de incidente Alto 3 % de la cuota mensual por cada 
+incumplimiento 
+Plazo de notificación o contención de incidente 
+Medio, o de cambio de configuración 
+1 % de la cuota mensual por cada 
+incumplimiento 
+
+--- página 6 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+Incumplimiento Penalidad 
+Disponibilidad mensual de la plataforma < 99,9 % y ≥ 
+99,5 % 
+2 % de la cuota mensual 
+Disponibilidad mensual < 99,5 % y ≥ 99 % 5 % de la cuota mensual 
+Disponibilidad mensual < 99 % 10 % de la cuota mensual 
+El total acumulado de penalidades no superará el 10 % del precio del contrato. La reiteración 
+de incumplimientos graves podrá ser causa de resolución, conforme al pliego administrativo. 
+6. DISPONIBILIDAD DEL SERVICIO 
+El servicio se prestará 24x7x365. El adjudicatario deberá disponer de, al menos, dos Centros 
+de Operaciones de Seguridad (SOC) ubicados en emplazamientos geográficamente 
+diferenciados, operando bajo una arquitectura activo-activo, que garantice la continuidad 
+operativa del servicio y la capacidad de respuesta ante incidentes, incluso en caso de 
+indisponibilidad total o parcial de uno de los centros. Los trabajos de mantenimiento que 
+impliquen corte de servicio se acordarán con Proexca en una ventana predefinida y no 
+computarán como indisponibilidad. 
+7. PLANIFICACIÓN, DESPLIEGUE Y ACEPTACIÓN 
+7.1 Plazos 
+Formalizado el contrato, el adjudicatario entregará el Plan de Proyecto en un máximo de 15 
+días naturales. 
+La solución estará implantada en un máximo de 1 mes desde la aprobación del Plan de 
+Proyecto, para todo Proexca. Después se ajustarán de forma consensuada los procedimientos 
+de detección y actuación. 
+El plazo de ejecución es de 2 años prorrogable por 1 año adicional (máximo 3 años), contados 
+desde el acta de aceptación del servicio. La facturación mensual comenzará en esa fecha. 
+7.2 Aceptación 
+La aceptación requerirá superar una batería de pruebas de detección acordada en la reunión 
+de arranque, que cubra como mínimo los casos de uso de Active Directory del apartado 4.3 y 
+la recepción de logs de todas las fuentes del apartado 2.3. Los resultados se documentarán 
+en un acta firmada por ambas partes. 
+7.3 Gobierno y seguimiento 
+● Cada parte designará un interlocutor técnico. Proexca facilitará la información 
+necesaria para el despliegue. 
+
+--- página 7 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+● Se identificará a todas las personas que participarán en el servicio, con sus 
+certificaciones y experiencia, al inicio y durante el contrato.  
+● Reuniones de seguimiento semanales durante la implantación y periódicas después. 
+Se levantará borrador de acta por el responsable de proyecto del adjudicatario, para 
+conformidad de Proexca, con decisiones y acciones pendientes. 
+● Entregables mínimos, a definir en la reunión de arranque: plan de proyecto, hoja de 
+viabilidad y riesgos, cronograma y seguimiento de acciones, desviaciones, causas y 
+medidas correctoras. 
+● El adjudicatario facilitará a Proexca la información y documentación que solicite y 
+comunicará los problemas que puedan plantearse sobre tecnologías, métodos y 
+herramientas. 
+8. EQUIPO DE TRABAJO 
+El servicio será prestado por personal formado y acreditado. El equipo mínimo, único para 
+todo el pliego, será: 
+Rol 
+Jefe de proyecto 
+Consultor de despliegue e integración 
+Service Manager / Coordinador del servicio 
+Analista SOC N1 (detección) y N2 (análisis 
+inicial) 
+Justificación 
+La exigencia de un equipo mínimo de trabajo se justifica por la naturaleza especializada del 
+servicio objeto del contrato y por la necesidad de garantizar la correcta implantación y 
+operación del Centro de Operaciones de Seguridad (SOC) y del Sistema de Alerta Temprana. 
+Los perfiles profesionales establecidos permiten cubrir las funciones esenciales de dirección 
+del proyecto, despliegue e integración tecnológica, coordinación operativa, monitorización, 
+detección y análisis de amenazas e incidentes de ciberseguridad. 
+La definición de un equipo mínimo único y transversal para la totalidad del contrato tiene 
+como finalidad evitar duplicidades de recursos, optimizar la coordinación entre las distintas 
+actividades, garantizar la coherencia técnica y asegurar la continuidad del servicio. 
+
+--- página 8 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+9. SEGURIDAD, PROTECCIÓN DE DATOS Y CONFIDENCIALIDAD 
+● El adjudicatario garantizará la confidencialidad, integridad, disponibilidad, 
+autenticidad y trazabilidad de la información y cumplirá las medidas del ENS aplicables 
+a la categoría del sistema. 
+● Los logs pueden contener datos personales. El adjudicatario actuará como encargado 
+del tratamiento conforme al art. 28 RGPD, con contrato específico, y tratará y 
+almacenará los datos exclusivamente en el Espacio Económico Europeo. 
+● Queda prohibida la subcontratación de partes esenciales del servicio sin autorización 
+escrita de Proexca. Todo subcontratista cumplirá los mismos requisitos de seguridad. 
+● El adjudicatario guardará el deber de secreto sobre toda la información de Proexca 
+durante el contrato y 3 años después. 
+10. REVERSIBILIDAD Y FIN DEL CONTRATO 
+Durante los 3 meses previos a la finalización, y en un plazo máximo de 30 días desde ella, el 
+adjudicatario: 
+● Entregará los logs custodiados en formato abierto y estructurado, y la documentación 
+de casos de uso, reglas y procedimientos. 
+● Colaborará en el traspaso al nuevo proveedor. 
+● Borrará de forma segura los datos de Proexca y emitirá un certificado de destrucción. 
+11. TRANSFERENCIA TECNOLÓGICA Y GESTIÓN DEL SERVICIO 
+El adjudicatario facilitará en todo momento la información y documentación que Proexca 
+solicite para conocer las circunstancias de los trabajos, los problemas y las tecnologías, 
+métodos y herramientas utilizados. La relación con la figura coordinadora del adjudicatario 
+será centralizada y única, a través del responsable del contrato de Proexca o su interlocutor 
+designado. Los cambios de responsables se acordarán entre ambas partes. 
+12. RESPONSABLE DEL CONTRATO 
+● El responsable del contrato será el Departamento de Tecnología de Información de 
+Proexca 
+● Velará por la correcta ejecución en tiempo y forma, informará y certificará la ejecución 
+de la prestación y conformará las facturas. 
+● Si constata un incumplimiento, lo comunicará a la Unidad de Contratación de Proexca 
+para las actas e incidencias y, en su caso, propondrá las penalidades aplicables. 
+● Propondrá al órgano de contratación las prórrogas y modificaciones, comprobará al 
+finalizar el plazo el cumplimiento de los servicios, certificará la ejecución y liquidará el 
+contrato, IGIC incluido. 
+
+--- página 9 ---
+https://run.gob.es/hsb0d8bw6qINFORME DE FIRMA, no sustituye al documento original| C.S.V. : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0 | Puede verificar la integridad de este documento en la siguiente dirección:
+CSV : GEN-50a0-a35b-2706-5f20-a810-96f9-1294-69a0
+DIRECCIÓN DE VALIDACIÓN : https://run.gob.es/hsb0d8bw6q
+FIRMANTE(1) : PABLO MARTIN CARBAJAL GONZALEZ | FECHA : 16/12/2026 21:53 | Sin acción específica
+ 
+ 
+ 
+ 
+ 
+Pablo Martín Carbajal 
+Consejero Delegado 
+Proexca 

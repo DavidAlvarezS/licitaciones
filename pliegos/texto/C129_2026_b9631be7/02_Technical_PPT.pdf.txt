@@ -1,0 +1,1328 @@
+
+
+--- página 1 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+ 
+ 
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, Atención al 
+Ciudadano, Movilidad y Festejos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PLIEGO DE PRESCRIPCIONES TECNICAS QUE HAN DE REGIR LA 
+CONTRATACION POR PROCEDIMIENTO ABIERTO SIMPLIFICADO 
+ABREVIADO DEL CONTRATO MIXTO DE SUMINISTRO Y SERVICIO 
+INTEGRAL DE GESTIÓN DE TURNOS EN MODALIDAD SaaS PARA EL 
+AYUNTAMIENTO DE MAJADAHONDA  
+ 
+ 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 1 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 2 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 2 
+ 
+Contenido 
+1 Antecedentes ................................................................................................................. 3 
+2 Objeto ............................................................................................................................ 3 
+3 Ámbito ........................................................................................................................... 3 
+3.1 Ámbito Tecnológico ............................................................................................................3 
+3.2 Horario de Servicio .............................................................................................................4 
+4 Alcance .......................................................................................................................... 4 
+4.1 Sistema de Gestión de Turnos .............................................................................................5 
+4.2 Dispensador de turnos de pie con pantalla táctil, impresora de tickets y lector QR ............. 10 
+4.3 Pantalla informativa de 43" .............................................................................................. 11 
+4.4 Instalación, configuración y formación del sistema completo ............................................. 13 
+4.5 Soporte y mantenimiento ................................................................................................. 14 
+5 Modelo de Relación y Dimensionamiento del Servicio ................................................... 15 
+5.1 Modelo de relación del Servicio ........................................................................................ 16 
+6 Capacitaciones técnicas ................................................................................................ 17 
+6.1 CPV .................................................................................................................................. 17 
+6.2 Requisitos de Certificación del personal técnico ................................................................ 17 
+6.3 Requisitos de Certificación de la empresa .......................................................................... 17 
+7 Acuerdos de Nivel de Servicio (ANS) .............................................................................. 17 
+7.1 Definiciones ..................................................................................................................... 17 
+7.2 Niveles de Servicio y Periodicidad de medición .................................................................. 18 
+8 Régimen de penalidades .............................................................................................. 19 
+9 Forma de pago y tramitación de facturas ..................................................................... 20 
+Suministro Pantalla y Dispensadores ........................................................................................... 22 
+Mantenimiento trimestral .......................................................................................................... 22 
+ 
+ 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 2 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 3 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 3 
+ 
+1 Antecedentes 
+El Ayuntamiento de Majadahonda dispone actualmente de un sistema obsoleto y carente 
+de mantenimiento ni posibilidad de ampliación en un servicio que impacta directamente con el 
+ciudadano en su primer contacto con el Ayuntamiento, que es la gestión de turnos de los servicios 
+presenciales que el Ayuntamiento proporciona de una manera directa, como son Registro y Gestión 
+Tributaria. 
+Fruto de las necesidades solicitadas por los departamentos usuarios de este sistema, han 
+aparecido, además, otras necesidades que ayudarían a la gestión y que también contribuirían a 
+mejorar la percepción que los vecinos de Majadahonda que acuden presencialmente al 
+Ayuntamiento, además de facilitar la propia gestión, es el caso de Padrón de Habitantes, que en 
+la actualidad no cuenta con acceso a este tipo de sistema, y recaudación incluido en Gestión 
+tributaria, que en la actualidad no tiene una gestión diferenciada. 
+2 Objeto 
+El objeto del presente Pliego de Prescripciones Técnicas es la definición de los elementos 
+mínimos para la contratación del servicio integral de todo el sistema de Gestión de Turnos en 
+modalidad SaaS, que incluya todos los elementos hardware, software, soporte, mantenimiento, 
+formación y servicios profesionales necesarios para su correcto funcionamiento, y el suministro de 
+una pantalla de visualización de estado, adicional a los dos que ya tiene el Ayuntamiento, así como 
+dos dispensadores de tickets. 
+Por lo tanto, y de manera resumida el alcance será: 
+ Implantación, configuración y puesta en marcha de un Sistema de Gestión de Turnos en 
+la planta baja de la Casa Consistorial, en modalidad SaaS. 
+ Sistema de Cita previa integrado, para los servicios presenciales. 
+ Suministro de una pantalla de 43” para la visualización y configuración de las 2 
+existentes en el Ayuntamiento. 
+ Suministro y mantenimiento de dos dispensadores de emisión de tickes, durante la 
+duración del contrato. 
+ Formación. 
+ Prestación del servicio de soporte, asistencia y mantenimiento técnico integral del 
+sistema. 
+3 Ámbito 
+3.1 Ámbito Tecnológico 
+En la actualidad existen dos Principales filas: 
+ Registro 
+ Gestión Tributaria  
+ También se utiliza el portal web del Ayuntamiento de Majadahonda (desarrollado en un 
+entorno Liferay), que utiliza un sistema de cita previa para Gestión Tributaria, Cita Previa 
+Ventanilla Única y Cita Previa Cl@ave. (https://www.majadahonda.org/cita-previa) 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 3 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 4 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 4 
+ 
+El estado futuro será el siguiente: 
+ Servicio de Atención Ciudadana. 
+ Servicio de Gestión Tributaria. 
+ Servicio de Recaudación 
+ Servicio de Padrón de Habitantes 
+Se estima que podría haber al menos unas 20 subfilas distintas. 
+Se solicita que el sistema tenga capacidad para al menos 35 agentes  
+Se cuenta con 2 monitores de 43”. 
+Se solicita el suministro de un monitor adicional de 43” con su soporte de pie o pared 
+correspondiente. 
+También se deberán incluir 2 puestos dispensadores de tickets incluyendo el mantenimiento 
+de todos los elementos. 
+Se deberá incluir la implantación, configuración, formación y mantenimiento en formato SaaS 
+del sistema de Gestión de turnos, monitorización y acceso de estadísticas e integración de la 
+gestión de cita previa para los servicios presenciales y un enlace a este sistema de cita previa en 
+el portal web del Ayuntamiento. 
+3.2 Horario de Servicio 
+El servicio se deberá prestar teniendo en cuenta dos modalidades principales: 
+ Servicios de Monitorización y mantenimiento correctivo del sistema en horario 7x24x365 
+ Servicios de Soporte Remoto: en horario 9x5 de 9:00 a 18:00 
+4 Alcance 
+Existen dos fases principales del servicio solicitado.  
+ Hay una primera fase en la que se debe realizar el suministro e implementación y 
+configuración de los sistemas descritos a continuación, y que no deberá superar a un mes 
+y medio desde la fecha de formalización. 
+ Incluido en esa primera fase deberán prestarse también los servicios de formación en el 
+sistema. 
+ Posteriormente el sistema deberá ser mantenido proporcionando el servicio requerido 
+conforme a los Acuerdos de Nivel de Servicio descritos más adelante. 
+El sistema deberá incluir la implementación y configuración de: 
+1. Sistema de Gestión de Turnos, que permitirá controlar los accesos de los ciudadanos 
+a los puestos de atención disponibles, donde se prestan los distintos servicios. 
+Gestionará todos los elementos hardware y software que componen el sistema de 
+gestión de turnos y que incluya: 
+a. Sistema de monitorización y control de esperas, en tiempo real, que permita ver 
+en un momento determinado el estado de las diferentes colas, y permitirá reorganizar 
+la carga de trabajo de los diferentes puestos. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 4 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 5 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 5 
+ 
+b. Módulo de visualización de estadísticas de uso del sistema, que ofrecerá información 
+de los servicios prestados a los ciudadanos. 
+c. Sistema Gestor de Contenidos, que ofrecerá información en las pantallas ubicadas 
+en la zona de espera sobre los números llamados y que están siendo atendidos en 
+los diferentes puestos de atención. 
+d. Módulo integrado de Cita Previa, para incluir e intercalar en los tramos 
+seleccionados dentro del Sistema de Gestión de turnos. 
+2. Dos (2) puestos dispensadores de tickets, suministro y mantenimiento. 
+3. Una (1) pantalla de 43”, suministro de la misma. 
+4.1 Sistema de Gestión de Turnos  
+El Sistema de Gestión de Turnos gestionará la asignación de turnos para los siguientes servicios 
+municipales ubicados en la planta baja de la Casa Consistorial. 
+ Servicio de Atención Ciudadana. 
+ Servicio de Gestión Tributaria. 
+ Servicio de Gestión de Recaudación. 
+ Servicio de Padrón de Habitantes. 
+No obstante, el Ayuntamiento podrá ampliar los servicios sobre los que implantar el Sistema 
+de Gestión de Turnos. Para ello, el sistema deberá ser totalmente configurable, permitiendo añadir 
+tantos servicios/trámites a los que aplicar el sistema como se necesite, mediante la creación de 
+diferentes colas virtuales. 
+4.1.1 Requisitos funcionales 
+La dispensación de turnos se realizará a través de dos dispositivos dispensadores de tickets 
+resguardo que se ubicarán en las dos entradas del edificio administrativo. Estos dispositivos serán 
+sencillos y usables, permitiendo a los ciudadanos obtener en papel un ticket-resguardo de turno 
+en función del trámite que quiera realizar.  
+Los dispensadores de tickets deberán permitir la impresión de tickets tanto de los servicios para 
+los que se haya solicitado cita previa, como de aquellos servicios que no requieran cita. 
+Existen ya dos pantallas que estarán vinculadas a los servicios de Atención Ciudadana y 
+Gestión Tributaria y que estarán vinculados a uno de los dispensadores a proporcionar, en una 
+de las entradas. 
+Habrá que suministrar otra pantalla que estará vinculada al Servicio de Padrón de Habitantes y 
+la otra dispensadora, en la otra entrada. 
+Estas pantallas podrán emitir una señal acústica perceptible en el área de espera para avisar al 
+ciudadano del turno llamado por cada cola y el puesto de atención asignado. 
+Por otro lado, a través de dichas pantallas se podrán difundir contenidos relacionados con la 
+actividad municipal que el Ayuntamiento estime conveniente, como por ejemplo videos 
+institucionales o informativos sencillos, presentaciones e imágenes. Para ello, el sistema deberá 
+permitir la gestión de los contenidos a través de dicha pantalla. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 5 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 6 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 6 
+ 
+Desde los puestos de atención al ciudadano los agentes podrán tener acceso al Sistema de 
+Gestión de Turnos para controlar los turnos y gestionar el estado de los mismos (ocupado, libre, 
+no disponible, etc.). 
+El sistema incluirá entre sus funcionalidades la creación de diferentes colas virtuales, la 
+gestión de las mismas de forma personalizada (p.ej. distribuyendo trabajo entre puestos libres), así 
+como el establecimiento de criterios de prioridad definidos por el Ayuntamiento. 
+El Sistema de Gestión de Turnos deberá permitir la asignación de puestos de atención bajo 
+demanda in-situ, y deberá integrar las citas que se vayan generando de los servicios de los que 
+exista Cita Virtual a través de la página Web del Ayuntamiento, por tanto, el dispensador, deberá 
+posibilitar la identificación del ciudadano que ya tenga una reserva de cita previa. 
+Los servicios municipales de atención presencial al ciudadano tienen un horario de atención 
+determinado. Por ello, el sistema emitirá los tickets resguardo de turnos en los horarios 
+configurados, que recogerán de forma anticipada los diferentes periodos del año (días laborables, 
+fines de semana, vacaciones, etc.).  
+El sistema también contemplará de forma simultánea la posibilidad de diferentes horarios en 
+función de las colas virtuales. 
+También es objeto del presente pliego la implantación también de un Sistema de Cita Previa, el 
+Sistema de Gestión de Turnos deberá estar integrado con dicho sistema. Así mismo, el Sistema 
+de Gestión de Turnos debería en este caso posibilitar la identificación del ciudadano que ya tenga 
+una reserva de cita previa. 
+Por último, el Sistema de Gestión de Turnos permitirá la generación de estadísticas de uso y la 
+exportación de los resultados (en cuanto a personas atendidas: número total, por cola virtual, por 
+puesto), tiempos de espera (máximo, mínimo, medio), disponibilidad de puestos, etc. 
+El sistema incluirá todo el software necesario para cubrir las funcionalidades descritas teniendo 
+en cuenta que en el Servicio de Atención Ciudadana existen unos 35 puestos de atención al 
+público.  
+Si bien, este es el número inicial de puestos, el sistema deberá ser flexible para poder crecer a 
+futuro, permitiendo aumentar el número de oficinas, departamentos, servicios y usuarios. 
+También se deberán aportar todas las licencias software tanto específicas como de base que 
+sean necesarias para su correcto funcionamiento. 
+Todo el material será entregado en las dependencias que se designen en su momento de 
+acuerdo con las instrucciones del Departamento de Nuevas Tecnologías. Todos los gastos 
+derivados del transporte correrán a cargo del adjudicatario. 
+4.1.2 Arquitectura de la solución 
+El Sistema de Gestión de Turnos y su integración con la actual Cita Previa, así como el módulo 
+administrador y de estadísticas deberá ser una solución SaaS (Software as a Service), alojado en 
+las instalaciones y servidores del adjudicatario. 
+El adjudicatario se encargará de la instalación, configuración, gestión, soporte y mantenimiento 
+y alojamiento de la solución en su infraestructura. 
+El Ayuntamiento no deberá encargarse de ningún tipo de soporte o mantenimiento de la 
+solución. 
+4.1.3 Requisitos de seguridad 
+La solución deberá cumplir: 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 6 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 7 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 7 
+ 
+ Reglamento (UE) 2016/679. 
+ Ley Orgánica 3/2018. 
+ Ley 39/2015. 
+ Ley 40/2015. 
+ Esquema Nacional de Seguridad. 
+4.1.4 Administración monitorización y control 
+El sistema a implantar deberá disponer de un módulo o función de administración que permita 
+a los responsables de los servicios gestionar tanto el Sistema de Gestión de Turnos como la Cita 
+Previa. 
+Deberá disponer de las siguientes funcionalidades: 
+ Presentará información sobre el estado en tiempo real de los servicios, los puestos y la cola 
+de ciudadanos a la espera de ser atendidos de todas las oficinas de la entidad, y permite 
+modificar en tiempo real los parámetros de funcionamiento para garantizar el correcto 
+funcionamiento y la fluidez en la atención de los ciudadanos a la espera, disponiendo de 
+avisos y alarmas. 
+ La gestión del sistema se realizará a través de un sistema web, desde el que se podrán 
+gestionar los servicios, dispositivos del sistema y obtener información del estado de cada 
+uno de los servicios, y ver todos los movimientos de los usuarios y obtener estadísticas. 
+ Se permitirá el acceso al sistema de manera restringida mediante usuario y contraseña y a 
+través de la configuración y gestión de usuarios y perfiles, entre ellos:  
+o usuario administrador,  
+o administrador por departamento,  
+o usuarios de monitorización del sistema,  
+o usuarios básicos…etc. 
+ Definición y configuración de departamentos y servicios prestados y su parametrización 
+(activación o desactivación de servicios, puestos que atienden un servicio…etc.). 
+ Configuración del expendedor de ticket, textos en su pantalla…. 
+ Gestión de altas, bajas y modificaciones de servicios, gestión de los tickets (texto, logotipo, 
+tiempo de espera estimado, N.º de personas que le preceden, fecha y hora, N.º inicial, N.º 
+de tickets máximos diarios…), se podrá imprimir código de barras y código QR. 
+ El gestor podrá configurar las colas bien sean normales o con cita previa, permitirá la 
+importación de un fichero o a través de la llamada a webservices para la integración de las 
+citas previas. 
+ Se podrá realizar el bloqueo de citas y franjas horarias. 
+ Altas, bajas y modificaciones de puestos de atención. 
+ Altas, bajas y modificaciones de usuarios. 
+ Altas, bajas y modificaciones de tareas a realizar por los usuarios del sistema. 
+ Enviar mensajes pregrabados a las pantallas de visualización. 
+ Fijar alarmas del sistema 
+ Fijar el horario de funcionamiento de los servicios (apagado del servidor del sistema, 
+asignación de prioridades de los servicios, puestos, indicación de festivos…) 
+ Monitorizar en tiempo real el estado de los puestos y servicios del sistema. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 7 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 8 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 8 
+ 
+ En general, parametrización sin desarrollos. 
+4.1.5 Módulo de visualización de estadísticas 
+Este sistema permitirá el seguimiento estadístico de las transacciones que se hayan producido, 
+así como la atención prestada a los usuarios, para su análisis y elaboración de informes 
+estadísticos. 
+La solución deberá incorporar cuadros de mando configurables por periodos o por fechas que 
+incluyan como mínimo: 
+ Turnos emitidos. 
+ Turnos atendidos. 
+ Turnos abandonados. 
+ Tiempo medio de espera. 
+ Tiempo medio de atención. 
+ Productividad por operador. 
+ Productividad por servicio. 
+ Cumplimiento SLA. 
+ Evolución histórica. 
+ Exportación a Excel, CSV y PDF. 
+4.1.6 Sistema de gestión de contenidos 
+El sistema deberá permitir configurar el expositivo que aparezca en las pantallas, de manera 
+que se pueda incluir logo, visualización del mostrador, tickets llamados y en espera, Mensaje 
+Institucional o reproducción multimedia. 
+4.1.7 Sistema integrado de Cita Previa 
+Este sistema permitirá al ciudadano disponer de una cita con antelación a la hora de llegada al 
+Ayuntamiento. Se tratará de un sistema web que se enlazará desde la página web del Portal 
+municipal (https://www.majadahonda.org/cita-previa). 
+El sistema será responsive permitiendo el acceso al sistema desde cualquier dispositivo móvil 
+(Tablet, móvil…etc.). Así mismo, la solución permitirá utilizar Captcha para controlar el uso de 
+robots. 
+Los perfiles de usuarios del sistema serán los siguientes: 
+ Ciudadanos: Son los destinatarios del servicio de cita previa, y como tales podrán solicitar 
+una cita a través de los canales que se les faciliten. También dispondrán de canales para 
+consultar, modificar o anular una cita establecida. 
+ Operador: Personal municipal que proporciona los servicios a los ciudadanos, bien para 
+proporcionarles una cita, o bien, para atender la cita. 
+El funcionamiento general del sistema será el siguiente: 
+ El usuario podrá establecer el día y la hora de su cita previa. 
+ El sistema solicitará los datos del ciudadano, rellenando unos campos obligatorios en 
+función de las indicaciones del Ayuntamiento. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 8 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 9 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 9 
+ 
+ El usuario obtiene la cita solicitada, mostrando una pantalla de confirmación con los datos 
+de la cita, para su verificación, dando la opción de imprimir, recibir un resguardo o 
+recordatorio por correo electrónico o ambos. 
+Desde el punto de vista del entorno desde el que acceden los ciudadanos, se darán dos 
+escenarios para que el ciudadano pueda disponer de la cita: 
+ Acceso Internet, a través de la página web de Cita previa. 
+o El ciudadano, accederá vía internet a la página web de cita previa municipal.  
+o La página web estará alojada en los servidores del proveedor adjudicatario, y se 
+enlazará a ella desde la página web municipal. El aspecto y estilo de la página web 
+de cita previa, deberá ser lo más similar al de la web municipal posible. 
+o A través de esta página web, el ciudadano podrá visualizar el catálogo de servicios 
+y trámites disponibles. 
+o Una vez seleccionado el trámite deseado, la aplicación le permitirá escoger el día y 
+la hora para realizar el trámite seleccionado, así como la introducción de los datos 
+personales para la reserva de la cita. 
+o Una vez se han completado los datos personales y se ha reservado la cita, se 
+proporcionará un justificante con los datos de la cita. 
+o Así mismo, el ciudadano recibirá un correo electrónico con los datos de su cita. 
+o El ciudadano podrá consultar, modificar o anular las citas previamente solicitadas. 
+ Acceso presencial, a través del cual, los empleados públicos asignados a tal efecto, en 
+adelante operador, podrán dar citas a los ciudadanos que de forma presencial acudan al 
+Ayuntamiento, para solicitar cita previa. 
+o Los operadores, accederán a la aplicación de gestión de la cita previa municipal 
+dentro de la red corporativa en nombre del ciudadano. 
+o El funcionamiento será idéntico al indicado para el acceso a internet por los 
+ciudadanos, pero en este caso, será el operador, quien en nombre del ciudadano 
+realizará la reserva de la cita.  
+o El operador podrá acceder a las citas pendientes que tiene una persona/empresa u 
+organismo y consultar, modificar o incluso anular la cita. 
+o Para estos casos, el operador una vez reservada la cita del ciudadano, procederá a 
+imprimir el justificante y entregárselo en mano. 
+o Se requiere, por tanto, un acceso al módulo correspondiente de gestión presencial 
+de citas, así como la disponibilidad del Hw necesario para la impresión de las citas. 
+o El operador podrá también tener acceso al diario de citas, y hacer búsquedas. 
+o Para los operadores encargados de la atención al ciudadano, podrán ver 
+diariamente las personas citadas para ese día y conforme vayan siendo atendidas, 
+ir indicando el comienzo y fin de la atención o si esa persona no se ha presentado 
+a su cita. 
+o El operador podrá disponer de estadísticas básicas sobre el número de citas 
+atendidas, los no presentados, tiempos medios de espera y atención, porcentaje de 
+ausencias. 
+ Integración con el Servidor de Correo Municipal, para el envío de citas a los correos 
+electrónicos proporcionados por los ciudadanos en el momento de la reserva de la cita. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 9 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 10 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 10 
+ 
+4.2 Dispensador de turnos de pie con pantalla táctil, impresora de 
+tickets y lector QR 
+El equipo estará constituido por un terminal autoservicio de pie destinado a la emisión de turnos 
+y la gestión del acceso a servicios de atención presencial. Debe permitir la identificación del 
+usuario, la selección del servicio requerido y la emisión automática de un ticket de turno, 
+integrándose con la plataforma de gestión de colas y cita previa. 
+4.2.1 Características funcionales mínimas 
+ Estructura autoportante de suelo, diseñada para uso intensivo en espacios públicos. 
+ Pantalla táctil capacitiva de al menos 21 pulgadas, con resolución mínima HD y alta 
+luminosidad para entornos interiores. 
+ Impresora térmica integrada para la emisión de tickets de turno. 
+ Sistema de corte automático o presentación de ticket. 
+ Lector integrado de códigos QR y códigos de barras 1D/2D. 
+ Posibilidad de identificación mediante lectura de códigos procedentes de: 
+o Citas previas. 
+o Aplicaciones móviles. 
+o Documentos impresos. 
+o Justificantes electrónicos. 
+ Interfaz gráfica configurable y adaptada a la imagen corporativa de la entidad. 
+ Capacidad de mostrar múltiples servicios, departamentos o tipos de atención. 
+ Soporte para atención prioritaria o colectivos especiales. 
+4.2.2 Características técnicas mínimas 
+Elemento Requisito mínimo 
+Tipo de terminal Quiosco autoservicio de pie 
+Pantalla Táctil capacitiva ≥ 17" 
+Resolución Mínimo 1280 x 1024 píxeles 
+Impresora Térmica integrada 
+Ancho de papel 80 mm o equivalente 
+Lector QR Integrado 1D/2D 
+Conectividad Ethernet Gigabit y/o WiFi 
+Alimentación 230 V CA 
+Sistema operativo Compatible con la solución de gestión suministrada 
+Almacenamiento local SSD industrial o equivalente 
+Memoria RAM ≥ 8 GB 
+Protección física Cerradura de seguridad para acceso a consumibles y electrónica 
+Material Estructura metálica reforzada 
+Uso previsto Interior 
+Accesibilidad Cumplimiento normativa de accesibilidad aplicable 
+ 
+4.2.3 Funcionalidades de integración 
+El equipo deberá: 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 10 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 11 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 11 
+ 
+ Integrarse con el sistema de gestión de colas y cita previa. 
+ Permitir la validación de citas mediante lectura de QR. 
+ Generar tickets con: 
+o Número de turno. 
+o Fecha y hora. 
+o Servicio seleccionado. 
+o Identificador de oficina. 
+ Registrar los eventos de emisión de turnos para su explotación estadística. 
+ Actualizar la información de servicios y filas de forma remota desde la plataforma central. 
+4.2.4 Requisitos de mantenimiento 
+ Sustitución sencilla de consumibles sin herramientas especiales. 
+ Monitorización remota del estado del equipo. 
+ Avisos automáticos por falta de papel, incidencias o desconexión. 
+ Actualización remota de software y configuración. 
+4.2.5 Dimensiones orientativas 
+ Altura: entre 1.300 y 1.600 mm. 
+ Base antivuelco de gran estabilidad. 
+ Peso aproximado: 30-50 kg. 
+ Acabado resistente al uso continuado y fácil limpieza. 
+4.2.6 Aprovisionamiento de consumibles, papel ticket-resguardo 
+Se incluirá el aprovisionamiento del papel necesario para la impresión de los tickets durante la 
+vigencia de todo el contrato. 
+El papel será térmico y no propietario de forma que se pueda utilizar cualquier papel disponible 
+en el mercado. 
+Es necesario que se proporcione un número mínimo de rollos anuales para una adecuada 
+prestación del servicio, teniendo en cuenta que en la actualidad que solo hay 2 servicios, el 
+volumen anual de tickets es de aproximadamente de 35.000 a 40.000.  
+4.3 Pantalla informativa de 43"  
+La pantalla informativa estará destinada a la visualización en tiempo real de los turnos llamados, 
+puestos de atención asociados, tiempos de espera e información corporativa complementaria. 
+Formará parte del sistema integral de gestión de turnos y deberá funcionar de manera continua en 
+entornos de atención ciudadana de alta concurrencia. 
+4.3.1 Características funcionales mínimas 
+ Visualización en tiempo real de los turnos llamados. 
+ Asociación de cada turno al puesto o mostrador de atención correspondiente. 
+ Emisión de avisos visuales y sonoros. 
+ Reproducción simultánea de contenidos informativos, avisos institucionales y cartelería 
+digital. 
+ Actualización automática desde la plataforma central de gestión de turnos. 
+ Administración remota mediante navegador web. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 11 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 12 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 12 
+ 
+ Funcionamiento continuo en horario ampliado o 24x7. 
+4.3.2 Características técnicas mínimas 
+Elemento Requisito mínimo 
+Tipo de pantalla Monitor profesional de señalización digital 
+Tamaño diagonal 43 pulgadas 
+Resolución 4K UHD (3840 x 2160) 
+Tecnología de panel IPS o equivalente 
+Relación de aspecto 16:9 
+Luminosidad ≥ 400 cd/m² 
+Ángulo de visión 178° horizontal / 178° vertical 
+Frecuencia 60 Hz 
+Tiempo de funcionamiento 24x7 
+Conectividad HDMI, LAN Gigabit, USB 
+Audio Altavoces integrados o soporte para sistema externo 
+Gestión remota Compatible con plataforma centralizada 
+Alimentación 230 V CA 
+ 
+Las características de uso profesional, funcionamiento continuo, resolución UHD, panel IPS y 
+conectividad LAN están alineadas con los requisitos utilizados en los monitores informativos 
+municipales. 
+4.3.3 Sistema de soporte 
+La pantalla incluirá uno de los siguientes sistemas de instalación según se necesite: 
+ Opción A. Soporte mural 
+o Soporte VESA compatible con el monitor suministrado. 
+o Inclinación ajustable. 
+o Sistema antirrobo mediante tornillería de seguridad. 
+o Canalización oculta de cableado cuando sea posible. 
+ Opción B. Soporte de pie 
+o Estructura metálica autoportante de alta estabilidad. 
+o Altura adecuada para visualización en salas de espera. 
+o Gestión interna del cableado. 
+o Base antivuelco. 
+o Pintura resistente al uso intensivo en espacios públicos. 
+4.3.4 Requisitos de integración 
+La pantalla deberá integrarse con la solución de gestión de turnos suministrada permitiendo: 
+ Visualización de llamadas de turno en tiempo real. 
+ Presentación de múltiples colas o servicios. 
+ Configuración remota de contenidos. 
+ Publicación de mensajes corporativos. 
+ Reproducción de contenidos multimedia. 
+ Sincronización automática con la plataforma SaaS de gestión de turnos. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 12 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 13 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 13 
+ 
+4.3.5 Alcance del suministro 
+El adjudicatario deberá incluir: 
+ Suministro de la pantalla. 
+ Suministro del soporte de pared o de pie. 
+ Transporte. 
+ Instalación completa. 
+ Conexionado eléctrico y de red. 
+ Configuración. 
+ Pruebas de funcionamiento. 
+ Mantenimiento durante la vigencia del contrato. 
+4.4 Instalación, configuración y formación del sistema completo 
+El adjudicatario, proporcionará todos los elementos descritos anteriormente, se deberán instalar 
+y configurar con arreglo a las directrices del Ayuntamiento y las propias características del sistema 
+propuesto. 
+Adicionalmente tendrá que configurar las dos pantallas existentes en la actualidad. 
+El sistema deberá estar operativo en dos meses desde la formalización, parametrizando los 
+distintos tipos de turnos y proporcionando la formación esencial para que los agentes puedan 
+realizar su trabajo. 
+El adjudicatario proporcionará el soporte necesario para su completa puesta en marcha en el 
+propio Ayuntamiento. 
+4.4.1  Formación 
+El adjudicatario deberá impartir un curso en el que se enseñará a administrar y manejar el 
+sistema inteligente de gestión de turnos y cita previa de la entidad. 
+Se deberá incluir unas jornadas de formación de como mínimo 8 horas, en las que deberán 
+distribuirse los siguientes contenidos/perfiles: 
+ Formación a administradores: 
+o 2 horas x 2 turnos 
+ Formación a agentes o usuarios 
+o 1 hora x 4 turnos 
+Durante el curso se deberán explicar todas las opciones de uso, configuración, análisis e 
+informes que ofrezcan las distintas interfaces del sistema. 
+La formación se realizará de modo que no se interfiera en el trabajo de atención al ciudadano/a, 
+estableciéndose en distintos turnos y/o jornadas, pudiendo ser presencial y on line. 
+Así mismo, en el caso de que las jornadas se realicen de forma on line esta será grabada y el 
+video suministrado al técnico de Atención Ciudadana. 
+Los contenidos de los cursos a impartir serán como mínimo los siguientes: 
+ Administradores del sistema: Se proporcionará una formación específica a 
+o Zona de recepción 
+o Zona de espera 
+o Zona de atención 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 13 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 14 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 14 
+ 
+o Administración del sistema 
+ Centros, Servicios, filas, tareas, horarios 
+ Tipos de usuarios 
+ Puestos de atención 
+ Asignación servicios y prioridades 
+ Sistema de Monitorización 
+ Alarmas del sistema 
+ Estadísticas avanzadas 
+ Cuadros de mando 
+o Administrador del Gestor de Contenidos 
+ ▪ Funcionalidades 
+ ▪ Creación de listas de reproducción 
+ Usuarios de los puestos de atención 
+o Software de puestos de atención 
+o Funcionalidades 
+o Operativa 
+Se elaborarán y entregarán los manuales y cualquier otra documentación que se considere 
+oportuna y que sirva de guía a los usuarios para la utilización de los diferentes módulos y para 
+administración de los mismos, incluyendo videos de refresco para los servicios de atención 
+ciudadana. 
+4.5 Soporte y mantenimiento 
+El adjudicatario, asistirá al Ayuntamiento de Majadahonda en el mantenimiento de todo el 
+sistema, entendiéndose comprendidos los mantenimientos correctivo, adaptativo y preventivo, así 
+como facilitar una asistencia general del mismo, de conformidad con las siguientes estipulaciones.  
+El adjudicatario deberá prestar el servicio de mantenimiento y soporte que incluirá: 
+ Disponer de un CAU (Centro de Atención al Usuario) donde se reciban y gestionen de forma 
+centralizada las incidencias relacionadas con el funcionamiento de toda plataforma 
+(hardware + software) objeto de esta licitación. 
+ El horario de atención del CAU será el indicado en el apartado Horario del Servicio. No 
+obstante, la empresa adjudicataria deberá proporcionar fuera de dicho horario, un teléfono 
+de contacto para el reporte de incidencias muy graves (ej. parada del servidor web, ataque 
+de denegación de servicio, hackeo de la página web etc.) hasta completar un horario de 
+atención 24x7. 
+ Sistema web de reporte de incidencias y/o nuevas necesidades detectadas que permita 
+conocer en cualquier momento el estado de la incidencia reportada, clasificación del error 
+y tiempo de resolución estimado.  
+ Mensualmente se deberán reportar los oportunos informes (número de resolución de 
+incidencias, clasificación, tiempo de resolución, incidencias pendientes, etc.). 
+ Estos informes serán accesibles vía web. 
+ Soporte para la implementación de nuevos procedimientos por parte del personal del 
+Ayuntamiento o de terceros. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 14 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 15 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 15 
+ 
+4.5.1 Mantenimiento correctivo del sistema 
+El mantenimiento correctivo deberá llevarse a cabo sobre los productos entregados así como 
+del propio sistema de gestión de turnos, debido a cualquier defecto de funcionamiento o desarrollo 
+apreciado. 
+4.5.2 Mantenimiento preventivo y soporte: 
+Desde la puesta en producción del sistema, la empresa adjudicataria se encargará de los 
+mantenimientos preventivos, actualizaciones de software, parches, resolución de fallos, adaptación 
+a los nuevos navegadores, y en general de cualquier mantenimiento que permita a la plataforma 
+disponer siempre de las últimas funcionalidades y las mínimas vulnerabilidades de software.  
+Igualmente estarán incluidos en las tareas de mantenimiento las posibles medidas correctivas 
+que haya que aplicar ante las vulnerabilidades que se detecten en las auditorías de seguridad 
+periódicas que se realizarán sobre la plataforma. 
+4.5.3 Clasificación de incidencias y tiempos de respuesta 
+La tipología y prioridad de las incidencias y peticiones, irá en función de las circunstancias del 
+servicio y se describen en el apartado Niveles de Servicio, y siempre bajo el control, coordinación 
+y supervisión de los técnicos del Departamento de Informática. 
+4.5.4 Mantenimiento adaptativo 
+Durante la duración del contrato se realizarán todos los cambios necesarios para adaptar el 
+sistema a las modificaciones legislativas que se produzcan de todo tipo incluidas las de 
+accesibilidad. 
+4.5.5 Mantenimiento evolutivo. 
+Dentro de este apartado se incluirán todos los desarrollos que se deban llevar a cabo con el fin 
+de ampliar nuevas funcionalidades en el sistema.  
+Se estima que se podrían llevar a cabo del orden de 8 horas anuales destinadas a este tipo de 
+mantenimiento (incluyendo configuraciones específicas). 
+Para cada evolutivo se realizará una estimación que en el caso de ser validad en tiempo y carga 
+por el responsable del contrato deberá ser implementado. 
+4.5.6 Informes y reporte de actividad del servicio 
+Se deberán presentar informes mensuales con el contenido que se acuerde con el responsable 
+del contrato y que a priori deberán contener: 
+ indicadores y niveles de servicio 
+ propuestas de mejora y estimaciones de evolutivos 
+ consumo de la bolsa de horas de mantenimiento evolutivo 
+Informes de visitas, cualquier otra actividad o hechos relevantes sobre evoluciones, funcionamiento 
+del portal.. 
+5 Modelo de Relación y Dimensionamiento del Servicio 
+Para asegurar la correcta comunicación entre el Ayuntamiento de Majadahonda y la empresa 
+adjudicataria, así como el seguimiento y supervisión de los trabajos, el Ayuntamiento de 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 15 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 16 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 16 
+ 
+Majadahonda mediante el personal perteneciente al Área de Nuevas Tecnologías, se encargará 
+de supervisar el trabajo realizado. 
+Se deberán elaborar los informes que sean necesarios, relativos a las actividades objeto del 
+contrato. En particular y con periodicidad mensual, se presentará, físicamente al Responsable del 
+Contrato del Ayuntamiento de Majadahonda, los correspondientes informes de seguimiento, en los 
+que figurará la información necesaria para realizar una correcta evaluación del servicio. Estos 
+informes se definirán conjuntamente con el Servicio de Nuevas Tecnologías. 
+Al final del servicio se deberá facilitar la transición al nuevo adjudicatario, cuando haya otro 
+nuevo adjudicatario, al que proporcionarle toda la información incluida anteriormente, además de 
+una exportación de las incidencias que estén en marcha, para que puedan ser resueltas por el 
+nuevo. 
+5.1 Modelo de relación del Servicio 
+Existirán al menos dos niveles en el modelo de relación con la empresa de Mantenimiento: 
+ Nivel Estratégico 
+o Componentes: 
+ Director de Area de Nuevas Tecnologías (Ayuntamiento) 
+ Responsable Ejecutivo del Servicio (Empresa) 
+ A petición: otros miembros técnicos o incluso representantes de mayor 
+nivel si la situación lo requiriera 
+o Comité Estratégico: 
+ La periodicidad será trimestral o bajo petición 
+ Se incluirán los reportes de los tres meses anteriores, así como informe 
+de tendencias, recomendaciones, escalados. 
+o Actividades: 
+ Es el responsable de la evaluación, resolución de discrepancias y 
+ejecución de la toma de decisiones ante eventos escalados por el Nivel 
+Operativo. 
+ Nivel Operativo 
+o Componentes: 
+ Responsables Técnicos de Nuevas Tecnologías (Ayuntamiento) 
+ Responsables Técnicos del Servicio (Empresa) 
+o Comité Operativo: 
+ La periodicidad será mensual o bajo petición 
+ Se incluirán los reportes del estado de situación del servicio, conteniendo: 
+ Inventario de licencias utilizadas mensualmente 
+ Escalados pendientes. 
+ Informes de Soporte 
+ Problemas o discrepancias,  
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 16 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 17 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 17 
+ 
+ Propuestas de mejora 
+o Actividades: 
+ Evolución mensual del servicio. 
+ Propuestas de mejora de proceso, resolución cuestiones pendientes, etc. 
+6 Capacitaciones técnicas 
+6.1 CPV 
+La codificación correspondiente del Reglamento (CE) número 213/2008 de la Comisión de 28 
+de noviembre de 2007 que modifica el Reglamento (CE) no 2195/2002 del Parlamento Europeo y 
+del Consejo, por el que se aprueba el Vocabulario común de contratos públicos (CPV), en lo 
+referente a la revisión del CPV, es la siguiente: 
+ 72267100-0 Mantenimiento de software de tecnología de la información 
+ 72261000-2  Servicios de apoyo al software 
+ 48000000-8  Paquetes de software y sistemas de información 
+ 30200000  Equipo y material informático 
+ 48900000-7  Paquetes de software y sistemas informáticos diversos 
+ 
+6.2 Requisitos de Certificación del personal técnico 
+No Aplica. 
+6.3 Requisitos de Certificación de la empresa 
+No Aplica. 
+7 Acuerdos de Nivel de Servicio (ANS) 
+El objetivo de este apartado es formalizar las características del servicio que deberá prestarse 
+al Ayuntamiento de Majadahonda. El ANS asegura al usuario que el servicio que se le proporciona 
+es el pactado y define los mecanismos para que este servicio se proporcione y, con esto, asegurar 
+la satisfacción del usuario, a través de métricas independientes. 
+7.1 Definiciones 
+Para la categorización y resolución de las incidencias y peticiones se utilizará el criterio de 
+prioridad, según el impacto que tengan sobre los sistemas y los usuarios. 
+A continuación, se definen los indicadores objetivos por los que se va a evaluar la prestación 
+del servicio, su periodicidad de medición y el nivel de acuerdo de servicio requerido. 
+El tiempo de Atención se define como el tiempo transcurrido desde que se notifica una 
+incidencia, hasta que hay una respuesta válida por parte del adjudicatario 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 17 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 18 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 18 
+ 
+El tiempo de resolución se define como el tiempo transcurrido desde que se asigna una tarea 
+al grupo de técnicos del adjudicatario, hasta que el trabajo a realizar en dicha tarea por parte del 
+equipo de soporte está correctamente concluido. 
+Existen dos vectores que incluyen en el cálculo de prioridad de cada incidencia, la urgencia y el 
+impacto. 
+Urgencia: Cuando un usuario hace una demanda de servicio mediante un ticket, establece la 
+urgencia: 
+ Alta: Le impide realizar el trabajo 
+ Media: El trabajo se ve afectado con degradación en el servicio 
+ Baja: El trabajo se puede realizar, pero se solicita ayuda 
+Impacto: El técnico que atiende el ticket establecen el impacto: 
+ Alto: El incidente afecta a muchos usuarios con pérdida de servicio o el solicitante es 
+alto cargo o realiza una tarea muy importante 
+ Medio: El incidente afecta a muchos usuarios con degradación del servicio 
+ Bajo: El incidente afecta a un usuario en pérdida o degradación del servicio 
+Posteriormente la prioridad se calcula según la siguiente tabla: 
+ 
+PRIORIDAD IMPACTO Alto Medio Bajo 
+URGENCIA 
+Alta ALTA ALTA MEDIA 
+Media ALTA MEDIA MEDIA 
+Baja MEDIA MEDIA BAJA 
+ 
+7.2 Niveles de Servicio y Periodicidad de medición 
+Una vez determinada la prioridad y teniendo en cuenta las definiciones anteriores, se definen 
+los Acuerdos de Nivel de Servicio con los siguientes valores: 
+ANS Tiempo de Atención: Porcentaje de incidencias dentro del plazo definido sobre el total de 
+cada prioridad. 
+ 
+Tiempo de Atención Valor Máximo Valor Objetivo  (% de Incidencias en plazo) 
+TA Prioridad Alta 120 min. 95% 
+TA Prioridad Media 240 min. 90% 
+TA Prioridad Baja 480 min. 80% 
+ 
+ANS Tiempo de Resolución: Porcentaje de incidencias dentro del plazo definido sobre el total 
+de cada prioridad. 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 18 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 19 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 19 
+ 
+ 
+Tiempo de Resolución Valor Máximo Valor Objetivo  (% de Incidencias en plazo) 
+TA Prioridad Alta 240 min + T * 95% 
+TA Prioridad Media 480 min + T * 90% 
+TA Prioridad Baja 960 min + T * 80% 
+T: Tiempo de Resolución de un tercero en el caso de escalado por existencia de mantenimiento 
+independiente 
+ 
+El Ayuntamiento derivará a través de la herramienta de gestión de incidencias que esté 
+operativa y siempre que se pueda implantar, incluirá todas las incidencias relativas a la 
+administración delegada, teniendo en cuenta que estarán definidos los ANS en la misma, y que 
+mensualmente se hará una extracción de las incidencias escaladas a la empresa adjudicataria, de 
+esta manera se analizarán los datos relativos a las incidencias relativas a este contrato y 
+posteriormente se sacarán informes, y por tanto se podrá obtener el histórico de la actividad del 
+servicio y los Niveles proporcionados, para analizar el posible incumplimiento de los mismos. 
+La periodicidad de medición de los ANS será Trimestral. 
+8 Régimen de penalidades  
+Según lo establecido en el artículo 192 de la LCSP, los pliegos o documento descriptivo podrán 
+prever penalidades para el caso de cumplimiento defectuoso de la prestación objeto del mismo o 
+para el supuesto de incumplimiento de los compromisos o de las condiciones especiales de 
+ejecución. 
+Estas penalidades deberán ser proporcionales a la gravedad del incumplimiento y las cuantías 
+de cada una de ellas no podrán ser superiores al 10% del precio del contrato, IVA excluido, ni el 
+total de las mismas superar el 50% del precio del contrato. 
+El incumplimiento de las obligaciones del contrato podrá llevar consigo la imposición al 
+contratista de las siguientes penalidades: 
+1. GRADUACIÓN DE LOS INCUMPLIMIENTOS. 
+ Los incumplimientos del contratista, a los efectos del presente régimen de 
+penalidades, se clasifican en leves, graves y muy graves. 
+o Incumplimientos leves: Incurrir en demora respecto de los valores descritos 
+en el Acuerdo de Nivel de Servicios contenido en el apartado 6 del Pliego de 
+Prescripciones Técnicas o, en su caso, respecto de los valores inferiores 
+ofertados por el adjudicatario (Tiempos de Atención y/o de Resolución). 
+o Incumplimientos graves: Incurrir en un segundo supuesto de demora 
+respecto de los valores descritos en el Acuerdo de Nivel de Servicios 
+contenido en el apartado 6 del Pliego de Prescripciones Técnicas o, en su 
+caso, respecto de los valores inferiores ofertados por el adjudicatario 
+(Tiempos de Atención y/o de Resolución). 
+o Incumplimientos muy graves: Incurrir en un tercer   supuesto de demora 
+respecto de los valores descritos en el Acuerdo de Nivel de Servicios 
+contenido en el apartado 6 del Pliego de Prescripciones Técnicas o, en su 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 19 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 20 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 20 
+ 
+caso, respecto de los valores inferiores ofertados por el adjudicatario 
+(Tiempos de Atención y/o de Resolución). 
+2. PENALIDADES: 
+ Se podrán imponer previa la tramitación del oportuno expediente (art. 194 LCSP), 
+las siguientes penalidades: 
+o Por incumplimientos leves:  
+ Apercibimiento.  
+ Imposición de una penalidad de entre el 1 y el 1,9% del precio de 
+adjudicación del contrato. 
+o Por incumplimientos graves:  
+ Imposición de una penalidad de entre el 2 y el 4,9 del precio de 
+adjudicación del contrato. 
+o Por incumplimientos muy graves:  
+ Imposición de una penalidad de entre el 5 y el 9% del precio de 
+adjudicación del contrato. 
+ Resolución del contrato. 
+3. GRADUACIÓN DE LAS PENALIDADES 
+ La imposición de penalidades será independiente, por un lado, de la obligación del 
+contratista de indemnizar, tanto al Ayuntamiento como a terceros, de los daños y 
+perjuicios que sus incumplimientos les hubiesen ocasionado y, por otro, el no abono 
+de los trabajos finalmente no ejecutados o ejecutados defectuosamente. 
+ Corresponderá al órgano de contratación la imposición de penalidades, observando 
+los trámites que prescribe el artículo 194 LCSP 
+9 Forma de pago y tramitación de facturas  
+Los documentos justificativos del reconocimiento de la obligación deberán cumplir, tanto en las 
+facturas ordinarias como en las simplificadas, las prescripciones previstas en el Real Decreto 
+1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por el que se regulan las 
+obligaciones de facturación, así como los requisitos del artículo 24 del Código de Comercio y del 
+artículo 308 del Reglamento del Registro Mercantil, aprobado por R.D. 1784/96 de 19 de julio y, en 
+todo caso, deberán contener, como mínimo, los siguientes datos:  
+a. Identificación del Ente.  
+b. Identificación del contratista.  
+c. Número de la factura.  
+d. Lugar y fecha de expedición.  
+e. Descripción suficiente del suministro realizado o del servicio prestado.  
+f. Centro gestor que efectuó el encargo.  
+g. Número del expediente de gasto que ampara la adjudicación.  
+h. Precios unitarios y totales.  
+i. Impuestos que procedan con indicación del tipo de gravamen y la cuota resultante.  
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 20 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 21 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 21 
+ 
+j. Importe facturado, en su caso, con anterioridad, con relación a dicho gasto.  
+k. Firma del contratista.  
+En cumplimiento del artículo 6 de la Ley 25/2013 de 27 de diciembre de impulso de la factura 
+electrónica y creación del Registro Contable de facturas en el Sector Público, el Ayuntamiento de 
+Majadahonda pone a disposición de sus proveedores un Punto General de Entrada de Facturas 
+Electrónicas. 
+Dichos documentos podrán ser remitidos por el sujeto o entidad emisora directamente al 
+Registro General de Entrada de documentos del Ayuntamiento de Majadahonda o a través de la 
+Plataforma FAC-e del Punto General de Entrada de Facturas Electrónicas. 
+A dicho Punto General se podrá acceder a través de la web municipal, en el apartado: 
+ Servicios Municipales > Hacienda > Facturas Electrónicas (FAC-e). 
+ (www.majadahonda.org/facturas-electronicas).  
+Conforme a lo dispuesto en el artículo 4 de la ley 25/2013 de 27 de diciembre estarán obligadas 
+al uso de la factura electrónica y a su presentación a través del punto general de entrada las 
+entidades siguientes:  
+a. Sociedades anónimas;  
+b. Sociedades de responsabilidad limitada;  
+c. Personas jurídicas y entidades sin personalidad jurídica que carezcan de nacionalidad 
+española;  
+d. Establecimientos permanentes y sucursales de entidades no residentes en territorio 
+español en los términos que establece la normativa tributaria;  
+e. Uniones temporales de empresas;  
+f. Agrupación de interés económico, Agrupación de interés económico europea, Fondo de 
+Pensiones, Fondo de capital riesgo, Fondo de inversiones, Fondo de utilización de 
+activos, Fondo de regularización del mercado hipotecario, Fondo de titulización 
+hipotecaria o Fondo de garantía de inversiones.  
+No obstante, quedarán excluidas de esta obligación de facturación electrónica las facturas cuyo 
+importe sea de hasta 5.000 euros (IVA incluido).  
+En las facturas que remitan los proveedores figurará obligatoriamente la referencia de la 
+operación presupuestaria acreditativa de la existencia de crédito. La Intervención devolverá a los 
+proveedores las facturas que carezcan de los requisitos descritos en esta base de ejecución. 
+El centro gestor responsable del contrato deberá facilitar al contratista los códigos de acceso a 
+la Plataforma FAC-e que para facturas dirigidas al Ayuntamiento de Majadahonda son los 
+siguientes: 
+ Oficina contable: LA0004167 
+ Órgano Gestor: LA0004167 
+ Unidad Tramitadora: LA0004167 
+Datos Adicionales: 
+ Ente: Ayuntamiento de Majadahonda (Plaza Mayor 3, 28220 Majadahonda) 
+ NIF: P2808000J 
+ Centro Gestor: NT 
+ Aplicación presupuestaria: 004 4910 22712 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 21 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
+
+--- página 22 ---
+DOCUMENTO IDENTIFICADORES
+ESTADOFIRMASOTROS DATOS
+ 
+ 
+Concejalía de Seguridad, Régimen Interior, 
+Atención al Ciudadano, Movilidad y Festejos 
+ 
+JJLR / jab 
+ 
+ 
+PPT Expte: 2026_42_GESTION DE TURNOS 2026  pág. 22 
+ 
+Los conceptos facturables serán los siguientes: 
+Concepto de facturación Tipo de facturación Condiciones de facturación 
+Implantación y Formación Sistema 
+Suministro Pantalla y 
+Dispensadores 
+Mantenimiento trimestral 
+ 
+Hito Realizado 
+Hito Realizado 
+Trimestrall 
+Informe aceptación suministro 
+Informe aceptación implantación 
+Informe trimestrales presentados y validados 
+ 
+ Los conceptos con facturación periódica se facturarán a lo largo de cada año según 
+los siguientes periodos: 1 de diciembre a 30 de noviembre. De esta forma el pago de 
+las prestaciones realizadas en el mes de diciembre se difiere al año siguiente 
+ El pago se hará una vez conformada la factura por el responsable del contrato y emitida 
+la correspondiente certificación (o acta de recepción, si procede) de que dichas 
+prestaciones se han realizado con arreglo a lo estipulado. 
+ 
+ 
+Majadahonda, a la fecha de su firma electrónica 
+ 
+El Director del Área de Nuevas Tecnologías 
+Fdo.: Jaime José López Ruiz 
+(Firmado Electrónicamente) 
+ 
+DA-Pliego de Prescripciones Tecnicas: 004 PPT ExC129_2026 Mixto
+Turnos SAAS
+Código para validación: XVTZW-DJS4R-7MDS7
+Fecha de emisión: 13 de Octubre de 2026 a las 15:07:10
+Página 22 de 22
+1.- Director del Area de Nuevas Tecnologias del AYUNTAMIENTO DE MAJADAHONDA. Firmado 09/10/2026 10:11 FIRMADO
+13/10/2026 14:52
+Esta es una copia impresa del documento electrónico (Ref: 4325952 XVTZW-DJS4R-7MDS7 91E29972B2BEDA16613811C6BDF68C6788F4EB01) generada con la aplicación informática Firmadoc. El documento está FIRMADO. Mediante el código de
+verificación puede comprobar la validez de la firma electrónica de los documentos firmados en la dirección web: https://sede.majadahonda.org/portal/verificarDocumentos.do?
