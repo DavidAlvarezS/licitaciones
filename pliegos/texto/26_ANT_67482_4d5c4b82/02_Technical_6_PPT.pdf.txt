@@ -1,0 +1,363 @@
+
+
+--- página 1 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 1 / 8 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+para la contratación del 
+Servicio de gestión, publicación y explotación de informes Microsoft Power BI en modalidad 
+SaaS 
+Expediente 2026/ANT/67482 
+1. Objeto del pliego y alcance de los trabajos 
+El objeto del presente Pliego de Prescripciones Técnicas (PPT) es establecer las condiciones técnicas mínimas para la 
+contratación de un servicio integral de gestión y explotación de informes, elaborados previamente por la Universidad de 
+Sevilla (en adelante, la US) con Microsoft Power BI, en modalidad SaaS (Software como Servicio). El servicio se presta 
+mediante una plataforma web, alojada y operada por el adjudicatario, que centraliza el acceso autenticado a los 
+informes, la administración del catálogo, la gestión de usuarios, roles y permisos, la ejecución de los procesos 
+automatizados asociados y la monitorización del uso. 
+El servicio comprenderá, al menos: 
+• La publicación y organización de los informes Power BI elaborados por la US en una plataforma web accesible 
+para los usuarios autorizados. 
+• La gestión de usuarios y permisos de acceso, incluyendo la administración de roles, perfiles y niveles de visibilidad 
+de los informes, y su sincronización automatizada. 
+• El mantenimiento controlado de datos de configuración (Data Entry) y la gestión de procesos en segundo plano 
+(Pipelines). 
+• El alojamiento, la operación y el mantenimiento de la plataforma, en entornos de producción y preproducción, 
+incluida la documentación del servicio. 
+• La monitorización y el registro del uso del sistema. 
+• El soporte técnico funcional y operativo, incluida la resolución de incidencias, y una bolsa de horas de soporte 
+evolutivo. 
+• La integración con los sistemas de autenticación de la US. 
+• La formación del personal designado por la US. 
+La US conserva en todo momento la elaboración de los modelos semánticos y de los informes. El contrato no tiene por 
+objeto el desarrollo de dichos modelos o informes, sino la prestación del servicio que permite su explotación controlada. 
+2. Antecedentes 
+En el año 2021, la US inició la implantación de un Sistema Unificado de Información Institucional, bajo la denominación 
+de Proyecto UnirSe®, con el objetivo de disponer de una plataforma con información transversal de la institución que 
+facilite la toma de decisiones basada en datos en todos los niveles de la organización. La implantación se estructura en 
+proyectos funcionales independientes que se incorporan de forma progresiva e implican a distintas áreas y servicios de 
+la Universidad. 
+Se optó por Microsoft Power BI como herramienta principal para la elaboración de modelos de datos e informes. La 
+gestión de usuarios, permisos y accesos, así como su monitorización, resultaba limitada y poco eficiente con las 
+herramientas estándar de Power BI, por lo que en 2024 se realizó una prueba piloto con un sistema externo de gestión 
+integral y, como resultado, se contrató el servicio en modalidad SaaS (expediente 25/ANT/35976), cuya vigencia finaliza 
+el 30 de noviembre de 2026. 
+El presente contrato da continuidad a dicho servicio, que se ha consolidado como el canal de acceso de los usuarios 
+de la US a la información institucional del Proyecto UnirSe®. 
+3. Requisitos del servicio 
+Los requisitos de este apartado tienen carácter de mínimos. Se expresan como capacidades que debe ofrecer la 
+plataforma con la que el adjudicatario presta el servicio; se admitirá cualquier solución técnica que proporcione una 
+
+--- página 2 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 2 / 8 
+funcionalidad equivalente. El cumplimiento se acreditará en el documento descriptivo previsto en el Anexo II del PCAP 
+y se verificará durante la puesta en marcha. 
+3.1 Arquitectura y alojamiento 
+El adjudicatario será responsable de la provisión, despliegue, operación y mantenimiento de la infraestructura necesaria 
+para prestar el servicio, y aportará los recursos materiales y humanos necesarios, incluido personal técnico cualificado 
+para la administración de sistemas, el soporte y la resolución de incidencias. 
+La plataforma se alojará en Microsoft Azure o en otro servicio en la nube que permita la integración embebida de Power 
+BI, con todos sus sistemas y datos ubicados en el territorio de la Unión Europea. Presentará una arquitectura web 
+segura, mantenible y escalable, con persistencia en base de datos relacional SQL. No se exige una arquitectura concreta 
+(por ejemplo, de microservicios); se admitirá una arquitectura modular siempre que sus componentes y mecanismos de 
+despliegue estén documentados. Como mínimo, la solución dispondrá de: 
+Componente Requisito mínimo 
+Aplicación web Interfaz adaptable a los navegadores actuales, con separación lógica entre 
+presentación, servicios y acceso a datos. 
+Base de datos relacional 
+(SQL) 
+Persistencia de usuarios propios (si los hay), roles, permisos, configuración del 
+catálogo, parámetros y trazas funcionales, con alta disponibilidad, copias de 
+seguridad, cifrado y procedimiento de recuperación. 
+Integración Power BI Integración embebida con identidades de servicio, renovación de tokens y 
+restricciones de exportación configurables, sobre la capacidad descrita en el apartado 
+3.11. 
+Procesos asíncronos Ejecución controlada de sincronizaciones y tareas programadas, con gestión de 
+reintentos, errores, registros y alertas. 
+Secretos y certificados Almacenamiento protegido de secretos, claves y certificados. Queda prohibido 
+incluirlos en el código fuente o en ficheros de configuración sin protección. 
+Observabilidad Registros centralizados, métricas operativas, correlación de errores y alertas 
+configurables, con retención definida y acceso restringido. 
+La interfaz se adaptará a los estándares de diseño e identidad visual de la US. 
+3.2 Identidad, autenticación y sesiones 
+• El acceso se realizará mediante inicio de sesión único (SSO) con el sistema de identidad institucional CAS/UVUS, 
+a través de los protocolos e interfaces que facilite la US. 
+• La plataforma permitirá, solo para los perfiles que la US autorice, usuarios propios del sistema, con una política 
+de credenciales segura u otra federación institucional alternativa. 
+• Se aplicará control de acceso por rol y principio de mínimo privilegio en cada módulo, informe y acción. 
+• La plataforma ofrecerá cierre de sesión y caducidad de sesión configurable, y evitará la exposición de tokens y 
+datos sensibles en el navegador y en los registros. 
+• Las altas, bajas y cambios de autorización quedarán registrados con el actor, la fecha y el resultado. 
+3.3 Catálogo y consulta de informes 
+La US proporcionará, en áreas de trabajo de Power BI de su tenant, los modelos semánticos e informes que deban 
+publicarse. La plataforma deberá: 
+• Mostrar los informes organizados en grupos y subgrupos, con nombre visible, descripción opcional y orden 
+configurable. 
+• Filtrar el catálogo según los permisos efectivos del usuario autenticado. 
+• Presentar el informe seleccionado dentro del portal mediante integración embebida, con opción de pantalla 
+completa cuando el informe lo permita. 
+
+--- página 3 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 3 / 8 
+• Respetar los filtros, la navegación y las opciones de exportación configuradas en Power BI y las políticas de la 
+US. 
+• Administrar los metadatos de cada informe: área de trabajo, identificadores, modelo semántico, visibilidad y 
+parámetros requeridos para su publicación. 
+• Permitir la incorporación manual de modelos e informes y su actualización a demanda y programada. 
+• Validar las referencias e identificar configuraciones incompletas antes de publicar un informe. 
+3.4 Seguridad dinámica y personalización de informes 
+La plataforma deberá recibir un conjunto de parámetros cuya configuración dependa de los permisos asignados a cada 
+usuario, de forma que los informes se personalicen dinámicamente y cada usuario acceda únicamente a la información 
+autorizada según su perfil (seguridad a nivel de fila o mecanismo equivalente). Esta funcionalidad garantizará la 
+confidencialidad de los datos y permitirá incorporar nuevos parámetros o niveles de permisos sin afectar a la estructura 
+general del sistema. 
+Asimismo, permitirá añadir y visualizar información en los informes mediante campos preestablecidos, accesibles según 
+el perfil del usuario, sin alterar los modelos de datos ni los informes originales. 
+3.5 Administración de usuarios, roles y permisos 
+• Interfaz de administración restringida a los administradores autorizados para gestionar usuarios, roles y permisos. 
+• Gestión dual: actualización manual a demanda de la US y actualización automatizada mediante la sincronización 
+del apartado 3.6. 
+• Asignación de permisos por módulo y operación; como mínimo, para los módulos de consulta de informes 
+(Dashboard), Data Entry, Seguridad y Pipelines. 
+• Asociación de cada usuario a uno o varios roles y consulta de los permisos efectivos resultantes. 
+• Control que impida que un cambio ordinario deje el sistema sin ningún administrador operativo, y procedimiento 
+de recuperación. 
+• Consulta y exportación controlada del inventario de usuarios, roles y permisos para auditoría. 
+3.6 Sincronización de permisos y configuración 
+Los usuarios y permisos se obtendrán de la fuente que acuerde la US; en particular, de los datos generados por un 
+informe de Power BI alojado en un área de trabajo del tenant de la US. Así, la US podrá incorporar usuarios y permisos 
+desde diversas fuentes sin conceder a la empresa adjudicataria acceso directo a sus servidores o bases de datos. La 
+sincronización deberá: 
+• Ejecutarse de forma programada, con periodicidad, ventanas y alertas configurables, y también de forma manual 
+por personal autorizado. 
+• Validar la estructura, los usuarios, los informes y las correspondencias antes de aplicar cambios. 
+• Ser transaccional, o aplicar una estrategia equivalente que evite dejar permisos aplicados parcialmente, y 
+conservar el último estado válido ante un fallo. 
+• Generar un resultado de cada ejecución con fecha, duración, registros leídos, altas, cambios, bajas y errores, sin 
+registrar credenciales ni datos sensibles innecesarios. 
+3.7 Mantenimiento de datos de configuración (Data Entry) 
+La plataforma incluirá un módulo para el mantenimiento controlado de los datos propios del portal y de las tablas que la 
+US habilite expresamente. Este módulo no supone una autorización general para modificar los datos académicos u 
+operativos de los sistemas fuente. Deberá permitir: 
+• Consultar, crear, editar y eliminar registros según los permisos de cada usuario y conjunto de datos. 
+• Definir permisos de lectura, alta, edición y borrado, filtros por columna y valor, y bloqueo de campos cuando la 
+tabla lo requiera. 
+• Realizar cargas masivas desde plantilla Excel u otro formato acordado, con validación previa, informe de errores 
+por fila y resumen de registros aceptados y rechazados. 
+
+--- página 4 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 4 / 8 
+• Declarar y confirmar antes de cada carga masiva el modo de aplicación (aditivo, actualización o sustitución) y 
+disponer de una opción de recuperación cuando corresponda. 
+• Registrar la auditoría de cambios: usuario, fecha, operación, entidad afectada y resultado. 
+3.8 Procesos en segundo plano (Pipelines) 
+• Consulta de los procesos disponibles, su estado, última y próxima ejecución, y resultado. 
+• Activación y desactivación de procesos según permisos, con controles que eviten interrupciones accidentales. 
+• Consulta de registros funcionales y técnicos con correlación por ejecución y mensajes que permitan actuar. 
+• Gestión de reintentos y prevención de ejecuciones duplicadas cuando el tipo de proceso lo requiera. 
+• Notificación o alerta ante fallos por los canales que apruebe la US. 
+3.9 Monitorización de uso y auditoría 
+La plataforma incorporará un sistema de monitorización y registro de actividad que permita la trazabilidad completa del 
+uso. Deberá registrar, como mínimo: 
+• Los accesos al sistema (inicio y cierre de sesión), con el usuario, o un identificador seudonimizado si así lo 
+establece la política de la US, y la fecha y hora. 
+• Los informes consultados, la navegación relevante y la duración de las sesiones, cuando pueda medirse 
+técnicamente. 
+• Los usuarios activos y concurrentes. 
+• Los eventos administrativos y los cambios de permisos y de configuración. 
+• El consumo de horas de servicio activo y de bloques de usuarios, a efectos de facturación. 
+La información estará disponible mediante paneles o consultas accesibles desde la plataforma, con filtros temporales y 
+por contenido, y será exportable en formatos estándar (CSV, PDF, etc.). La retención, el acceso y la exportación de los 
+registros se ajustarán a las políticas de seguridad y protección de datos de la US. 
+3.10 Entornos, despliegue y operación 
+• El servicio dispondrá, al menos, de un entorno de producción y otro de preproducción o aceptación, aislados entre 
+sí. El de preproducción replicará las condiciones funcionales del de producción y será accesible para la US. 
+• Los despliegues serán repetibles y controlados, con registro de versión, aprobación previa de la US para los que 
+afecten a producción y plan de reversión. 
+• La configuración y los secretos estarán separados por entorno. Los datos de producción no se copiarán a otros 
+entornos salvo autorización de la US y con las medidas de protección adecuadas. 
+• El adjudicatario mantendrá actualizadas las dependencias y los componentes de la plataforma y comunicará las 
+ventanas de mantenimiento conforme al apartado 5. 
+3.11 Disponibilidad, dimensionamiento y escalabilidad 
+El portal (acceso, catálogo de informes y administración) deberá estar disponible las 24 horas del día, los 7 días de la 
+semana (24x7). La capacidad de procesamiento que permite visualizar los informes funcionará bajo demanda, conforme 
+a las reglas de este apartado. La disponibilidad mensual mínima será del 99,5 %, medida conforme al apartado 5. Para 
+ajustar los costes al uso efectivo, se establece un modelo de dimensionamiento basado en bloques de servicio activo: 
+a) Bloques mínimos de servicio (incluidos en la cuota mensual base) 
+• Bloque de horas de servicio activo: mínimo de 20 horas semanales. 
+• Bloque de usuarios concurrentes: mínimo de 40 usuarios simultáneos. 
+Se entiende por hora de servicio activo cada hora en que la capacidad de procesamiento está activa para atender la 
+visualización de informes. El servicio activo funcionará bajo demanda, con las siguientes reglas: 
+• La capacidad se activará automáticamente con el primer acceso a un informe y se desactivará tras 30 minutos 
+consecutivos sin actividad de ningún usuario. 
+
+--- página 5 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 5 / 8 
+• El tiempo de activación, desde la solicitud del usuario hasta que el informe esté disponible, no superará los 2 
+minutos. 
+• Las horas de servicio activo se computarán por el tiempo real de activación, en fracciones de 15 minutos, según 
+los registros del sistema de monitorización del apartado 3.9. Si no se produce ningún acceso, no se computarán 
+horas. 
+• Las horas semanales incluidas en la cuota base no son acumulables: las no consumidas en una semana no se 
+trasladan a las siguientes ni dan lugar a reducción de la cuota. 
+• La US podrá solicitar, para fechas concretas, la activación anticipada de la capacidad o un periodo de inactividad 
+distinto; el tiempo de activación resultante computará en las mismas condiciones. 
+La cuota mensual base incluirá todos los costes de alojamiento, operación, base de datos, licenciamiento de la 
+capacidad, soporte y mantenimiento del servicio en todos los entornos. 
+b) Escalabilidad y ampliación del servicio 
+La plataforma dispondrá de escalado y desescalado automático a partir de un umbral de usuarios concurrentes, para 
+mantener el rendimiento del servicio. Se contempla la ampliación o reducción dinámica del servicio, en tiempo de uso y 
+en número de usuarios concurrentes, con las siguientes unidades de facturación: 
+• Hora adicional de servicio activo del bloque base (PH): cada hora de servicio activo por encima de las horas 
+semanales incluidas en la cuota, para el bloque base de usuarios concurrentes. 
+• Hora de bloque adicional de usuarios concurrentes (PB): cada hora en que esté activo un bloque adicional 
+de usuarios concurrentes, de igual tamaño que el bloque base, dentro o fuera de las horas incluidas en la cuota. 
+Si en una misma hora se activan varios bloques adicionales, se abonará un PB por cada uno. 
+Por ejemplo, una hora fuera de las incluidas en la cuota con un bloque adicional activo se abona como 1 PH + 1 PB; 
+una hora dentro de las incluidas con un bloque adicional activo, como 1 PB. La activación de bloques y horas adicionales 
+se realizará a solicitud de la US, o de forma automática según las reglas que la US apruebe, y quedará registrada a 
+efectos de facturación. 
+c) Capacidad de procesamiento 
+El adjudicatario elegirá las condiciones técnicas y la modalidad de licenciamiento más apropiadas para el correcto 
+funcionamiento de la plataforma (capacidad dedicada de Microsoft Power BI Embedded o Microsoft Fabric, o 
+equivalente). Garantizará, al menos, una memoria dedicada al procesamiento de modelos de 5 GB y 2 núcleos virtuales, 
+equivalentes a las características mínimas de las capacidades EM2/A2 o F16. La capacidad ofertada por encima del 
+mínimo se valorará conforme al Anexo III del PCAP y deberá mantenerse durante toda la vigencia del contrato. 
+3.12 Seguridad 
+El adjudicatario aplicará los medios técnicos y organizativos necesarios para garantizar la seguridad del servicio y el 
+cumplimiento de la normativa de protección de datos y de seguridad de la información. En particular: 
+• Cumplirá el Esquema Nacional de Seguridad (Real Decreto 311/2022) en el nivel que se indica en el Anexo I del 
+PCAP, y el Reglamento General de Protección de Datos. 
+• Implementará control de acceso, cifrado de la información en tránsito y en reposo, trazabilidad y auditoría, así 
+como políticas de copia de seguridad y de recuperación ante desastres. 
+• No utilizará datos reales en pruebas funcionales, de integración o de validación, salvo que garantice el 
+cumplimiento estricto de las medidas de seguridad exigibles para su tratamiento. 
+3.13 Capacitación 
+El adjudicatario impartirá las acciones formativas necesarias al personal designado por la US para garantizar un uso 
+adecuado, eficiente y autónomo de la plataforma. La formación será presencial o telemática, según las necesidades de 
+la US, e incluirá sesiones demostrativas, ejercicios guiados y la documentación del apartado 6. Al inicio del contrato el 
+adjudicatario presentará un plan de formación con contenidos, duración, modalidad, materiales y perfil del formador. 
+
+--- página 6 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 6 / 8 
+La formación cubrirá, al menos, los siguientes módulos: gestión del catálogo de informes (incorporación, actualización 
+y automatización); administración de usuarios, roles y permisos; sincronización de permisos y procesos (Pipelines); 
+Data Entry y cargas masivas; y personalización de informes (parámetros dinámicos y filtros según perfiles). 
+3.14 Soporte técnico evolutivo 
+El adjudicatario ofrecerá una bolsa de horas de soporte técnico destinada a mejoras evolutivas o ajustes funcionales de 
+la plataforma, a requerimiento de la US. Para la determinación del presupuesto se estiman 15 horas de soporte de 
+personal cualificado. Cada solicitud irá precedida de una estimación de horas que la US deberá aprobar; las tareas 
+realizadas se documentarán y serán validadas por la US antes de su facturación. 
+4. Puesta en marcha, transición y finalización 
+Puesta en marcha. El servicio deberá estar plenamente operativo, con todos los informes, usuarios, permisos y 
+procesos vigentes incorporados, en un plazo máximo de 15 días naturales desde el inicio de la ejecución. En los 
+primeros 5 días hábiles el adjudicatario presentará un plan de puesta en marcha que incluya fases, responsables, 
+dependencias, calendario, riesgos y estrategia de reversión, y que abarque la integración con CAS/UVUS y Power BI, 
+la carga inicial de la configuración (catálogo, usuarios, roles, permisos y procesos) y las pruebas de aceptación. Durante 
+la puesta en marcha se inventariarán, junto con la US, los elementos del entorno actual que deban trasladarse. 
+Aceptación. Antes de iniciar el servicio en producción, el adjudicatario ejecutará las pruebas funcionales, de integración, 
+de seguridad, de rendimiento y de recuperación aplicables y entregará sus evidencias. La US dará su conformidad o 
+comunicará las deficiencias que deban corregirse. 
+Finalización. Al término del contrato, el adjudicatario colaborará durante un máximo de 30 días naturales en la transición 
+ordenada del servicio a la US o al nuevo prestador, sin coste adicional. Entregará la configuración exportable (catálogo, 
+usuarios, roles, permisos, parámetros y procesos), los registros de actividad en formato estándar y la documentación 
+técnica, y procederá después a la destrucción o devolución de la información conforme al Anexo I del PCAP. 
+5. Acuerdo de nivel de servicio (ANS) 
+Se entiende por horario hábil el comprendido entre las 8:00 y las 18:00 horas, de lunes a viernes, excepto festivos en 
+la ciudad de Sevilla. Las incidencias se comunicarán por el canal que el adjudicatario habilite (portal o correo electrónico 
+con registro de entradas), que asignará a cada una un identificador y una marca de tiempo. 
+Severidad Definición Tiempo máx. de 
+respuesta 
+Tiempo máx. de 
+resolución 
+Crítica Servicio no disponible o inaccesible para todos o la 
+mayoría de los usuarios; fallo de seguridad o de 
+permisos que exponga información no autorizada. 
+1 hora hábil 8 horas hábiles, o el 
+tiempo inferior 
+ofertado 
+Alta Funcionalidad relevante degradada (actualización 
+de informes o permisos, SSO para un colectivo) sin 
+alternativa razonable. 
+4 horas hábiles 2 días hábiles 
+Media / baja Incidencias puntuales, consultas o errores con 
+alternativa disponible. 
+1 día hábil 5 días hábiles 
+La disponibilidad mensual se calculará como el porcentaje del tiempo total del mes en que el portal de producción estuvo 
+accesible y la capacidad de procesamiento respondió a las solicitudes de activación dentro del tiempo máximo 
+establecido en el apartado 3.11, excluidas las paradas programadas comunicadas con al menos 5 días hábiles de 
+antelación y realizadas fuera del horario hábil. 
+Con cada factura, el adjudicatario entregará un informe mensual de servicio con, al menos: la disponibilidad del mes; 
+las incidencias registradas con sus tiempos de respuesta y resolución; el consumo de horas de servicio activo, bloques 
+de usuarios adicionales y horas de soporte; y los indicadores de uso del sistema. El incumplimiento de los niveles de 
+servicio dará lugar a las penalidades del Anexo I del PCAP. 
+
+--- página 7 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 7 / 8 
+6. Documentación del servicio 
+El adjudicatario entregará y mantendrá actualizada durante el contrato la siguiente documentación, en castellano y en 
+formato editable: 
+Documento Contenido mínimo Entrega 
+Arquitectura y operación Arquitectura lógica y física, servicios en la nube y base de 
+datos SQL utilizados, flujos, integraciones, redes, seguridad 
+y dimensionamiento. 
+Puesta en marcha 
+Plan de puesta en 
+marcha 
+Fases, responsables, dependencias, calendario, riesgos, 
+carga inicial y estrategia de reversión. 
+Primeros 5 días hábiles 
+Configuración funcional Módulos y flujos activos, integración con CAS/UVUS y 
+Power BI, permisos iniciales y procesos acordados. 
+Puesta en marcha 
+Pruebas de aceptación Plan y evidencias de las pruebas funcionales, de integración, 
+de seguridad, de rendimiento y de recuperación aplicables. 
+Antes del inicio en 
+producción 
+Manual de administración 
+y operación 
+Configuración, administración, operación, monitorización, 
+resolución de incidencias y recuperación. 
+Puesta en marcha; 
+actualizado con cada 
+cambio 
+Guías de usuario Guías para el usuario estándar, el administrador y los 
+operadores de procesos. 
+Puesta en marcha 
+Materiales de formación Materiales de las sesiones para los equipos técnicos y 
+funcionales de la US. 
+Con cada acción 
+formativa 
+Informe de cierre Inventario final, versiones, configuración exportable, 
+accesos, incidencias abiertas y procedimiento de 
+reversibilidad. 
+Al finalizar el contrato 
+7. Unidades de servicio y presupuesto 
+El presupuesto de licitación asciende a 8.264,46 € (IVA excluido), 10.000,00 € con IVA. A efectos de la elaboración y 
+comparación de las ofertas, se estiman las siguientes unidades de servicio para los 12 meses de duración del contrato: 
+Unidad de servicio Unidades estimadas 
+Cuota mensual del servicio base (CM) 12 
+Hora adicional de servicio activo del bloque base (PH) 23 
+Hora de bloque adicional de usuarios concurrentes (PB) 22 
+Hora de soporte técnico evolutivo (PS) 15 
+No se fijan precios unitarios máximos. Cada licitador ofertará libremente sus precios unitarios, que deberán ser 
+superiores a cero, con la única limitación de que el importe total ofertado (IT = 12 × CM + 23 × PH + 22 × PB + 15 × PS) 
+no supere el presupuesto de licitación. Las unidades son estimaciones: las horas adicionales, las horas de bloques 
+adicionales y las horas de soporte se abonarán solo en la medida en que se soliciten y presten efectivamente. 
+8. Accesibilidad 
+La interfaz de la aplicación web cumplirá los requisitos de accesibilidad del Real Decreto 1112/2018, sobre accesibilidad 
+de los sitios web y aplicaciones para dispositivos móviles del sector público (norma UNE-EN 301 549), en lo que dependa 
+del adjudicatario. 
+Fecha: a la fecha de su firma 
+
+--- página 8 ---
+ 
+PPT · Servicio de gestión de informes Power BI (SaaS)   ·   Pág. 8 / 8 
+Fdo.: Carmen Barroso Castro 
+Vicerrectora de Planificación Estratégica y Económica 

@@ -1,0 +1,1630 @@
+
+
+--- página 1 ---
+ 
+P á g i n a  1 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARTICULARES (PPTP) PARA LA CONTRATACIÓN DEL 
+SERVICIO DE SUSCRIPCIÓN, IMPLANTACIÓN Y SOPORTE DE UNA SOLUCIÓN DE GESTIÓN DE 
+RECURSOS HUMANOS PARA EL CONSORCIO CENTRO NACIONAL DE NEUROTECNOLOGÍA 
+ 
+1. INTRODUCCIÓN, OBJETO DEL CONTRATO Y CARACTERÍSTICAS DEL SERVICIO 
+ 
+El Consorcio Centro Nacional de Neurotecnología (Spain Neurotech), organismo público adscrito 
+al Ministerio de Ciencia, Innovación y Universidades, se encuentra en fase inicial de despliegue 
+administrativo y debe poner en marcha los procesos de gestión de personas que resultan de 
+aplicación a una entidad del sector público: la selección de personal con sujeción a los principios 
+de igualdad, mérito, capacidad y publicidad (artículos 55 y 61 del texto refundido de la Ley del 
+Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de 
+octubre), el registro diario de la jornada de trabajo (artículo 34.9 del texto refundido de la Ley del 
+Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre), 
+la gestión de vacaciones, permisos y ausencias, y la atención y comunicación con sus personas 
+trabajadoras. 
+ 
+El Consorcio solamente cuenta con una persona en plantilla, por lo que no dispone de medios 
+propios para desarrollar, alojar y mantener una solución informática que dé soporte a estos 
+procesos. Por ello precisa contratar, como servicio, una solución de gestión de recursos humanos 
+que centralice la información, deje trazabilidad documental de cada actuación y cumpla el 
+Esquema Nacional de Seguridad y la normativa de protección de datos. 
+ 
+El objeto del contrato es la prestación del servicio de suscripción (software como servicio), 
+implantación, formación y soporte de una solución de gestión de recursos humanos que 
+comprenderá, como mínimo, los siguientes módulos y funcionalidades, descritos en el apartado 
+1.1: 
+ 
+ Selección y contratación de personal: convocatorias, inscripción online de candidatos, 
+bolsa de empleo y alta de la persona seleccionada. 
+ Portal de la persona trabajadora. 
+ Registro de jornada (control horario y presencia). 
+ Vacaciones, permisos y ausencias. 
+ Expediente digital de la persona trabajadora, contratos, bajas laborales, nóminas 
+(importación, custodia y consulta) y gestión de personal adscrito. 
+ Informes, administración, seguridad y trazabilidad. 
+ 
+Quedan expresamente excluidos la elaboración y el cálculo de nóminas, la contabilidad, la gestión 
+presupuestaria, la facturación, las compras y la gestión de la actividad científica. Se incluye 
+únicamente la importación, custodia, consulta e integración de la información de nóminas 
+generada por sistemas externos. 
+ 
+1.1 Requisitos funcionales mínimos de la solución 
+ 
+La solución deberá cumplir, como mínimo, los siguientes requisitos funcionales, que constituyen 
+condiciones mínimas de las ofertas y no son objeto de valoración. Los requisitos funcionales se 
+desarrollan y complementan en los apartados 1.3 a 1.6 y en el Anexo I. 
+ 
+ 
+
+--- página 2 ---
+ 
+P á g i n a  2 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+1.1.1 Selección de personal (convocatorias y bolsa de empleo) 
+ 
+ Crear y publicar convocatorias y ofertas de plaza (perfil, titulación, funciones, tipo de 
+contrato y jornada, centro de trabajo y plazo de presentación), con control de su estado 
+a lo largo del procedimiento (creada, publicada, cerrada, revisada, subsanación, valorada, 
+resolución provisional, resolución definitiva, cancelada y desierta) y cierre automático de 
+la convocatoria al vencer el plazo. 
+ Publicar las ofertas en una página pública y poner a disposición del Consorcio una interfaz 
+de programación (API) para mostrarlas en su sede web, con filtros por estado, año y 
+fechas. Las API utilizarán HTTPS, dispondrán de autenticación cuando proceda y de 
+documentación técnica actualizada, y la adjudicataria comunicará con antelación 
+cualquier cambio incompatible. 
+ Permitir la inscripción electrónica de los candidatos, sin necesidad de alta previa, 
+mediante un formulario con datos identificativos y de contacto, la aportación de 
+documentación (currículum, documento de identidad, titulación y otros documentos), las 
+declaraciones responsables y la información en materia de protección de datos, con 
+confirmación de su lectura, con confirmación de la inscripción por correo electrónico al 
+candidato y aviso al gestor responsable. 
+ Gestionar las fases de revisión y subsanación de solicitudes, con admisión o exclusión 
+motivada y comunicación al candidato. 
+ Registrar la valoración de cada candidatura por criterios, con puntuación y observaciones, 
+y calcular la puntuación total. 
+ Registrar la composición del órgano de selección y el acta del procedimiento. 
+ Generar, a partir de plantillas editables por el Consorcio, los listados provisional y 
+definitivo de admitidos, las resoluciones provisional y definitiva y los documentos de 
+cancelación o declaración de convocatoria desierta, y ponerlos a disposición de los 
+candidatos para su descarga desde la página pública. 
+ Aplicar a los datos personales de los candidatos, en los listados y resoluciones que se 
+publiquen, las técnicas de minimización, identificación parcial, seudonimización o 
+anonimización que determine el Consorcio. 
+ Gestionar candidaturas espontáneas (bolsa de empleo), con aviso a los gestores 
+responsables. 
+ Conservar la trazabilidad de cada alta y modificación (usuario y fecha) y permitir la 
+exportación de listados en formatos abiertos. 
+ Disponer de permisos diferenciados de gestión y de consulta de convocatorias, plazas y 
+candidaturas. 
+1.1.2 Portal de la persona trabajadora 
+ 
+ Acceso individualizado y seguro de cada persona trabajadora a su ficha, con actualización 
+de sus datos personales y aviso al área de recursos humanos. 
+ Consulta y descarga de sus nóminas y de la documentación que el área de recursos 
+humanos ponga a su disposición. 
+ Solicitud y seguimiento de vacaciones, permisos y ausencias, con consulta de saldos y 
+calendario. 
+
+--- página 3 ---
+ 
+P á g i n a  3 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ Comunicación de bajas laborales, accidentes laborales y trámites de prevención de 
+riesgos laborales, sin que la persona deba aportar los documentos de la baja, que remite 
+la Seguridad Social, y con aviso automático por correo electrónico. 
+ Acceso a su registro de jornada, balance de horas y calendario. 
+ Recepción de avisos y comunicaciones, y aceptación registrada de los textos legales. 
+ Directorio de personal. 
+1.1.3 Registro de jornada 
+ 
+ Fichaje desde navegador web y desde dispositivos móviles, mediante una aplicación o 
+interfaz móvil que utilice la API de la solución. 
+ Registro del tipo y subtipo de cada fichaje (entrada, salida, pausas y los demás que defina 
+el Consorcio), con indicación de si computa como tiempo de trabajo, hora, zona horaria y 
+dispositivo utilizado. 
+ Geolocalización opcional, activable por el Consorcio, acompañada de un texto informativo 
+de privacidad y respetando el principio de minimización de datos. 
+ Definición de la jornada teórica y del horario de cada persona, con cálculo del balance de 
+horas diario, mensual y anual. 
+ Gestión de ausencias y permisos horarios, con validación e histórico, vinculada a 
+vacaciones, bajas y festivos. 
+ Alertas automáticas por retrasos u omisiones de fichaje, que no se generen en días de 
+vacaciones, baja, ausencia o festivo. 
+ Alta y rectificación manual de registros por usuarios autorizados, con constancia de quién, 
+cuándo y qué se modificó, y conservación del histórico de modificaciones y borrados. 
+ Informes por persona trabajadora, periodo, centro y departamento (extracto, semanal, 
+mensual y anual), exportables, y conservación de los registros durante el plazo legal de 
+cuatro años, a disposición de las personas trabajadoras, de sus representantes y de la 
+Inspección de Trabajo y Seguridad Social. 
+1.1.4 Vacaciones, permisos y ausencias 
+ 
+ Catálogo configurable de tipos de vacaciones, permisos y licencias, con adjuntos 
+justificativos. 
+ Asignación de saldos de días por año y tipo (naturales o laborables), con controles de 
+solapamiento y de saldo disponible. 
+ Flujo de validación configurable por responsable de grupo y por el área de recursos 
+humanos, con motivo de rechazo y notificación por correo electrónico. 
+ Calendarios de ausencias por departamento y calendarios de festivos nacionales, 
+autonómicos y locales, asignables a cada persona trabajadora. 
+ Informes de vacaciones y ausencias. 
+ 
+1.1.5 Expediente digital y gestión de personal 
+ 
+ Ficha de la persona trabajadora con datos personales, de trabajo, fiscales y bancarios, y 
+contratos (tipo, categoría, fechas, jornada, dedicación y retribución), con control de 
+vencimientos. 
+
+--- página 4 ---
+ 
+P á g i n a  4 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ Repositorio documental de la persona trabajadora por categorías, con control de revisión 
+y de visibilidad. 
+ Gestión de bajas laborales, de incidencias y de avisos del área de recursos humanos. 
+ Importación masiva de nóminas (hoja de cálculo y un documento PDF por persona 
+trabajadora) y su asociación al expediente de cada persona. 
+ Estructura organizativa (centros, departamentos y grupos) y directorio. 
+ Informes de personal en vigor, altas y bajas, personal contratado y nóminas, exportables. 
+ 
+1.1.6 Administración, seguridad y trazabilidad 
+ 
+ Roles y permisos funcionales configurables, acceso individualizado y bloqueo tras intentos 
+de acceso fallidos. 
+ Autenticación de doble factor. 
+ Registro de accesos y de intentos de acceso, con fecha, usuario, dirección IP, navegador y 
+dispositivo. 
+ Textos legales con aceptación registrada, comunicaciones y avisos programados. 
+ Funcionamiento íntegramente web, accesible desde navegadores actuales y sin 
+instalación en los equipos del Consorcio. 
+ 
+1.2 Servicios a prestar 
+ 
+1.2.1 Suscripción y alojamiento 
+ 
+La solución se prestará como servicio en la nube (software como servicio), de forma que el 
+Consorcio solo deba ocuparse de los datos que introduce y corresponda a la adjudicataria la 
+gestión de los sistemas, las copias de seguridad, las actualizaciones normativas y de seguridad, la 
+monitorización y el bastionado, sin coste adicional. La suscripción incluirá el acceso de todo el 
+personal del Consorcio, que inicialmente será de hasta 100 personas trabajadoras, y de las 
+personas candidatas que se inscriban en las convocatorias. La solución deberá poder ampliarse 
+hasta 10.000 personas registradas sin requerir la sustitución del producto ofertado. La ampliación 
+podrá comportar el escalado de los recursos de infraestructura, manteniendo las funcionalidades 
+y los niveles de servicio contratados. 
+ 
+1.2.2 Implantación, migración y formación 
+ 
+ Plan de implantación, con cronograma y responsables, que se presentará en la reunión 
+de lanzamiento. 
+ Análisis de los procedimientos del Consorcio y adaptación de las fases, formularios, 
+plantillas, avisos, plazos y perfiles de acceso conforme al apartado 1.3, con la 
+documentación final aprobada por el Consorcio. 
+ Parametrización de la solución: roles, estructura organizativa, calendarios, tipos de 
+permiso y de fichaje, jornadas, flujos de validación y plantillas de documentos con la 
+imagen corporativa del Consorcio. 
+ Migración o carga inicial de los datos de personal que el Consorcio facilite en formato 
+electrónico. 
+
+--- página 5 ---
+ 
+P á g i n a  5 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ Formación a gestores y a persona trabajadoras, con material en castellano, y manuales 
+de usuario y de administración. 
+ Puesta en producción de todos los módulos en el plazo máximo de un (1) mes desde la 
+formalización del contrato. 
+1.2.3 Soporte y mantenimiento 
+ 
+ Atención a usuarios por correo electrónico y teléfono, con herramienta de registro y 
+seguimiento de incidencias y peticiones, conforme a los niveles de servicio del apartado 
+4. 
+ Mantenimiento correctivo de la solución. 
+ Mantenimiento adaptativo a los cambios normativos en materia laboral, de protección 
+de datos y de seguridad que afecten a las funcionalidades contratadas. 
+ Actualización a las nuevas versiones del producto, incluidas las mejoras funcionales 
+generales que la adjudicataria incorpore a su solución, sin coste adicional. 
+1.2.4 Bolsa de horas para evolutivos 
+ 
+El precio del contrato incluye una bolsa de 225 horas de desarrollo durante el periodo de puesta 
+en marcha y primer año y de 150 horas durante el segundo año (prórroga), para adaptar o ampliar 
+funcionalidades a petición del Consorcio. Cada trabajo se presupuestará previamente en horas y 
+deberá ser autorizado por el responsable del contrato; se descontarán de la bolsa las horas 
+efectivamente consumidas y autorizadas. Las horas no consumidas en cada periodo no se 
+acumulan ni dan derecho a compensación económica. El Consorcio decidirá durante la ejecución 
+del contrato en qué se emplean las horas. 
+ 
+1.3 Principios generales de los procedimientos 
+ 
+Los procedimientos descritos en los apartados 1.4 a 1.6 no son genéricos: la adjudicataria los 
+analizará con el Consorcio durante la implantación (apartado 1.2.2) y los adaptará a sus procesos 
+antes de la puesta en producción, sin coste adicional. Se adaptarán, como mínimo, las fases y su 
+denominación, los formularios, los documentos y plantillas, los avisos y los perfiles de acceso, y la 
+adaptación quedará documentada y aprobada por el Consorcio. 
+ 
+1.3.1 Adaptación a los procesos del Consorcio 
+ 
+Las fases se describen a título funcional: deberán existir y respetar las condiciones indicadas, pero 
+no es necesario que se denominen igual. Al término de la implantación se entregará la descripción 
+de cada procedimiento tal y como queda adaptado. 
+ 
+1.3.2 Minimización de datos en los formularios 
+ 
+Cada formulario solicitará solo los datos y documentos necesarios para su finalidad (principio de 
+minimización, artículo 5.1.c del RGPD). No se recogerán categorías especiales de datos salvo que 
+una norma lo exija o el interesado los aporte voluntariamente y el trámite lo prevea, y los datos 
+de las candidaturas no seleccionadas se suprimirán o bloquearán según las instrucciones del 
+Consorcio. 
+ 
+ 
+ 
+
+--- página 6 ---
+ 
+P á g i n a  6 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+1.3.3 Perfiles y permisos 
+ 
+El acceso se concederá por funcionalidad y con el mínimo privilegio. Los perfiles, administrables 
+por el Consorcio y acumulables en un mismo usuario, serán como mínimo: administrador, gestor 
+de personal, de convocatorias, de fichajes, de vacaciones y festivos y de adscritos, responsable de 
+proyecto o de área, coordinador o validador de grupo, persona trabajadora y persona candidata. 
+El acceso a las candidaturas y a sus valoraciones se limitará a los perfiles con permiso específico. 
+ 
+1.3.4 Avisos y comunicaciones 
+ 
+Los avisos automáticos se generarán mediante plantillas con texto, destinatarios, activación y 
+canal (correo electrónico y bandeja de notificaciones) configurables, con registro de los avisos 
+generados y leídos. 
+ 
+1.3.5 Trazabilidad y auditoría 
+ 
+Se conservarán el usuario y la fecha de cada alta, modificación y borrado, con borrado lógico 
+cuando proceda, y los registros de acceso estarán a disposición del Consorcio. 
+ 
+1.3.6 Documentos y plantillas 
+ 
+Los documentos generados (listados, actas, resoluciones y comunicaciones) usarán plantillas con 
+la imagen corporativa, podrán regenerarse y sustituirse por una versión firmada en PDF, y solo los 
+marcados como publicables se expondrán al exterior. 
+ 
+1.4 Selección y contratación de personal (convocatorias) 
+ 
+La solución deberá permitir gestionar integralmente los procesos de selección y contratación del 
+Consorcio, desde la definición de la necesidad de personal hasta la incorporación efectiva de la 
+persona seleccionada. 
+ 
+Los procedimientos deberán ser configurables y adaptables a las necesidades organizativas del 
+Consorcio durante la implantación y durante toda la vigencia del contrato, permitiendo modificar 
+fases, estados, responsables, flujos de validación, criterios de valoración, documentos, 
+comunicaciones y niveles de autorización, sin necesidad de desarrollos específicos. 
+ 
+La solución deberá garantizar en todo momento: 
+ 
+ La trazabilidad completa de todas las actuaciones realizadas. 
+ La identificación del usuario que realiza cada actuación. 
+ El registro de fechas y modificaciones. 
+ La gestión documental de cada expediente. 
+ La configuración de permisos por perfiles. 
+ La generación de avisos y comunicaciones automáticas. 
+ El cumplimiento de la normativa de protección de datos. 
+ 
+ 
+ 
+ 
+
+--- página 7 ---
+ 
+P á g i n a  7 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+1.4.1 Definición y validación de plazas 
+La solución deberá permitir la creación, modificación y gestión de plazas y necesidades de 
+contratación. 
+Como mínimo deberá permitir: 
+ Crear perfiles de puesto con los datos definidos por el Consorcio. 
+ Asociar funciones, requisitos, titulaciones, experiencia, competencias y condiciones del 
+puesto. 
+ Asociar tipo de contrato, jornada, dedicación, centro de trabajo, unidad organizativa y 
+proyecto. 
+ Gestionar categorías profesionales, niveles y bandas salariales. 
+ Incorporar información económica asociada a la contratación. 
+ Configurar circuitos internos de validación y autorización previos a la convocatoria. 
+ Mantener histórico de cambios y versiones. 
+1.4.2 Creación y publicación de la convocatoria 
+ 
+La convocatoria recorre las fases del procedimiento: creación, publicación, cierre del plazo, 
+revisión administrativa, subsanación, valoración, resolución provisional y resolución definitiva, 
+con posibilidad de cancelarla o declararla desierta debiendo permitirse la gestión completa, entre 
+los que se encuentran, como mínimo, las siguientes actuaciones: 
+ Crear convocatorias asociadas a una o varias plazas. 
+ Gestionar referencias identificativas y estados del procedimiento. 
+ Configurar las distintas fases del proceso selectivo. 
+ Publicar convocatorias en un portal público. 
+ Integrar las convocatorias con la web corporativa del Consorcio. 
+ Gestionar plazos de presentación de candidaturas. 
+ Programar la apertura y cierre automático de convocatorias. 
+ Gestionar convocatorias suspendidas, canceladas o declaradas desiertas. 
+ Generar automáticamente las comunicaciones asociadas a cada fase. 
+1.4.3 Inscripción de candidatos 
+La solución deberá permitir la inscripción electrónica de personas candidatas y la gestión integral 
+de la información aportada. 
+Como mínimo deberá permitir: 
+ Inscripción sin necesidad de registro previo. 
+ Formularios configurables por convocatoria. 
+ Presentación en varios idiomas. 
+ Incorporación de documentación acreditativa. 
+ Gestión de declaraciones responsables. 
+ Aceptación de cláusulas de protección de datos. 
+
+--- página 8 ---
+ 
+P á g i n a  8 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ Envío automático de confirmaciones de inscripción. 
+ Presentación y seguimiento de subsanaciones. 
+Además, la solución deberá conservar el historial de documentación y actuaciones asociadas a 
+cada candidatura. 
+ 
+1.4.4 Revisión administrativa y admisión  
+La solución deberá permitir realizar la comprobación administrativa de las candidaturas 
+presentadas. 
+Como mínimo deberá permitir: 
+ Admitir, excluir o requerir subsanación. 
+ Registrar los motivos de exclusión. 
+ Gestionar periodos de subsanación y alegaciones. 
+ Reabrir la revisión administrativa una vez finalizado el plazo de subsanación para 
+actualizar el estado de las candidaturas afectadas. 
+ Incorporar documentación complementaria. 
+ Generar listados provisionales y definitivos. 
+ Gestionar estados configurables de tramitación. 
+ Garantizar la anonimización de los datos personales en los documentos publicados. 
+La herramienta deberá permitir establecer controles que impidan avanzar en determinadas fases 
+cuando existan actuaciones pendientes. 
+Todas las actuaciones realizadas deberán quedar registradas, conservándose la trazabilidad de los 
+cambios de estado, las actuaciones efectuadas, el usuario responsable y la fecha de realización. 
+ 
+1.4.5 Evaluación, entrevistas y Órganos de Selección  
+La solución deberá permitir la valoración de candidaturas admitidas mediante criterios 
+configurables definidos por el Consorcio, registrando puntuaciones y observaciones por 
+candidatura y criterio. 
+Como mínimo deberá permitir: 
+ Configurar criterios de valoración. 
+ Asignar puntuaciones, ponderaciones y observaciones. 
+ Registrar valoraciones individuales y consolidadas. 
+ Gestionar entrevistas presenciales o virtuales. 
+ Registrar fechas, convocatorias y resultados de entrevistas. 
+ Gestionar pruebas selectivas y ejercicios. 
+ Registrar la composición de Órganos de Selección, Comités Evaluadores o Tribunales. 
+ Gestionar actas y documentación asociada. 
+ Calcular puntuaciones finales y clasificaciones. 
+
+--- página 9 ---
+ 
+P á g i n a  9 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Todas las valoraciones deberán quedar registradas y asociadas a la candidatura correspondiente. 
+1.4.6 Resolución, publicación y cierre  
+La solución deberá permitir la gestión completa de la resolución del procedimiento: 
+ Generar resoluciones provisionales y definitivas. 
+ Gestionar periodos de reclamaciones o alegaciones. 
+ Generar documentación mediante plantillas configurables. 
+ Incorporar documentos firmados electrónicamente. 
+ Publicar la información conforme a los criterios de protección de datos establecidos por el 
+Consorcio. 
+ Gestionar adjudicaciones, renuncias y sustituciones cuando proceda. 
+ Gestionar convocatorias canceladas o desiertas. 
+La solución deberá conservar todas las versiones y documentos asociados al proceso. 
+1.4.7 Contratación e incorporación del personal 
+La solución deberá permitir enlazar el procedimiento selectivo con la gestión de personal y de esta 
+forma: 
+ Convertir automáticamente una candidatura seleccionada en una ficha de persona 
+trabajadora. 
+ Reutilizar la documentación ya aportada por la persona seleccionada. 
+ Crear el expediente digital de personal. 
+ Asociar el contrato correspondiente. 
+ Incorporar datos de categoría, jornada, dedicación y retribución. 
+ Integrar la información con los módulos de expediente personal, jornada, directorio y portal 
+de la persona trabajadora. 
+ Evitar la duplicidad en la introducción de datos. 
+1.4.8 Informes, indicadores y explotación de información  
+La solución deberá permitir la consulta, explotación y exportación de la información generada durante 
+los procesos selectivos, ofreciendo: 
+ Informes de plazas y convocatorias. 
+ Informes de candidaturas. 
+ Informes de admisión y exclusión. 
+ Informes de valoración y resultados. 
+ Informes de contratación. 
+ Indicadores de actividad y seguimiento. 
+ Exportación a formatos abiertos. 
+ Cuadros de mando configurables. 
+
+--- página 10 ---
+ 
+P á g i n a  10 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+La solución deberá conservar la trazabilidad completa de todas las actuaciones, documentos, 
+comunicaciones, valoraciones y cambios realizados durante cada procedimiento. 
+1.5 Registro de jornada 
+ 
+La solución permitirá registrar, corregir, controlar y consultar la jornada de trabajo de las personas 
+empleadas, con las garantías de trazabilidad que exige el registro diario de jornada. 
+ 
+1.5.1 Fichaje de entrada, pausas y salida 
+ 
+La solución deberá permitir realizar el registro diario completo de la jornada y el establecimiento 
+de diferentes tipos y subtipos de registro (entrada, salida y diferentes tipos de pausas, como por 
+ejemplo, para la comida). 
+ 
+Como mínimo deberá permitir: 
+ Acceder al fichaje desde el navegador web o desde dispositivos móviles, con acceso 
+directo desde la propia solución. 
+ Habilitar el fichaje persona o persona o habilitarlo automáticamente dependiente del tipo 
+de contrato. 
+ Configurar los diferentes tipos de fichaje: entrada, salida y diferentes tipos de pausas 
+establecidos legalmente. Los tipos de pausa deberán permitir indicar si se computa como 
+tiempo de trabajo o no, así como el tiempo que se establece para cada una de ellas, entre 
+otras opciones. 
+ Controlar la coherencia entre los diferentes tipos de registro: a un fichaje de entrada solo 
+puede seguir uno de salida o un tipo de pausa. 
+ Permitir la corrección de errores. 
+ Mantener un registro de la fecha y hora local, el tipo y subtipo, observaciones, el sistema 
+operativo, el navegador desde el que se ha realizado el fichaje, la dirección IP y, si el 
+Consorcio lo activa, las coordenadas. 
+ Establecer la opción de permitir la geolocalización del fichaje, que permanecerá 
+desactivada por defecto. Su activación se someterá a la evaluación previa de necesidad, 
+proporcionalidad e información a la plantilla y garantías correspondientes, sin 
+seguimiento continuo ni fuera de la jornada.  
+ Configurar el texto del horario laboral, el texto de privacidad y el mensaje de bienvenida 
+a la aplicación. 
+ 
+Además, la solución deberá conservar la fecha, el tipo, el dispositivo y la IP, así como distinguir si 
+el fichaje fue creado manualmente o editado. 
+ 
+1.5.2 Jornada teórica y horarios 
+ 
+Cada contrato define el horario teórico con el que se compara el tiempo trabajado. Como mínimo 
+la solución deberá permitir: 
+ Generar el horario semanal de cada persona trabajadora a partir de la creación del 
+contrato, debiendo contener las horas teóricas de cada día. 
+ Controlar los horarios máximos de actividad laboral diario y los tiempos de descanso 
+obligatorios establecidos legalmente entre dos jornadas de trabajo. 
+ Permitir la modificación del horario a lo largo de la duración del contrato, creando de esta 
+forma periodos sucesivos, que en ningún caso podrán solaparse. 
+
+--- página 11 ---
+ 
+P á g i n a  11 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ Definir el calendario laboral aplicable al Consorcio, así como la zona horaria y el grupo de 
+festivos de aquellas personas empleadas del Consorcio fuera de España. 
+ 
+1.5.3 Jornada abierta, jornada nocturna y cierre de jornada 
+ 
+La solución deberá permitir gestionar las jornadas que cruzan la medianoche y las que se quedan 
+abiertas. 
+ 
+Como mínimo deberá permitir: 
+ Impedir el fichaje en el caso de que una jornada abierta supere el límite de duración 
+establecido. 
+ Corregir el fin de jornada para cerrar una jornada olvidada, recalculando los tiempos. 
+ Justificar un registro de jornada que la persona trabajadora no realizó en su momento 
+fichando con una hora anterior. Esa hora no puede ser posterior a la actual ni anterior al 
+inicio de la jornada y además, la solución debe marcar ese registro como justificado. 
+ Avisar a los gestores de fichajes cuando se justifique un registro con exceso de jornada. 
+ Configurar por el Consorcio el margen de tolerancia sobre la jornada teórica. 
+ 
+Además, la solución deberá conservar el registro original. 
+ 
+1.5.4 Corrección de registros por la persona y por el gestor 
+ 
+La solución deberá permitir corregir los registros y conservar el historial de cambios. 
+ 
+Como mínimo deberá permitir: 
+ Corregir la hora de los registros introducidos por la persona trabajadora dentro del mismo 
+día. En este sentido, también deberá validar que no se introduzcan registros de otra 
+jornada y que se mantenga la coherencia entre los diferentes tipos de registro. 
+ Marcar como editado un registro. 
+ Recalcular los tiempos a partir de la corrección introducida por la persona trabajadora. 
+ Avisar a los coordinadores u otra figura jerárquica establecida por el Consorcio de esta 
+corrección. 
+ 
+ Permitir que el gestor de fichaje pueda dar de alta, modificar y borrar registros de una 
+jornada completa desde el calendario. En este sentido, también deberá validar la 
+coherencia entre los diferentes tipos de registro. 
+ Validar que aquellas personas con el permiso de gestión de fichajes puedan corregir 
+registros de otras personas. 
+ 
+Además, la solución deberá mantener el registro de modificaciones, y registro de borrados 
+(incluyendo la persona que lo borra y la fecha) junto con los originales. 
+ 
+1.5.5 Ausencias y permisos horarios 
+ 
+La solución deberá permitir el registro de ausencias y diferentes tipos de permisos, gestionando 
+su validación. 
+ 
+Como mínimo deberá permitir: 
+ Registrar la ausencia de que se trate por parte de la persona trabajadora o la persona 
+gestora, indicando el tipo, las fechas, las horas, las observaciones, si la ausencia computa 
+
+--- página 12 ---
+ 
+P á g i n a  12 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+horas y, si procede, un documento justificativo. También puede fijar horas distintas para 
+un día concreto. 
+ Validar o no la ausencia por el gestor de fichaje. En este sentido, únicamente las ausencias 
+validadas cuentan para el balance. 
+ Cuando se trate de permisos de vacaciones, generar automáticamente una ausencia que 
+será aprobada cuando todos los validadores hayan aprobado la solicitud. 
+ Visualizar las ausencias por parte de las personas empleadas. 
+ Borrar aquellas ausencias no validadas. 
+ 
+Además, la solución deberá conservar el histórico de cambios de validación incluyendo el usuario 
+y la fecha. 
+ 
+1.5.6 Alertas de fichaje 
+ 
+La solución deberá detectar y notificar las incidencias de fichaje sin intervención manual. 
+ 
+Como mínimo deberá permitir: 
+ Generar un aviso cuando se produzca un retraso al fichar en el caso de que, en un día 
+laborable, la persona trabajadora no ha registrado la entrada pasada la hora de inicio 
+establecida en su horario. Este aviso no se genera si ese día es festivo, o si la persona se 
+encuentra de baja, de vacaciones o en ausencia. 
+ Generar automáticamente un correo electrónico que se envíe a los gestores de fichaje 
+con las personas que fichan con retraso. 
+ Detectar aquellas personas que cuentan con más de un registro de fin de jornada 
+correspondiente al día anterior. 
+ 
+Además, la solución deberá conservar las alertas generadas por la persona trabajadora, la hora de 
+entrada esperada y la fecha. 
+ 
+1.5.7 Balance, informes y consulta de jornada 
+ 
+La solución deberá permitir el cálculo del balance de horas, así como su consulta y explotación. 
+ 
+Como mínimo deberá permitir: 
+ Calcular el balance de cada persona trabajadora: horas trabajadas más horas justificadas 
+por ausencias, menos las horas a trabajar de cada día. 
+ Consultar el calendario, el balance mensual así como los registros diarios. 
+ Generar informes semanales, mensuales y anuales por persona trabajadora, periodo, 
+grupo profesional o centro de trabajo. Estos informes deberán reflejar aquellos registros 
+editados, justificados y creados manualmente. 
+ Exportar estos informes a formatos abiertos. 
+ Conservar los registros durante el plazo legal establecido de cuatro años, así como 
+ponerlos a disposición de las personas trabajadoras, de sus representantes y de la 
+Inspección de Trabajo y Seguridad Social. 
+1.6 Gestión de personal 
+ 
+La solución cubrirá el ciclo de vida de la persona trabajadora y de las personas adscritas al 
+Consorcio: alta y acceso, contrato, expediente, ausencias, vacaciones, nóminas y portal de la 
+persona trabajadora.  
+
+--- página 13 ---
+ 
+P á g i n a  13 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+1.6.1 Alta, modificación y acceso de las personas 
+ 
+La solución deberá permitir crear una ficha de persona trabajadora, de la que depende el acceso 
+a la misma.  
+ 
+Como mínimo deberá permitir: 
+ Dar de alta a la persona, identificándola por su NIF, NIE o pasaporte. En el supuesto de 
+que la persona ya se encuentre en la solución (procedimiento de selección), su 
+candidatura se debe convertir en una ficha de la persona trabajadora, reutilizando la 
+documentación ya aportada por la persona seleccionada. 
+ Contener, como mínimo, en la categoría de datos personas el nombre y apellidos, fecha 
+de nacimiento, contacto, formación, titulación, nacionalidad, datos fiscales y bancarios; 
+en la categoría de datos de trabajo el centro de trabajo, departamento, fecha de ingreso, 
+teléfonos y correo de trabajo, calendario laboral, zona horaria, entre otros; así como los 
+indicadores de gestión del área de recursos humanos. 
+ Actualizar los datos mencionados anteriormente, notificando al departamento de RRHH 
+y Organización del Consorcio de su modificación. 
+ Mostrar mensajes (textos de privacidad de datos, entre otros), con la opción de aceptar 
+ Asignar perfiles de acceso a la persona trabajadora, así como enviarle las credenciales de 
+acceso mediante correo electrónico con un mensaje de bienvenida configurable. 
+ Configurar la autentificación de doble factor, así como la posibilidad de bloquear el acceso 
+a la solución tras un número de intentos fallidos a definir por el Consorcio. 
+ Aplicar las políticas de seguridad del Consorcio a la política de generación de contraseñas 
+de la solución en cuanto a complejidad, historial y renovación. 
+ Impedir el acceso a la solución de personas que no tengan vinculación con el Consorcio. 
+ 
+1.6.2 Contratos de personal 
+ 
+El contrato define la vinculación, la jornada y las fechas de cada persona. La solución deberá 
+permitir realizar diferentes gestiones relacionadas con los mismos, entre las que se encuentran, 
+como mínimo: 
+ Asociar el contrato correspondiente procedente de la fase de selección, indicando tipo, 
+vinculación, categoría profesional, puesto, nivel salarial, fechas de inicio y fin, jornada, 
+horas semanales, coste de empresa, retribución anual, IRPF, proyecto al que se imputa y 
+si es prórroga. 
+ Controlar que no existan contratos incompatibles de una misma persona trabajadora con 
+fechas solapadas. 
+ Registrar prórrogas del contrato, marcándolo así y creando el contrato sucesivo. 
+ La baja del contrato, indicando la fecha y el tipo de baja. 
+ En relación con los procedimientos de registro de jornada, generar el horario semanal de 
+cada persona trabajadora a partir de la creación del contrato, debiendo contener las horas 
+teóricas de cada día. 
+ Contener un aviso automático que alerte del vencimiento de los contratos e impida el 
+acceso de las personas a la solución sin ningún contrato vigente. 
+ 
+La solución deberá conservar la trazabilidad de la fecha de cada alta, modificación y baja de 
+contrato. 
+ 
+ 
+
+--- página 14 ---
+ 
+P á g i n a  14 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+1.6.3 Expediente documental de la persona trabajadora 
+ 
+La solución deberá permitir que cada persona trabajadora disponga de un expediente digital 
+organizado por categorías.  
+ 
+Como mínimo deberá permitir: 
+ Incorporar documentos al expediente por el departamento de RRHH y Organización del 
+Consorcio, indicando la categoría, descripción y la fecha. 
+ Marcar cada documento como revisado. 
+ Gestionar la opción de que un documento sea visible o no para la persona trabajadora. 
+ Reutilizar la documentación ya aportada por la persona seleccionada durante el proceso 
+de selección. 
+ Administrar la categorización de los documentos. 
+ 
+1.6.4 Bajas laborales, accidentes y prevención de riesgos laborales 
+ 
+La solución permitirá, como mínimo, que la persona trabajadora pueda comunicar desde su portal 
+las bajas, los accidentes laborales y los trámites de prevención de riesgos laborales. No se le exigirá 
+aportar los documentos de la baja, que remite la Seguridad Social; en los accidentes se adjuntará 
+el justificante. El departamento de Recursos Humanos y Organización del Consorcio podrá revisar 
+y registrar los datos de la baja y de sus partes, con aviso al área de gestión de personal y a los 
+coordinadores. 
+ 
+1.6.5 Vacaciones y permisos 
+ 
+La solicitud de vacaciones y otro tipo de permisos pasará por el flujo de validación establecido por 
+el Consorcio antes de aceptarse. En este caso, la solución deberá permitir aspectos como: 
+ La solicitud de vacaciones, días de asuntos propios o permisos desde el portal de la 
+persona trabajadora. En cuanto a los permisos, la solución debe permitir adjuntar un 
+justificante cuando proceda. 
+ Solicitud de vacaciones, días de asuntos propios o permisos en el mismo año. 
+ Calcular los días solicitados descontando sábados, domingos y festivos del grupo de 
+festivos que esté cargado para la persona trabajadora, salvo en los años o permisos que 
+se computen en días naturales. 
+ Rechazar la solicitud en caso de que se solape con otra, que supere el saldo disponible o 
+si falta el supuesto en un permiso. 
+ Crear una validación pendiente tanto por las personas participantes en el flujo de 
+aprobación como por el departamento de RRHH y Organización del Consorcio. Del mismo 
+modo, si quien solicita vacaciones, días de asuntos propios o permisos ya es validador, se 
+dan por validadas automáticamente. 
+ Aceptar o rechazar la solicitud de que se trate, permitiendo indicar el motivo en el 
+rechazo. 
+ Aceptar la solicitud cuando todas las validaciones son positivas. 
+ Administrar el catálogo de permisos y supuestos. 
+ Notificar a la persona trabajadora, a los diferentes y al departamento de RRHH y 
+Organización del Consorcio cuando se ha producido la validación, al crear y al evaluar la 
+solicitud. 
+ 
+Además, la solución deberá conservar los saldos, las solicitudes, las validaciones con usuario, 
+
+--- página 15 ---
+ 
+P á g i n a  15 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+fecha y motivo, y los justificantes. 
+ 
+1.6.6 Nóminas 
+ 
+La elaboración y el cálculo de nóminas quedan excluidos de este contrato, por lo que la solución 
+deberá permitir aspectos como: 
+ Importar de forma masiva o manual las nóminas generadas desde una hoja de cálculo que 
+contenga datos como devengos, coste de la Seguridad Social, demás importes (entre 
+otros), así como la identificación de la persona trabajadora por su número de la Seguridad 
+Social o por su NIF. 
+ Verificar identificadores e importar los correctos, así como generar, en su caso, informe 
+de los errores. 
+ Ofrecer información sobre la fecha de la nómina y la de pago. 
+ Permitir que cada persona trabajadora pueda consultar y exportar su nómina en el portal 
+de la persona trabajadora en formato .pdf.  
+ Permitir exportar remesas o ficheros de nóminas al sistema contable externo del 
+Consorcio. 
+ 
+Además, la solución deberá conservar el usuario, la fecha de importación y el documento de cada 
+nómina. 
+ 
+1.6.7 Registro de adscritos 
+ 
+Se entiende por personal adscrito el que presta servicio en el Consorcio sin estar vinculado a él 
+mediante contrato laboral, por pertenecer a otra entidad, y por gestor de adscritos se entiende la 
+persona con permiso para tramitar estas solicitudes.  
+ 
+La solución deberá permitir como mínimo: 
+ Crear solicitudes de alta o de baja de personal adscrito. Entre los campos que el Consorcio 
+prevé necesarios en la solicitud de alta se encuentra la identificación y datos personales 
+de la persona adscrita, su centro, vinculación y categoría profesional al mismo y permitir 
+adjuntar una serie de documentos. En cambio, en la solicitud de baja se deberá indicar, 
+como mínimo, la persona adscrita y la fecha efectiva de baja. 
+ Asignar a cada solicitud una referencia correlativa. También deberá calcular los 
+coordinadores de grupo de la persona con contrato vigente. 
+ Pasar por los estados y permisos para firmar definidos previamente por el Consorcio. Por 
+defecto: solicitud enviada, uno o varios pasos de firma o validación, gestión del alta o de 
+la baja, y finalizado. 
+ Permitir que las personas con permiso de firma puedan firmar con un comentario. 
+ Permitir que el gestor de adscritos pueda mover la solicitud a otro estado, cancelarla, 
+marcarla como no presentada o reabrirla. 
+ En el estado de gestión, la solución debe permitir abrir la ficha de personal precargada 
+con los datos de la solicitud para dar de alta a la persona o registrar su baja, y dejar la 
+solicitud como procesada. 
+ Establecer niveles de permisos para que únicamente las personas con el rol de gestión de 
+adscritos puedan crear solicitudes en nombre de otros y configurar el flujo. 
+ Establecer filtros para las solicitudes que el Consorcio previamente defina. 
+ Notificar al solicitante y a las personas con permiso de firma en el estado actual en cada 
+alta o baja. 
+ Exportar las solicitudes a formatos abiertos. 
+
+--- página 16 ---
+ 
+P á g i n a  16 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ 
+Además, la solución deberá conservar la trazabilidad del estado de origen y destino, el 
+comentario, el usuario y la fecha.  
+ 
+1.6.8 Incidencias, avisos y comunicaciones de recursos humanos 
+ 
+La solución deberá ofrecer como mínimo: 
+ Permitir que el departamento de RRHH y Organización del Consorcio registre incidencias 
+y avisos en la ficha de cada persona trabajadora, señalando la fecha y permitiendo 
+introducir texto. 
+ Programar avisos para que salten en la fecha señalada, así como notificar a las personas 
+con el permiso correspondiente. 
+ Programar avisos y comunicaciones generales con asunto, mensaje, fecha de notificación 
+y destinatarios, así como notificar a los destinatarios de que han recibido una 
+comunicación. 
+ Enviar comunicaciones por correo electrónico a personas, grupos y listas de distribución, 
+con plantillas y adjuntos. 
+ Ofrecer una bandeja de notificaciones. 
+ Establecer niveles de permisos para enviar comunicaciones y el uso de listas de 
+distribución. 
+ 
+Además, la solución deberá conservar los avisos y comunicaciones enviados, sus destinatarios y 
+su lectura. 
+ 
+1.6.9 Portal de la persona trabajadora 
+ 
+Cada persona trabajadora del Consorcio debe disponer de un espacio propio desde el que realizar 
+diferentes trámites. Como mínimo, la solución deberá permitir que la persona trabajadora pueda: 
+ Consultar y actualizar su ficha de persona trabajadora. Además, solo podrá ver la 
+información que les corresponde por su perfil. 
+ Solicitar y consultar sus vacaciones, días de asuntos propios o permisos. 
+ Consultar sus nóminas. 
+ Consultar solicitudes realizadas (por ejemplo, de baja, de prevención), así como 
+documentación. 
+ Buscar al resto de sus compañeros por nombre, correo o centro. 
+ Acceder directamente al registro de jornada, al calendario laboral aplicable al Consorcio 
+y a su balance de horas. 
+ 
+Además, la solución debe permitir que el Consorcio pueda ocultar a la persona trabajadora 
+trámites que no utilice. 
+ 
+1.6.10 Informes de personal 
+ 
+La solución deberá permitir la consulta, explotación y exportación de información en formato 
+abierto, ofreciendo: 
+ Informes de personal en vigor, de altas y de bajas, de personal contratado y de personal 
+en una fecha concreta, con filtros por periodo y por tipo de personal. 
+ Informes de nóminas y de gastos de personal. 
+ Un buscador de personal y directorio. 
+ 
+
+--- página 17 ---
+ 
+P á g i n a  17 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+2. DURACIÓN DEL CONTRATO 
+ 
+La duración inicial del contrato será de 12 meses, con posibilidad de una prórroga de hasta 12 
+meses adicionales. La duración máxima del contrato, incluida la eventual prórroga, será de 24 
+meses, tal y como se detalla en el PCAP. 
+ 
+La puesta en producción de todos los módulos deberá realizarse en el plazo máximo de un (1) mes 
+desde la formalización del contrato, conforme al apartado 1.2.2. El incumplimiento de este plazo 
+tiene las consecuencias previstas en el PCAP, que incluyen penalidades y, en su caso, la resolución 
+del contrato. 
+ 
+3. OBLIGACIONES DE LA ADJUDICATARIA 
+ 
+El contenido del servicio comprenderá todos y cada uno de los puntos que se han detallado con 
+anterioridad. La atención de estos se efectuará atendiendo a los siguientes criterios de 
+colaboración: 
+ 
+3.1. Reunión de lanzamiento de los trabajos, presencial en las dependencias del Consorcio o 
+telemática. 
+ 
+3.2. Servicio continuo de soporte, asesoramiento y resolución de consultas mediante correo 
+electrónico y/o teléfono, con los plazos de respuesta establecidos en el apartado 4. 
+ 
+3.3. La relación de la empresa adjudicataria con el Consorcio se llevará a cabo a través de la 
+Gerente del Consorcio, en su condición de coordinadora de los trabajos comprendidos en el 
+contrato al que se refiere el presente PPTP. 
+ 
+3.4. La Gerente del Consorcio supervisará la ejecución del contrato, adoptará las decisiones y 
+dictará las instrucciones necesarias con el fin de asegurar la correcta realización de la prestación 
+pactada. 
+ 
+3.5. La adjudicataria realizará los trabajos de manera competente y profesional, cumpliendo los 
+niveles de calidad exigidos. A estos efectos, la adjudicataria responderá de la calidad del trabajo 
+desarrollado con la diligencia exigible a una persona o empresa experta en la prestación de los 
+servicios comprendidos en el contrato. 
+ 
+3.6. Si el personal del Consorcio detectara defectos en los servicios prestados, lo comunicará por 
+escrito a la adjudicataria para su resolución dentro del plazo máximo de 5 días hábiles. 
+ 
+3.7. El Consorcio podrá solicitar a la adjudicataria la sustitución de cualquier persona asignada al 
+presente contrato, siempre y cuando concurran circunstancias que así lo aconsejen para 
+posibilitar la prestación de los servicios con la diligencia requerida. La sustitución deberá 
+producirse, como máximo, en las 72 horas siguientes desde la petición por parte del Consorcio. 
+Por su parte, la adjudicataria deberá comunicar previamente al Consorcio cualquier cambio en la 
+composición del personal asignado al contrato. Las personas sustitutas deberán reunir una 
+cualificación (titulación, experiencia y formación) al menos equivalente a la de las personas 
+sustituidas y, en todo caso, a la valorada en la adjudicación, y la adjudicataria deberá acreditarlo 
+documentalmente antes de su incorporación, sin coste adicional para el Consorcio. 
+ 
+ 
+
+--- página 18 ---
+ 
+P á g i n a  18 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+3.8. Seguimiento. La adjudicataria designará un responsable del servicio que actuará como 
+interlocutor ante el Consorcio. Durante la implantación se mantendrán reuniones de seguimiento 
+al menos quincenales y, durante el resto de la vigencia del contrato, al menos trimestrales, 
+presenciales o telemáticas, de las que se levantará acta. La adjudicataria entregará mensualmente 
+un informe de nivel de servicio con las incidencias y peticiones atendidas, los tiempos de respuesta 
+y resolución y la disponibilidad de la plataforma. 
+ 
+3.9. Documentación. La adjudicataria entregará manuales de usuario y de administración en 
+castellano y mantendrá actualizada la documentación del servicio, que facilitará al Consorcio en 
+un plazo máximo de 10 días hábiles desde su solicitud. 
+ 
+4. NIVELES DE SERVICIO 
+ 
+4.1. Disponibilidad. La plataforma deberá estar disponible, como mínimo, el 99,5 % del tiempo de 
+cada mes natural, las 24 horas del día, todos los días del año. La disponibilidad se medirá con los 
+registros de monitorización de la adjudicataria en el punto de acceso de los usuarios a la 
+plataforma, y se considerará indisponibilidad toda interrupción o degradación que impida utilizar 
+las funcionalidades principales. No computan como indisponibilidad los mantenimientos 
+programados comunicados al Consorcio con al menos 48 horas de antelación y realizados fuera 
+del horario laboral, pero sí los mantenimientos urgentes y los fallos de los proveedores de la 
+adjudicataria. El Consorcio podrá contrastar las métricas, y la adjudicataria facilitará los datos en 
+el informe mensual. 
+ 
+4.2. Horario de soporte. El servicio de atención a usuarios estará disponible en días laborables, de 
+lunes a viernes, de 9:00 a 18:00 horas (hora peninsular). 
+ 
+4.3. Gestión de incidencias y peticiones. El tiempo de respuesta es el transcurrido desde que la 
+incidencia queda registrada por el canal de soporte establecido hasta la primera respuesta 
+efectiva de una persona del equipo de soporte, sin que valgan las respuestas automáticas. El 
+tiempo de respuesta se computará exclusivamente dentro del horario de soporte. Las incidencias 
+registradas fuera de dicho horario comenzarán a computar desde el inicio del siguiente periodo 
+de soporte. Se establecen los siguientes tiempos máximos, contados en horario de soporte: 
+ 
+ Incidencia crítica (servicio no disponible, imposibilidad de fichar o de inscribirse en una 
+convocatoria abierta, o riesgo para la seguridad de la información): respuesta en un 
+máximo de 4 horas y resolución o solución alternativa en un máximo de 8 horas. 
+ Incidencia normal (cualquier otra que no impida el uso de la solución): respuesta en un 
+máximo de 8 horas y resolución en un máximo de 5 días hábiles. 
+ Petición de servicio o consulta: respuesta en un máximo de 24 horas, con indicación del 
+plazo de resolución. 
+4.4. Continuidad. La incidencia crítica ordinaria se rige por el apartado 4.3. Ante un desastre o 
+contingencia grave que suponga la pérdida del entorno, la adjudicataria restablecerá el servicio 
+en un tiempo máximo de recuperación (RTO) de 24 horas desde el momento del siniestro, con 
+una pérdida máxima de datos (RPO) no superior a 24 horas. 
+ 
+4.5. Control. El cumplimiento de los niveles de servicio se acreditará mediante los informes 
+mensuales del apartado 3.8. Su incumplimiento podrá dar lugar a las penalidades previstas en el 
+PCAP. 
+ 
+
+--- página 19 ---
+ 
+P á g i n a  19 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+5. EQUIPO DE TRABAJO ADSCRITO A LA EJECUCIÓN DEL CONTRATO 
+ 
+El equipo de trabajo adscrito a la ejecución de los servicios comprendidos en el objeto del contrato 
+deberá contar con los siguientes perfiles profesionales y requisitos: 
+ 
+1) Responsable de la ejecución del contrato o del servicio: 
+ 
+• Título superior o de grado en Ingeniería Informática, Administración y Dirección de 
+Empresas, Matemáticas o formación equivalente. 
+ 
+• Experiencia mínima de TRES (3) años en la implantación y el soporte de soluciones 
+informáticas de gestión de recursos humanos (selección de personal, control horario, 
+vacaciones y ausencias) para entidades del sector público o de investigación. 
+ 
+• Conocimiento y uso habitual de la solución ofertada y de herramientas de gestión de 
+incidencias. 
+ 
+2) Técnico de implantación y soporte: 
+ 
+• Título de grado, de formación profesional de grado superior en informática o formación 
+equivalente. 
+ 
+• Experiencia mínima de TRES (3) años en la parametrización y el soporte a usuarios de 
+soluciones informáticas de gestión de recursos humanos. 
+ 
+• Conocimiento y uso habitual de la solución ofertada. 
+ 
+La adscripción de los correspondientes medios tiene carácter de obligación esencial, conforme al 
+artículo 211.1.f) de la LCSP. Su incumplimiento será causa de resolución del contrato. 
+ 
+El licitador deberá incluir en el sobre único el compromiso de adscripción de medios (Anexo 2 del 
+PCAP), debidamente cumplimentado y suscrito con persona con poder suficiente. 
+ 
+La acreditación de la titulación requerirá aportación del título correspondiente; la experiencia se 
+acreditará mediante la aportación de los CVs y mínimo de dos (2) certificados de buena ejecución 
+de la empresa licitadora, emitidos por dos (2) entidades distintas. La falta de aportación de estos 
+certificados determinará la exclusión de este procedimiento del licitador correspondiente. 
+ 
+ 
+6. SEGURIDAD DE LA INFORMACIÓN 
+ 
+6.1. Normativa y certificación. Las Administraciones Públicas y las entidades del sector público 
+tienen la obligación de aplicar el Real Decreto 311/2022, de 3 de mayo, por el que se regula el 
+Esquema Nacional de Seguridad (ENS), y de exigir su cumplimiento a los terceros que les presten 
+servicios, de conformidad con la disposición adicional primera de la Ley Orgánica 3/2018, de 5 de 
+diciembre. Dada la naturaleza de la información que gestionará la solución (datos personales de 
+personas candidatas y personas trabajadoras, incluidos datos económicos y de salud), el sistema 
+de información que soporte el servicio deberá contar con Certificado de Conformidad con el ENS 
+de categoría MEDIA o superior, vigente durante toda la ejecución del contrato. Asimismo, la 
+adjudicataria deberá disponer de certificación ISO/IEC 27001 en vigor, o equivalente, con alcance 
+
+--- página 20 ---
+ 
+P á g i n a  20 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+a los sistemas que soportan el servicio. Ambos certificados constituyen requisito de admisión 
+(PCAP, apartado 11.2); la certificación ENS de categoría ALTA se valora como criterio de 
+adjudicación (PCAP, apartado 12). 
+ 
+6.2. Ubicación de la información. Los sistemas y la información objeto del servicio se alojarán en 
+el Espacio Económico Europeo. La adjudicataria indicará la ubicación de los centros de proceso de 
+datos y no realizará transferencias de datos fuera de dicho espacio sin autorización expresa y 
+escrita del Consorcio. 
+ 
+6.3. Cifrado. Las comunicaciones entre los usuarios y la plataforma se realizarán mediante canales 
+cifrados, y las copias de seguridad estarán protegidas mediante cifrado. 
+ 
+6.4. Copias de seguridad y continuidad. La adjudicataria realizará copias de seguridad de los datos 
+y documentos al menos diarias, con una retención mínima de 30 días, las conservará cifradas y 
+separadas del entorno de producción y verificará periódicamente su restauración. Dispondrá de 
+un plan de continuidad que permita cumplir los niveles del apartado 4.4. 
+ 
+6.5. Control de accesos y trazabilidad. La solución registrará los accesos de los usuarios y la 
+trazabilidad de las altas, modificaciones y borrados de los datos, con indicación del usuario y la 
+fecha, y la adjudicataria aplicará el principio de mínimo privilegio a su personal. Los registros 
+estarán a disposición del Consorcio. 
+ 
+6.6. Información sobre la arquitectura de seguridad. Cuando sea relevante para el servicio, y 
+siempre que no esté adecuadamente cubierta por la Declaración o Certificación de Conformidad 
+con el ENS, la adjudicataria aportará la información necesaria sobre la arquitectura de seguridad 
+del sistema (diagramas de red, esquemas lógicos y de interconexión) para facilitar al Consorcio el 
+análisis de riesgos y el cumplimiento de sus obligaciones, así como la Declaración de Aplicabilidad 
+cuando se le requiera. 
+ 
+6.7. Incidentes de seguridad. La adjudicataria comunicará al Consorcio cualquier incidente de 
+seguridad que afecte a sus sistemas de información o a sus datos en cuanto tenga conocimiento 
+de él y, en todo caso, en un plazo no superior a 24 horas. 
+ 
+6.8. Mantenimiento y mejora continua. Durante la prestación del servicio y sin coste adicional, la 
+adjudicataria reevaluará y actualizará las medidas de seguridad implantadas, incluidas las 
+actualizaciones del software, de los sistemas operativos y de los parches de seguridad, y aplicará 
+un sistema de gestión de la capacidad con mejora continua. 
+ 
+6.9. Restricciones generales. Quedan prohibidos el uso de los sistemas de información para fines 
+distintos del servicio, la comunicación, cesión o distribución de datos o contenidos a los que se 
+acceda con ocasión de los trabajos, la modificación o desactivación no autorizada de las medidas 
+de seguridad y la compartición de cuentas e identificadores personales. 
+ 
+7. PROTECCIÓN DE DATOS PERSONALES 
+ 
+7.1. Responsable y encargado del tratamiento. La ejecución del contrato requiere que la 
+adjudicataria trate datos personales de personas candidatas y personas trabajadoras por cuenta 
+del Consorcio. En consecuencia, a los efectos del Reglamento (UE) 2016/679 (RGPD) y de la Ley 
+Orgánica 3/2018 (LOPDGDD), el Consorcio tendrá la consideración de responsable del tratamiento 
+y la adjudicataria la de encargada del tratamiento (artículos 28 y 29 del RGPD). Los datos tratados 
+
+--- página 21 ---
+ 
+P á g i n a  21 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+comprenderán datos identificativos y de contacto, académicos y profesionales, laborales, 
+económicos (nóminas), de registro de jornada y, en su caso, de salud (bajas laborales). 
+ 
+7.2. Obligaciones de la encargada. La adjudicataria se obliga, como mínimo, a: 
+ 
+ Tratar los datos únicamente siguiendo las instrucciones documentadas del Consorcio y 
+para la finalidad del contrato, sin aplicarlos ni utilizarlos con fin distinto. 
+ Limitar el acceso a los datos al personal que sea imprescindible para la prestación del 
+servicio y garantizar que este se ha comprometido a la confidencialidad. 
+ Aplicar las medidas técnicas y organizativas del artículo 32 del RGPD y del Esquema 
+Nacional de Seguridad, y llevar el registro de actividades de tratamiento por cuenta del 
+Consorcio. 
+ Asistir al Consorcio para atender el ejercicio de los derechos de las personas interesadas 
+y comunicarle sin dilación cualquier solicitud que reciba directamente. 
+ Notificar al Consorcio las violaciones de seguridad de los datos personales sin dilación 
+indebida y, en todo caso, en el plazo máximo de 24 horas, aportando la información 
+necesaria para su notificación a la autoridad de control. 
+ Suprimir o bloquear los datos de personas candidatas y personas trabajadoras en los 
+plazos y condiciones que el Consorcio determine mediante instrucción documentada. 
+ Poner a disposición del Consorcio la información necesaria para demostrar el 
+cumplimiento de estas obligaciones y permitir las auditorías e inspecciones que este 
+realice. 
+7.3. Subencargados y cesión de datos. La adjudicataria no comunicará los datos a terceros, ni 
+siquiera para su conservación, y no podrá subcontratar prestaciones que comporten tratamiento 
+de datos personales, salvo los servicios auxiliares necesarios para el funcionamiento normal del 
+servicio. Si necesitara subcontratar, lo comunicará previamente y por escrito al Consorcio con un 
+mes de antelación, identificando la empresa subencargada y los tratamientos afectados; la 
+subcontratación podrá llevarse a cabo si el Consorcio no manifiesta su oposición en dicho plazo. 
+La subencargada quedará sujeta a las mismas obligaciones y la adjudicataria seguirá siendo 
+plenamente responsable ante el Consorcio. 
+ 
+7.4. Acuerdo de encargo del tratamiento. Las partes formalizarán un acuerdo de encargo del 
+tratamiento conforme al artículo 28.3 del RGPD, que se acompañará al expediente de 
+contratación, y cuyo contenido será, como mínimo, el establecido en este apartado. El coste de 
+las actuaciones derivadas del cumplimiento de la normativa de protección de datos será por 
+cuenta de la adjudicataria. 
+ 
+7.5. Destino de los datos al finalizar el servicio. Cumplida o resuelta la relación contractual, la 
+adjudicataria solicitará al Consorcio instrucciones precisas sobre el destino de los datos 
+personales, pudiendo este elegir entre su devolución, su remisión a otro prestador de servicios o 
+su destrucción íntegra, siempre que no exista previsión legal que exija su conservación. 
+ 
+7.6. Responsabilidad. La adjudicataria será considerada responsable del tratamiento si destina los 
+datos a otras finalidades, los comunica o los utiliza incumpliendo las estipulaciones del encargo, 
+respondiendo de las infracciones en que hubiera incurrido personalmente. El contratista no podrá 
+ceder total o parcialmente los derechos y obligaciones que se deriven del contrato. 
+ 
+ 
+
+--- página 22 ---
+ 
+P á g i n a  22 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+8. PROPIEDAD INTELECTUAL 
+ 
+Los derechos de propiedad intelectual sobre la solución preexistente corresponden a la 
+adjudicataria o a sus licenciantes, y el Consorcio dispondrá de un derecho de uso, no exclusivo e 
+intransferible, durante la vigencia del contrato. 
+ 
+Serán propiedad del Consorcio sus datos, documentos, contenidos y plantillas elaboradas 
+específicamente para él, así como los entregables y desarrollos específicos que se identifiquen 
+expresamente como tales en cada encargo. Permanecerán bajo la titularidad de la adjudicataria 
+o de sus licenciantes el producto preexistente, su arquitectura, modelo de datos, librerías, 
+conectores genéricos, componentes reutilizables y mejoras generales no desarrolladas 
+exclusivamente para el Consorcio. 
+ 
+La adjudicataria no podrá hacer uso ni divulgación de los estudios y documentos elaborados en 
+ejecución del contrato, total o parcialmente, sin autorización expresa del Consorcio. 
+ 
+9. CONFIDENCIALIDAD, PROPIEDAD DE LA INFORMACIÓN Y FINALIZACIÓN DEL SERVICIO 
+ 
+Toda información, documentación, datos, informes, antecedentes y conocimientos a los que la 
+adjudicataria tenga acceso o que genere con ocasión de la ejecución del contrato tendrán carácter 
+confidencial. La adjudicataria utilizará la información exclusivamente para la correcta ejecución 
+de las prestaciones objeto del contrato y no podrá utilizarla para fines propios o de terceros, de 
+tal forma que se prohíbe su comunicación, cesión, reproducción o puesta a disposición de terceros 
+sin la autorización previa y expresa del Consorcio. 
+ 
+Todos los datos, documentos e informes del Consorcio, así como las configuraciones específicas y 
+las exportaciones generadas durante la ejecución del contrato, serán propiedad exclusiva del 
+Consorcio. Quedan excluidos el modelo de datos y los componentes preexistentes del producto 
+de la adjudicataria. Al finalizar el contrato, por cualquier causa, la adjudicataria entregará los datos 
+y documentos del Consorcio mediante exportaciones estructuradas, documentadas y 
+reutilizables, en formatos abiertos o de uso común (por ejemplo: .xlsx, .csv o ficheros en su 
+formato original), en un plazo máximo de 30 días desde la solicitud. No será exigible la entrega de 
+componentes, estructuras, datos o información pertenecientes a otros clientes ni de elementos 
+del producto preexistente. El servicio incluirá una asistencia a la reversibilidad de hasta 40 horas 
+durante un periodo máximo de 30 días desde la solicitud del Consorcio, manteniendo la 
+adjudicataria su obligación de confidencialidad conforme a las disposiciones legales de aplicación. 
+ 
+ 
+10. DOCUMENTACIÓN TÉCNICA A PRESENTAR POR EL LICITADOR 
+ 
+Junto con la declaración responsable y la oferta (Anexo 1 del PCAP) y el compromiso de 
+adscripción de medios (Anexo 2 del PCAP), el licitador incluirá en el sobre único la matriz de 
+cumplimiento del Anexo I de este pliego, cumplimentada para todos y cada uno de los requisitos, 
+indicando SÍ, NO o PARCIAL. No se admitirán ofertas que declaren NO o PARCIAL en algún 
+requisito. El Consorcio podrá solicitar, antes de la adjudicación, una demostración con datos de 
+prueba de cualquiera de los procedimientos descritos en los apartados 1.3 a 1.6, y la oferta será 
+excluida si la demostración no confirma lo declarado. 
+ 
+Asimismo, el licitador declarará en el Anexo 1 del PCAP que dispone del Certificado de 
+Conformidad con el ENS de categoría MEDIA o superior y de la certificación ISO/IEC 27001 (o 
+
+--- página 23 ---
+ 
+P á g i n a  23 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+equivalente) exigidos como requisito de admisión, y aportará los certificados cuando se le 
+requiera conforme al PCAP. Si pretende obtener la puntuación del criterio relativo al ENS de 
+categoría ALTA, aportará el certificado en el sobre único. La experiencia del Responsable y la 
+formación en ENS y en protección de datos de las personas adscritas se declararán en el Anexo 1 
+y se acreditarán, por el licitador propuesto como adjudicatario, en el requerimiento previsto en el 
+PCAP. 
+ 
+*** 
+En Madrid, a fecha de la firma electrónica  
+ 
+ 
+ 
+ 
+ 
+ 
+Fdo: Verónica García Martínez 
+Gerente del Consorcio Spain Neurotech 
+ 
+
+--- página 24 ---
+ 
+P á g i n a  24 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+ANEXO I. MATRIZ DE CUMPLIMIENTO DE REQUISITOS FUNCIONALES 
+ 
+El licitador cumplimentará esta matriz para todos y cada uno de los requisitos, indicando en la 
+columna "Cumple" SÍ, NO o PARCIAL. Todos los requisitos son mínimos: las ofertas que declaren 
+NO o PARCIAL en cualquiera de ellos no serán admitidas. El Consorcio podrá comprobar lo 
+declarado mediante una demostración con datos de prueba antes de la adjudicación. 
+ 
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+1.3 Principios generales de los procedimientos 
+GEN-01 Los procedimientos se analizan y adaptan a los procesos del Consorcio 
+durante la implantación (fases y su denominación, formularios, plantillas, 
+avisos y perfiles), sin coste adicional y con documentación final aprobada. 
+ 
+GEN-02 Formularios de cada procedimiento ajustados en la implantación para 
+solicitar solo los datos necesarios. 
+ 
+GEN-03 No se recogen categorías especiales de datos salvo obligación legal o 
+aportación voluntaria prevista en el trámite. 
+ 
+GEN-04 Supresión o bloqueo de datos de candidaturas no seleccionadas siguiendo las 
+instrucciones del Consorcio. 
+ 
+GEN-05 Permisos por funcionalidad con mínimo privilegio, varios perfiles por persona 
+y administración de perfiles por el Consorcio. 
+ 
+GEN-06 Acceso a las candidaturas y a sus valoraciones limitado a perfiles con permiso 
+específico de gestión de solicitudes. 
+ 
+GEN-07 Avisos automáticos mediante plantillas con texto, destinatarios, activación y 
+canal configurables, con registro de avisos generados y leídos. 
+ 
+GEN-08 Registro de usuario y fecha en cada alta, modificación y borrado, con borrado 
+lógico y registro de accesos disponible para el Consorcio. 
+ 
+GEN-09 Documentos generados desde plantillas con la imagen corporativa del 
+Consorcio, regenerables y sustituibles por versión firmada en PDF, 
+publicándose solo los marcados como publicables. 
+ 
+GEN-10 Capacidad para dar servicio inicialmente a 100 personas trabajadoras y para 
+ampliarse hasta 10.000 personas registradas sin sustituir el producto, 
+escalando la infraestructura y manteniendo las funcionalidades y los niveles 
+de servicio. 
+ 
+1.4.1 Definición y validación de plazas 
+CNV01-01 Creación de perfiles de plaza con los datos del puesto y la autorización de la 
+plaza cuando se exija. 
+ 
+CNV01-02 Baremo salarial administrable por el Consorcio y cálculo automático del coste 
+de la plaza, con importe manual para categorías no baremadas. 
+ 
+CNV01-03 Validación del perfil por el responsable del proyecto, con aviso y registro de 
+usuario y fecha. 
+ 
+CNV01-04 Solo los perfiles validados pueden incluirse en una convocatoria.  
+CNV01-05 Listados de perfiles pendientes de validar y sin convocatoria, y ficha del perfil 
+en PDF. 
+ 
+1.4.2 Creación y publicación de la convocatoria 
+CNV02-01 Creación de convocatorias con referencia, título, plazo de presentación y 
+selección de perfiles validados, modificable solo antes de la publicación. 
+ 
+CNV02-02 Publicación con visibilidad pública y aviso a los creadores de los perfiles.  
+
+--- página 25 ---
+ 
+P á g i n a  25 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+CNV02-03 Interfaz pública de solo lectura para la sede web del Consorcio, con filtros 
+por estado, año y fechas, detalle de la plaza, documentos publicables y 
+enlace de inscripción. 
+ 
+CNV02-04 Fases del procedimiento con permiso y condiciones previas en cada cambio 
+de fase, y borrado lógico y ocultación de convocatorias. 
+ 
+1.4.3 Inscripción de candidatos 
+CNV03-01 Formulario público de inscripción por plaza, disponible solo con la 
+convocatoria abierta y dentro del plazo. 
+ 
+CNV03-02 Formulario con los datos necesarios para la plaza y adjunto de los 
+documentos exigidos. 
+ 
+CNV03-03 Declaraciones responsables y confirmación de lectura de la información de 
+protección de datos, necesarias para completar la inscripción. 
+ 
+CNV03-04 Confirmación por correo electrónico al candidato y aviso al gestor.  
+CNV03-05 Alta manual de solicitudes por el gestor, no permitida con la convocatoria 
+cerrada. 
+ 
+CNV03-06 Formulario público disponible en varios idiomas y registro de la fecha y hora 
+de cada inscripción. 
+ 
+1.4.4 Cierre y revisión administrativa 
+CNV04-01 Cierre automático de la convocatoria al vencer el plazo, y cierre manual por 
+el gestor, con aviso. 
+ 
+CNV04-02 Estado administrativo de cada solicitud con motivo de exclusión en las 
+excluidas. 
+ 
+CNV04-03 Bloqueo del avance de la convocatoria mientras haya solicitudes sin 
+comprobar. 
+ 
+CNV04-04 Generación automática, desde plantilla, de la lista provisional de admitidos y 
+excluidos con el nivel de identificación que determine el Consorcio. 
+ 
+1.4.5 Subsanación y alegaciones 
+CNV05-01 Fase de subsanación que reabre la revisión administrativa para ajustar 
+estados. 
+ 
+CNV05-02 Valoraciones solo a partir de la conclusión de la subsanación.  
+1.4.6 Valoración de candidaturas y acta 
+CNV06-01 Registro de los miembros del órgano de selección y de los datos del acta 
+(número y fecha). 
+ 
+CNV06-02 Valoración por criterios con puntuación y observaciones, y cálculo 
+automático de la puntuación total. 
+ 
+CNV06-03 Registro de la fecha y el lugar de la entrevista.  
+CNV06-04 Bloqueo del avance a la resolución mientras haya valoraciones incompletas.  
+CNV06-05 Generación automática, desde plantilla, de la lista definitiva de admitidos y 
+del acta. 
+ 
+1.4.7 Resolución y publicación 
+CNV07-01 Resolución provisional y resolución definitiva con generación del documento 
+desde plantilla en cada fase. 
+ 
+CNV07-02 Regeneración y sustitución del documento por la versión firmada en PDF.  
+CNV07-03 Publicación únicamente de los PDF marcados como publicables, en la página 
+pública y en la interfaz pública. 
+ 
+
+--- página 26 ---
+ 
+P á g i n a  26 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+CNV07-04 Nivel de identificación de los candidatos en los documentos publicados 
+configurable por el Consorcio (minimización, identificación parcial, 
+seudonimización o anonimización) y generación bajo demanda de los 
+originales. 
+ 
+1.4.8 Cancelación y declaración de convocatoria desierta 
+CNV08-01 Cancelación con motivo obligatorio, documento de cancelación y aviso a los 
+responsables. 
+ 
+CNV08-02 Declaración de convocatoria desierta con listado de candidaturas y 
+puntuaciones, y bloqueo de ambas acciones en convocatorias ya resueltas. 
+ 
+1.4.9 Contratación de la persona seleccionada 
+CNV09-01 Propuesta de la candidatura de mayor puntuación y selección de la persona 
+designada por el órgano competente. 
+ 
+CNV09-02 Creación de la ficha de personal con los datos de la candidatura y copia de 
+sus documentos al expediente, sin pedirlos de nuevo. 
+ 
+CNV09-03 Alta del contrato con los datos de la plaza precargados.  
+CNV09-04 Generación del horario semanal y habilitación del fichaje al guardar el 
+contrato. 
+ 
+1.4.10 Bolsa de empleo (candidaturas espontáneas) 
+CNV10-01 Formulario público y recepción desde la sede web de candidaturas 
+espontáneas con los datos mínimos. 
+ 
+CNV10-02 Aviso a los gestores y permiso específico de acceso a la bolsa, con consulta y 
+descarga de candidaturas. 
+ 
+1.4.11 Informes y exportaciones de selección 
+CNV11-01 Listados filtrables y exportables de perfiles, convocatorias y solicitantes.  
+CNV11-02 Ficha en PDF de plazas y convocatorias.  
+1.5.1 Fichaje de entrada, pausas y salida 
+FIC01-01 Fichaje desde navegador web y desde dispositivos móviles, con acceso 
+directo desde la solución y solo para personas con el fichaje habilitado. 
+ 
+FIC01-02 Comprobación previa de vacaciones, baja o festivo, con aviso a la persona.  
+FIC01-03 Alternancia obligatoria de tipos de registro y rechazo de dos registros 
+seguidos del mismo tipo. 
+ 
+FIC01-04 Registro por fichaje de fecha y hora local, tipo y subtipo, observaciones, 
+dispositivo, sistema operativo, navegador, IP y coordenadas opcionales. 
+ 
+FIC01-05 Tipos y subtipos de registro configurables (computa como trabajo, fin de 
+jornada, valor por defecto). 
+ 
+FIC01-06 Gestión de zona horaria por dispositivo, por persona o por defecto.  
+FIC01-07 Geolocalización opcional, activable por el Consorcio, con texto de privacidad.  
+1.5.2 Jornada teórica y horarios 
+FIC02-01 Horario teórico por contrato, con periodos sucesivos, minutos por día de la 
+semana y hora de inicio. 
+ 
+FIC02-02 Generación automática del horario semanal al crear un contrato y 
+habilitación del fichaje según el tipo de contrato. 
+ 
+FIC02-03 Prohibición de periodos de horario solapados en el mismo contrato.  
+FIC02-04 Descuento de festivos, bajas, vacaciones y ausencias en las horas teóricas 
+diarias. 
+ 
+1.5.3 Jornada abierta, jornada nocturna y cierre de jornada 
+
+--- página 27 ---
+ 
+P á g i n a  27 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+FIC03-01 Agrupación de jornadas que cruzan la medianoche por la fecha del primer 
+registro. 
+ 
+FIC03-02 Detección de jornadas abiertas por encima de un límite de duración, con 
+oferta de cierre. 
+ 
+FIC03-03 Rectificación del fin de jornada con recálculo de tiempos.  
+FIC03-04 Fichaje con hora justificada, con límites de hora y marca de registro 
+justificado. 
+ 
+FIC03-05 Tolerancia sobre la jornada teórica configurable como porcentaje.  
+FIC03-06 Aviso a los gestores por exceso de jornada justificada.  
+1.5.4 Corrección de registros por la persona y por el gestor 
+FIC04-01 Corrección por la persona de observaciones y hora de sus propios registros, 
+con validación de alternancia y de jornada, y posibilidad de limitarla en el 
+tiempo (por ejemplo, hasta el cierre mensual) según determine el Consorcio. 
+ 
+FIC04-02 Marcado de registros editados y creados manualmente, con recálculo de 
+tiempos. 
+ 
+FIC04-03 Corrección por el gestor de una jornada completa, con validaciones de 
+alternancia, solape y fin de jornada. 
+ 
+FIC04-04 Registro de modificaciones con valor anterior, valor nuevo, usuario y fecha, 
+con identificación de los registros corregidos en los informes y acceso al 
+registro original. 
+ 
+FIC04-05 Registro de borrados con usuario, registro borrado, fecha y observaciones.  
+FIC04-06 Aviso a los coordinadores por cambio de hora de un fichaje.  
+1.5.5 Ausencias y permisos horarios 
+FIC05-01 Alta de ausencias con tipo, fechas, horas, observaciones, documento 
+justificativo y horas distintas por día. 
+ 
+FIC05-02 Validación y desvalidación por el gestor, con efecto en el balance solo 
+cuando están validadas. 
+ 
+FIC05-03 Generación automática de ausencias vinculadas desde los permisos de 
+vacaciones. 
+ 
+FIC05-04 Tipos de ausencia configurables, con indicación de si computan horas.  
+FIC05-05 Visibilidad restringida a las ausencias propias salvo permiso de gestión, y 
+avisos al solicitante y a los gestores. 
+ 
+FIC05-06 Histórico de cambios de validación con usuario y fecha.  
+1.5.6 Alertas de fichaje 
+FIC06-01 Alerta de retraso al fichar en días laborables, sin generarse en festivos, bajas, 
+vacaciones ni ausencias. 
+ 
+FIC06-02 Resumen consolidado de retrasos a los gestores con las notificaciones 
+activadas. 
+ 
+FIC06-03 Detección y resumen de dobles fines de jornada.  
+FIC06-04 Activación o desactivación de las notificaciones de fichaje por persona.  
+FIC06-05 Conservación de las alertas generadas.  
+1.5.7 Balance, informes y consulta de jornada 
+FIC07-01 Cálculo del balance con horas trabajadas, horas justificadas y horas teóricas.  
+FIC07-02 Consulta por la persona de su calendario, balance mensual y registros.  
+
+--- página 28 ---
+ 
+P á g i n a  28 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+FIC07-03 Calendario global filtrable por centro, departamento y persona con acceso al 
+detalle diario. 
+ 
+FIC07-04 Informes anual, mensual, semanal, extracto y detalle de personas 
+trabajadoras, con filtros y exportación a formatos abiertos. 
+ 
+FIC07-05 Visibilidad de coordinadores limitada a los grupos que coordinan.  
+FIC07-06 Conservación de los registros durante cuatro años y puesta a disposición de 
+las personas trabajadoras, sus representantes y la Inspección. 
+ 
+1.5.8 Configuración del registro de jornada y habilitación por persona 
+FIC08-01 Configuración de tolerancia, ubicación, texto de horario, texto de privacidad 
+y mensaje de bienvenida. 
+ 
+FIC08-02 Habilitación del fichaje por persona, manual o automática según el tipo de 
+contrato. 
+ 
+FIC08-03 Asignación de zona horaria y grupo de festivos por persona, y de las 
+notificaciones de fichaje. 
+ 
+1.6.1 Alta, modificación y acceso de las personas 
+RRH01-01 Alta de personas por NIF, NIE o pasaporte, con reutilización de la ficha 
+existente y rechazo de duplicados. 
+ 
+RRH01-02 Ficha con datos personales, de trabajo, fiscales, bancarios e indicadores de 
+gestión de recursos humanos, limitada a los datos necesarios. 
+ 
+RRH01-03 Asignación de perfiles de acceso y envío de credenciales con mensaje de 
+bienvenida configurable. 
+ 
+RRH01-04 Edición por la persona de sus propios datos, con ocultación de campos de 
+gestión y aviso a recursos humanos de los cambios. 
+ 
+RRH01-05 Cambio de contraseña forzado y política de contraseñas conforme a la 
+política de seguridad del Consorcio, con historial. 
+ 
+RRH01-06 Doble factor de autenticación y bloqueo por intentos fallidos.  
+RRH01-07 Bloqueo de acceso de personas sin vinculación activa.  
+RRH01-08 Textos legales con aceptación registrada (fecha, IP y dispositivo).  
+RRH01-09 Registro de intentos de acceso con resultado, doble factor, IP, navegador y 
+dispositivo. 
+ 
+1.6.2 Contratos de personal 
+RRH02-01 Alta de contratos con los datos de vinculación, jornada, retribución y 
+proyecto, y catálogos administrables por el Consorcio. 
+ 
+RRH02-02 Control de contratos incompatibles de la misma persona con fechas 
+solapadas. 
+ 
+RRH02-03 Registro de prórrogas y de bajas con fecha y tipo.  
+RRH02-04 Generación del horario semanal y habilitación del fichaje al crear el contrato.  
+RRH02-05 Aviso de contratos próximos a vencer.  
+RRH02-06 Bloqueo de acceso de las personas sin contrato vigente.  
+1.6.3 Expediente documental de la persona trabajadora 
+RRH03-01 Expediente documental por categorías administrables, con descripción y 
+fecha. 
+ 
+RRH03-02 Marcado de documentos como revisados, con usuario y fecha.  
+RRH03-03 Control de visibilidad de cada documento para la persona, en modo lectura.  
+1.6.4 Bajas laborales, accidentes y prevención de riesgos laborales 
+
+--- página 29 ---
+ 
+P á g i n a  29 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+RRH04-01 Comunicación por la persona de bajas, accidentes laborales y trámites de 
+prevención de riesgos laborales. 
+ 
+RRH04-02 Sin exigencia a la persona de los documentos de la baja, que remite la 
+Seguridad Social, y exigencia de justificante en los accidentes laborales. 
+ 
+RRH04-03 Registro de partes de confirmación numerados, de alta y médicos, con fecha 
+de revisión. 
+ 
+RRH04-04 Aviso a gestión de personal y a los coordinadores de grupo al iniciarse el 
+trámite. 
+ 
+RRH04-05 Revisión de las bajas y de los justificantes de accidente por recursos 
+humanos. 
+ 
+RRH04-06 Efecto de la baja en el fichaje y en las horas teóricas.  
+1.6.5 Vacaciones y permisos 
+RRH05-01 Solicitud de vacaciones, asuntos propios y permisos con supuesto concreto y 
+justificante. 
+ 
+RRH05-02 Saldo anual por persona, y bloqueo de solicitudes de un año sin saldo.  
+RRH05-03 Cálculo de días descontando fines de semana y festivos del grupo de festivos, 
+con opción de días naturales. 
+ 
+RRH05-04 Rechazo de solicitudes solapadas, por encima del saldo o incompletas.  
+RRH05-05 Flujo de validación por cada grupo de la persona y por recursos humanos, 
+con aceptación o rechazo motivado. 
+ 
+RRH05-06 Estado de la solicitud derivado de las validaciones.  
+RRH05-07 Avisos a la persona, validadores y recursos humanos en cada paso.  
+RRH05-08 Calendario de ausencias por grupo y por departamento.  
+RRH05-09 Gestión de festivos nacionales, autonómicos y locales mediante grupos de 
+festivos asignables a cada persona. 
+ 
+1.6.6 Nóminas 
+RRH06-01 Importación masiva de nóminas desde hoja de cálculo, identificando a la 
+persona por número de la Seguridad Social o NIF. 
+ 
+RRH06-02 Verificación previa de identificadores, con importación parcial e informe de 
+errores. 
+ 
+RRH06-03 Importación de un fichero comprimido con un PDF por persona y asociación 
+automática a su nómina. 
+ 
+RRH06-04 Consulta y exportación de nóminas por la propia persona, con acceso 
+restringido a las suyas. 
+ 
+RRH06-05 Alta manual de nóminas por el gestor.  
+RRH06-06 Agrupación en remesas y generación de ficheros exportables para el sistema 
+contable externo, sin contabilizar ni calcular nóminas, con bloqueo de 
+cambios de fechas ya remesadas. 
+ 
+1.6.7 Registro de adscritos 
+RRH07-01 Registro del personal adscrito y tramitación de sus solicitudes de alta y de 
+baja, con los datos y documentos mínimos que defina el Consorcio. 
+ 
+RRH07-02 Seguimiento del estado de cada solicitud, con registro de usuario y fecha de 
+cada paso y listados exportables. 
+ 
+1.6.8 Incidencias, avisos y comunicaciones de recursos humanos 
+RRH08-01 Registro de incidencias y avisos de recursos humanos por persona.  
+
+--- página 30 ---
+ 
+P á g i n a  30 | 30 
+Consorcio Centro Nacional de Neurotecnología (Spain Neurotech):  
+Paseo Castellana 162, 28046 Madrid,  info@neurotech.es  
+Referencia Requisito Cumple (SÍ / NO / 
+PARCIAL) 
+RRH08-02 Generación diaria automática de avisos y recordatorios programados.  
+RRH08-03 Avisos generales con destinatarios, fecha y canal configurable.  
+RRH08-04 Bandeja de notificaciones por persona con indicación de lectura.  
+RRH08-05 Comunicaciones por correo a personas, grupos y listas de distribución, con 
+plantillas, adjuntos y permisos específicos. 
+ 
+1.6.9 Portal de la persona trabajadora 
+RRH09-01 Espacio personal con acceso a ficha, vacaciones, nóminas, trámites y 
+documentación. 
+ 
+RRH09-02 Espacio de grupo para coordinadores, con validación de solicitudes.  
+RRH09-03 Directorio de personal con búsqueda por nombre, correo y centro.  
+RRH09-04 Área personal con consulta y exportación de nóminas.  
+RRH09-05 Acceso directo al registro de jornada, calendario y balance.  
+RRH09-06 Ocultación configurable de los trámites que la entidad no utiliza.  
+1.6.10 Informes de personal 
+RRH10-01 Informes de personal en vigor, altas y bajas, contratados y en fecha, con 
+filtros por periodo y tipo de personal. 
+ 
+RRH10-02 Informes de nóminas y de gastos de personal.  
+RRH10-03 Buscador de personal y exportación de todos los informes a formatos 
+abiertos. 
+ 
+ 

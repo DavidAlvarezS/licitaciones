@@ -1,0 +1,1790 @@
+
+
+--- página 1 ---
+  
+ 
+ 
+ 
+  
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+PLIEGO DE PRESCRIPCIONES 
+TÉCNICAS PARA EL SUMINISTRO, 
+IMPLANTACIÓN, PARAMETRIZACIÓN, 
+FORMACIÓN, MANTENIMIENTO Y 
+SOPORTE DE UN PROGRAMA GESTOR 
+DE DIETAS PARA EL HOSPITAL SON 
+DURETA 
+
+--- página 2 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+2 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+ÍNDICE 
+1. INTRODUCCIÓN ................................................................................... 4 
+2. OBJETO DEL CONTRATO ...................................................................... 5 
+3. ALCANCE DEL CONTRATO .................................................................... 6 
+4. MARCO ORGANIZATIVO Y OPERATIVO DEL SERVICIO DE 
+ALIMENTACIÓN A PACIENTES.................................................................... 8 
+4.1. DIMENSIONAMIENTO Y APERTURA PROGRESIVA ......................................... 9 
+4.2. MODALIDAD DE PRESTACIÓN DEL SERVICIO ............................................. 10 
+4.3. INGESTAS Y HORARIOS PREVISTOS ........................................................ 10 
+4.4. CIRCUITO GENERAL DE COMUNICACIÓN .................................................. 10 
+5. REQUISITOS FUNCIONALES MÍNIMOS DE LA SOLUCIÓN ................. 11 
+5.1. GESTIÓN DE PACIENTES Y UBICACIONES ................................................. 11 
+5.2. GESTIÓN DE DIETAS Y NECESIDADES ALIMENTARIAS ................................. 12 
+5.3. INGREDIENTES, PLATOS, MENÚS Y VALORACIÓN NUTRICIONAL ................... 14 
+5.4. ELECCIÓN DE MENÚ ............................................................................. 15 
+5.5. PRODUCCIÓN, EMPLATADO, IDENTIFICACIÓN DE BANDEJAS Y DISTRIBUCIÓN 16 
+5.6. SERVICIOS EXTRAORDINARIOS Y FUERA DE HORARIO ................................ 17 
+5.7. GESTIÓN DE EXTRAS PARA UNIDADES Y SERVICIOS ................................... 17 
+5.8. CONTROL ECONÓMICO Y APOYO A LA FACTURACIÓN .................................. 18 
+5.9. TRAZABILIDAD, CONSULTAS E INFORMES ................................................ 18 
+6. GESTIÓN Y MANTENIMIENTO DE LA INFORMACIÓN ........................ 18 
+7. INTEGRACIÓN CON LOS SISTEMAS DEL SERVEI DE SALUT ............... 20 
+7.1. INTEGRACIONES ENTRE APLICACIONES ................................................... 21 
+8. REQUISITOS TÉCNICOS Y CONDICIONES DE IMPLANTACIÓN .......... 22 
+8.1. CARACTERÍSTICAS TÉCNICAS GENERALES ......... ¡ERROR! MARCADOR NO DEFINIDO. 
+8.2. REQUISITOS DE HARDWARE/SOFTWARE DE SERVIDOR .............................. 22 
+8.3. REQUISITOS DE PUESTO/CLIENTE .......................................................... 24 
+8.4. CERTIFICADOS ................................................................................... 29 
+9. SEGURIDAD DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS .......... 30 
+9.1. INTEGRACIONES DE SEGURIDAD ............................................................ 30 
+
+--- página 3 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+3 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+9.2. ENTREGABLES DE SEGURIDAD ............................................................... 32 
+10. OTROS TEMAS A VALORAR .............................................................. 33 
+10.1. GESTIÓN INTEGRAL DEL SERVICIO ....................................................... 33 
+10.2. CRIBADO NUTRICIONAL ..................................................................... 33 
+11. PLAN DE IMPLANTACIÓN Y SEGUIMIENTO ..................................... 33 
+11.1. FASE INICIAL E IMPLANTACIÓN ........................................................... 33 
+11.2. REUNIONES DE CONTROL DURANTE LA IMPLANTACIÓN ............................. 35 
+11.3. REUNIONES DE SEGUIMIENTO ............................................................. 35 
+11.4. GESTIÓN Y RESPUESTA ANTE INCIDENCIAS GRAVES ................................. 36 
+12. FORMACIÓN .................................................................................... 37 
+13. MANTENIMIENTO Y SOPORTE ......................................................... 37 
+14. DOCUMENTACIÓN ........................................................................... 39 
+15. DEMOSTRACIÓN DE LA SOLUCIÓN .................................................. 39 
+16. COORDINACIÓN CON LA EMPRESA DE ALIMENTACIÓN .................. 40 
+17. PROPIEDAD Y ENTREGA DE LA INFORMACIÓN ............................... 41 
+ 
+ 
+
+--- página 4 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+4 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+1. INTRODUCCIÓN 
+El Hospital Son Dureta es un centro sanitario de atención intermedia, 
+actualmente en fase de finalización y próxima apertura, orientado a la atención 
+de pacientes con enfermedades crónicas complejas y enfermedades crónicas 
+avanzadas. 
+El proyecto de la puesta en marcha del nuevo Hospital Son Dureta contempla, 
+principalmente, la construcción de dos edificios diferenciados, con una 
+capacidad de 240 y 330 camas, y la dotación del mobiliario y equipamiento 
+necesarios para su funcionamiento.  
+La primera fase de la puesta en marcha del nuevo Hospital Son Dureta incluye 
+la demolición del Edificio A y la construcción del nuevo Edificio B. Forman 
+también parte de esta infraestructura su respectiva área ambulatoria, que 
+incluye un hospital de día además de un centro de salud con un SUAP. 
+El edificio B contará con las siguientes áreas: 
+a) 8 unidades de hospitalización de 30 camas (240 camas).  
+b) Área ambulatoria de 80 plazas: área rehabilitadora, hospital de día 
+evaluador y rehabilitador, consultas externas. 
+c) Área de apoyo y generales. 
+d) Área de soporte clínico técnico asistencial. 
+e) Área de gestión de pacientes. 
+f) Área logística y de servicios generales. 
+g) Servicio de farmacia. 
+En las áreas ambulatorias y, específicamente, en el hospital de día no se prevé 
+inicialmente la prestación ordinaria de dietas completas. No obstante, podrán 
+proporcionarse pactos, refrigerios, suplementos u otras prestaciones 
+alimentarias autorizadas, que deberán ser gestionadas y controladas mediante 
+la solución objeto del contrato, de acuerdo con los circuitos que establezca el 
+Hospital Son Dureta.  
+La atención a pacientes con enfermedades crónicas complejas y avanzadas exige 
+disponer de herramientas que permitan gestionar de forma segura, ágil y 
+coordinada sus necesidades dietéticas y nutricionales. La adecuada 
+comunicación entre las unidades asistenciales y el Servicio de Alimentación a 
+
+--- página 5 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+5 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+Pacientes constituye un elemento esencial para garantizar la correcta asignación 
+de las dietas, la consideración de alergias, intolerancias y otras restricciones 
+alimentarias, y la distribución de una alimentación adaptada a las necesidades 
+clínicas de cada paciente. 
+En este contexto, resulta necesario dotar al Hospital Son Dureta de un programa 
+informático de gestión integral de dietas hospitalarias que permita coordinar las 
+actuaciones de los diferentes profesionales y servicios implicados en el proceso 
+de alimentación de los pacientes, desde la incorporación de la información 
+asistencial hasta la preparación, identificación y distribución de las comidas. 
+2. OBJETO DEL CONTRATO 
+Constituye el objeto del contrato el suministro, implantación, parametrización, 
+integración, puesta en marcha, formación, mantenimiento y soporte de una 
+solución informática para la gestión integral de dietas y prestaciones 
+alimentarias del Hospital Son Dureta, de acuerdo con las condiciones 
+establecidas en el presente Pliego. 
+La solución será utilizada como herramienta de comunicación, coordinación, 
+gestión y control por el Servicio de Alimentación a Pacientes, el personal 
+autorizado de las distintas unidades asistenciales y el resto de profesionales y 
+servicios implicados en la prescripción, gestión, preparación y distribución de las 
+dietas de los pacientes. La empresa responsable de la prestación del Servicio de 
+Alimentación a Pacientes será uno de los usuarios principales de la solución, sin 
+perjuicio de la titularidad, dirección funcional, administración y control que 
+correspondan al Servei de Salut de les Illes Balears.  
+El programa deberá permitir gestionar de forma segura, eficiente y trazable el 
+proceso de alimentación hospitalaria, desde la incorporación y actualización de 
+la información del paciente y la asignación de la dieta hasta la planificación, 
+preparación, identificación y distribución de las comidas. 
+La solución deberá permitir, como mínimo, las siguientes actuaciones: 
+a) La identificación y actualización de los datos necesarios de los pacientes. 
+b) La asignación, modificación, suspensión y cancelación de dietas. 
+c) La gestión de alergias, intolerancias y restricciones alimentarias. 
+d) La planificación y gestión de menús, platos y dietas. 
+
+--- página 6 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+6 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+e) La comunicación entre las unidades asistenciales y el Servicio de 
+Alimentación a Pacientes. 
+f) La planificación de la producción y preparación de las comidas. 
+g) La identificación y distribución de bandejas. 
+h) La gestión de altas, ingresos, traslados, cambios de ubicación y otras 
+modificaciones que puedan afectar a la prestación alimentaria. 
+i) La gestión de servicios de alimentación solicitados fuera de los horarios 
+ordinarios. 
+j) La gestión de pactos, refrigerios, suplementos y otras prestaciones 
+alimentarias autorizadas para pacientes de hospitalización, hospital de 
+día u otras áreas asistenciales. 
+k) El registro y seguimiento de incidencias. 
+l) La trazabilidad de las actuaciones realizadas por los distintos usuarios. 
+m) La elaboración de informes, listados, estadísticas e indicadores de 
+actividad. 
+n) La integración con los sistemas de información corporativos y 
+asistenciales que determine el Servei de Salut de les Illes Balears. 
+El suministro objeto del contrato está orientado a garantizar la seguridad del 
+paciente, la seguridad alimentaria, la calidad asistencial y la continuidad 
+operativa del Servicio de Alimentación a Pacientes, minimizando los riesgos 
+derivados de errores en la comunicación, asignación, modificación, preparación 
+o distribución de las dietas. 
+La solución deberá resultar especialmente adecuada para la atención de 
+pacientes con enfermedades crónicas complejas y enfermedades crónicas 
+avanzadas, así como para aquellos pacientes que presenten alergias, 
+intolerancias, dificultades de deglución, necesidades de modificación de 
+texturas, restricciones alimentarias o requerimientos nutricionales específicos. 
+3. ALCANCE DEL CONTRATO 
+El contrato comprende el suministro de las licencias, módulos y componentes 
+necesarios para la utilización de la solución, así como los servicios de análisis, 
+
+--- página 7 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+7 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+implantación, parametrización, integración, puesta en marcha, formación, 
+mantenimiento y soporte necesarios para su correcto funcionamiento. 
+La solución deberá implantarse de acuerdo con las necesidades funcionales, 
+asistenciales, organizativas y tecnológicas del Hospital Son Dureta, e incluirá, 
+como mínimo: 
+a) El análisis de los procesos y circuitos relacionados con la gestión de dietas 
+y la alimentación de los pacientes. 
+b) La instalación, configuración y parametrización de la solución. 
+c) La configuración de las unidades asistenciales, ubicaciones, usuarios, 
+perfiles, dietas, menús, platos, alérgenos, intolerancias, restricciones 
+alimentarias y demás catálogos necesarios. 
+d) La integración con los sistemas de información corporativos y 
+asistenciales que determine el Servei de Salut de les Illes Balears. 
+e) La carga inicial y, cuando proceda, la migración de los datos y catálogos 
+necesarios para su puesta en funcionamiento. 
+f) La realización de las pruebas funcionales, técnicas y de integración 
+previas a su puesta en producción. 
+g) La formación de los distintos perfiles de usuario y la entrega de la 
+documentación funcional y técnica correspondiente. 
+h) La asistencia durante la puesta en marcha y el periodo inicial de 
+estabilización. 
+i) La prestación de los servicios de mantenimiento, actualización y soporte 
+durante un período mínimo de veinticuatro meses, contado desde la 
+aceptación de la implantación y puesta en funcionamiento de la solución, 
+sin perjuicio de la ampliación que pueda ofertar la empresa adjudicataria 
+conforme a los criterios de adjudicación. 
+La solución deberá dimensionarse inicialmente para dar cobertura a las 240 
+camas de hospitalización del Edificio B, distribuidas en ocho unidades de 30 
+camas, así como a las áreas ambulatorias y demás dependencias asistenciales 
+incluidas en los circuitos del Servicio de Alimentación a Pacientes. 
+Asimismo, deberá disponer de capacidad suficiente para adaptarse a la 
+evolución de la actividad y a las futuras fases de desarrollo del Hospital Son 
+
+--- página 8 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+8 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+Dureta, hasta alcanzar la configuración completa prevista de 330 camas, sin 
+necesidad de sustituir la plataforma implantada y sin pérdida de funcionalidad, 
+rendimiento, disponibilidad, seguridad o calidad del servicio. 
+Se entenderán incluidos todos los componentes, licencias, interfaces, 
+configuraciones y servicios profesionales razonablemente necesarios para el 
+cumplimiento de los requisitos expresamente establecidos en el presente Pliego 
+y para la correcta puesta en funcionamiento de la solución. 
+La aplicación será utilizada por el personal autorizado del Servei de Salut y de la 
+empresa responsable del Servicio de Alimentación a Pacientes. Deberá permitir 
+cinco perfiles diferenciados y permisos ajustados a las funciones de cada 
+usuario, entre otros: 
+- Pacientes. 
+- Personal de enfermería. 
+- Dietistas-nutricionistas. 
+- Personal de la empresa de alimentación. 
+- Administradores funcionales y técnicos. 
+La empresa adjudicataria deberá aportar los medios humanos y técnicos 
+necesarios para la correcta ejecución del contrato, de conformidad con las 
+condiciones que se desarrollan en los apartados posteriores. 
+4. MARCO ORGANIZATIVO Y OPERATIVO DEL SERVICIO DE 
+ALIMENTACIÓN A PACIENTES 
+El Servicio de Alimentación a Pacientes del Hospital Son Dureta se encuentra 
+actualmente en fase de planificación y puesta en marcha. En consecuencia, en el 
+momento de elaboración del presente Pliego no se encuentran definidos con 
+carácter definitivo todos los procedimientos, circuitos operativos y flujos de 
+información asociados a la prestación del servicio. 
+La solución objeto del contrato deberá permitir configurar y adaptar dichos 
+procedimientos y circuitos durante la fase de implantación, de acuerdo con el 
+modelo asistencial y organizativo que determine el Hospital Son Dureta y con las 
+características del contrato del Servicio de Alimentación a Pacientes. 
+La organización inicial del servicio se establecerá tomando como referencia las 
+previsiones contenidas en el Pliego de Prescripciones Técnicas que regirá la 
+
+--- página 9 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+9 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+contratación del Servicio de Alimentación a Pacientes, Cafetería y Vending del 
+Hospital Son Dureta, sin perjuicio de las modificaciones o adaptaciones que 
+puedan resultar necesarias con motivo de la apertura progresiva de las 
+unidades, la validación de los procesos y la evolución de las necesidades 
+asistenciales. 
+4.1. Dimensionamiento y apertura progresiva 
+El Servicio de Alimentación a Pacientes deberá dar cobertura inicialmente a las 
+ocho unidades de hospitalización del Edificio B, con 30 camas cada una y una 
+capacidad total de 240 camas. 
+La apertura de las unidades de hospitalización está prevista de forma 
+progresiva, de acuerdo con el siguiente calendario orientativo: 
+CALENDARIO ORIENTATIVO DE APERTURA 
+DE LAS UNIDADES DE HOSPITALIZACIÓN 
+Unidades área de Hospitalización N.º camas Fecha apertura 
+2 unidades 60 Marzo 2027 
+2 unidades 60 Mayo 2027 
+2 unidades 60 Octubre 2027 
+2 unidades 60 Noviembre 2027 
+ 240  
+Este calendario tendrá carácter meramente orientativo y podrá ser modificado 
+por el Hospital Son Dureta en función de las necesidades asistenciales y 
+organizativas asociadas a la puesta en marcha del centro. 
+La solución deberá permitir gestionar la apertura, cierre, activación o 
+desactivación de unidades, plantas, habitaciones y camas de forma sencilla, sin 
+requerir desarrollos adicionales ni comprometer el normal funcionamiento del 
+sistema. 
+Asimismo, deberá admitir el crecimiento progresivo del número de pacientes, 
+usuarios, unidades y servicios de alimentación, sin pérdida de funcionalidad, 
+rendimiento, seguridad o disponibilidad. 
+
+--- página 10 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+10 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+4.2. Modalidad de prestación del servicio 
+El Servicio de Alimentación a Pacientes se prestará todos los días del año y 
+deberá garantizar la cobertura de las necesidades alimentarias de los pacientes 
+hospitalizados durante las distintas ingestas previstas. 
+El modelo inicialmente previsto se basa en un sistema de producción en línea 
+fría, que comprenderá las operaciones de planificación, aprovisionamiento, 
+producción, enfriamiento, conservación, emplatado, distribución, regeneración 
+y recogida de bandejas. 
+La solución informática deberá prestar apoyo a las fases del proceso que 
+precisen gestión de información, comunicación, identificación, planificación, 
+control o trazabilidad, y deberá resultar compatible con la organización 
+operativa finalmente aprobada. 
+El programa deberá permitir adaptar su configuración a posibles modificaciones 
+del sistema de producción o distribución, siempre que estas se encuentren 
+comprendidas dentro del objeto y alcance funcional de la solución. 
+4.3. Ingestas y horarios previstos 
+La pensión alimenticia comprenderá inicialmente cuatro ingestas ordinarias: 
+• Desayuno 
+• Comida 
+• Merienda 
+• Cena 
+También podrán programarse media mañana, resopón o refuerzo nocturno, 
+suplementos, refrigerios, refuerzos especiales y prestaciones fuera del horario 
+ordinario cuando estén indicados o autorizados.  
+Los horarios y las horas límite de comunicación serán configurables y podrán 
+variar por unidad, ingesta o tipo de prestación. El programa deberá distinguir 
+entre solicitudes ordinarias y solicitudes fuera de horario. 
+4.4. Circuito general de comunicación 
+La solución constituirá la herramienta de comunicación y coordinación entre las 
+unidades asistenciales, el Servicio de Alimentación a Pacientes y los demás 
+profesionales que intervengan en la gestión de las dietas. 
+
+--- página 11 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+11 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+El circuito deberá contemplar, como mínimo:  
+a) Ingreso, alta y traslado del paciente, incluida su unidad, habitación y 
+cama.  
+b) Asignación, modificación, suspensión o cancelación de la dieta.  
+c) Ayunos y reanudación de la alimentación.  
+d) Alergias, intolerancias, restricciones, preferencias y observaciones 
+autorizadas.  
+e) Elección de menú, cuando proceda.  
+f) Solicitudes de extras, suplementos y servicios fuera de horario.  
+5. REQUISITOS FUNCIONALES MÍNIMOS DE LA SOLUCIÓN  
+5.1. Gestión de pacientes y ubicaciones 
+El programa deberá recibir y actualizar la información necesaria de los pacientes 
+y de su ubicación mediante integración con los sistemas corporativos o, durante 
+una contingencia, mediante un procedimiento manual controlado. 
+a) Identificación del paciente y del episodio asistencial.  
+b) Unidad, habitación y cama.  
+c) Ingreso, traslado y alta, o cualquier otro tipo de movimiento que permita 
+los sistemas corporativos.  
+d) Situación de ayuno, suspensión o reanudación de la alimentación.  
+e) Consulta de pacientes por unidad y estado de la petición alimentaria.  
+Los movimientos asistenciales de pacientes (ingresos, altas, traslados y 
+modificaciones relevantes de su situación) deberán transmitirse y sincronizarse 
+automáticamente entre los sistemas de información del centro y la aplicación de 
+gestión de dietas, reflejándose en esta última de forma inmediata tras la 
+recepción del correspondiente mensaje de integración, con el fin de garantizar 
+la correcta prescripción, planificación, elaboración y distribución de las comidas, 
+evitando incidencias derivadas de información desactualizada. 
+La solución deberá permitir que los usuarios autorizados actualicen de forma 
+ágil, segura y sencilla la información necesaria para la prestación alimentaria.  
+
+--- página 12 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+12 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+La solución deberá permitir consultar, cuando el paciente disponga de episodios 
+anteriores, el histórico de dietas, alergias, intolerancias, restricciones, 
+preferencias y observaciones relacionadas con su alimentación. 
+La recuperación de información histórica no implicará su aplicación automática 
+al nuevo episodio cuando requiera validación clínica. Los perfiles autorizados 
+deberán poder confirmar, actualizar o descartar dicha información, 
+manteniendo la trazabilidad de la decisión. 
+Los históricos deberán conservarse y permanecer accesibles durante los 
+períodos establecidos por la normativa aplicable y las políticas corporativas del 
+Servei de Salut. Cuando así lo determinen dichas políticas, el período de 
+conservación no será inferior a diez años. 
+5.2. Gestión de dietas y necesidades alimentarias 
+La organización del servicio se basará en un Código o Manual de Dietas del 
+Hospital Son Dureta, que contendrá las dietas basales, terapéuticas, 
+personalizadas, especiales y de textura modificada que se determinen. 
+El catálogo inicial de dietas tendrá carácter orientativo y podrá ser modificado, 
+ampliado o adaptado durante la puesta en marcha y a lo largo de la ejecución 
+del contrato, de acuerdo con las necesidades asistenciales y los criterios clínico-
+nutricionales que establezca el Hospital. La descripción definitiva de cada dieta, 
+sus indicaciones, restricciones, composición, equivalencias y criterios de 
+aplicación se elaborará y validará durante la puesta en marcha del servicio. 
+La solución deberá permitir: 
+a) Crear, modificar, activar y desactivar dietas. 
+b) Asociar las dietas a menús, platos, ingredientes y productos. 
+c) Asignar y configurar dietas por paciente, ingesta, día o periodo.  
+d) Gestionar dietas basales, terapéuticas, especiales, personalizadas y de 
+textura modificada. 
+e) Registrar modificaciones, suspensiones, cancelaciones y reanudaciones. 
+f) Incorporar observaciones o preferencias individualizadas. 
+g) Gestionar refuerzos, suplementos, colaciones y resopones. 
+
+--- página 13 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+13 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+h) Registrar y mostrar de forma claramente visible las alergias, 
+intolerancias, exclusiones, preferencias, restricciones y observaciones 
+alimentarias asociadas al paciente. 
+i) Detectar automáticamente incompatibilidades entre las características y 
+necesidades alimentarias del paciente y los ingredientes, recetas, platos, 
+productos o menús previstos. 
+j) Advertir o impedir, según la configuración establecida por el Hospital, la 
+asignación o selección de alimentos incompatibles o de combinaciones 
+contradictorias o incompletas. 
+k) Sustituir automáticamente o proponer alternativas compatibles para los 
+platos que resulten incompatibles con la dieta, alergias, intolerancias, 
+preferencias, restricciones u observaciones registradas para el paciente. 
+l) Permitir que las propuestas de sustitución sean aceptadas, modificadas 
+o rechazadas por los perfiles profesionales autorizados. 
+m) Registrar las decisiones adoptadas por los dietistas-nutricionistas o 
+demás profesionales autorizados y permitir utilizar dicha información 
+para configurar, automatizar o mejorar futuras propuestas de 
+sustitución. 
+n) Registrar la fecha, la hora y el usuario responsable de cada asignación o 
+modificación de dietas o alergia o cualquier otra característica del 
+paciente. 
+o) Mantener el histórico de las dietas asignadas al paciente, de sus 
+modificaciones y de las sustituciones realizadas. 
+Las alertas y propuestas de sustitución deberán mostrarse antes de la 
+producción y del emplatado, con información suficiente para identificar el 
+motivo de la incompatibilidad. La aceptación de una alternativa no modificará 
+por sí misma la dieta prescrita al paciente, salvo que dicha modificación sea 
+realizada o validada por un perfil profesional autorizado. 
+El sistema deberá mantener la trazabilidad de la incompatibilidad detectada y la 
+alternativa propuesta. 
+
+--- página 14 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+14 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+5.3. Ingredientes, platos, menús y valoración nutricional 
+El programa deberá permitir mantener fichas de ingredientes, productos, 
+recetas y platos, incluyendo su composición, alérgenos y valoración nutricional.  
+La solución deberá incorporar información nutricional procedente de una o 
+varias tablas o bases de datos de composición de alimentos de reconocido 
+prestigio o aceptación nacional o internacional. Las fuentes utilizadas deberán 
+estar identificadas, documentadas, actualizadas y basadas en información 
+validada. 
+La solución deberá permitir seleccionar o establecer la fuente de referencia 
+aplicable cuando un mismo alimento figure en más de una base de datos, así 
+como completar o actualizar la información por los perfiles profesionales 
+autorizados. 
+Las recetas y platos deberán estar desglosados a nivel de ingredientes y 
+cantidades. La información relativa a alérgenos, intolerancias, restricciones, 
+incompatibilidades y demás características relevantes registrada en un 
+ingrediente deberá trasladarse automáticamente a las recetas, platos y menús 
+que lo contengan. 
+Los valores nutricionales de las recetas y platos se calcularán a partir de los 
+ingredientes y cantidades que los componen. Cuando se modifique la 
+información nutricional o la cantidad de un ingrediente, la solución deberá 
+recalcular automáticamente los valores nutricionales de todas las recetas, platos 
+y menús vinculados. 
+También deberá permitir: 
+a) Configurar raciones y cantidades.  
+b) Consultar la composición y los alérgenos de los platos.  
+c) Calcular la aportación nutricional de platos, ingestas y menús.  
+d) Disponer de un planificador visual de menús que permita elaborar y 
+modificar ciclos de menús y asociarlos a las distintas dietas.  
+e) Copiar menús entre dietas, fechas, ciclos o periodos.  
+f) Programar menús específicos para festividades, celebraciones u 
+ocasiones especiales.  
+
+--- página 15 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+15 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+g) Gestionar menús excepcionales derivados de falta de existencias, 
+incidencias de producción u otras circunstancias imprevistas.  
+h) Sustituir platos o componentes de forma puntual, manteniendo la 
+trazabilidad.  
+La gestión económica de ingredientes o platos no tendrá carácter obligatorio 
+salvo que se incorpore expresamente al alcance definitivo del contrato.  
+5.4. Elección de menú 
+La organización prevista contempla la posibilidad de ofrecer menú optativo a 
+determinados pacientes y tipos de dieta, de acuerdo con las condiciones y 
+opciones aprobadas por el Hospital Son Dureta. 
+Inicialmente, se prevé que la dieta basal pueda disponer de al menos tres 
+opciones por plato y que determinadas dietas, como las destinadas a pacientes 
+con diabetes o de fácil masticación, puedan disponer de al menos dos opciones 
+por plato, siempre que resulte clínicamente adecuado. La elección se realizará 
+con carácter anticipado para el servicio del día siguiente y podrá recogerse 
+mediante dispositivos electrónicos. 
+La solución deberá permitir: 
+a) Configurar las dietas para las que podrá ofrecerse elección. 
+b) Definir el número de opciones disponible en cada ingesta. 
+c) Mostrar únicamente opciones compatibles con la dieta y las restricciones 
+del paciente. 
+d) Impedir la selección de platos incompatibles con alergias, intolerancias o 
+exclusiones registradas. 
+e) Registrar la elección mediante los perfiles de usuario autorizados. 
+f) Utilizar dispositivos móviles o tabletas para la recogida de la elección. 
+g) Establecer y modificar la hora límite de selección. 
+h) Consultar las elecciones pendientes. 
+i) Modificar una elección cuando las necesidades asistenciales lo requieran. 
+j) Generar la información necesaria para producción, emplatado y 
+distribución. 
+
+--- página 16 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+16 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+La organización concreta del circuito de elección de menú se definirá durante la 
+fase de implantación y deberá ser validada por el Hospital antes de su puesta en 
+funcionamiento. 
+5.5. Producción, emplatado, identificación de bandejas y distribución 
+La solución deberá permitir generar la información necesaria para planificar la 
+producción de las comidas de acuerdo con el número y tipo de dietas asignadas, 
+las elecciones realizadas, las restricciones registradas y las modificaciones 
+comunicadas dentro y fuera de los horarios establecidos. 
+La solución deberá permitir generar, consultar, exportar e imprimir listados 
+destinados a las unidades asistenciales para el control de la distribución de las 
+bandejas y, cuando así lo determine el Hospital Son Dureta, de su entrega a pie 
+de cama. 
+El sistema deberá apoyar, al menos, los siguientes procesos: 
+a) Previsión y consolidación de las necesidades de producción. 
+b) Cuantificación de dietas por ingesta, unidad y tipo. 
+c) Elaboración de hojas o listados de producción. 
+d) Elaboración de hojas o listados de emplatado. 
+e) Elaboración de hojas o listados de distribución. 
+f) Gestión de las sustituciones de platos o ingredientes. 
+g) Asociación de cada bandeja con el paciente, ubicación, dieta, ingesta y 
+fecha correspondientes. 
+h) Gestión de cambios producidos después del cierre ordinario de la 
+producción. 
+i) Registro y trazabilidad de las incidencias. 
+Cada bandeja deberá identificarse mediante una etiqueta impresa con la 
+información que determine el Hospital. El pliego del Servicio de Alimentación a 
+Pacientes prevé inicialmente que la etiqueta incluya como mínimo la habitación 
+y cama, el tipo y composición de la dieta, las observaciones, alergias o 
+intolerancias, el servicio y la fecha, así como una identificación del paciente. 
+La etiqueta o tarjeta identificativa deberá permitir incluir, de forma claramente 
+diferenciada, tanto las alergias e intolerancias registradas para el paciente como 
+
+--- página 17 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+17 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+los alérgenos presentes en los platos que componen la bandeja. Esta 
+información deberá generarse automáticamente a partir de la composición de 
+los platos y de los ingredientes registrados en la solución.  
+5.6. Servicios extraordinarios y fuera de horario 
+El programa deberá gestionar los cambios de dieta, nuevos ingresos, traslados, 
+altas y demás solicitudes que se produzcan después del cierre ordinario de una 
+ingesta.  
+El programa deberá permitir identificar la persona solicitante, la unidad, el 
+paciente, el motivo, la fecha y hora de la petición, la prestación solicitada, su 
+preparación o suministro y el cierre de la solicitud. 
+La configuración de estos circuitos deberá poder adaptarse a los procedimientos 
+que apruebe el Hospital, incluyendo, cuando corresponda, niveles de 
+autorización o validación. 
+5.7.   Gestión de extras para unidades y servicios 
+La organización del Servicio de Alimentación a Pacientes podrá contemplar el 
+suministro controlado de determinados alimentos extras a las unidades o 
+servicios autorizados. 
+La relación inicial de productos, unidades destinatarias, cantidades y stocks 
+tendrá carácter configurable y podrá ser modificada por el Hospital. 
+La solución deberá permitir, cuando así se requiera: 
+a) Mantener un catálogo configurable de productos extras autorizados. 
+b) Identificar las unidades que pueden solicitarlos. 
+c) Definir stocks ordinarios o cantidades máximas. 
+d) Registrar solicitudes y reposiciones. 
+e) Registrar fecha, hora, producto y cantidad. 
+f) Obtener informes por producto, unidad, fecha y periodo. 
+El pliego del servicio de alimentación prevé que la reposición de los extras pueda 
+validarse mediante dispositivos electrónicos y que la información se comunique 
+diariamente al responsable del Hospital. 
+
+--- página 18 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+18 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+5.8. Control económico y apoyo a la facturación 
+La solución deberá permitir obtener y exportar a formatos reutilizables y, como 
+mínimo, a hoja de cálculo, la relación de ingestas, servicios fuera de horario, 
+suplementos, extras y demás prestaciones alimentarias suministradas. 
+Cuando así lo determine el Hospital, podrá asociarse a cada prestación el precio 
+unitario establecido en el contrato del Servicio de Alimentación a Pacientes, 
+permitiendo calcular importes por unidad, planta, tipo de prestación, fecha y 
+periodo. 
+La información tendrá carácter de apoyo al seguimiento y comprobación de la 
+facturación, sin perjuicio de los procedimientos económicos y administrativos 
+establecidos por el Servei de Salut. 
+5.9. Trazabilidad, consultas e informes 
+La solución deberá conservar la trazabilidad de las operaciones relevantes y 
+permitir conocer qué usuario realizó cada actuación y en qué momento.  
+La trazabilidad incluirá, como mínimo, quién y cuándo ha asignado, modificado, 
+suspendido o cancelado una dieta; registrado o modificado una alergia, 
+intolerancia o restricción; propuesto, aceptado, rechazado o modificado una 
+sustitución; solicitado o gestionado un extra; y comunicado, aceptado, 
+rechazado o aplazado un cambio fuera de horario. 
+a) Histórico de las dietas, ingestas, elecciones, platos, productos, artículos, 
+suplementos, extras y demás prestaciones alimentarias servidas a cada 
+paciente, incluyendo sus modificaciones y anulaciones. 
+b) Informes por unidad, dieta, ingesta, producto, incidencia o periodo.  
+c) Exportar los datos, listados e informes a formatos reutilizables y, como 
+mínimo, a hojas de cálculo. Los documentos destinados a consulta o 
+impresión deberán poder generarse también en PDF. 
+d) Configuración de informes por usuarios autorizados sin necesidad de 
+programación. 
+6. GESTIÓN Y MANTENIMIENTO DE LA INFORMACIÓN 
+La empresa adjudicataria deberá realizar la configuración y carga inicial de la 
+información necesaria para la puesta en funcionamiento de la solución, a partir 
+
+--- página 19 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+19 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+de los catálogos, criterios y contenidos facilitados o validados por el Hospital Son 
+Dureta. 
+La carga inicial comprenderá, como mínimo: 
+a) Ingredientes, productos, recetas y platos. 
+b) Dietas, menús, ingestas, suplementos y demás prestaciones alimentarias. 
+c) Alérgenos, intolerancias, preferencias, restricciones y características 
+individualizadas que deban gestionarse mediante la solución. 
+d) Unidades asistenciales, ubicaciones, usuarios y perfiles. 
+e) Horarios, circuitos y reglas de funcionamiento. 
+f) Formatos de etiquetas, listados e informes. 
+La empresa adjudicataria deberá colaborar con el Hospital Son Dureta y, cuando 
+proceda, con la empresa responsable del Servicio de Alimentación a Pacientes 
+en la revisión, estructuración, carga y validación de esta información. 
+La definición y validación clínica de las dietas, restricciones, equivalencias y 
+demás contenidos asistenciales corresponderá a los profesionales designados 
+por el Hospital. La empresa adjudicataria deberá prestar el apoyo necesario para 
+incorporarlos correctamente a la solución. 
+Durante la implantación se determinará la distribución de responsabilidades 
+para la actualización ordinaria de ingredientes, recetas, platos, dietas, menús y 
+demás contenidos.  
+En todo caso, la solución deberá permitir que los usuarios autorizados por el 
+Hospital puedan crear, modificar, activar, desactivar y consultar esta 
+información sin necesidad de desarrollos adicionales ni de intervención del 
+proveedor. 
+Las modificaciones deberán quedar registradas, indicando el usuario, la fecha y 
+la hora de la actuación, y trasladarse automáticamente a los elementos 
+vinculados que resulten afectados. 
+La titularidad, consulta, exportación y entrega de la información se regirán por 
+lo establecido en el apartado correspondiente del presente Pliego. 
+
+--- página 20 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+20 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+7. INTEGRACIÓN CON LOS SISTEMAS DEL SERVEI DE SALUT 
+La solución deberá integrarse con HCIS, con la plataforma corporativa de 
+cuidados y con los demás sistemas que determine el Servei de Salut. El alcance 
+y las especificaciones técnicas de las interfaces serán definidos y validados por 
+los órganos técnicos competentes.  
+Las integraciones deberán permitir, al menos cuando la información esté 
+disponible en los sistemas de origen:  
+a) Recibir ingresos, altas, traslados y ubicaciones.  
+b) Recibir o intercambiar dietas, ayunos, alergias, intolerancias y 
+restricciones autorizadas.  
+c) Actualizar la información sin generar duplicidades.  
+d) Registrar y comunicar errores de integración.  
+e) Recuperar y conciliar la información después de una indisponibilidad 
+temporal.  
+La integración se implementará mediante mensajería HL7 siguiendo las 
+especificaciones del Servei de Salut. 
+La comunicación mediante HL7 debe implementar el protocolo criptográfico 
+Transport Layer Security (TLS 1.2 o una versión posterior admitida por las 
+políticas corporativas vigentes) para garantizar la autenticación y el cifrado de 
+los mensajes. 
+Las dietas y cambios en las dietas se registrarán en el sistema de Información 
+del centro y esta información llegará a la solución ofertada por integración. 
+Las alergias y exclusiones de los pacientes se registrarán en el sistema de 
+Información del centro y llegarán por integración a la solución ofertada. 
+Estas integraciones deberán implementarse siguiendo las especificaciones que 
+determine el Servei de Salut.  
+La empresa adjudicataria colaborará con los equipos del Servei de Salut y con 
+los proveedores de los sistemas afectados. Las integraciones y adaptaciones 
+necesarias para el funcionamiento descrito se entenderán incluidas en el 
+contrato.  
+
+--- página 21 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+21 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+7.1. Integraciones entre aplicaciones 
+El Servei de Salut tiene unas guías de integraciones publicadas a disposición de 
+los licitadores: 
+https://www.ibsalut.es/guia-de-implementacion-hl7 
+El IBSalut se reserva el derecho a actualizar dichas guías de implementación HL7. 
+Requisitos comunes de todas las integraciones: 
+- Se deben seguir las instrucciones de integración del Servei de Salut, las 
+guías de integración que no estén a disposición del público en la web 
+anterior están disponibles a petición expresa de los licitadores. 
+- Los sistemas de información del contratista deberán incorporar el 
+identificador corporativo de los pacientes de IBSalut (CIP-AUTO). La 
+incorporación de dicha información se deberá realizar de forma 
+telemática mediante los servicios web y la mensajería HL7 que publica el 
+IBSalut. 
+- Se deben utilizar las terminologías corporativas de BDAC. 
+- Se debe disponer de un sistema de gestión de cola para el 
+envío/recepción de mensajería. 
+- El envío de los registros documentales o estructurados resultado de la 
+prestación realizada (informes de alta, informes de consultas externas, 
+informes de pruebas diagnósticas, etc.) debe realizarse mediante los 
+métodos definidos por el IBSalut, las guías de integración están 
+disponibles a petición expresa de los licitadores. 
+- Debe permitir habilitar un canal de comunicación por cada SI del Servei 
+de Salut con el cual ha de integrarse. 
+- La información intercambiada con el IBSalut deberá cifrarse o viajar por 
+un canal cifrado según el nivel de seguridad definido por la Oficina de 
+Seguridad del IBSalut (recomendado TLS 1.3, mínimo TLS 1.2). La 
+información está disponible a petición expresa de los licitadores. 
+- En las integraciones con el Servei de Salut el contratista deberá utilizar los 
+catálogos definidos por el Servei de Salut para identificar el tipo de 
+proceso, los diagnósticos, los procedimientos etc. La definición de los 
+catálogos existentes está disponible a petición expresa de los licitadores. 
+
+--- página 22 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+22 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+- Se deben seguir las “RECOMENDACIONES TÉCNICAS PARA LA 
+ADQUISICION DE DISPOSITIVOS MEDICOS Y SU INTEGRACION CON LOS 
+SISTEMAS DE INFORMACION DE CENTROS SANITARIOS” accesible 
+mediante la URL: https://seis.es/integracion-dispositivos-medicos-si 
+- Uso de catálogos corporativos del IBSalut, con la capacidad de 
+integración con el gestor de catálogos corporativos del IBSalut en la 
+herramienta BDAC (Base de Datos Asistencial Corporativa). 
+- Uso de arquetipos corporativos del IBSalut para los diferentes elementos 
+asistenciales a implementar: alergias, problemas de salud, acto de 
+consulta externa, tensión, temperatura, etc. Estos arquetipos están en 
+proceso de revisión por parte del IBSalut y se establecen en base a las 
+recomendaciones de HL7, FHIR y OpenEHR. Uso de SNOMED y SNOMED-
+CT, CIE10 y otros diccionarios reconocidos en la práctica clínica. 
+- Se compromete a cumplir con las Medidas de Seguridad de integraciones 
+que dicte la Oficina de Seguridad del Servei de Salut. 
+- La integración del SSII debe ser contra el sistema de Rhapsody de IBSalut 
+o el servicio de integración que la STISD defina si no aplica el motor de 
+integración Rhapsody. Únicamente se permitirán integraciones directas 
+entre SSII si no se necesita ninguna transformación. En todo caso se 
+deberá documentar la integración en el sistema corporativo de inventario 
+de integraciones. 
+- También se permiten integraciones directas entre dispositivos médicos 
+(máquina a máquina). 
+Si el SSII se debe integrar con los HIS: 
+• Las integraciones del SSII tienen que realizarse mediante estándar HL7 
+mediante servicios web preferiblemente. 
+• Si el SSII se debe integrar con la BDAC: Las integraciones del SSII tiene 
+que realizarse mediante los estándares FHIR y CDA. 
+8. REQUISITOS TÉCNICOS Y CONDICIONES DE IMPLANTACIÓN 
+8.1. Condiciones generales 
+La solución deberá implantarse e integrarse en la infraestructura tecnológica 
+corporativa del Servei de Salut de les Illes Balears, de acuerdo con las directrices, 
+
+--- página 23 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+23 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+estándares y procedimientos que establezcan los órganos competentes en 
+materia de tecnologías de la información, interoperabilidad y seguridad. 
+La arquitectura definitiva deberá ser compatible con la infraestructura 
+corporativa y contar con la conformidad técnica del Servei de Salut antes de su 
+implantación. 
+La empresa licitadora deberá describir de forma completa en su oferta: 
+a) La arquitectura propuesta y el modelo de despliegue. 
+b) Los componentes de la solución y sus dependencias. 
+c) Los sistemas operativos y bases de datos requeridos. 
+d) Las licencias necesarias y sus condiciones de uso, mantenimiento y 
+soporte. 
+e) Los recursos de procesamiento, memoria, almacenamiento y 
+comunicaciones necesarios. 
+f) El dimensionamiento inicial y la previsión anual de crecimiento. 
+g) Los mecanismos previstos de disponibilidad, monitorización, copia de 
+seguridad, restauración y recuperación. 
+h) Los entornos necesarios para la implantación, pruebas y explotación de 
+la solución. 
+La solución deberá cumplir, además, las siguientes condiciones generales: 
+a) Ser una aplicación web y compatible con los puestos, sistemas operativos, 
+navegadores y dispositivos corporativos que determine el Servei de Salut. 
+b) Disponer de una configuración multicocina, multicentro y multizona que 
+permita compartir ingredientes, productos, recetas, platos y demás 
+catálogos entre distintos centros o cocinas y, al mismo tiempo, mantener 
+configuraciones específicas por centro, cocina o zona, incluidos menús, 
+ciclos, dietas, horarios, circuitos, etiquetas y listados propios. 
+c) Permitir, como mínimo, la utilización del castellano y del catalán en la 
+interfaz de usuario y en los documentos, cartas de menú, listados, tarjetas 
+y etiquetas dirigidos a pacientes o profesionales, sin perjuicio de otros 
+idiomas que puedan configurarse. 
+
+--- página 24 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+24 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+d) Permitir el acceso mediante usuarios identificados y perfiles 
+diferenciados, con permisos ajustados a las funciones de cada usuario. 
+e) Ofrecer una disponibilidad y un rendimiento adecuados para un servicio 
+hospitalario que funciona todos los días del año. 
+f) Mantener el registro de la actividad realizada y proteger la información 
+frente a accesos, modificaciones, extracciones o eliminaciones no 
+autorizadas. 
+g) Integrarse con los sistemas corporativos de copias de seguridad y 
+disponer de mecanismos de restauración y recuperación acordes con la 
+infraestructura corporativa. 
+h) Mantener actualizados y con soporte todos los componentes, 
+dependencias, librerías y versiones utilizados durante la vigencia del 
+contrato. 
+i) Mantener la compatibilidad de la solución con la infraestructura 
+tecnológica, los sistemas operativos, los navegadores, los dispositivos y 
+las integraciones implantadas después de cada actualización. 
+j) Permitir el crecimiento de la solución conforme a la apertura progresiva 
+y evolución del Hospital Son Dureta, sin que resulte necesario sustituir la 
+plataforma. 
+La solución deberá cumplir la normativa vigente en materia de protección de 
+datos personales y seguridad de la información, así como las políticas, 
+instrucciones, estándares y procedimientos corporativos aplicables durante la 
+vigencia del contrato. 
+La concreción de la arquitectura, el dimensionamiento, el modelo de alojamiento 
+y las condiciones de integración técnica se realizará durante la implantación, de 
+acuerdo con las indicaciones del Servei de Salut y sin que ello pueda suponer 
+una reducción de las prestaciones exigidas en el presente Pliego. 
+8.2. Requisitos de hardware/software de servidor 
+La definición de entornos será potestad del IB-Salud, pudiendo modificarlo 
+cuando lo considere necesario. Se plantea la instalación de mínimo 2 entornos: 
+preproducción y producción. Dependiendo del proyecto habrá que añadir los 
+entornos de formación y migración.  
+
+--- página 25 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+25 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+Ningún entorno, salvo el de producción y migración, contendrá datos personales 
+reales. El contratista deberá proporcionar los medios que permitan generar una 
+base de datos completamente anonimizada y adecuada a cada entorno, a partir 
+de los datos de la base de datos de producción. De forma que cada entorno 
+pueda utilizar adecuadamente para realizar su función, por lo que deberán 
+contar con un juego de datos válido para realizar todo tipo de pruebas, 
+incluyendo de funcionalidades, técnicas y de integraciones. El contratista deberá 
+entregar los artefactos y la documentación técnica y funcional necesarios para 
+supervisarlo y replicarlo. 
+Será potestad del IBSalut generar dichas bases de datos anonimizada o solicitar 
+y supervisar la generación por parte del contratista. 
+El hardware/software de servidor deberá instalarse en la infraestructura del CPD 
+indicada por el IB-Salud, para ello deberá cumplir con los requisitos establecidos 
+para su correcta integración en la red corporativa: 
+El suministro e instalación incluirá todo el software de base y licencias necesarias 
+(sistema operativo, bases de datos, servidores de aplicaciones, etc.) necesario 
+para el despliegue y correcto funcionamiento del equipo para todos los entornos 
+necesarios y que al menos deben ser dos (producción, preproducción y/o 
+pruebas).  Todo el software debe estar en versiones soportadas por el fabricante 
+y compatible con los últimos parches de seguridad durante toda la ejecución del 
+contrato. 
+Los servidores serán formato virtual (VMWARE), estando prohibidas las 
+imágenes preconfiguradas (OVAs) salvo casos excepcionales autorizados 
+explícitamente por la STISD. Si la solución está basada en contenedores tiene 
+que ser en tecnología Openshift. En caso de incompatibilidad o riesgo en el 
+funcionamiento, el contratista debe indicarlo mediante informe técnico. El 
+licitador tiene que indicar en su oferta el detalle de recursos (CPU, RAM, Disco) 
+que requiere su solución y la previsión anual de crecimiento.  
+Si a pesar de la virtualización de servidores, se precisa hardware específico no 
+virtualizable, este hardware deberá ser justificado por el licitador y 
+explícitamente autorizado por el DTIC y, en todo caso deberá incorporar 
+Soporte de fabricante durante el plazo de ejecución del contrato, incluido el 
+plazo de garantía ofertado. Todos los elementos situados en los CPDs del 
+Servicio de Salud deben evitar cualquier punto único de fallo (doble fuente, 
+
+--- página 26 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+26 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+doble disco, doble tarjetería, etc.). Si el servicio se considera crítico, además debe 
+estar en clúster. Debe ser equipamiento en formato de rack estándar. 
+El Servicio de Salud asumirá estos servidores con sus recursos propios. En caso 
+de necesitar más recursos el proveedor deberá incorporar servidores de 
+virtualización necesarios con todas las licencias SW necesarias (virtualización, SO 
+etc.). 
+Si la solución incluye Bases de datos, se deberá utilizar alguno de los SGDB 
+autorizados por DTIC definidas a continuación. Si es una aplicación 
+departamental o que aplica a una única gerencia se puede utilizar Microsoft SQL 
+Server, si la aplicación tiene ámbito corporativo o crítico se debe utilizar siempre 
+Oracle salvo autorización previa del DTIC.   
+IBSalut administra y dispone de Oracle en su versión más reciente. El IBSalut 
+dispone de sistemas en alta disponibilidad y Disaster Recovery donde alojar 
+estas Bases de datos. Se asignarán al contratista los permisos adecuados sobre 
+las Bases de datos para su funcionamiento (nunca permisos de administrador 
+de BBDD). El licitador debe indicar el detalle de recursos que requiere su solución 
+y la previsión anual de crecimiento.  
+Plataforma Oracle Exadata (no particionado): Licencias incluidas 
+• DBEE: ORACLE Database Enterprise Edition – Processor Perpetual License 
+• T&D: ORACLE Tuning and Diagnostics packs– Processor Perpetual License 
+• PART: ORACLE Partitioning option– Processor Perpetual License 
+• RAC: ORACLE Real Application Clusters (RAC) option– Processor Perpetual 
+License 
+• ADVSEC: ORACLE Advanced Security option– Processor Perpetual License 
+• Licencias Full-Use Processor ORACLE Active Data Guard option 
+Cluster MS-SQL server 2022 Standard 
+IBSalut proporcionará este entorno que es un cluster compartido con otros 
+servicios.  
+Cluster My-SQL 8.4.7 
+IBSalut proporcionará este entorno que es un cluster compartido con otros 
+servicios. 
+Almacenamiento adicional  
+
+--- página 27 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+27 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+Si la solución requiere de almacenamiento adicional al utilizado para bases de 
+datos o almacenamiento propio de Sistema Operativo, IBSalut dispone de 
+almacenamiento de distinta índole: 
+• CPD Corporativo: Almacenamiento de alto rendimiento: Fujitsu Eternus 
+AF650. Acceso vía SAN. Para bases de datos NO ORACLE y virtualización 
+de servidores. 
+• CPD Corporativo: Almacenamiento de objetos. Acceso vía NAS (S3, NFS, 
+CIFS) solución. Para datos como imágenes, informes etc. 
+• CPD de Hospital: Almacenamiento multipropósito con discos SSD, SAS, 
+NL-SAS modelo HP 3Par. Para Bases de datos NO ORACLE y virtualización 
+de servidores. 
+El contratista deberá asumir el coste de la ampliación del almacenamiento 
+necesario si el proyecto necesita más de 1TB dentro de la previsión inicial con un 
+crecimiento máximo de un 10% anual. 
+En las BBDD no se deben guardar documentos ni datos no estructurados, 
+excepto autorización expresa de la STISD, estos elementos se deben guardar en 
+sistema de ficheros (proporcionado por el IBSalut o por el adjudicatario, según 
+proyecto). 
+Si a pesar de la virtualización, se precisa hardware específico no virtualizable, 
+este hardware deberá ser explícitamente autorizado por el DTIC y, en todo caso 
+deberá incorporar Soporte de fabricante durante el plazo de ejecución del 
+contrato, incluido el plazo de garantía ofertado. Todos los elementos situados 
+en los CPDs del Servicio de Salud deben evitar cualquier punto único de fallo 
+(doble fuente, doble disco, doble tarjetería, etc.). Si el servicio se considera 
+crítico, además debe estar en clúster. Debe ser equipamiento en formato de rack 
+estándar. 
+La solución deberá integrarse de forma completa y segura en la red LAN y WAN 
+del IBSalut. Si la solución incluye equipos cliente wifi, estos equipos deben 
+conectarse siguiendo los estándares más recientes de seguridad. 
+Todos los servidores que se desplieguen dentro del proyecto deberán estar 
+integrados con la plataforma de credenciales privilegiadas del IBSalut basada 
+actualmente en la tecnología CIBERARK. 
+Toda aplicación de usuario incluida en la solución propuesta deberá integrarse 
+con la plataforma de gestión de logs centralizada del IB-Salud, actualmente en 
+base al producto QRadar (http://www-
+
+--- página 28 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+28 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+03.ibm.com/software/products/en/qradar-siem) de tal manera que cualquier 
+actividad que se realice en los sistemas se traslade a la citada plataforma. El 
+contratista identificará y documentará los casos de uso a monitorizar e 
+implementará los métodos o accesos a los logs de la solución para el CT para 
+que QRadar opere correctamente.  
+La solución deberá cumplir con el sistema y políticas de seguridad del IBSalut 
+vigentes durante el contrato. Se establecerá una política de parcheo mensual de 
+los sistemas y de los servidores de aplicaciones una vez el sistema esté 
+funcionando en pre-producción.  
+El sistema de antivirus corporativo es Deep Security de TrendMicro y se debe 
+instalar en todos los servidores, así como el EDR.  
+La solución deberá integrarse con el sistema de monitorización Zabbix, con el 
+despliegue de agentes en todos servidores. El contratista facilitará la 
+información relevante para monitorizar correctamente el servicio y al final de la 
+implantación facilitará un esquema de arquitectura para poder implementar un 
+mapa de monitorización en Zabbix. 
+La solución deberá integrarse en los sistemas de copias de seguridad del IB-
+Salud, actualmente Commvault. El contratista debe encargarse de adquirir para 
+el IBSalut el licenciamiento de Commvault necesario para su ampliación. Debe 
+incluir soporte de licenciamiento hasta fin del contrato de soporte corporativo 
+del IBSalut. El contratista describirá específicamente cómo se realizan las copias 
+de seguridad y restauración de los sistemas implantados. 
+El licitador deberá explicar en su oferta el Plan de Soporte del producto hacia el 
+usuario, especificando el método de contacto y las responsabilidades por su 
+parte y las que se asignen a equipos de Soporte de IBSalut. IBSalut cuenta con 
+los siguientes niveles: CAU telefónico (nivel 0), nivel 1 de puesto de usuario, nivel 
+1 de sistemas, nivel 2 de aplicaciones y nivel 2 de sistemas. Se precisará toda la 
+documentación, formación y procedimientos para que los equipos de soporte 
+de IBSalut puedan dar los niveles inferiores de soporte. 
+El IBSalut deberá tener acceso como administrador en todo momento a los 
+servidores de la solución y se desplegará en todos ellos el agente de inventario 
+de IBSalut, actualmente FusionInventory/GLPI. El contratista participará en la 
+entrega de toda la documentación necesaria sobre la arquitectura e 
+implantación desplegada en IB-Salud. 
+
+--- página 29 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+29 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+La solución será desplegada en los CPDs de IBSalut. Siguiendo las directrices del 
+Servicio de Explotación del DTIC. 
+8.3. Requisitos de puesto/cliente 
+En el caso de que el contratista provea estaciones de trabajo más allá de un PC 
+estándar, éstas deberán cumplir los criterios del Servicio de Explotación y 
+Sistemas y ser plataformadas por el contratista según criterios del Servicio de 
+Explotación de Sistemas en lo referente a sistema operativo (W11 Licencia 
+Profesional), antivirus, dominio, etc.  
+El SSII no debe necesitar paquete ofimático, en caso de necesitar integración con 
+un editor de texto se debe integrar online mediante O365 o en local mediante 
+LibreOffice. 
+Se debe garantizar, sin coste adicional para el IBSalut, la actualización del 
+software suministrado para ser utilizado sobre versiones posteriores de sistema 
+operativo, en caso de cambio de plataforma base de los equipos informáticos 
+del hospital. 
+Si el producto necesita instalación en local (cliente pesado) debe ser 
+previamente autorizado por la STISD y el licitador propondrá su propio sistema 
+de actualización automatizado y para el despliegue inicial proporcionará un MSI 
+desplegable mediante políticas de GPO o instalación manual, en ambos casos 
+con instalación modo desatendido y debe ser compatible con plataforma CITRIX. 
+Si el producto está basado en tecnología web: deberá funcionar sobre los 
+principales navegadores: EDGE y Firefox ESR, en sus últimas versiones, sobre 
+últimas versiones de sistema operativo Windows y no puede utilizar add-ons o 
+extensiones de navegador. 
+8.4. Herramientas de trabajo 
+El adjudicatario deberá proveer las herramientas informáticas necesarias, 
+puestos de trabajo1 para el equipo desplegado por el adjudicatario, así como 
+licencias y mantenimiento requeridos para ejecutar la actividad asociada a este 
+contrato.   
+ En el caso de que no sean herramientas de puesto de trabajo, dichas 
+herramientas deberán alojarse en el CPD corporativo del IBSalut según los 
+criterios del Área de Explotación del DTIC.  
+
+--- página 30 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+30 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+ En el caso de que el servicio requiera de herramientas alojadas en las 
+instalaciones del adjudicatario, éste deberá costear las comunicaciones para la 
+conexión con el Servicio de Salud en modo seguro y toda comunicación desde el 
+exterior debe realizarse utilizando un enlace VPN-SSL previa solicitud al DTIC.  
+ El IBSalut utiliza Microsoft Teams como herramienta de colaboración con los 
+responsables, interlocutores, proveedores. El adjudicatario deberá costear las 
+licencias necesarias en el tenant de IBSalut para todo el personal que participe 
+en la ejecución del contrato. 
+En caso de que se precise publicar servicios accesibles desde internet, se 
+deberán desplegar a través del WAF corporativo. 
+9. SEGURIDAD DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS 
+La arquitectura propuesta debe cumplir la normativa vigente, legal y técnica, y 
+una vez implantada por el contratista deberá pasar los tests de intrusión de la 
+Oficina de Seguridad del Servei de Salut. No superar dichos tests de intrusión 
+implicaría la entrega fallida de la solución. 
+Los requisitos de seguridad a implantar serán los establecidos para sistemas de 
+nivel alto, tanto por el Reglamento de Desarrollo de la Ley Orgánica de 
+Protección de Datos como el Esquema Nacional de Seguridad, y los reglamentos 
+vigentes en el Servei de Salut. 
+Los requisitos de seguridad a implantar serán los establecidos por el Esquema 
+Nacional de Seguridad atendiendo a la siguiente clasificación: 
+• Autenticidad: Alta 
+• Integridad: Alta 
+• Confidencialidad: Alta 
+• Disponibilidad: Alta 
+• Trazabilidad: Media 
+Tanto el sistema de información como en los trabajos de implantación deberán 
+cumplir las medidas de seguridad aplicables según dicha clasificación. En 
+cualquier caso, en todos los desarrollos e integraciones el contratista deberá 
+atender a lo establecido por la normativa de seguridad vigente del Servei de 
+Salut. 
+
+--- página 31 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+31 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+Los datos almacenados en base de datos deberán estar cifrados. Si la BBDD se 
+despliega sobre la infraestructura Oracle Exadata o SQL Server 2019 del Servei 
+de Salut la funcionalidad de cifrado ya está cubierta. Si es otra BBDD tendrá que 
+proporcionar una solución el adjudicatario. 
+La solución deberá cumplir con el sistema y las políticas de seguridad del Servei 
+de Salut vigentes durante el contrato. Se establecerá una política de parcheo de 
+los sistemas y servidores de aplicaciones una vez el sistema esté funcionando en 
+producción. El sistema de antivirus es Deep Security de TrendMicro. 
+La solución propuesta debe disponer de los logs de los últimos dos años para su 
+gestión y supervisión. 
+Los sistemas propuestos incorporarán una herramienta de gestión de las 
+auditorías de accesos y control de cambios realizados a través de los aplicativos 
+sobre la información almacenada. Dicha herramienta se integrará con la 
+herramienta de gestión de logs indicada en el apartado de integraciones de 
+seguridad. 
+La auditoría deberá incluir tanto los accesos y cambios realizados a través de la 
+aplicación como aquellos que se realicen directamente sobre la base de datos. 
+Estos últimos en el caso de despliegue de la BD sobre la plataforma Oracle 
+Exadata o SQL Server 2019 del Servei de Salut ya incluyen esta auditoría. En 
+cualquier otra plataforma de BD deberá suministrar una solución el 
+adjudicatario. 
+Los accesos remotos del adjudicatario a la red de comunicaciones del Servei de 
+Salut deberán usar únicamente la infraestructura de acceso remoto del Servei 
+de Salut. 
+El personal del contratista que participe en la ejecución del contrato deberá 
+conocer y aplicar las medidas de seguridad internas del Servei de Salut que 
+afecten en el desarrollo de los trabajos previstos. 
+Dicha normativa se encuentra reflejada actualmente en la Instrucción 04/2022, 
+de 5 de mayo, del director general del Servei de Salut de las Illes Balears, por la 
+que se aprueba el Código de buenas prácticas del Servei de Salut en el uso de 
+los sistemas de información y en el tratamiento de los datos de carácter personal 
+y en el Decreto 2/2018, de 23 de febrero, por el que se aprueba la política de 
+seguridad de la información del Servei de Salut de las Illes Balears. O la que esté 
+en vigor a la entrada del contrato. 
+
+--- página 32 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+32 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+9.1. Integraciones de seguridad 
+La solución propuesta se deberá integrar con el Gestor de Identidades del Servei 
+de Salut (en base al producto Oracle Identity Manager (OIM)) corporativo para 
+la solicitud y asignación de permisos. La autorización de accesos a los sistemas 
+finales se hará en base a grupos de LDAP que se aprovisionarán desde la Gestión 
+de identidades corporativa. El contratista implementará estas integraciones 
+antes del arranque de cada uno de los aplicativos de usuario. Los accesos 
+directos a base de datos también serán gestionados desde la gestión de 
+identidades del Ib-Salut. 
+La solución propuesta se deberá integrar con el Single Sign On (SSO) corporativo 
+mediante el estándar SAML tanto para autenticación como para autorización 
+(basada en grupos de LDAP). El contratista implementará estas integraciones 
+antes del arranque de cada uno de los aplicativos de usuario 
+Todos los servidores que se desplieguen dentro del proyecto deberán estar 
+integrados con la plataforma de credenciales privilegiadas del Servei de Salut 
+basada actualmente en la tecnología Oracle Privileged Account Manager 
+(OPAM). 
+Toda aplicación de usuario incluida en la solución propuesta deberá integrarse 
+con la plataforma de gestión de logs centralizada del Servei de Salut, 
+actualmente en base al producto QRadar (http://www-
+03.ibm.com/software/products/en/qradarsiem) de tal manera que cualquier 
+actividad que se realice en los sistemas se traslade a la citada plataforma. El 
+adjudicatario identificará y documentará los casos de uso a monitorizar e 
+implementará los métodos o accesos a los logs de la solución para el CT para 
+que QRadar opere correctamente. 
+9.2. Entregables de seguridad 
+El contratista entregará los siguientes informes actualizados que serán 
+supervisados por el Servicio de Seguridad de DTIC para determinar la 
+conformidad de estos. 
+• Memoria técnica de los controles de seguridad implementados conforme 
+a los requerimientos del Esquema Nacional de Seguridad atendiendo a 
+los niveles indicados anteriormente. 
+• Documento de arquitectura. 
+
+--- página 33 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+33 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+10. OTROS TEMAS A VALORAR 
+10.1. Gestión integral del servicio 
+Cuando se establezca como criterio de adjudicación en el PCAP, se valorará la 
+capacidad de la solución para ampliar su alcance a la gestión integral de 
+producción, aprovisionamiento, pedidos, existencias y trazabilidad de materias 
+primas. 
+10.2.  Cribado nutricional 
+Se valorará que el programa propuesto pueda ofrecer cribado nutricional y éste 
+pueda incorporarse sin coste al servicio. 
+Se valorará que se utilicen modelos oficiales como: Predictive Value of 
+Nutritional Risk Screening 2002 (NRS-2002), Mini Nutritional Assessment Short 
+Form (MNA) o Malnutrition Universal Screening Tool (MUST) u otro sistema. 
+11. PLAN DE IMPLANTACIÓN Y SEGUIMIENTO 
+Para la ejecución del contrato se establecerán los mecanismos de planificación, 
+coordinación y seguimiento necesarios para conocer el grado de evolución de 
+las tareas, detectar posibles desviaciones y garantizar la correcta implantación y 
+puesta en funcionamiento de la solución. 
+La implantación deberá coordinarse con el calendario de apertura del Hospital 
+Son Dureta, la disponibilidad de la infraestructura tecnológica corporativa, la 
+implantación de los sistemas asistenciales y la puesta en marcha del Servicio de 
+Alimentación a Pacientes. 
+11.1. Fase inicial e implantación 
+Una vez formalizado el contrato, la empresa adjudicataria deberá iniciar los 
+trabajos necesarios para la implantación y puesta en funcionamiento de la 
+solución. 
+La implantación deberá completarse en un plazo máximo de tres meses, 
+contado desde la fecha que se establezca en el contrato, sin perjuicio de su 
+necesaria coordinación con: 
+• La disponibilidad de la infraestructura corporativa. 
+• La definición y validación de los circuitos asistenciales y operativos. 
+
+--- página 34 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+34 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+• La implantación de las integraciones con los sistemas corporativos. 
+• La puesta en marcha de la empresa responsable del Servicio de 
+Alimentación a Pacientes. 
+• El calendario de apertura de las unidades y servicios del Hospital. 
+Dentro del plazo que determine el Hospital tras el inicio del contrato, la empresa 
+adjudicataria deberá presentar un plan de implantación que incluirá, como 
+mínimo: 
+a) La organización del proyecto y la identificación de los responsables e 
+interlocutores. 
+b) El cronograma detallado de las actuaciones. 
+c) Las tareas y responsabilidades correspondientes a la empresa 
+adjudicataria, al Servei de Salut y, cuando proceda, a la empresa 
+responsable del Servicio de Alimentación a Pacientes. 
+d) El análisis y validación de los circuitos funcionales. 
+e) La definición y validación de la arquitectura técnica. 
+f) La instalación, configuración y parametrización de la solución. 
+g) La configuración y carga inicial de catálogos y contenidos. 
+h) El desarrollo, configuración y prueba de las integraciones. 
+i) Las pruebas funcionales, técnicas, de seguridad y de recuperación. 
+j) La formación de los usuarios. 
+k) La puesta en producción. 
+l) El soporte durante el arranque y el período de estabilización. 
+m) Los riesgos, dependencias y medidas previstas para evitar retrasos. 
+La puesta en producción y la aceptación de la implantación requerirán: 
+• La realización satisfactoria de las pruebas acordadas. 
+• La validación de las funcionalidades exigidas. 
+• La correcta integración con los sistemas corporativos. 
+• La resolución de los defectos que impidan procesos esenciales o puedan 
+comprometer la seguridad. 
+
+--- página 35 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+35 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+• La entrega de la documentación prevista. 
+• La formación de los perfiles designados. 
+• La conformidad funcional y técnica del Servei de Salut. 
+La puesta en producción de la solución no determinará por sí sola su aceptación 
+definitiva. Esta se producirá después de comprobar su correcto funcionamiento 
+durante el período de estabilización que se establezca. 
+Los hitos de facturación y pago vinculados a la implantación, así como las 
+consecuencias derivadas del incumplimiento del plazo o de la falta de 
+conformidad de la solución, se establecerán en el PCAP. 
+11.2. Reuniones de control durante la implantación 
+Durante la fase de implantación se celebrarán reuniones de control entre el 
+responsable o jefe de proyecto de la empresa adjudicataria y los responsables 
+funcionales y técnicos designados por el Servei de Salut. 
+Durante esta fase, las reuniones se celebrarán, como mínimo, una vez por 
+semana, salvo que el Hospital establezca otra periodicidad en función de la 
+evolución del proyecto. 
+En las reuniones de control se llevarán a cabo las siguientes tareas: 
+a) Revisar la evolución de las tareas asignadas. 
+b) Establecer la prioridad de las tareas asignadas a la empresa adjudicataria, 
+al Servei de Salut y, cuando proceda, a la empresa responsable del 
+Servicio de Alimentación a Pacientes. 
+c) Aclaración de requerimientos. 
+d) Revisar las incidencias que se encuentren en curso. 
+e) Aclarar y dar soporte a las incidencias que se encuentren en curso. En 
+este punto, se decidirá si la incidencia se encuentra o no correctamente 
+clasificada. 
+f) Revisar y aceptar los documentos de análisis y valoraciones asociadas. 
+11.3.  Reuniones de seguimiento 
+Se realizarán reuniones periódicas de seguimiento que tendrán como objetivo 
+evaluar la evolución del contrato y poner en común todas las posibles 
+
+--- página 36 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+36 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+problemáticas que hayan podido surgir una vez puesta en marcha la solución. 
+Salvo situaciones excepcionales, se mantendrán reuniones semestrales. 
+Por parte del proveedor se requerirá la presentación de la documentación 
+necesaria para llevar a cabo el seguimiento del contrato, que se entregará en el 
+formato que determine el Hospital siguiendo la documentación estándar 
+establecida para el seguimiento de contratos. 
+En las reuniones de seguimiento se llevarán a cabo las siguientes tareas: 
+a) Se evaluará el estado de las tareas y su evolución, y, en caso necesario, se 
+establecerán las medidas correctoras correspondientes. 
+b) Se revisará el grado de resolución de las incidencias detectadas, se 
+expondrán y decidirán las medidas correctoras en caso de que sea 
+necesario. 
+c) Se notificará a los responsables de la arquitectura todo lo que sea 
+relevante para sus competencias y se haya llevado a cabo en desarrollo. 
+d) Se revisarán las planificaciones y se establecerán las correspondientes 
+prioridades. 
+e) Se escalarán todas aquellas problemáticas que no se hayan podido 
+resolver en las reuniones de control. 
+11.4. Gestión y respuesta ante incidencias graves 
+La empresa adjudicataria deberá disponer de capacidad de respuesta inmediata 
+ante incidencias graves que impidan o comprometan el funcionamiento del 
+programa y la prestación del Servicio de Alimentación a Pacientes. 
+La empresa licitadora deberá describir en su oferta el procedimiento de 
+actuación y el plan de contingencia propuesto para los supuestos en los que una 
+incidencia grave impida utilizar el programa o alguna de sus funcionalidades 
+esenciales, contemplando tanto indisponibilidades de varias horas como 
+indisponibilidades iguales o superiores a un día. 
+El plan deberá prever procedimientos alternativos que permitan mantener la 
+prestación del servicio durante la indisponibilidad y recuperar o conciliar 
+posteriormente la información registrada. 
+
+--- página 37 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+37 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+12. FORMACIÓN 
+La adjudicataria impartirá formación suficiente antes de la puesta en marcha, 
+adaptada a las funciones de los distintos perfiles y a los turnos de trabajo.  
+a) Personal de enfermería.  
+b) Dietistas-nutricionistas.  
+c) Personal de la empresa responsable del Servicio de Alimentación a 
+Pacientes.  
+d) Administradores funcionales y técnicos.  
+La formación incluirá manuales y guías rápidas actualizadas. Se impartirán 
+sesiones adicionales cuando se introduzcan cambios relevantes durante la 
+vigencia del contrato.  
+13. MANTENIMIENTO Y SOPORTE 
+El servicio de mantenimiento y soporte tendrá una duración mínima de 
+veinticuatro meses, contados desde el día siguiente a la fecha de aceptación de 
+la implantación y puesta en funcionamiento de la solución por el Servei de Salut. 
+A estos efectos, la aceptación se formalizará una vez superado 
+satisfactoriamente el período de estabilización y verificado el correcto 
+funcionamiento de la solución, sus funcionalidades esenciales y las 
+integraciones implantadas. 
+El período mínimo de mantenimiento y soporte podrá ampliarse, sin coste 
+adicional para la Administración, por el plazo ofertado por la empresa 
+adjudicataria conforme al criterio de adjudicación correspondiente.  
+La empresa adjudicataria deberá disponer de un servicio de soporte que permita 
+comunicar, registrar, consultar y realizar el seguimiento de las incidencias y 
+solicitudes relacionadas con la solución. 
+El servicio de soporte deberá estar disponible las veinticuatro horas del día, 
+todos los días del año, para la comunicación y atención de incidencias críticas 
+que impidan o comprometan la prestación del Servicio de Alimentación a 
+Pacientes.  
+El mantenimiento incluirá: 
+a) La corrección de errores y defectos de funcionamiento. 
+
+--- página 38 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+38 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+b) Las actuaciones preventivas necesarias para evitar incidencias o 
+degradaciones del servicio. 
+c) Las adaptaciones necesarias para mantener la compatibilidad con la 
+infraestructura tecnológica, los navegadores, los dispositivos, los 
+sistemas corporativos y las integraciones implantadas. 
+d) La incorporación de actualizaciones periódicas, incluidas las correcciones, 
+actualizaciones de seguridad, mejoras funcionales y buenas prácticas 
+incorporadas a la evolución general del producto. 
+e) La actualización de los componentes y librerías utilizados por la solución. 
+f) La realización de pruebas antes de implantar actualizaciones que puedan 
+afectar a funcionalidades esenciales o a las integraciones. 
+g) El mantenimiento de la compatibilidad de la solución y de sus 
+integraciones después de cada actualización. 
+h) La comunicación previa al Servei de Salut de las modificaciones previstas 
+y de sus posibles impactos. 
+i) La actualización de los manuales y de la documentación funcional y 
+técnica cuando resulte necesario. 
+Las actualizaciones se realizarán de forma coordinada con el Servei de Salut y 
+procurando evitar interrupciones en la actividad asistencial. Las correcciones y 
+mejoras incorporadas a la evolución general del producto estarán incluidas en 
+el contrato y no supondrán un coste adicional. 
+El servicio de soporte deberá permitir: 
+a) Comunicar y registrar incidencias mediante canales adecuados. 
+b) Identificar cada incidencia y consultar su estado. 
+c) Resolver prioritariamente los errores que puedan afectar a la seguridad 
+del paciente, a la asignación de dietas, a la producción, al emplatado, a la 
+distribución o a las integraciones. 
+d) Mantener informados a los responsables designados por el Servei de 
+Salut sobre las actuaciones realizadas y la previsión de resolución. 
+e) Conservar la trazabilidad de las incidencias y facilitar información 
+periódica sobre los tiempos de atención y resolución. 
+
+--- página 39 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+39 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+La empresa adjudicataria deberá mantener el soporte de las versiones y 
+componentes instalados mientras permanezcan en producción. 
+14. DOCUMENTACIÓN 
+La adjudicataria entregará y mantendrá actualizada, como mínimo, la siguiente 
+documentación:  
+a) Descripción funcional y técnica de la solución implantada.  
+b) Configuración de perfiles, circuitos, catálogos e integraciones.  
+c) Manuales de usuario y administración.  
+d) Plan y resultados de pruebas.  
+e) Procedimientos de soporte, contingencia y recuperación.  
+f) Inventario de licencias y componentes suministrados.  
+15. DEMOSTRACIÓN DE VALIDACIÓN (DEMO) 
+Las empresas licitadoras deberán realizar una demostración práctica de la 
+solución ofertada, que tendrá por objeto comprobar el cumplimiento de los 
+requisitos funcionales y técnicos establecidos en el presente Pliego de 
+Prescripciones Técnicas. 
+La demostración se realizará en el día y hora que determine el Hospital y ante el 
+personal técnico que este designe.  
+La demostración deberá realizarse sobre una versión operativa, disponible y 
+suficientemente representativa de la solución que se implantará en el Hospital 
+Son Dureta. No se podrán acreditar funcionalidades mediante presentaciones, 
+vídeos, maquetas, prototipos no funcionales o compromisos de desarrollo 
+futuro.  
+Se exceptúan aquellas integraciones o adaptaciones específicas cuya 
+implantación dependa de los sistemas corporativos o de la definición definitiva 
+de los circuitos del Hospital Son Dureta. En estos casos, la empresa licitadora 
+deberá explicar el procedimiento propuesto y demostrar la capacidad técnica de 
+la solución para realizar la integración o adaptación correspondiente. 
+Durante la demostración deberán poder comprobarse los requisitos 
+establecidos en el presente Pliego y, al menos, las siguientes operaciones: 
+
+--- página 40 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+40 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+a) Recepción de un paciente ingresado y asignación de su ubicación.  
+b) Asignación y modificación de una dieta.  
+c) Registro de una alergia, intolerancia, preferencia o restricción 
+alimentaria.  
+d) Identificación automática de un plato incompatible.  
+e) Presentación y selección de una alternativa compatible.  
+f) Planificación y modificación de un menú.  
+g) Copia de un menú entre dietas o periodos.  
+h) Gestión de un menú excepcional por falta de existencias.  
+i) Elección de menú para un paciente.  
+j) Gestión de un cambio de dieta o menú fuera del horario ordinario.  
+k) Generación de una etiqueta de bandeja.  
+l) Consulta de la información sobre ingredientes, alérgenos y composición 
+nutricional de un plato.  
+m) Registro y gestión de una solicitud de extras.  
+n) Consulta del histórico de ingestas o productos servidos a un paciente.  
+o) Consulta de la trazabilidad de una modificación.  
+La demostración no será objeto de puntuación y tendrá exclusivamente carácter 
+de comprobación del cumplimiento de la oferta. 
+16. COORDINACIÓN CON LA EMPRESA DE ALIMENTACIÓN 
+La adjudicataria del programa deberá colaborar con la empresa responsable del 
+Servicio de Alimentación a Pacientes durante la implantación y la explotación, 
+bajo la dirección del Servei de Salut.  
+Las discrepancias entre ambas empresas no podrán justificar retrasos o 
+interrupciones. Cualquier modificación que afecte a los circuitos, perfiles, 
+seguridad o configuración deberá ser autorizada por el responsable designado 
+por el Hospital.  
+
+--- página 41 ---
+  
+ 
+C/ de la Reina Esclaramunda, 9 
+07003 Palma  
+Tel. 971 17 56 00 
+ibsalut.es 
+41 
+Exp.: SSCC PAS 0368/26 
+Emisor: DAS 
+CTR6941 
+Documento: PPT 
+ 
+17. PROPIEDAD Y ENTREGA DE LA INFORMACIÓN 
+La información incorporada o generada en la aplicación será propiedad del 
+Servei de Salut. A la finalización del contrato, la adjudicataria deberá facilitar su 
+exportación completa en un formato estructurado y documentado que permita 
+su conservación o migración, sin pérdida de información ni costes no previstos.  
+ 
+Palma, a fecha de la firma electrónica 
+ 
+ 
+ 
+Ana María Rubio Batanás 
+Subdirectora de Enfermería de Procesos Asistenciales y Gestión de Recursos de 
+Atención Intermedia 
+ 
+ 
+ 

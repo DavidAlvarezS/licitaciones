@@ -1,0 +1,651 @@
+
+
+--- página 1 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 1 de 13 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DEL 
+SERVICIO INTEGRAL DE RENOVACIÓN, EVOLUCIÓN, ALOJAMIENTO 
+SEGURO, MANTENIMIENTO Y SOPORTE DE LA PLATAFORMA WEB DE RIVAS-
+VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Contenido 
+1. OBJETO DEL CONTRATO O NECESIDAD A CUBRIR ................................. 2 
+2. NORMATIVA APLICABLE ....................................................................... 2 
+3. ACTIVIDADES Y FUNCIONES DE LA EMPRESA CONTRATISTA ............... 3 
+ Conservación del Historial de Datos, Migración SEO y Continuidad 
+Tecnológica ............................................................................................. 4 
+ Plataforma y Herramienta de Administración de Contenidos (CMS / 
+Back-office) ............................................................................................. 4 
+ Seguridad (Cumplimiento ENS Categoría Media): .............................. 5 
+ Arquitectura Tecnológica y Control de Dependencias ........................ 5 
+ ................................................................................................................ 5 
+ Funcionalidades requeridas mínimas de Comunicación ..................... 6 
+ Otras funcionalidades requeridas ...................................................... 6 
+ Entornos de desarrollo y preproducción ............................................ 7 
+ Mantenimiento .................................................................................. 7 
+ Soporte en materia de desarrollo (“Bolsa de horas”) ........................ 8 
+PROCEDIMIENTO Y CONDICIONES DEL SERVICIO ...................................... 9 
+ Implementación de la actualización e integración de la web ............. 9 
+ Plan de trabajo y validación: ............................................................. 9 
+ Plazo de respuesta en materia de incidencias .................................. 10 
+ Seguimiento del contrato: ................................................................ 10 
+4. PLAZOS Y LUGAR DE ENTREGA Y/O EJECUCIÓN ................................... 10 
+5. MEDIDAS DE SEGURIDAD LABORAL ..................................................... 11 
+6. DERECHOS Y OBLIGACIONES DE LA EMPRESA ADJUDICATARIA .......... 11 
+7. CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS .................................. 12 
+ 
+ 
+ 
+ 
+ 
+
+--- página 2 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 2 de 13 
+1. OBJETO DEL CONTRATO O NECESIDAD A CUBRIR 
+Este pliego tiene por objeto establecer las prescripciones técnicas particulares que 
+regirán la realización de la prestación del servicio integral de renovación, evolución, 
+alojamiento seguro, mantenimiento y soporte de la plataforma web de Rivas-
+Vaciamadrid Empresa Municipal de Servicios, S.A definiendo así sus cualidades. 
+Con la realización del citado objeto contractual, el órgano de contratación pretende 
+cubrir las siguientes necesidades y/o funcionalidades: 
+Servicios de hosting, administración técnica, mantenimiento preventivo, correctivo y 
+evolutivo, así como la renovación visual y técnica de la web actual y la consolidación 
+de aplicaciones auxiliares. 
+La finalidad de este pliego es definir las prestaciones y establecer las condiciones 
+técnicas a las que deben someterse las empresas que concurran al presente 
+expediente. 
+Dado el carácter operativo de Rivamadrid como empresa pública, el objetivo principal 
+es optimizar la gestión técnica, la seguridad y la correcta prestación digital de los 
+servicios gestionados directamente con el ciudadano (como la recogida de poda, 
+enseres y quinto contenedor). Adicionalmente, el servicio debe dotar al departamento 
+de comunicación de una herramienta de gestión de contenidos (CMS) ágil, autónoma 
+y visual. 
+El objeto del contrato no se dividirá en lotes, de acuerdo con lo establecido en el 
+apartado 3 del artículo 99 de la Ley 9/2017, de 8 de noviembre, de Contratos del 
+Sector Público, dado que la ejecución independiente de distintas prestaciones 
+dificultaría su correcta realización desde el punto de vista técnico y exigiría una 
+coordinación entre diferentes contratistas que podría comprometer la integración, 
+seguridad y continuidad en la plataforma, 
+Resulta indispensable que, para garantizar el funcionamiento, la seguridad 
+perimetral, la consolidación del alojamiento y la continuidad del servicio web, sea 
+una sola empresa la que se encargue del desarrollo, alojamiento y mantenimiento. 
+La división en lotes (p.ej. separar hosting de desarrollo) generaría ineficiencias 
+técnicas, aumento de vulnerabilidades y problemas de coordinación 
+ 
+2. NORMATIVA APLICABLE 
+ 
+ Ley 31/1995 de 8 de noviembre de Prevención de Riesgos Laborales. 
+ Real Decreto 171/2004, de 30 de enero, por el que se desarrolla el artículo 24 
+de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, 
+en materia de coordinación de actividades empresariales. 
+ Real Decreto 1215/1997 de 18 de julio por el que se establecen las 
+disposiciones mínimas de seguridad y salud para la utilización por los 
+trabajadores de los equipos de trabajo. 
+ Real Decreto 486/97 de 14 de abril, por el que se establecen las disposiciones 
+mínimas de seguridad y salud en los lugares de trabajo. 
+
+--- página 3 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 3 de 13 
+ Real Decreto 39/97 de 17 de enero, por el que se aprueba el Reglamento de 
+los Servicios de Prevención. 
+ Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema 
+Nacional de Seguridad (ENS). 
+ Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios 
+web y aplicaciones para dispositivos móviles del sector público (Nivel AA de 
+WCAG 2.1 o superior). 
+ Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y 
+garantía de los derechos digitales. 
+ – Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de 
+abril de 2016, General de Protección de Datos (RGPD). 
+ 
+3. ACTIVIDADES Y FUNCIONES DE LA EMPRESA CONTRATISTA 
+ 
+Las funciones que debe asumir la empresa contratista son las siguientes: 
+Abarca el rediseño, desarrollo, implementación, alojamiento y mantenimiento de la 
+plataforma web corporativa y operativa de Rivamadrid (accesible actualmente en 
+https://www.rivamadrid.es/). Los aspectos específicos del alcance son los siguientes: 
+ Renovación Funcional y Visual de la web: Actualización de plantillas, 
+estructura de navegación, arquitectura de la información y experiencia de 
+usuario (UX/UI). 
+ Alojamiento y Seguridad: Provisión de hosting seguro alineado con las 
+exigencias del Esquema Nacional de Seguridad (ENS). 
+ Mantenimiento Integral: Soporte técnico, resolución de incidencias 
+(correctivo) y actualizaciones periódicas (preventivo). 
+ Consolidación de Servicios (Integración): Análisis, rediseño e integración 
+en la plataforma principal de tres aplicaciones actualmente implementadas 
+sobre WordPress (Poda, Quinto Contenedor, Enseres). 
+ Accesibilidad e Inclusión: Garantizar el cumplimiento normativo en materia 
+de accesibilidad digital, protección de datos y seguridad de la información. 
+ Soporte Técnico y Funcional: Gestión integral mediante un sistema 
+trazable de registro y seguimiento de incidencias. 
+ Entregables y Continuidad: Elaboración y entrega de documentación 
+técnica, documentación funcional, impartición de formación básica y 
+actualización del plan de reversibilidad. 
+La oferta que presente la empresa licitadora debe abarcar la totalidad de las 
+actividades y funciones especificadas en este pliego y en el pliego de cláusulas 
+administrativas particulares, constituyendo requisitos técnicos mínimos de obligado 
+cumplimiento de la ejecución del contrato. 
+REQUERIMIENTOS TÉCNICOS GENERALES OBLIGATORIOS DE LA 
+PRESTACIÓN  
+
+--- página 4 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 4 de 13 
+La empresa contratista debe disponer de los suficientes medios técnicos, materiales 
+cualitativos y personales necesarios y adecuados para la correcta ejecución delas 
+tareas objeto de este contrato. 
+La empresa adjudicataria deberá disponer, por todo el tiempo que resulte necesario, 
+de la totalidad del personal (perfiles de desarrollo backend/frontend, sistemas, 
+seguridad ENS, soporte) y medios técnicos que resulten necesarios para cumplir con 
+el objeto del Contrato. 
+En ningún caso se considerará como justificación para el incumplimiento de plazos 
+motivos como falta de personal por bajas médicas o permisos, debiendo la empresa 
+adecuar sus medios en cada momento. 
+La prestación regulada en este pliego debe ajustarse, a los siguientes requisitos 
+técnicos mínimos, sin perjuicio de los parámetros a valorar mediante los criterios de 
+adjudicación establecidos y de los elementos técnicos vinculados con la ejecución de 
+las prestaciones en cuestión: 
+Por su parte, la aplicación debe cumplir con los siguientes requisitos técnicos para 
+asegurar su funcionalidad, accesibilidad y seguridad: 
+ Conservación del Historial de Datos, Migración SEO y Continuidad 
+Tecnológica 
+La prestación tomará como punto de partida la lógica actual (PHP, MySQL). En caso 
+de migrar hacia otros CMS o arquitecturas estándar del mercado, el adjudicatario 
+deberá garantizar la migración íntegra de datos y contenidos. Además, deberá 
+ejecutar un mapa completo de redirecciones 301 para evitar la pérdida del 
+posicionamiento orgánico (SEO). 
+ Plataforma y Herramienta de Administración de Contenidos (CMS / 
+Back-office) 
+El sistema proveerá un panel de administración (Back-office) diseñado para dotar de 
+total autonomía al departamento de comunicación, eliminando la dependencia técnica 
+para la gestión diaria. No requerirá conocimientos de programación (HTML/CSS) y 
+deberá incluir obligatoriamente: 
+ Constructor visual: Interfaz intuitiva basada en módulos o tecnología 
+"drag and drop" (arrastrar y soltar) y editor WYSIWYG avanzado para la 
+creación de páginas y noticias. 
+ Gestor multimedia centralizado: Biblioteca para subir, buscar, 
+etiquetar y organizar imágenes, documentos (PDF) y vídeos, con 
+capacidad de redimensionado u optimización automática de imágenes para 
+web. 
+ Control de publicación: Funcionalidades nativas para guardar 
+borradores, programar publicaciones por fecha y hora, y previsualizar el 
+contenido en distintos dispositivos (escritorio y móvil) antes de su 
+publicación definitiva. 
+
+--- página 5 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 5 de 13 
+ Roles y permisos: Sistema de gestión de usuarios que permita configurar 
+diferentes perfiles (ej. redactor, supervisor, administrador técnico) para 
+proteger las configuraciones críticas del servidor de modificaciones 
+accidentales. 
+ Gestión de SEO básico: Campos accesibles nativamente para que el 
+equipo de comunicación pueda editar meta-títulos, meta-descripciones y 
+textos alternativos (ALT) de las imágenes en cada página. 
+ Historial de versiones: Permitirá consultar las modificaciones realizadas 
+y recuperar versiones anteriores de los contenidos. 
+ - Gestión de navegación: Permitirá crear, modificar y reorganizar 
+menús, submenús y categorías sin conocimientos de programación. 
+ - Registro de actividad: Permitirá identificar las principales actuaciones 
+realizadas por los usuarios, incluyendo modificaciones, publicaciones y 
+eliminaciones de contenidos. 
+ 
+ Seguridad (Cumplimiento ENS Categoría Media): 
+El servicio de hosting e infraestructura estará alineado con el Esquema Nacional de 
+Seguridad en categoría MEDIA, debiendo acreditarse la empresa adjudicataria 
+mediante la correspondiente certificación de conformidad vigente, cuyo alcance 
+comprenda los sistemas y servicios efectivamente utilizados para la ejecución del 
+contrato. Incluirá: 
+ Firewall de Aplicaciones Web (WAF) y medidas anti-DDoS. 
+ Autenticación de doble factor (2FA) para perfiles administradores. 
+ Copias de seguridad diarias (retención mínima de 30 días) y 
+monitorización continua de vulnerabilidades. 
+ Mantenimiento de un inventario actualizado de dependencias (plugins, 
+librerías) y una matriz de responsabilidades de seguridad. 
+ 
+ Arquitectura Tecnológica y Control de Dependencias 
+La plataforma deberá evolucionar hacia una arquitectura modular, escalable y 
+segura, garantizando la independencia tecnológica y el alto rendimiento. Para 
+asegurar la fiabilidad y el cumplimiento del Esquema Nacional de Seguridad (ENS), 
+la solución ofertada deberá cumplir con los siguientes requisitos estructurales: 
+ Desarrollo estructurado: La lógica de negocio, el modelo de datos y la 
+gestión de procesos (como la tramitación de formularios ciudadanos o la 
+consolidación de aplicaciones) deberán basarse en desarrollos propios 
+estructurados y parametrizables, evitando el uso de plataformas que 
+limiten la personalización del código o dificulten su auditoría. 
+ Restricción de dependencias (Plugins): No se admitirán soluciones 
+técnicas cuyo funcionamiento, diseño o módulos principales (ej. seguridad, 
+formularios complejos, integraciones o bases de datos) dependan 
+estructuralmente de la instalación sistemática de complementos, 
+extensiones o plugins de terceros que aumenten el riesgo de 
+
+--- página 6 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 6 de 13 
+vulnerabilidades, dependan de licencias externas para su operatividad 
+básica o dificulten las actualizaciones globales de la plataforma. 
+ Separación de capas: El sistema diferenciará claramente la capa de 
+presentación visual (Frontend) de la lógica de negocio (Backend), 
+permitiendo la futura integración segura con herramientas externas 
+mediante el uso de APIs. 
+ 
+ Funcionalidades requeridas mínimas de Comunicación 
+La renovación visual y funcional de la web deberá respetar estrictamente los 
+requisitos detallados  a continuación:  
+ Coherencia Gráfica e Imagen de Marca: La empresa adjudicataria 
+deberá garantizar que el nuevo portal web refleje fielmente la identidad 
+institucional de Rivamadrid: uso estricto de logos, tipografías, paletas de 
+colores (principales y secundarias) y usos permitidos según el Manual de 
+Identidad Corporativa. 
+o Guía de Estilo Web (UI Kit): El adjudicatario deberá entregar, 
+de forma previa al desarrollo, un sistema de diseño o UI Kit que 
+normalice los componentes web (botones, formularios, estados de 
+error, menús, iconografía y jerarquía tipográfica) para garantizar 
+consistencia en todo el sitio. 
+ Asesoría y Validación de la Arquitectura de Información (Mapa 
+Web): Rivamadrid facilitará una propuesta inicial de mapa web, a 
+optimizar por parte de la empresa adjudicataria.  
+o Auditoría del Mapa Web: Revisión crítica del mapa web aportado, 
+lógica de navegación, profundidad de clics, facilidad y usabilidad y 
+la nomenclatura de las secciones (etiquetado comprensible para la 
+ciudadanía, etc) 
+o Estrategia de Enrutamiento y Redirecciones: Planificación de 
+la migración de URLs (redirecciones 301) para asegurar que el 
+nuevo mapa web no rompa enlaces indexados, protegiendo el 
+posicionamiento SEO actual y evitando errores 404 a los usuarios. 
+o Estrategia Anti-Frustración (Páginas de Error y Buscador): 
+ Optimización del buscador interno con funciones de 
+autocompletado y tolerancia a errores tipográficos. 
+ Diseño de una página de error 404 útil, que no solo 
+comunique el fallo, sino que ofrezca enlaces alternativos 
+directos a los trámites más comunes. 
+o Guía de Estilo para Editores (Gobernanza Web): Entrega de 
+un manual breve para el equipo de comunicación de Rivamadrid. 
+Deberá detallar cómo subir contenidos en el futuro (tamaño y 
+formato de imágenes, estructura de cabeceras H1/H2, etc.) para 
+que la web no pierda su coherencia estética con el paso del tiempo. 
+ 
+ Otras funcionalidades requeridas 
+La aplicación debe cumplir con los siguientes requisitos funcionales: 
+
+--- página 7 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 7 de 13 
+ Consolidación e Integración de Servicios: Integración en la 
+plataforma principal de los portales de Poda 
+(https://poda.rivasciudad.es/), Enseres (https://enseres.rivasciudad.es/) 
+y Quinto Contenedor (https://quintocontenedor.rivasciudad.es/), 
+centralizando la gestión de formularios e incidencias ciudadanas bajo una 
+sola arquitectura para mejorar el rendimiento (Core Web Vitals) y 
+minimizar la exposición a posibles vulnerabilidades de seguridad. 
+ Accesibilidad Universal (Inclusión Cognitiva y Motriz): 
+Cumplimiento estricto del Real Decreto 1112/2018 (Nivel AA de WCAG 2.1 
+o superior). Cumplir sus formularios con ayudas contextuales, sin tiempos 
+de sesión restrictivos, contraste adecuado y operables mediante 
+teclado/lectores de pantalla. Adicionalmente, el adjudicatario dará soporte 
+para la publicación de la Declaración de Accesibilidad y entregará un 
+informe de revisión manual y automático antes de la puesta en producción 
+y con periodicidad anual. 
+ Diseño Responsive: Adaptabilidad total a ordenadores, tablets y 
+smartphones. 
+ API e Interoperabilidad: Diseño, desarrollo, documentación y 
+mantenimiento de una API segura y versionada que permita la 
+interoperabilidad de la plataforma con sistemas externos (actuales o 
+futuros), mediante mecanismos de autenticación, autorización y 
+trazabilidad. 
+ 
+ Entornos de desarrollo y preproducción 
+El adjudicatario deberá proveer y mantener un entorno de preproducción 
+funcionalmente equivalente al entorno de producción, con medidas que garanticen la 
+seguridad y protección de los datos utilizados. Cualquier desarrollo evolutivo, 
+actualización de seguridad, cambio de versión de PHP o modificación visual deberá 
+desplegarse y validarse primero en este entorno aislado. El pase a producción solo 
+se realizará tras la validación funcional por parte del equipo técnico y de comunicación 
+de Rivamadrid, garantizando que el servicio al ciudadano nunca se vea interrumpido 
+por errores de despliegue. 
+ Mantenimiento 
+La plataforma web deberá contar con un plan de mantenimiento integral (preventivo 
+y correctivo) incluido en la cuota fija del servicio, para asegurar su correcto 
+funcionamiento, seguridad y rendimiento a lo largo de todo el contrato. Este plan 
+incluirá: 
+ Mantenimiento Preventivo y Actualizaciones: Se realizarán 
+actualizaciones periódicas del sistema operativo, servidor web, bases de 
+datos, lenguaje de programación (ej. PHP), framework, plugins y 
+componentes de terceros, con el fin de evitar la obsolescencia técnica y 
+prevenir vulnerabilidades. Las actuaciones de mantenimiento preventivo 
+deberán realizarse de forma planificada, procurando minimizar las 
+
+--- página 8 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 8 de 13 
+interrupciones del servicio y comunicando previamente a Rivamadrid 
+aquellas que puedan afectar a la disponibilidad de la plataforma. 
+ Mantenimiento Correctivo y Soporte Técnico: Identificación, 
+diagnóstico y resolución de errores de código, fallos de visualización, 
+problemas de accesibilidad, caídas del servicio o mal funcionamiento de la 
+web y la API. 
+ Monitorización y Rendimiento (Supervisión Continua): Se 
+monitorizará 24/7 la disponibilidad de la web (uptime), el estado de los 
+servidores y el rendimiento general de la página (Core Web Vitals, tiempos 
+de carga), para detectar degradaciones del servicio y actuar de forma 
+proactiva. 
+ Copias de Seguridad y Restauración:  
+ Política de Backups: Se realizarán copias de seguridad completas 
+diarias, cifradas y almacenadas en un entorno seguro separado, 
+garantizando una retención mínima de treinta (30) días. 
+ Plan de Recuperación (Disaster Recovery): Procedimientos 
+documentados y probados para la rápida restauración de la 
+plataforma y sus bases de datos en caso de ataque, fallo crítico o 
+pérdida de información, cumpliendo con los tiempos de resolución 
+exigidos en los Acuerdos de Nivel de Servicio (SLA). 
+ Auditoría y Seguridad (Cumplimiento ENS):  
+o Registro de Actividades (Logs): Se mantendrá un registro 
+seguro y detallado de las acciones realizadas en el panel de 
+administración (CMS). Esto permitirá auditar intentos de acceso 
+fallidos y trazar qué usuario ha creado, modificado o borrado 
+contenidos o configuraciones, registrando siempre la fecha y hora. 
+o Control de Vulnerabilidades: Seguimiento activo de las alertas 
+de ciberseguridad y aplicación inmediata de parches ante 
+vulnerabilidades críticas o altas. Todas las actuaciones de 
+mantenimiento correctivo estarán incluidas en el precio fijo del 
+contrato, sin que puedan imputarse a la bolsa de horas destinada 
+a desarrollos evolutivos. 
+ 
+ Soporte en materia de desarrollo (“Bolsa de horas”) 
+Además del mantenimiento regular, se ofrecerá una bolsa de horas para el servicio 
+de atención a las necesidades específicas de desarrollo de Rivamadrid.   
+Esta bolsa será ejecutada a demanda de Rivamadrid y se destinará exclusivamente 
+a evolutivos funcionales, diseño de nuevas secciones, integraciones futuras y 
+asistencia técnica directa para la carga o maquetación de contenidos complejos por 
+parte del equipo de comunicación. El mantenimiento correctivo NO computará contra 
+esta bolsa. 
+La bolsa podrá destinarse, a título enunciativo, pero no limitativo, a las siguientes 
+actuaciones: 
+
+--- página 9 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 9 de 13 
+ Desarrollo de nuevas funcionalidades, secciones o evolución de aplicativos 
+existentes. 
+ Diseño, desarrollo o ampliación de APIs e integraciones con nuevos sistemas. 
+ Automatización de procesos y adaptaciones derivadas de cambios 
+organizativos. 
+ Servicios de asesoramiento en marketing digital, diseño de campañas, 
+analítica web y apoyo al equipo de comunicación en la creación/maquetación 
+de contenidos complejos. 
+ Mejoras de seguridad, accesibilidad o rendimiento que excedan las 
+obligaciones del mantenimiento regular recurrente. 
+La ejecución de los trabajos requerirá la autorización previa de Rivamadrid, debiendo 
+la empresa adjudicataria justificar las horas efectivamente realizadas mediante un 
+registro detallado de las actuaciones ejecutadas. 
+El volumen de horas disponibles para esta bolsa, así como su precio unitario de 
+licitación, vendrán determinados y cuantificados en el Presupuesto Base de Licitación 
+(PBL) y en el Cuadro de Características Particulares (CCP) del Pliego Administrativo. 
+Además, las horas previstas tendrán carácter estimativo y no supondrán un 
+compromiso de consumo mínimo por parte de Rivamadrid, debiendo justificar las 
+horas efectivamente realizadas mediante un registro detallado. 
+ 
+PROCEDIMIENTO Y CONDICIONES DEL SERVICIO 
+ 
+  Implementación de la actualización e integración de la web 
+La ejecución de los trabajos de desarrollo e integraciones se organizará con plazos 
+diferenciados para garantizar la correcta puesta en marcha del servicio: 
+ Fase 1: Renovación principal de la plataforma web: La empresa 
+adjudicataria deberá completar el rediseño, desarrollo y puesta en 
+producción de la nueva versión de la web principal en un plazo máximo de 
+seis (6) meses a contar desde la formalización o fecha de inicio del 
+contrato. 
+ Fase 2: Integración de aplicaciones auxiliares de la web: La 
+integración de las tres aplicaciones satélite actualmente en WordPress 
+(Poda, Enseres, Quinto Contenedor) dentro de la plataforma principal no 
+se realizará obligatoriamente al inicio del servicio. Esta integración se 
+ejecutará a demanda, en el momento que Rivamadrid determine oportuno 
+para sus intereses operativos. Una vez que Rivamadrid notifique 
+oficialmente la petición, la empresa adjudicataria dispondrá de un plazo 
+máximo de seis (6) meses desde dicha comunicación para completar los 
+trabajos de migración e integración de cada aplicación. Las integraciones 
+previstas forman parte del objeto contractual y deberán estar incluidas en 
+el precio ofertado, sin perjuicio de que Rivamadrid determine el momento 
+de su ejecución 
+ 
+ Plan de trabajo y validación:  
+
+--- página 10 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 10 de 13 
+El adjudicatario, al inicio del contrato, indicará un RESPONSABLE para la gestión 
+de todas las peticiones y comunicaciones producidas durante el desarrollo del 
+contrato, señalando al efecto a una persona de contacto, un correo electrónico y 
+un número de teléfono.  
+La empresa adjudicataria deberá presentar un cronograma y plan de trabajo 
+detallado para la implementación de la actualización e integración de la web. El 
+inicio del cómputo de los plazos de ejecución requerirá siempre ser validado por 
+el responsable del contrato designado por Rivamadrid, quien valorará y aprobará 
+dicho plan sin alterar los plazos máximos de ejecución presentes en este pliego 
+ 
+ Plazo de respuesta en materia de incidencias 
+El adjudicatario garantizará tiempos de respuesta ágiles ante incidencias, 
+especialmente aquellas que afecten a la operatividad de los servicios de recogida 
+o comprometan la seguridad de los datos. 
+Criticidad Respuesta Resolución 
+Crítica (Web caída, brecha ENS, pérdida 
+de datos) 
+1 hora (24x7) 8 horas 
+Alta (Formularios operativos rotos, fallos 
+de API) 
+4 horas 
+(laborables) 
+24 horas 
+Media/Baja (Errores visuales, dudas, 
+ajustes) 
+24-48 horas Según plan 
+ 
+ Seguimiento del contrato: 
+A solicitud del responsable del contrato o por parte del departamento de compras, 
+antes de la finalización del contrato (o de sus prórrogas), la empresa adjudicataria 
+deberá remitir a Rivamadrid un informe resumen donde se estipulen los servicios 
+ejecutados y las incidencias que hayan podido surgir durante la ejecución del 
+contrato, además de las facturas que se hayan emitido al efecto. 
+4. PLAZOS Y LUGAR DE ENTREGA Y/O EJECUCIÓN 
+ Plazo de ejecución TREINTA Y SEIS (36) MESES 
+ Prórrogas, DOS 
+ Duración de la prórroga, si procede: DE HASTA 12 MESES 
+ Lugar de prestación del servicio: Con carácter general, el servicio se 
+desarrollará en las instalaciones del adjudicatario, sin perjuicio de las 
+reuniones presenciales que Rivamadrid pueda convocar. 
+
+--- página 11 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 11 de 13 
+5. MEDIDAS DE SEGURIDAD LABORAL 
+La empresa adjudicataria será responsable de sus actuaciones en materia de 
+seguridad, prevención de riesgos laborales y salud de sus trabajadores, sin perjuicio 
+a las responsabilidades que en su caso pudieran corresponder a Rivamadrid. 
+La organización preventiva de la empresa adjudicataria deberá ajustarse a lo 
+dispuesto en la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales 
+y en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento 
+de los Servicios de Prevención.  
+La empresa adjudicataria viene obligada por su cuenta y riesgo a cumplir cuantas 
+disposiciones legales estén vigentes en materia de Protección, Seguridad e Higiene 
+en el Trabajo y en cuanto a materia Social y Laboral.  
+La empresa adjudicataria debe asegurarse de que su personal tenga la formación e 
+información suficiente acerca de sus propios riesgos laborales, medidas de 
+prevención a efectuar, así como disponer de equipos necesarios de protección 
+individual. También deberá informar a sus trabajadores de los riesgos y medidas de 
+prevención a adoptar en las instalaciones.  
+6. DERECHOS Y OBLIGACIONES DE LA EMPRESA ADJUDICATARIA 
+Además de lo establecido en el presente Pliego y en el CCP, la empresa adjudicataria 
+deberá cumplir con las siguientes obligaciones: 
+ La empresa adjudicataria será la única responsable del correcto cumplimiento 
+del objeto del contrato y cumplirá lo establecido en el presente pliego, 
+aportando para ello los medios materiales y humanos que sean necesarios para 
+asegurar la calidad esperada por Rivamadrid en cuanto a materiales, plazos de 
+entrega de los mismos, etc. 
+ La empresa adjudicataria se obliga a ejecutar las prestaciones objeto del 
+presente contrato. 
+ La empresa adjudicataria aportará un número de teléfono de contacto, así como 
+una dirección de correo electrónico para realizar cualquier consulta o 
+consideración en este contexto por parte de Rivamadrid, indicando el horario 
+de atención. 
+ La empresa adjudicataria tiene la obligación de facilitar en todo momento a las 
+personas designadas por Rivamadrid la información y documentación que estas 
+soliciten para disponer de un pleno conocimiento del servicio. 
+ La empresa adjudicataria deberá indemnizar los daños y perjuicios que se 
+causen a terceros, por sí o por personal o medios dependientes de la propia 
+organización, como consecuencia de las operaciones que requiera la ejecución 
+del contrato. 
+ Deberá disponer de recursos logísticos y humanos para el cumplimiento del 
+plazo. 
+ La empresa adjudicataria deberá cumplir, bajo su exclusiva responsabilidad, las 
+disposiciones vigentes en materia laboral, de seguridad social y de seguridad e 
+
+--- página 12 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 12 de 13 
+higiene en el trabajo, debiendo tener a su cargo el personal necesario para la 
+realización del objeto del contrato, respecto del que ostentará, a todos los 
+efectos, la condición de empresario, dependiendo el personal única y 
+exclusivamente del mismo. 
+ La empresa adjudicataria designará un “representante o coordinador” para las 
+relaciones con Rivamadrid o con el responsable del contrato designado por el 
+mismo, el cual pueda resolver las incidencias que pudieran surgir en  la 
+ejecución del servicio. Para ello, la empresa adjudicataria facilitará su número 
+de contacto el día de la formalización del contrato. 
+ Propiedad intelectual y licencias de recursos: Rivamadrid ostentará la 
+propiedad exclusiva y los derechos de explotación sobre los desarrollos a 
+medida, el código fuente y el diseño de la plataforma. La empresa adjudicataria 
+garantiza que cuenta con las licencias correspondientes de cualquier 
+componente de terceros, plugin, tipografía, recurso gráfico o banco de 
+imágenes utilizado en el proyecto, debiendo ceder o registrar dichas licencias a 
+favor de Rivamadrid para asegurar su uso pacífico tras la finalización del 
+contrato 
+ 
+ A la finalización del contrato, el adjudicatario deberá entregar a Rivamadrid el 
+código fuente actualizado, las credenciales de administración, la documentación 
+técnica necesaria y los demás elementos indispensables para garantizar la 
+continuidad del servicio por Rivamadrid o por un tercero. 
+7. CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS 
+La empresa adjudicataria estará obligada a guardar la máxima confidencialidad con 
+los datos a los que pueda tener acceso, de manera que, tanto durante la vigencia del 
+presente contrato, como a su finalización, deberá actuar con estricto cumplimiento 
+de las previsiones contenidas en la Ley Orgánica 3/2018, de 5 de diciembre, de 
+Protección de Datos Personales y Garantía de los Derechos Digitales, y así como en 
+toda su normativa de desarrollo. 
+Únicamente tratará dichos datos conforme a las instrucciones que reciba de 
+Rivamadrid, debiendo adoptar las medidas de índole técnica y organizativa 
+necesarias que garanticen la seguridad de los referidos datos y que eviten su 
+alteración, pérdida, tratamiento o acceso no autorizado. Una vez cumplida la 
+prestación contractual, los datos de carácter personal que pudieran quedar en poder 
+de la adjudicataria deberán ser destruidos o devueltos a Rivamadrid, al igual que 
+cualquier soporte o documentos en que conste algún dato de carácter personal objeto 
+del tratamiento. 
+Asimismo, queda expresamente prohibida la reproducción, distribución, 
+comunicación, transformación, puesta a disposición o cualquier tipo de manipulación 
+de la información confidencial de Rivamadrid, contenida tanto en soportes 
+magnéticos como en soportes convencionales, a ninguna tercera persona física o 
+jurídica, de forma gratuita u onerosa, ni siquiera para su conservación. 
+La adjudicataria estará obligada a no aplicar o utilizar la información confidencial de 
+Rivamadrid para fines distintos a los especificados en el contrato de referencia, así 
+
+--- página 13 ---
+RIVAS-VACIAMADRID EMPRESA MUNICIPAL DE SERVICIOS, S.A. 
+ 
+Expediente 2026 35 
+Servicio integral de renovación, evolución, alojamiento 
+seguro, mantenimiento y soporte de la plataforma web de 
+Rivas-Vaciamadrid empresa municipal de servicios, S.A 
+ 
+Página 13 de 13 
+como a no utilizar dicha información al servicio de fines o intereses ajenos al presente 
+contrato. 
+La adjudicataria únicamente permitirá el acceso de la información confidencial al 
+personal a su servicio que tenga necesidad de conocerla para el desarrollo de las 
+actividades y servicios contratados, haciéndose responsable del cumplimiento de las 
+obligaciones de confidencialidad por parte de dicho personal. 
+En caso de que la adjudicataria destine los datos a otra finalidad, los comunique o 
+los utilice incumpliendo las estipulaciones del contrato, será de aplicación el régimen 
+sancionador previendo las normativas reflejadas con anterioridad, así como en su 
+normativa de desarrollo. 
+ 
+En Rivas-Vaciamadrid, 03/12/2026 
+ 
+José Sebastián Vázquez Ruiz  
+ 
+ 
+ 
+Técnico ayudante de sistemas  
+ 

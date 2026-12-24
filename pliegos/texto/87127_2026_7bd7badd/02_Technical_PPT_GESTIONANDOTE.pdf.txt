@@ -1,0 +1,1593 @@
+
+
+--- página 1 ---
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN  DE LA CESIÓN 
+DE  USO  DE  UNA HERRAMIENTA  EN  MODALIDAD  “SOFTWARE  AS  A  SERVICE”, 
+INCLUYENDO  SU  IMPLANTACIÓN,  MIGRACIÓN  DE  DATOS,  MANTENIMIENTO  Y 
+SOPORTE PARA  LA  GESTIÓN  INFORMÁTICA  DE  LA  AGENCIA  DE  DESARROLLO 
+LOCAL CASTELLÓ-CREA (ADL) DEL AYUNTAMIENTO DE CASTELLÓ DE LA PLANA
+Contenido
+Sumario
+1. Objeto del contrato.......................................................................................3
+1.1. Antecedentes y necesidad del contrato........................................................................3
+1.2. Objeto...........................................................................................................................3
+2.1. Registro de datos desde el front-office y el back- office................................................5
+2.2. Base de datos de Personas Usuarias...........................................................................7
+2.3. Seguridad.....................................................................................................................8
+2.4. Actuaciones, proyectos, grupos de trabajo, necesidades.............................................9
+2.5. Itinerarios integrados con los usuarios/as.....................................................................9
+2.6. Gestor de tareas.........................................................................................................11
+2.7. Interoperabilidad con el sepe como agencia de colocación........................................12
+2.8. Usuarios/as registrados/as en la plataforma...............................................................12
+2.9. Relación con las empresas.........................................................................................13
+2.10. Gestión de ofertas laborales.....................................................................................14
+2.11. Gestión de cursos y/o acciones formativas...............................................................16
+2.12. Gestión del emprendimiento.....................................................................................17
+2.13. Otras funcionalidades...............................................................................................19
+3. Requisitos técnicos....................................................................................22
+3.1. Alojamiento y dominios...............................................................................................22
+3.2. Navegadores..............................................................................................................22
+3.3. Usabilidad...................................................................................................................23
+3.4. Accesibilidad...............................................................................................................23
+3.5. SEO (optimización para motores de búsqueda).........................................................24
+3.6. Estándares y tecnologías............................................................................................24
+4. Migración de datos y continuidad del servicio................................................................29
+5. Formación de las personas usuarias y acompañamiento inicial....................................31
+6 .Identificación de la información tratada..........................................................................31
+6.1. Tipos de datos sujetos a tratamiento..........................................................................31
+6.2 Origen de los datos......................................................................................................32
+6.3 Ubicación del tratamiento............................................................................................33
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 1 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 36 
+
+--- página 2 ---
+6.4 Análisis del impacto según ENS..................................................................................33
+6.5 Cumplimiento del ENS y medidas de seguridad..........................................................34
+6.7.Cumplimiento de la normativa de protección de datos.................................................35
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 2 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 36 
+
+--- página 3 ---
+1. Objeto del contrato
+1.1. Antecedentes y necesidad del contrato
+La Agencia de Desarrollo Local (ADL) del Ayuntamiento de Castelló de la Plana utiliza desde el 
+año 2017 una plataforma informática especializada en el ámbito del empleo, la formación y el 
+emprendimiento, que constituye la principal herramienta de trabajo diario del personal técnico en 
+la atención a la ciudadanía.
+Esta herramienta permite gestionar de forma integral los datos de las personas usuarias, las 
+atenciones realizadas, las intervenciones, las ofertas de empleo, las acciones formativas y los 
+proyectos  desarrollados,  garantizando  el  almacenamiento  seguro  de  la  información  y  el 
+adecuado seguimiento de los itinerarios individualizados en materia de empleo,  formación y 
+emprendimiento.  Hasta  la  fecha,  la  plataforma  cuenta  con  un  registro  histórico  de  5.442 
+personas.
+La aplicación se encuentra adaptada a las necesidades específicas del servicio municipal y, 
+debido  al volumen  de información  acumulada  durante  estos  años,  constituye un  repositorio 
+esencial para garantizar la trazabilidad de las actuaciones, el seguimiento de los expedientes y la 
+evaluación de los resultados obtenidos. Asimismo, durante todo este periodo ha demostrado un 
+funcionamiento estable y un soporte técnico adecuado, permitiendo mantener la continuidad del 
+servicio sin incidencias significativas.
+El  personal  técnico  está  plenamente  formado  y  familiarizado  con  el  funcionamiento  de  la 
+plataforma actual, garantizando un equilibrio adecuado entre la eficiencia en el desarrollo del 
+trabajo diario, la correcta organización interna y el mantenimiento de la calidad en la atención y 
+los servicios prestados a la ciudadanía.
+Actualmente la plataforma almacena un volumen elevado de información histórica y operativa 
+acumulada durante varios años garantizando la integridad y conservación de los datos.
+La herramienta que se contrate deberá permitir el desarrollo de los procedimientos de trabajo del 
+servicio y ofrecer prestaciones que mejoren la atención a la ciudadanía y la eficiencia de los 
+servicios. Entre estas prestaciones se contemplará el acceso de las personas usuarias a través 
+de un entorno web.
+La base de datos y los procedimientos de trabajo asociados a la plataforma se encuentran 
+integrados en el Sistema de Gestión de Calidad del Servicio de Orientación Laboral y Proyectos 
+de Empleo, conforme a los requisitos de la norma UNE-EN-ISO 9001:2015. La utilización de esta 
+herramienta  permite  garantizar  la  trazabilidad  de  las  actuaciones,  la  homogeneidad  en  la 
+prestación de los servicios, el seguimiento de indicadores y la disponibilidad de información 
+fiable para la evaluación de resultados y la mejora continua.
+La  documentación  y  la  información  vinculadas  al  cumplimiento  del  Reglamento  General  de 
+Protección  de  Datos  (RGPD)  se  encuentran  organizadas  y  almacenadas  mediante  los 
+procedimientos y sistemas de seguridad establecidos, incluyendo mecanismos de respaldo y 
+copias de seguridad que contribuyen a garantizar su integridad, disponibilidad y conservación.
+1.2. Objeto
+El presente pliego tiene por objeto establecer  las condiciones técnicas que han de regir el 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 3 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 36 
+
+--- página 4 ---
+suministro de una herramienta, en modalidad “Software as a Service”, su implantación, migración 
+de datos, mantenimiento y soporte para la gestión informática de la Agencia de Desarrollo Local 
+Castelló-CREA (ADL) del Ayuntamiento de Castelló de la Plana.
+La  finalidad  de  esta  contratación  es  disponer  de  una  nueva  herramienta  informática 
+especializada en los ámbitos del empleo, la formación y el emprendimiento, que facilite el trabajo 
+diario del personal técnico municipal en la atención a la ciudadanía y permita gestionar de forma 
+integral las personas usuarias, las atenciones, las intervenciones, las ofertas de empleo, las 
+acciones formativas y los proyectos desarrollados.
+La solución tecnológica deberá garantizar el alojamiento, tratamiento y conservación seguros de 
+los datos, así como permitir el seguimiento adecuado de los itinerarios individualizados de las 
+personas  usuarias  en  materia  de  empleo,  formación  y  emprendimiento,  asegurando  la 
+trazabilidad de las actuaciones y la disponibilidad de la información necesaria para la gestión, 
+evaluación y mejora de los servicios prestados.
+La plataforma deberá contar, como mínimo, con dos entornos diferenciados, interconectados 
+entre sí y con funcionalidades específicas según el perfil de las personas usuarias:
+ Entorno  público  o  front-office:  destinado  a  la  interacción  con  la  ciudadanía,  las 
+personas  participantes  en  acciones  formativas,  el  personal  docente,  las  personas 
+emprendedoras y las empresas, permitiendo el acceso a los servicios, la consulta de 
+información y la introducción y actualización de datos.
+ Entorno privado  o back-office:  destinado al personal autorizado  del Ayuntamiento, 
+desde el que se llevará a cabo la gestión interna de personas usuarias, expedientes, 
+atenciones, intervenciones, ofertas de empleo, acciones formativas, proyectos y demás 
+actuaciones propias del servicio.
+Ambos entornos deberán estar integrados y permitir el intercambio de información de forma 
+segura y controlada. Asimismo, la plataforma deberá disponer de mecanismos de validación y 
+supervisión interna que permitan verificar la información introducida desde el entorno público 
+antes de su incorporación definitiva al entorno privado, así como de sistemas automáticos de 
+detección y prevención de duplicidades en los registros, garantizando la coherencia, fiabilidad e 
+integridad de la información almacenada.
+2. Requisitos funcionales
+La  solución  informática  objeto  del  contrato  deberá  incorporar,  como  mínimo,  las  siguientes 
+funcionalidades y módulos, que deberán encontrarse plenamente operativos y disponibles para 
+su utilización:  gestor de personas usuarias; gestor de entidades; gestor de ofertas de empleo; 
+gestor de cursos; gestor de proyectos y actuaciones; gestor documental; editor de formularios; 
+plantillas documentales; gestor de citas; emailings masivos; envío de sms; gestor de tareas; 
+módulo docentes de formación; foto; módulo informe individual de usuario/a y módulo informes 
+personalizados. 
+Asimismo la solución deberá disponer de los siguientes portales web: portal web de ofertas de 
+empleo y portal web para cursos de formación. 
+Además, el portal web deberá incluir también el servicio de Emprendimiento con la finalidad de 
+que tanto las personas emprendedoras como las empresas puedan darse de alta directamente 
+en el servicio a través del portal.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 4 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 36 
+
+--- página 5 ---
+Adicionalmente  a  las  funcionalidades  y  módulos  anteriormente  relacionados,  la  solución 
+informática deberá incorporar las siguientes funcionalidades específicas, que tendrán igualmente 
+carácter  obligatorio  y  deberán  encontrarse  plenamente  operativas  durante  la  ejecución  del 
+contrato:
+ MÓDULO FIRMA  TABLETA:  Permitirá  a los  usuarios/as  firmar  la RGPD desde  una 
+tableta, evitando tener que imprimir la RGPD, firmar manualmente por el/a usuario/a, 
+escanear el documento y subirlo a la plataforma.
+ LISTAS  DE  DIFUSIÓN:  Se  deberá  permitir  enviar  un  mismo  mensaje  a  múltiples 
+destinatarios/as a través de listados de contactos previamente creados. En este caso se 
+incluirá un formulario de inscripción en el portal web, donde las personas usuarias se 
+inscribirán en la lista de difusión. Además, se deberá poder incluir contactos en las listas 
+creadas, modificarlos o eliminarlos.
+ MÓDULO  EMPRENDIMIENTO:  Permitirá  optimizar  la  gestión  integral  del 
+Emprendimiento.  Permitirá  tener  un  alta  diferenciada  e  independiente  del  resto  de 
+personas  usuarias.  Las  personas  emprendedoras  cumplimentarán  un  formulario 
+personalizado de Emprendimiento.
+ SEGURIDAD PLUS: Deberá ofrecer un histórico de conexiones y estadística de logs de 
+operadores/as  (fecha  de  conexión,  IP,  área,  función,  acción  realizada…).  Incluirá  el 
+Múltiple Factor de Autentificación (MFA) para verificar la identidad de acceso mediante 
+teléfono móvil o tablet.
+ GENERAR CV: La aplicación deberá generar un CV a partir de los datos introducidos, 
+tanto en formato “Pdf” como en formato “Word”. Además, la herramienta deberá permitir 
+seleccionar los datos del CV que el ayuntamiento decida ocultar a la hora de generar el 
+CV, permitiendo incluso crear CV ciegos.
+ IMPORTAR PDF A CV . Permitirá subir un CV en PDF a la ficha de la persona usuaria, y 
+la herramienta, a través de la Inteligencia Artificial Generativa, se encargará de analizar, 
+interpretar  y  extraer  los  datos  del  documento,  de  manera  que  se  replicarán 
+automáticamente en la ficha de la persona, evitando así que la información tenga que ser 
+registrada por el personal operador.
+ CLASIFICACIÓN DE LOS/AS USUARIOS/AS Y EMPRESAS POR SEDE ASOCIADA: La 
+plataforma deberá permitir asociar a cada usuario/a y cada empresa con una o varias 
+sede  de  la  entidad  .  El  conjunto  de  Sedes,  deberán  poderse  especificar  por  el 
+administrador desde la sección de configuración del back-office.
+ USUARIOS/AS:  Las  personas  usuarias  registradas  con  acceso  al  sistema,  deberán 
+poder  en todo momento actualizar  sus datos  personales,  formativos,  profesionales  y 
+empresariales,  cumplimentar  los  formularios  que  requiera  la  entidad,  y  subir 
+documentación.
+2.1. Registro de datos desde el front-office y el back- office
+La aplicación trabajará en un entorno web con dos secciones diferenciadas e Integradas: Web 
+pública (front-office), y Web privada (back-office).
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 5 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 36 
+
+--- página 6 ---
+La parte Pública o front-office, contará con:
+ Un acceso diferenciado para: Empresas, Ofertas de empleo, Registro de las personas 
+demandantes de empleo, Registro de personas emprendedoras,  Inscripción y gestión a 
+cursos.
+ Información accesible al público general con la posibilidad de adaptar al estilo visual 
+corporativo de la entidad.
+ Convocatorias y acciones formativas.
+ El Portal permitirá la visualización en diferentes idiomas, al menos español, valenciano, 
+alemán e inglés.
+ La plataforma permitirá a las personas usuarias y a empresas, seleccionar el idioma en el 
+que quieren que esté su cuenta web privada, contando, al menos, con las siguientes 
+opciones a elegir: español, valenciano, alemán e inglés.
+ Cada usuario/a registrado/a con acceso al sistema tendrá la posibilidad de realizar un 
+test de competencias desde su cuenta privada.
+ Las personas usuarias externas podrán subir en formato PDF su CV en la Web.
+ El Portal incluirá, en todas sus páginas, un panel de accesibilidad que permitirá realizar 
+ajustes  tales  como  el  tamaño  de  la  fuente  y  opciones  para  trabajar  con  un  mayor 
+contraste cromático.
+ La herramienta incluirá un canal de alertas de ofertas potencialmente inapropiadas, que 
+pudieran no cumplir con la normativa vigente de equidad y no discriminación. Las ofertas 
+publicadas en el Portal por parte de la entidad permitirá una opción para que la persona 
+visitante pueda enviar el aviso. El personal de la empresa adjudicataria será encargado 
+de la revisión de la oferta denunciada (en ningún caso por IA, bot, o automatismo de 
+cualquier tipo), y deberá contar con formación específica en materia de igualdad, no 
+discriminación y derechos fundamentales, debiendo acreditarse dicha formación si así lo 
+requiere la entidad.
+ El canal incluirá un sistema avisos visibles en la herramienta cuando una oferta sea 
+denunciada, previa validación por el personal de la empresa adjudicataria.
+ La persona usuaria registrada con acceso al sistema podrá en todo momento actualizar 
+datos personales, formativos, profesionales y empresariales, subir documentos, CV en 
+PDF, cumplimentar los formularios que solicite la entidad, y realizar gestiones en materia 
+de  orientación,  inserción,  formación,  emprendimiento  y  agencia  de  colocación,  tales 
+como la preinscripción en ofertas de empleo o en acciones formativas. Además, podrá 
+consultar el estado de estas preinscripciones. La plataforma deberá incluir un sistema de 
+validación  de  la  información  que  procede  de  la  información  introducida  por  los/as 
+usuarios/as, así como incluir un sistema automático que evite duplicidades, mostrando un 
+aviso de las mismas, para facilitar su comprobación y corrección.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 6 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 36 
+
+--- página 7 ---
+La parte Privada o back-office: 
+ Será de gestión interna. 
+ Deberá disponer de 30 licencias de uso activas de manera simultánea, permitiendo un 
+número ilimitado de licencias desactivadas.  Así, se permitirá utilizar  el sistema a 30 
+personas como operadores y de forma simultánea. 
+ Las  licencias  de  los  operadores  serán  asignadas  a  trabajadores  de  la  Agencia  de 
+Desarrollo  Local  Castelló-Crea  (ADL)  del  Ayuntamiento  de  Castelló  de  la  Plana o 
+cualquier otra persona que se determine en función de las necesidades y evolución de 
+los programas en cada momento.  Se podrán tener  un número ilimitado de licencias 
+creadas. Además, las licencias no serán nominales, pudiendo el ayuntamiento cambiar 
+su asignación a una u otra persona en función de las necesidades de cada momento. 
+ El sistema soportará el acceso, conexión y funcionamiento simultáneo de la totalidad de 
+los operadores correspondientes a las licencias activas contratadas.
+2.2. Base de datos de Personas Usuarias
+La  aplicación  permitirá,  al  menos,  la  introducción  de  datos  de  la  persona  beneficiaria  o 
+participante en los proyectos, que se indican a continuación:
+ Los datos personales (nombre, apellidos, DNI, teléfono fijo y/o móvil, dirección, email).
+ Experiencia laboral CNO (Codificación de la experiencia laboral mediante Clasificación 
+Nacional de Ocupación).
+ Situación laboral.
+ Situación, fecha y oficina de la demanda laboral de la persona usuaria. 
+ Discapacidad según lo indicado en el apartado funcionalidades para la realización de 
+itinerarios integrados con las personas usuarias. 
+ Ocupaciones y formación demandadas.
+ Percepción de algún tipo de prestación o subsidio.
+ Generar un CV a partir de los datos Introducidos, en diferentes formatos y diseños.
+ Derivación desde una entidad (importación) y derivación hacia una entidad (exportación).
+ Situación familiar.
+ País de origen y nacionalidad.
+ Población de residencia.
+ Carnés profesionales.
+ Carné de conducir.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 7 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 36 
+
+--- página 8 ---
+ Nivel de estudios de acuerdo con el Sistema Educativo Nacional. 
+ Nivel de cualificación conforme al catálogo de Certificados de Profesionalidad.
+ Nivel de idiomas.
+ Nivel de conocimiento de aplicaciones informáticas.
+ Campo de información adicional, como por ejemplo habilidades y destrezas.
+ Cualquier otro campo creado a través de Formularios o fichas complementarias que se 
+adapten a las especificidades de los diferentes proyectos.
+ En el caso de ser usuarios/as ocupados/as, se podrán introducir los siguientes datos:
+ N.º SS trabajador.
+ Área funcional y categoría del trabajador en la empresa.
+ Nombre de la empresa.
+ CIF de la empresa.
+ N.º SS de la empresa.
+ Diferenciar si es PYME y el n.º de trabajadores. 
+ Dirección de la empresa.
+ Convenio / sector.
+Estos datos podrán ser tratados como campos dinámicos de cara a la elaboración de informes y 
+filtros de búsqueda.
+2.3. Seguridad
+La herramienta deberá garantizar y optimizar la seguridad de la organización en la Plataforma. 
+Para ello, dispondrá de las siguientes funcionalidades de seguridad avanzada:
+ Consulta e histórico de conexiones de operadores.
+ Visualización de las conexiones de las personas operadoras. Cada persona operadora 
+tendrá acceso al listado de sus conexiones a la herramienta. Las personas operadoras 
+con el rol de administrador,  podrán visualizar  las conexiones de todas las personas 
+operadoras del Ayuntamiento.
+ Registro y explotación estadística de logs del personal operador (fecha de conexión, IP, 
+área, función, descripción de acción realizada, etc.…). Permitirá su descarga en CSV.
+ Múltiple factor de autenticación (MFA) para el personal operador, que añada una capa de 
+protección al inicio de sesión, por lo que se deba pasar por una verificación de identidad 
+adicional.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 8 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 36 
+
+--- página 9 ---
+ Login JWT con Sistema de Seguridad Avanzada en la autentificación de las personas 
+usuarias y operadoras mediante tokens cifrados. 
+ Servidor que dispondrá de un sistema de seguridad especial DRP que garantice ante una 
+situación crítica, de crisis extrema que afecte a la herramienta, que pueda recuperar la 
+normalidad en un plazo de 4 horas en el funcionamiento de la herramienta y sus datos 
+recogidos. 
+ La  plataforma  permitirá  la  activación  de  mecanismos  de  autenticación  reforzada, 
+incluyendo autenticación multifactor, para los accesos del personal técnico.
+2.4. Actuaciones, proyectos, grupos de trabajo, necesidades
+La  plataforma  permitirá  registrar  actuaciones,  acciones  y  gestiones  que  cada  operador/a 
+interno/a realice con las personas usuarias del servicio, empleados/as de una entidad, o de cada 
+entidad y empresa, diferenciando por proyectos, áreas o secciones y grupo de trabajo. También 
+incluirá un espacio que registrará las necesidades de dichas personas.
+El registro de actuaciones incluirá, como mínimo, los siguientes datos: fecha de la actuación, 
+tiempo empleado en realizarla, modalidad de la atención (presencial, telefónica, online, …). La 
+herramienta  permitirá  configurar  qué  proyectos  serán  gestionados  por  cada  operador/a,  y 
+también crear campos propios del proyecto de forma ilimitada, los que el Ayuntamiento considere 
+necesarios para la correcta gestión del proyecto o programa.
+Cada proyecto se podrá configurar independientemente, definiendo las actuaciones concretas 
+que se vayan a realizar por parte de los/as operadores/as. Igualmente, cada proyecto podrá 
+configurarse con las necesidades de las personas participantes a satisfacer mediante su gestión. 
+Además,  se  podrán  añadir  un  mínimo  de  dos  formularios  con  campos  a  cumplimentar 
+relacionados con cada persona usuaria participante.
+La  herramienta  deberá  permitir  registrar  la  finalización  de  la  participación  de  las  personas 
+usuarias  en  cada  proyecto  mediante  un  campo  desplegable  con  opciones  previamente 
+configuradas, que permita seleccionar el motivo o circunstancia correspondiente. Cada proyecto 
+podrá  disponer  de  sus  propias  opciones  de  finalización,  cuya  configuración  y  modificación 
+estarán reservadas exclusivamente a las personas operadoras con rol de administración.
+Cada proyecto creado generará en la herramienta un informe predefinido, para su explotación 
+estadística.
+Se deberá poder sacar un informe de actuaciones desde la ficha de cada persona usuaria.
+2.5. Itinerarios integrados con los usuarios/as
+Las funcionalidades para la realización de itinerarios integrados con los usuarios/as serán las 
+siguientes:
+• COMUNICACIONES: El sistema permitirá el envío de comunicaciones a personas usuarias 
+externas, empresas y sus empleados, tanto por vía email como por SMS. En el caso de los SMS, 
+la herramienta incluirá el envío de 1.000 SMS para todo el periodo de contrato, permitiendo la 
+posibilidad de contratar paquetes adicionales de SMS previo acuerdo por ambas partes. Estas 
+comunicaciones deberán quedar automáticamente registradas en el expediente de la persona 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 9 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 36 
+
+--- página 10 ---
+usuaria, entidad o empleado correspondiente. 
+Tanto los mensajes SMS como los emails, podrán ser enviados de manera individual o masiva.
+Además, respecto al envío de emails, la herramienta permitirá:
+◦ Consultar el histórico de los emails enviados. Los/as operadores/as podrán consultar el listado 
+de emails enviados desde su cuenta de operador/a de la herramienta. 
+◦  Emailings  masivos:  se  deberá  permitir  el  envío  de  emails  a  un  número  ilimitado  de 
+destinatarios/as, tanto a usuarios/as como a entidades y empleados/as de éstas.
+◦ Adjuntar archivos a los emails. La herramienta permitirá adjuntar archivos a los emails que se 
+envíen dentro de la plataforma.
+◦ Envío de emails a través de la configuración del SMTP: la herramienta permitirá que cada 
+persona operadora tenga un email configurado con SMTP, para que los envíos se realicen a 
+través  de  esa  dirección  de  email.  Este  email  podrá  ser  diferente  al  que  tenga  la  persona 
+operadora  vinculado  a su cuenta  en  la herramienta.  Incluso,  permitirá  que varias  personas 
+operadoras configuren el mismo email con SMTP, con lo que sus envíos se realizarán desde la 
+misma cuenta de email. Además, la herramienta permitirá que las personas operadoras con 
+cuenta SMTP configurada, puedan elegir una dirección alternativa para recibir la respuesta a los 
+emails que envíen desde la dirección de email común. 
+• LISTADOS DE DIFUSIÓN: Se podrá enviar un mismo mensaje a múltiples destinatarios/as a 
+través de listados de contactos previamente creados. Incluir contactos en listas creadas o crear 
+acceso directo desde el portal web para que las personas interesadas puedan inscribirse en las 
+listas de difusión. A estas listas de difusión se les podrá enviar comunicaciones masivas a todos 
+los que las integran, a través de Emailings masivos.
+Para crear y editar las campañas de correos electrónicos (emailings), se usará un editor de 
+contenido HTML “drag & drop” con la posibilidad de añadir imágenes, texto, tablas, botones, 
+separadores, contendores, últimas ofertas, últimos cursos, etc.
+• GESTOR DE DOCUMENTOS: La plataforma permitirá la indexación de archivos mediante url o 
+dirección local, y también directamente a través de la carga local de archivos tipo pdf, doc, xls o 
+similares  con una  capacidad  disponible  de hasta  20GB.  Los  archivos  subidos  directamente 
+tendrán un desplegable vinculado personalizado para facilitar su clasificación (por temática, tipo 
+de documento, y cualquier otra clasificación que determine el ayuntamiento). También deberá 
+permitir la inclusión de fotografía para la ficha de cada usuario externo
+• CAMPOS PERSONALIZABLES: Se podrán crear nuevos campos personalizados y vincularlos 
+con  personas  usuarias,  entidades,  empresas,  acciones  formativas,  ofertas  de  empleo, 
+candidaturas de ofertas,  candidaturas de acciones formativas, gestión del emprendimiento y 
+proyectos,  de  manera  que  se  pueda  recoger  información  sobre  los  mismos  de  forma 
+personalizada para el ayuntamiento. La creación de estos campos se podrá realizar desde el 
+Back- Office por  parte de los/as  operadores/as  autorizados/as  por  el administrador/a.  Estas 
+personas  operadoras  con rol  administrador/a  podrán  configurar  cada  formulario  de  campos 
+creado, y vincularlo a uno o varios grupos de trabajo, de tal manera que podrán elegir qué 
+personas operadoras tendrán disponible cada formulario para cumplimentarlo y visualizarlo.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 10 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 10 de 36 
+
+--- página 11 ---
+Se podrán incluir campos, al menos de los siguientes tipos: Fecha, Numérico, Escritura Libre, 
+Desplegable de única selección (sólo se podrá seleccionar una de las opciones), y Desplegable 
+de múltiple selección (se podrá seleccionar una, varias, o todas las opciones).
+Cada formulario creado con campos personalizados generará un informe automático configurado 
+en  la  herramienta.  Además,  desde  la  herramienta  se permitirá  la  exportación  de  los  datos 
+registrados en los formularios a pdf, desde la ficha del objeto al que se vincule dicho formulario: 
+ficha de usuario, entidad, oferta de empleo, curso, convocatoria formativa, candidatura en oferta, 
+candidatura en oferta formativa, área de emprendimiento.
+• GESTOR DE CITAS: Incluirá un servicio de agenda o calendario de citas para la gestión de 
+citas con los/as usuarios/as. Contará con la posibilidad de citas online (para que las personas 
+usuarias puedan solicitar la cita directamente desde su cuenta en la plataforma). Configuración 
+de agenda con las citas para cada profesional (operador/a) de los equipos técnicos que manejen 
+citas. Registro de la cita, inicio, fin, operador que la realizará, tipo de cita, estado de la cita, 
+asunto y observaciones.
+La herramienta incluirá, además, un sistema de envío de alertas automático para que los/as 
+usuarios/as citados/as reciban un correo electrónico automático con un recordatorio de la cita 2-3 
+días antes de la misma. Este correo electrónico automático se deberá guardar en el histórico de 
+correos  electrónicos  (emails)  enviados  a  cada  usuario/a.  Las  personas  operadoras  con  rol 
+administrador/a podrán editar la plantilla del correo a enviar a cada persona usuaria citada.
+• GESTOR DE PLANTILLAS DOCUMENTALES: la herramienta incluirá un gestor de plantillas 
+documentales. Estas plantillas y documentos serán personalizados por el ayuntamiento, y se 
+permitirá  su  vinculación  tanto  a  usuarios/as  como  a  entidades  o  empresas.  Además,  la 
+herramienta permitirá la creación de plantillas de correo electrónico. Cada vez que se envíe un 
+correo electrónico individual o masivo, la persona operadora podrá seleccionar una plantilla, de 
+entre  las  plantillas  de  correo  electrónico  que  tenga  configuradas  la  entidad.  Las  personas 
+operadoras con rol administrador/a serán las únicas quienes podrán configurar estas plantillas.
+Se podrán incluir en las plantillas un mínimo de 20 campos no fijos, de manera que, al abrir el 
+documento de la plantilla desde un usuario/a, entidad o curso, el campo no fijo saldrá ya con los 
+datos  de  la  persona  usuaria,  entidad  o  curso  desde  el  que  se  abra  la  visualización  del 
+documento.
+• EDITOR DE  CONTENIDO  HTML DRAG &  DROP  PARA LA  CREACIÓN Y  EDICIÓN DE 
+PLANTILLAS: Uso de editor Wysiwg y editor HTML drag & drop para añadir: imágenes, texto, 
+botones, tablas, contenedores, separadores, últimas ofertas, últimos cursos.
+2.6. Gestor de tareas
+La herramienta incluirá un gestor de tareas disponible para las personas operadoras que decida 
+el  ayuntamiento.  Las  personas  con  rol  administrador  podrán  determinar  qué  personas 
+operadoras tendrán acceso al gestor de tareas, que deberá tener como mínimo, las siguientes 
+funcionalidades:
+Cada operador/a con licencia para el gestor de tareas podrá:
+•  Crear  tareas  y  vincularlas  a  usuarios/as,  entidades,  ofertas,  convocatorias  formativas, 
+quedando registradas y mostrándose en las respectivas fichas de los objetos anteriores. 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 11 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 11 de 36 
+
+--- página 12 ---
+• Asignarlas a sí mismos como encargados/as de la tarea.
+• Asignar a otros operadores/as. 
+• Proponer fecha de entrega.
+• Vincular la tarea a una actuación de la organización para que cuando se marque una tarea 
+como realizada, conste la actuación vinculada como realizada también, sin necesidad de mayor 
+acción por parte del personal operador.
+• Crear subtareas dentro de una tarea (madre).
+• Añadir como seguidor de la tarea a otros operadores/as. 
+• Añadir comentarios en la tarea.
+• Nombrar a otros/as operadores/as para que les salga el aviso en su correspondiente bandeja 
+de entrada de tareas y pueda leer el comentario donde ha sido nombrado.
+• Consultar las tareas que tenga pendientes de realizar.
+• Visualizar en el calendario las tareas por días, semanas y/o meses.
+• Marcar prioridad de tareas: Alta y media.
+• Consultar tareas que:
+◦ Haya realizado.
+◦ Haya creado.
+◦ Haya asignado.
+◦ Me hayan gustado.
+◦ Me han asignado, etc.
+2.7. Interoperabilidad con el sepe como agencia de colocación
+La  aplicación  permitirá  la  conectividad  con  el  SEPE.  Deberá  dar  cumplimiento  a todos  los 
+requerimientos de LABORA (Servicio Valenciano de Empleo y Formación), en esta materia y 
+especialmente en la generación de fichero XML, y memorias para su envío al citado organismo. 
+Se incluirá una opción para identificar errores en los datos incluidos en el fichero XML previo a 
+su envío, que el SEPE especifica de obligado envío para las agencias de colocación.
+2.8. Usuarios/as registrados/as en la plataforma
+Las personas usuarias con acceso al sistema podrán realizar las siguientes actuaciones:
+• Darse de alta y acceder a la plataforma mediante usuario y contraseña.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 12 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 12 de 36 
+
+--- página 13 ---
+• Rellenar la ficha con los datos personales, académicos y laborales que se solicitan para poder 
+darse de alta como Usuario.
+• Inscribir, consultar, modificar sus datos en cualquier momento y obtener su CV, permitiendo su 
+exportación e Impresión. Podrán adjuntar-subir documentos.
+• Inscribirse y consultar el estado de su candidatura en las ofertas de trabajo y en las actividades 
+formativas.
+La plataforma deberá disponer de un sistema de búsqueda activa de empleo que permita a las 
+personas usuarias registradas consultar y localizar ofertas de trabajo publicadas por la Agencia 
+de Desarrollo Local y, cuando exista la correspondiente integración o intercambio autorizado de 
+información,  ofertas  procedentes  de  otras  agencias  de  colocación,  así  como  presentar  su 
+candidatura a dichas ofertas utilizando los datos personales, formativos y profesionales y el 
+currículum previamente registrados en la plataforma, sin necesidad de volver a cumplimentarlos. 
+El sistema permitirá revisar y actualizar dichos datos antes de formalizar cada inscripción y 
+garantizará la trazabilidad de las candidaturas y el cumplimiento de la normativa de protección 
+de datos. 
+• Importar el CV que tengan registrado/a la entidad en su back-office.
+• Solicitar citas desde su cuenta, accediendo a la disponibilidad de las personas operadoras.
+•  Deberá  existir  la  posibilidad  en  referencia  a  cursos  y  actividades  puntuales,  de  que  las 
+personas  solicitantes  se  inscriban  a  las  mismas  sin  que  tengan  que  darse  de  alta  en  la 
+plataforma, es decir, que puedan Inscribirse solo a la acción que demanden.
+EI/la usuario/a con el correspondiente rol de operador/a, podrá realizar las mismas gestiones 
+descritas anteriormente desde el back-office.
+2.9. Relación con las empresas
+La aplicación permitirá la introducción de datos de empresas y de las ofertas gestionadas, tanto 
+desde el front-office, como desde el back-office. La entidad publicará las ofertas que considere 
+promocionar en su portal.
+La empresa que quiera utilizar el servicio de agencia de colocación podrá, desde el front-office, 
+hacer al menos las siguientes actuaciones: inscripción de la empresa, conectarse a la plataforma 
+mediante usuario/a y contraseña, registro de ofertas y realización de consultas para la gestión de 
+los procesos selectivos (estado de la oferta, visualizar candidaturas, etc.).
+La aplicación, tanto en su front-office como en el back-office de la entidad, permitirá al menos 
+introducir, respecto a las empresas, la siguiente información:
+◦ Tipo de entidad- Sector.
+◦ Nombre Comercial.
+◦ CIF y fecha de creación.
+◦ CNA (Código Nacional de Actividad).
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 13 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 13 de 36 
+
+--- página 14 ---
+◦ Número de trabajadores/as.
+◦ Tipo de puestos de trabajo.
+◦ Si admite alumnado en prácticas.
+◦ Tipos de contrato que suele formalizar la empresa.
+◦ Persona de contacto.
+◦ Teléfono de la empresa y email de contacto.
+◦ Observaciones.
+◦ Tipología  de empresa  según  su tamaño,  al menos:  microempresa,  pyme  y gran 
+empresa.
+Las personas operadoras podrán registrar los mismos datos y realizar las mismas gestiones 
+descritas anteriormente, desde el back-office de la entidad.
+La herramienta permitirá, desde la ficha de cada empresa:
+◦ El registro de seguimientos y actuaciones realizadas con la empresa,  y registrar 
+también las actuaciones individuales que se realicen con cada persona empleada (o 
+de contacto) de la empresa.
+◦ Registrar tareas vinculadas con la empresa y gestionar las que estén pendientes
+◦ Enviar correos electrónicos a las personas de contacto o a los correos electrónicos 
+registrados de la ficha de la empresa.
+◦ Registrar la demanda formativa de la empresa.
+◦ Subir documentos y archivos a su ficha.
+◦ Dar  de  alta  y  gestionar  la  reserva  de  salas  gestionadas  por  el  Ayuntamiento  y 
+localizadas en las dependencias de la empresa.
+◦ Gestionar las ofertas de empleo de la empresa.
+◦ Gestionar las acciones formativas vinculadas a la empresa.
+◦ Enviar acceso para abrir cuenta online.
+◦ Enviar correo electrónico para firma RGPD on line.
+◦ Acceder a las plantillas documentales que el Ayuntamiento tenga preconfiguradas 
+para abrirlas cumplimentadas con los datos de la empresa.
+2.10. Gestión de ofertas laborales
+La aplicación permitirá:
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 14 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 36 
+
+--- página 15 ---
+• Introducir ofertas desde el front- office y desde el back-office.
+• Un sistema de seguimiento de la oferta desde que se activa hasta que se cierra.
+• Publicar o no la oferta en el portal web en cualquier momento,  dejando constancia de la 
+publicación en el back-office.
+• Esté cerrada o no la oferta, permitirá realizar un seguimiento de las contrataciones registradas, 
+y  se  podrá  registrar  una  fecha  de  seguimiento  para  que  salte  un  aviso  en  la  fecha  de 
+seguimiento registrada.
+• Los/as operadores/as internos/as podrán validar candidaturas procedentes del front-office y 
+adscribir usuarios/as a ofertas laborales para su posterior remisión a las empresas.
+• Incluirá una búsqueda de posibles candidatos/as que cumplan con los criterios de la oferta.
+•  Dispondrá  de  un  sistema  de  recomendación  por  afinidad  para  candidaturas  a ofertas  de 
+empleo. Para facilitar la preselección y selección, cada candidatura tendrá una valoración del 
+grado de afinidad a la oferta, en una escala de 0 a 100, y en función de las exigencias de la 
+misma. Es decir, un logaritmo de afinidad integrado que permitirá evaluar de manera automática 
+el grado de idoneidad entre el puesto de trabajo ofertado y la persona que demanda el empleo, 
+dando como resultado un porcentaje numérico.
+•  Compartir  las  candidaturas  que  hayan  mostrado  interés  en  la  oferta,  con  la  empresa 
+contratante o empleadora.
+• Disponer de un sistema de valoración a cumplimentar por la empresa empleadora, que reporte 
+tal valoración al ayuntamiento automáticamente desde la ficha de la oferta.
+• Incluir un acceso directo que permita compartir las ofertas de empleo y las acciones grupales a 
+través de las redes sociales de la entidad 
+• Disponer de un tablón de ofertas con código QR. Cada oferta deberá contar con un código QR 
+para que sea fácilmente accesible desde un smartphone o tableta con lector QR.
+• Vincular cada oferta de empleo a uno o a varios proyectos o programas.
+• Vincular las ofertas con un formulario específico para que lo tengan que cumplimentar las 
+personas que se apunten a la oferta desde el portal web o parte pública.
+• Realizar seguimientos generales de la oferta, así como seguimientos de cada una de las 
+candidaturas y contrataciones.
+• Introducir respecto de las ofertas al menos los siguientes campos:
+◦ Puesto de trabajo.
+◦ Tipo de contrato, jornada, duración, horario, retribución.
+◦ Requisitos exigidos para el puesto obligatorios (conocimientos, habilidades y destrezas).
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 15 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 15 de 36 
+
+--- página 16 ---
+◦ Requisitos exigidos para el puesto valorables (conocimientos, habilidades y destrezas).
+◦ Criterios personales: Edad mínima, Edad máxima, Género, …
+◦ Nivel de estudios mínimo.
+◦ Idiomas exigidos.
+◦ Cursos concretos realizados.
+◦ Carné de conducir.
+◦ Observaciones.
+•  Registro  de  habilidades/aptitudes  (skills)  valorables.  La  herramienta  permitirá  registrar 
+habilidades/aptitudes (skills) o competencias deseables, diferenciados de la obligatorias.
+• Registrar la empresa que realiza la contratación, en ofertas de empleo que provengan de 
+empresas que gestionan ofertas de terceros o que provengan de agencias de colocación.
+• Sistema de comunicación con la entidad empleadora mediante mensajes que, desde una oferta 
+de empleo, la organización y la entidad empleadora puedan tener comunicación sobre todo lo 
+relacionado con la oferta.
+EI operador interno podrá realizar las mismas gestiones descritas anteriormente desde el back-
+office.
+2.11. Gestión de cursos y/o acciones formativas
+La aplicación permitirá:
+• Introducir datos de personas usuarias, cursos y docentes.
+• Importar de forma masiva las preinscripciones que las candidaturas hayan realizado en la 
+plataforma  externa  que  el  Servicio  Valenciano  de  Empleo  y  Formación  (LABORA) pone  a 
+disposición de la ciudadanía.
+• Exportar  de forma  masiva  en un  fichero  CSV los  datos  de candidatos/as  inscritos/as  y/o 
+seleccionados/as para su integración y uso en otras plataformas externas; entre los que se 
+encontrarán los siguientes campos: Nombre, apellidos, DNI, teléfonos y correo electrónico.
+•  Dar  de  alta/editar  cursos,  enmarcándolos  en  convocatorias,  proyectos,  iniciativas  o 
+nomenclaturas similares.
+• Toda la información que se registre en la gestión de un curso asociada al alumnado deberá 
+quedar reflejada en el expediente del/la usuario/a.
+• Crear experiencia formativa en la ficha de usuarios/as y CV al registrar su inscripción en una 
+convocatoria formativa.
+• Diferenciar entre la modalidad presencial, semipresencial, a distancia y on-line.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 16 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 16 de 36 
+
+--- página 17 ---
+• Posibilitar un sistema de evaluación, seguimiento y satisfacción del alumnado.
+•  Incluir  un  sistema  de  descarga  de  documentos  tales  como  certificados  de  asistencia, 
+aprovechamiento o diploma.
+• Publicar los cursos en el portal y que quede constancia en el back-office.
+•  Vista  calendario  para  convocatorias.  Visualizar  las  convocatorias  formativas  en  formato 
+calendario, para facilitar la planificación de dichas convocatorias.
+A través del front-office, los/as usuarios/as externos/as podrá hacer las siguientes actuaciones:
+• Conectarse a la plataforma y consultar la oferta formativa.
+• Preinscribirse a acciones formativas y consultar el estado de dicha inscripción.
+EI/la  operador/a  interno/a  podrá  validar  preinscripciones  procedentes  de  la  web  externa  y 
+adscribir personas usuarias al curso desde el back-office.
+2.12. Gestión del emprendimiento
+La  aplicación  permitirá  la  inclusión  de  actuaciones  específicas  realizadas  con  personas 
+emprendedoras o empresas, tales como:
+• Alta de personas emprendedoras y/o empresas.
+• Acciones/itinerarios de asesoramiento individual y/o grupal.
+• Desarrollo de planes de empresa.
+• Seguimiento de actuaciones.
+• Gestión de agenda.
+• Gestión de espacios.
+• Acciones de difusión.
+• Líneas de financiación propias y/o externas.
+• Fomento del espíritu emprendedor.
+• Actuaciones y/o acciones formativas concretas.
+• Tutorías de seguimiento al emprendimiento
+• Elaboración del plan de negocio.
+Todas estas actuaciones se podrán articular a través de los siguientes “formularios a configurar”:
+• Ficha de persona usuaria.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 17 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 17 de 36 
+
+--- página 18 ---
+• Ficha de proyecto.
+• Matriz de proyecto.
+• Ficha de empresa.
+• Ficha de formación.
+• Ficha de ocupación de coworking.
+• Ficha de acción de asesoramiento o derivación.
+• Formularlos de soporte.
+• Datos para la ficha de eje.
+• Datos para la ficha de línea.
+• Datos para la ficha de acciones.
+• Datos para la ficha de entidad.
+• Datos para la ficha de técnico.
+• Datos para la ficha de programa.
+• Datos para la ficha de sector.
+• Datos para la ficha de formato.
+Las  personas  emprendedoras  o  empresas  externas  deberán  poder  realizar  las  siguientes 
+actuaciones:
+• Darse de alta y acceder a la plataforma mediante usuario y contraseña.
+• Tener  un alta diferenciada e independiente del resto de personas usuarias. Las personas 
+emprendedoras cumplimentarán un formulario personalizado de Emprendimiento.
+• Rellenar el formulario con los datos que se solicitan para poder darse de alta como usuario/a, y 
+rellenar formularios extra que pueda configurar la entidad, para el emprendimiento.
+• Inscribir, consultar, modificar sus datos en cualquier momento.
+• Preinscribirse a acciones formativas y/o acciones puntuales y consultar el estado de dicha 
+inscripción sin necesidad de darse de alta en la plataforma, es decir, que puedan Inscribirse solo 
+a la acción o actuación que demanden.
+EI/la operador/a interno/a podrá realizar las mismas gestiones descritas anteriormente desde el 
+back-office.
+2.13. Otras funcionalidades
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 18 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 18 de 36 
+
+--- página 19 ---
+• Gestor de Estadísticas, Informes, Consultas y Listados: La herramienta contará con un sistema 
+de explotación de datos que permitirá sacar listados e informes:
+◦  LISTADOS: la herramienta permitirá sacar listados de usuarios/as, empresas, ofertas, 
+acciones grupales formativas, candidaturas y contrataciones de ofertas, candidaturas e 
+inscripciones de acciones formativas, actuaciones, necesidades, espacios gestionados, 
+emailings enviados y operadores. Las personas operadoras podrán elegir los campos a 
+mostrar  en  los  respectivos  listados,  de  entre  los  campos  que  se  definan  en  la 
+herramienta, además de los campos que la entidad haya podido crear a través de la 
+creación de formularios. Las personas operadoras podrán añadir filtros a los listados, y 
+seleccionar los campos concretos que deseen que se muestren para cada listado. Cada 
+listado  podrá  exportarse  a  CSV  y  se  podrán  agrupar  los  resultados  en  función  de 
+indicadores referidos a cada tipo de listado, con un mínimo de 50 posibles agrupaciones 
+por cada tipo de listado. Además, permitirá guardar cada listado asignándole un nombre 
+para poder abrirlo con la configuración guardada con posterioridad, cuando se necesite, 
+sin tener que configurar el listado de nuevo. 
+▪ La herramienta incluirá una serie de listados ya configurados y de rápida consulta.
+• Usuarios Hombres.
+• Usuarias Mujeres.
+• Usuarios/as género no binario.
+• Usuarios/as a los que le caduca la demanda próximamente.
+• Usuarios/as con Cuestionario de Demanda Laboral Online.
+• Nuevos Usuarios/as.
+• Usuarios/as por horas trabajadas.
+• Citas con Usuarios/as.
+• SMS enviados a Usuarios/as.
+• Entidades para las que se crean ofertas de empleo.
+• Entidades para las que se crean acciones formativas.
+• Entidades con actuaciones realizadas por los/las técnicos/as del Ayuntamiento.
+• Listado de reservas de espacios.
+• Actuaciones realizadas con Usuarios/as.
+• Actuaciones realizadas con entidades.
+• Necesidades de los/las Usuarios/as.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 19 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 36 
+
+--- página 20 ---
+◦  INFORMES PREDEFINIDOS: La herramienta dispondrá de un mínimo de los siguientes 
+14 informes predefinidos listos para ser consultados:
+▪ Usuarios/as apuntados/as a ofertas de empleo.
+▪ Usuarios/as inscritos/bajas en convocatorias.
+▪ Usuarios/as finalizados/as (aptos/no aptos) en convocatorias.
+▪ Usuarios/as con actuaciones realizadas por el personal técnico del Ayuntamiento.
+▪ Usuarios/as que cursan o han cursado alguna formación.
+▪ Informe de Empresas.
+▪  Usuarios/as  insertados/as  en  ofertas  de  empleo  (agrupados  por  nacionalidad, 
+municipio, situación laboral, género, discapacidad, nivel de estudios, edad).
+▪ Inserciones laborales según el tipo de entidad y el tipo de contrato.
+▪ Solicitudes recibidas de inscripción en cursos de formación.
+▪  Usuarios/as  que  demandaron  empleo  (agrupados  por  nacionalidad,  municipio, 
+situación laboral, género, discapacidad, nivel de estudios, edad).
+▪ Entidades que no tienen CIF registrado.
+▪ Entidades con las que se ha hecho alguna actuación.
+▪ Informe de ofertas de empleo.
+▪ Informe de Emprendimiento.
+◦  INFORMES DE FORMULARIOS: La herramienta, para cada formulario de usuarios/as o 
+entidades que configure el ADL del Ayuntamiento, deberá crear automáticamente un 
+informe con los datos estadísticos del número de usuarios o entidades que lo hayan 
+cumplimentado, agrupados por edad y género; y el número de usuarios y entidades que 
+tengan marcada cada opción de cada desplegable del formulario, y el porcentaje con 
+respecto al total. Además, la herramienta también deberá configurar un informe por cada 
+formulario creado vinculado a emprendedores, ofertas, candidaturas en ofertas, cursos, 
+convocatorias, candidaturas en cursos.
+◦  INFORMES  DE  PROYECTOS:  Por  cada  proyecto  que  el  ADL  del  Ayuntamiento 
+configure en la herramienta, ésta generará, automáticamente, un informe que incluya las 
+personas vinculadas al proyecto y las actuaciones recibidas, así como información de los 
+formularios  que se vinculen al propio proyecto. Estos informes  permitirán,  a su vez, 
+agrupar por diversos indicadores (Género, Puestos de trabajo que demandan, Edad, 
+Situación  laboral…).  Además,  se  generará  un  resumen  estadístico  y  un  gráfico  del 
+número de participantes en función de la fecha de desvinculación al proyecto.
+◦  INFORMES DE VISITAS AL FRONT-OFFICE: La herramienta tendrá configurado un 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 20 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 36 
+
+--- página 21 ---
+informe  gráfico  con  el  número  de  visitas  recibidas  al  front-office  (parte  pública)  en 
+relación con periodos temporales (por días). Incluirá tanto la información respecto a las 
+visitas de la página de Empleo, como respecto a cada oferta publicada. También para la 
+página de Formación y Cursos y las respectivas acciones formativas publicadas por el 
+ADL del Ayuntamiento. También dispondrá de gráficas del número de personas que se 
+inscriban desde el portal tanto la entidad, como a ofertas como y a cursos. Los gráficos 
+resultantes se podrán descargar como archivo de imagen.
+◦  INFORMES  PERSONALIZADOS:  la  herramienta  permitirá  a  la  entidad  configurar 
+informes con los listados e indicadores que necesite. Cada informe tendrá un número 
+ilimitado de consultas estadísticas, como mínimo respecto a:
+▪ Usuarios/as.
+▪ Usuarios/as con Actuaciones.
+▪ Usuarios/as en convocatorias. 
+▪ Entidades.
+▪ Entidades con Actuaciones.
+▪ Ofertas de empleo.
+▪ Candidaturas en ofertas.
+▪ Contrataciones en ofertas.
+▪ Acciones formativas.
+▪ Candidaturas en acciones formativas/convocatorias.
+▪ Inscripciones en acciones formativas/convocatorias.
+▪ Actuaciones en usuarios/as.
+▪ Actuaciones sobre candidaturas en ofertas.
+▪ Actuaciones en entidades.
+▪ Necesidades que tengan los/as usuarios/as registrados/as.
+▪ Citas con usuarios/as.
+▪ Mensajes SMS enviados a usuarios/as.
+• Convocatoria iniciadas y finalizadas por fecha.
+• Alumnado iniciado y finalizado por fecha.
+• Horas realizadas. 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 21 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 21 de 36 
+
+--- página 22 ---
+• Horas previstas por fecha. 
+• Asistencia por convocatoria y fecha.
+• Mensajes SMS enviados a los/as usuarios/as por fecha.
+Cada  consulta  permitirá  sacar  el  agregado  (número),  el  listado  de  lo  que  se  consulte,  el 
+sumatorio, o la media, a elección de la entidad .
+En el caso de los listados, el ADL del Ayuntamiento podrá determinar los campos e indicadores 
+que se incluirán en cada listado, y agrupar el resultado por diferentes indicadores, con un mínimo 
+de 30 posibles agrupados por listado.
+◦ • INFORMES DE USUARIO/A DESDE EL EXPEDIENTE DE CADA USUARIO/A: 
+La herramienta permitirá sacar un informe individual de cada usuario/a desde las fichas de 
+expediente. La entidad podrá seleccionar antes qué campos e indicadores se incluirán en ese 
+informe individual del/la usuario/a, con un mínimo de 20 campos e indicadores a elegir. Estos 
+informes  deberán  mostrar  la  trazabilidad  de  las  actuaciones  e  itinerario  realizado  con  las 
+personas beneficiarias. Cada informe podrá exportarse a pdf desde la herramienta.
+◦ • GRÁFICOS: 
+La herramienta contendrá gráficos relacionados con:
+• Nuevas personas usuarias creadas o dadas de alta.
+• Actuaciones realizadas por el personal del ADL del Ayuntamiento.
+• Ofertas de empleo y acciones formativas. 
+Finalmente,  para  visualizar  el  resultado  de  los  informes,  la herramienta  incluirá  unos  filtros 
+añadidos para que, a partir de los resultados del informe, posteriormente se pueda filtrar por: 
+género, situación laboral, tipo de usuario/a, nacionalidad, nivel formativo, operador, proyecto, 
+población,  entidad  vinculada  a acciones  formativas  y ofertas  de  empleo,  sede del  ADL del 
+Ayuntamiento, y actuaciones concretas.
+3. Requisitos técnicos
+A continuación se describen los requisitos técnicos que deberá tener la herramienta 
+3.1. Alojamiento y dominios
+La herramienta estará alojada en servidores de la empresa adjudicataria hasta la finalización del 
+contrato siguiendo el modelo SaaS.
+El servicio estará disponible las 24 horas del día durante todos los días del año.
+La herramienta será accesible en Internet a través de subdominios municipales castello.es.
+3.2. Navegadores
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 22 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 22 de 36 
+
+--- página 23 ---
+Cualquier usuario/a únicamente precisará para el acceso a la herramienta de un navegador web.
+En  este  sentido,  el  sistema  que  se  suministre  será  compatible  como  mínimo,  con  los 
+navegadores más utilizados en la actualidad (Chrome, Safari, Firefox, Internet Explorer y Edge...) 
+en los sistemas operativos Windows, Linux, macOS, Android e iOS.
+Para considerarse compatible, la presentación se deberá visualizar correctamente, y el producto 
+deberá  ser  plenamente  funcional,  con  los  navegadores  de  la  familia  Gecko  (Firefox), 
+WebKit/Blink (Chrome, Safari, Konqueror) y Trident/EdgeHTML (Microsoft) en todos los sistemas 
+operativos indicados (Windows, Linux, macOS, Android e iOS).
+La herramienta proporcionará las siguientes interfaces web:
+ Un Front end para la parte pública visualizada en la web.
+ Un Back end para la parte privada que permitirá el mantenimiento actualizado de los 
+datos que se visualicen.
+3.3. Usabilidad
+La herramienta incluirá un editor HTML Drag & Drop para diseñar el Portal Web público de la 
+entidad.  El  editor  permitirá  añadir  imágenes,  texto,  HTML,  botones,  tablas,  contenedores, 
+separadores, últimas ofertas, últimos cursos, etc. El editor del portal web estará disponible sólo 
+para las personas operadoras con rol de Administrador, que podrán crear, organizar y editar el 
+diseño en todo momento y de manera autónoma respecto a la empresa adjudicataria. Además, 
+podrán crear diferentes versiones de portal con diseños distintos, crear nuevas páginas dentro 
+del Portal Web público de la entidad, y cambiar la versión publicada en todo momento. 
+El editor cumplirá, como mínimo, con las siguientes funcionalidades:
+ Posibilidad de insertar y organizar elementos en filas y columnas.
+ Inclusión de bloques de texto enriquecido (WYSIWYG) y texto HTML personalizado.
+ Inserción de imágenes individuales y gestión de su posicionamiento y tamaño.
+ Inclusión de sliders o carruseles con múltiples imágenes y textos asociados.
+ Bloques específicos para mostrar automáticamente:
+1. Últimas ofertas o elementos destacados.
+2. Noticias o publicaciones recientes.
+El sistema permitirá la edición en tiempo real, previsualización del resultado y guardar versiones 
+o borradores de las páginas. También garantizará la compatibilidad con dispositivos móviles y 
+navegadores actuales.
+3.4. Accesibilidad
+La  accesibilidad  es  una  de  las  piezas  fundamentales,  ya  que  permite  a  las  personas  con 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 23 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 23 de 36 
+
+--- página 24 ---
+discapacidad percibir, comprender, navegar, interactuar y contribuir en la web. La accesibilidad 
+web también beneficia a otras personas, incluyendo personas de edad avanzada que han visto 
+mermadas sus habilidades a consecuencia de la edad o a personas que carecen de habilidades 
+informáticas.
+Para garantizar la accesibilidad de la plataforma informática, esta deberá cumplir los requisitos 
+de accesibilidad que le resulten aplicables conforme a la normativa vigente, y en particular los 
+siguientes:
+ Cumplimiento  de la normativa de accesibilidad. La plataforma deberá cumplir  los 
+requisitos  establecidos  en  el  Real  Decreto  1112/2018,  de  7  de  septiembre,  sobre 
+accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, 
+así como en la norma europea armonizada EN 301 549 v3.2.1 (2021-03), relativa a los 
+requisitos de accesibilidad de productos y servicios de las tecnologías de la información y 
+la comunicación, o la versión que resulte legalmente aplicable en cada momento. Se 
+tendrán en cuenta asimismo las Pautas de Accesibilidad para el Contenido Web (WCAG) 
+2.1, en los niveles de conformidad A y AA, en los términos recogidos en dicha norma.
+ Diseño y desarrollo accesible de las interfaces.  La plataforma deberá disponer de 
+interfaces diseñadas conforme a criterios de accesibilidad universal, garantizando que los 
+contenidos y funcionalidades sean perceptibles, operables, comprensibles y robustos. 
+Para ello, deberá utilizar correctamente los elementos estructurales y semánticos, las 
+etiquetas de los formularios, los encabezados y las descripciones alternativas de los 
+elementos  gráficos  y  multimedia.  Asimismo,  deberá  permitir  la  navegación  mediante 
+teclado  y  tecnologías  de  apoyo,  evitando  que  el  acceso  a  la  información  o  a  las 
+funcionalidades dependa exclusivamente de elementos visuales, gráficos o multimedia. 
+Cuando se utilicen mapas, gráficos u otros recursos visuales para presentar información, 
+deberán ofrecerse alternativas accesibles que permitan consultar su contenido.
+ Compatibilidad con herramientas de evaluación y seguimiento de la accesibilidad. 
+La  plataforma  deberá  permitir  la  realización  de  comprobaciones  y  auditorías  de 
+accesibilidad  mediante  herramientas  automatizadas  de  análisis  y  monitorización  de 
+contenidos web, así como facilitar las revisiones manuales necesarias para verificar el 
+cumplimiento de los requisitos de accesibilidad durante su puesta en funcionamiento y a 
+lo largo de su ciclo de vida.
+ Mantenimiento de la accesibilidad. La accesibilidad deberá garantizarse no solo en el 
+momento  de  implantación  de  la  plataforma,  sino  también  durante  las  tareas  de 
+mantenimiento, actualización y evolución tecnológica, evitando que la incorporación de 
+nuevas funcionalidades o modificaciones de los contenidos suponga una pérdida de las 
+condiciones de accesibilidad exigidas.
+3.5. SEO (optimización para motores de búsqueda)
+La herramienta tendrá capacidades SEO que permitirán aplicar buenas prácticas (etiquetados, 
+organización, URLs amigables, ...) para el posicionamiento óptimo en buscadores, integración de 
+canales de Social Media y de analítica web para medición de accesos y uso enfocadas al 
+comportamiento de la ciudadanía.
+3.6. Estándares y tecnologías
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 24 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 24 de 36 
+
+--- página 25 ---
+La  plataforma  deberá  estar  desarrollada  utilizando  tecnologías  web  basadas  en  estándares 
+abiertos,  reconocidos  y  ampliamente  implantados,  que  garanticen  la  interoperabilidad, 
+compatibilidad, seguridad, accesibilidad y evolución tecnológica de la solución.
+Las interfaces de usuario/a deberán utilizar tecnologías web actuales, tales como HTML, CSS y 
+JavaScript,  conforme  a  sus  correspondientes  estándares  y  especificaciones  vigentes,  o 
+tecnologías  equivalentes  que  garanticen  las  mismas  condiciones  de  compatibilidad  e 
+interoperabilidad.
+La solución deberá ser compatible con los principales navegadores web y permitir su utilización 
+desde diferentes dispositivos, incluidos ordenadores, tabletas y teléfonos móviles, mediante un 
+diseño adaptable (responsive design).
+Asimismo, se evitará la dependencia de tecnologías, componentes o formatos propietarios que 
+puedan  limitar  la interoperabilidad,  la portabilidad  de  la  información  o la  futura  evolución  y 
+mantenimiento de la plataforma. En caso de utilizar componentes o tecnologías de terceros, 
+estos deberán garantizar su compatibilidad con los estándares abiertos y no podrán suponer 
+restricciones injustificadas para el Ayuntamiento.
+La plataforma deberá ofrecer un rendimiento adecuado que permita garantizar una utilización 
+fluida y eficiente por parte del personal municipal y del resto de personas usuarias, tanto en el 
+entorno público como en el entorno privado de gestión.
+A tal efecto, deberá cumplir las siguientes condiciones:
+ Tiempos de respuesta adecuados. La solución deberá garantizar  unos tiempos de 
+respuesta que permitan realizar las operaciones habituales de consulta, introducción, 
+modificación  y  gestión  de  datos  de  forma  ágil,  incluso  en  situaciones  de  utilización 
+simultánea por varios usuarios. Los tiempos de respuesta deberán ser acordes con la 
+carga  de  trabajo  prevista  y  no  deberán  afectar  al  normal  desarrollo  de  las  tareas 
+administrativas y de atención a la ciudadanía.
+ Capacidad de gestión de usuarios concurrentes. La plataforma deberá permitir el 
+acceso  y  utilización  simultánea  por  parte  del  número  de  usuarios  autorizados, 
+garantizando  que  el  incremento  de  conexiones  concurrentes  no  provoque  una 
+degradación significativa del rendimiento ni impida el correcto funcionamiento de sus 
+funcionalidades.
+ Escalabilidad del entorno. La infraestructura tecnológica deberá disponer de capacidad 
+para adaptar sus recursos de procesamiento, almacenamiento y comunicaciones a las 
+necesidades reales del servicio. Se valorará especialmente que dicha adaptación pueda 
+realizarse de forma automática o dinámica, en función de la demanda y de los niveles de 
+utilización de la plataforma.
+ Optimización de recursos. La solución deberá contar con mecanismos que permitan 
+optimizar  el  rendimiento  de  las  operaciones  y  el  uso  de  los  recursos  tecnológicos, 
+garantizando una respuesta eficiente en la gestión de grandes volúmenes de información 
+y registros históricos.
+ Mantenimiento del rendimiento. Las operaciones de actualización, mantenimiento y 
+evolución de la plataforma deberán planificarse de manera que se minimice su impacto 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 25 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 25 de 36 
+
+--- página 26 ---
+sobre el rendimiento y la disponibilidad del servicio.
+Durante  toda  la  vigencia  del  contrato,  la  adjudicataria  deberá  proporcionar  los  servicios  de 
+mantenimiento,  actualización  y  soporte  técnico  necesarios  para  garantizar  el  correcto 
+funcionamiento, la disponibilidad, la seguridad y la evolución de la plataforma informática.
+El servicio de mantenimiento comprenderá, como mínimo, las siguientes modalidades:
+ Mantenimiento correctivo:  comprenderá la identificación, diagnóstico y resolución de 
+errores,  fallos  de  funcionamiento  e  incidencias  que  puedan  producirse  durante  la 
+utilización  de  la  plataforma,  garantizando  el  restablecimiento  de  las  funcionalidades 
+afectadas.
+ Mantenimiento  adaptativo: incluirá  las  actuaciones  necesarias  para  adecuar  la 
+plataforma a los cambios normativos, tecnológicos y funcionales que puedan afectar a su 
+funcionamiento, así como a las nuevas necesidades del servicio municipal.
+ Mantenimiento  evolutivo: comprenderá  la  incorporación  de  mejoras,  nuevas 
+funcionalidades  y  actualizaciones  destinadas  a  optimizar  los  procesos  de  gestión  y 
+adaptar la herramienta a las necesidades actuales y futuras del ayuntamiento.
+ Mantenimiento preventivo: incluirá las actuaciones periódicas de revisión, supervisión y 
+optimización de la plataforma y de su infraestructura tecnológica,  con el objetivo de 
+prevenir  posibles  incidencias,  mejorar  el  rendimiento  y  garantizar  la  continuidad  del 
+servicio.
+La  adjudicataria  deberá  habilitar  un  sistema  de  comunicación  y  gestión  de  incidencias  y 
+solicitudes de asistencia técnica que permita al personal autorizado del Ayuntamiento comunicar 
+cualquier problema o necesidad relacionada con la plataforma. Este servicio deberá disponer de 
+canales de atención mediante teléfono, correo electrónico o plataforma electrónica de gestión de 
+incidencias, cubriendo tanto el horario de mañana como el de tarde.
+Asimismo, deberá disponer de un sistema de gestión de solicitudes o ticketing integrado en la 
+propia plataforma, que permita registrar, consultar y realizar el seguimiento de las incidencias y 
+peticiones de servicio. Cuando el servicio técnico emita una respuesta a un ticket, el personal 
+operador deberá recibir un aviso claramente identificado y visible, independientemente de la 
+sección o página de la plataforma en la que se encuentre trabajando.
+Corresponderá a la adjudicataria realizar las pruebas, comprobaciones y diagnósticos técnicos 
+necesarios para identificar las causas de las incidencias comunicadas por el Ayuntamiento y 
+proceder a su resolución dentro de los plazos establecidos en los acuerdos de nivel de servicio.
+Las actualizaciones de software, incluidas las destinadas a incorporar mejoras, corregir errores, 
+solucionar  vulnerabilidades  o  adaptar  la  plataforma  a  cambios  tecnológicos  y  normativos, 
+deberán realizarse de forma planificada y, siempre que sea técnicamente posible, automatizada 
+y sin interrumpir la prestación del servicio.
+Cualquier actuación de mantenimiento, actualización o intervención técnica que pueda afectar a 
+la disponibilidad del servicio deberá comunicarse al Ayuntamiento con una antelación mínima de 
+72 horas, indicando la fecha, el horario previsto, la duración estimada y las funcionalidades 
+afectadas.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 26 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 26 de 36 
+
+--- página 27 ---
+A efectos de establecer las prioridades de atención y resolución, las incidencias se clasificarán 
+en tres categorías, atendiendo a su gravedad, alcance e impacto sobre el funcionamiento de la 
+plataforma y la prestación de los servicios municipales
+Incidencia crítica:
+ Impide totalmente el funcionamiento de la aplicación o provoca la indisponibilidad general 
+del servicio.
+ Afecta gravemente a un servicio esencial del ayuntamiento o impide el desarrollo de los 
+procesos principales de gestión.
+ Compromete la seguridad, integridad o disponibilidad de los datos.
+ No  existe  una  alternativa  temporal  que  permita  continuar  desarrollando  la  actividad 
+afectada.
+Incidencia grave:
+ Afecta  al  funcionamiento  de  funcionalidades  principales  o  módulos  relevantes  de  la 
+plataforma, aunque permite mantener una operativa limitada.
+ Provoca una disminución significativa de la productividad o dificulta el desarrollo normal 
+de las tareas del personal municipal.
+ Afecta  a  determinados  procesos  de  gestión  o  atención  a  la  ciudadanía,  existiendo 
+alternativas temporales para continuar parcialmente con la actividad.
+Incidencia leve:
+ No afecta al funcionamiento de las funcionalidades principales ni impide el desarrollo de 
+la actividad habitual.
+ Comprende errores menores, problemas de visualización, cuestiones de carácter estético 
+o pequeñas deficiencias funcionales.
+ Incluye consultas técnicas y problemas puntuales de utilización que no comprometen la 
+disponibilidad ni la seguridad de la plataforma.
+ La clasificación inicial de las incidencias deberá realizarse atendiendo a su impacto y 
+urgencia, sin perjuicio de que pueda modificarse su prioridad cuando las circunstancias o 
+la evolución del problema así lo justifiquen.
+La adjudicataria deberá garantizar unos niveles mínimos de calidad, disponibilidad y atención del 
+servicio durante toda la vigencia del contrato, de acuerdo con los siguientes compromisos:
+a) Disponibilidad del servicio (SLA)
+La plataforma deberá estar disponible para su utilización las 24 horas del día, los 7 días de la 
+semana (24x7), garantizando una disponibilidad mínima mensual del 99,5 %.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 27 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 27 de 36 
+
+--- página 28 ---
+A  efectos  del  cálculo  de  disponibilidad,  se  excluirán  las  interrupciones  correspondientes  a 
+ventanas de mantenimiento programadas, siempre que hayan sido previamente comunicadas y 
+acordadas con el Ayuntamiento.
+Las actuaciones de mantenimiento preventivo, actualizaciones o intervenciones técnicas que 
+puedan afectar a la disponibilidad del servicio deberán comunicarse con una antelación mínima 
+de 72 horas, indicando la fecha, el horario previsto, la duración estimada y las funcionalidades 
+que pudieran verse afectadas.
+Dichas  actuaciones  deberán  planificarse  preferentemente  en  horarios  de  menor  actividad, 
+procurando minimizar las interrupciones y las posibles afecciones al funcionamiento del servicio 
+municipal.
+b) Continuidad y recuperación del servicio
+La adjudicataria deberá disponer de los mecanismos técnicos y organizativos necesarios para 
+garantizar la continuidad del servicio ante posibles contingencias, fallos técnicos o interrupciones 
+imprevistas.
+En caso de producirse una contingencia grave que provoque la interrupción total o parcial de la 
+plataforma, deberá adoptar las medidas necesarias para restablecer el servicio en el menor 
+tiempo posible, garantizando la recuperación de la información y la integridad de los datos.
+El  restablecimiento  del  servicio  deberá  ajustarse  a  los  tiempos  máximos  de  resolución 
+establecidos para las incidencias críticas.
+c) Gestión de la capacidad
+La adjudicataria deberá garantizar  que la infraestructura tecnológica disponga de capacidad 
+suficiente para atender las necesidades del Ayuntamiento, teniendo en cuenta el número de 
+personas usuarias, las conexiones simultáneas, el volumen de información almacenada y las 
+operaciones realizadas.
+La solución deberá permitir adaptar los recursos tecnológicos a las necesidades del servicio, 
+preferentemente mediante mecanismos de escalabilidad automática o dinámica.
+Cualquier ampliación de recursos que pueda implicar un coste adicional deberá contar con la 
+autorización expresa y previa del Ayuntamiento.
+d) Tiempos de respuesta y resolución de incidencias
+La adjudicataria deberá atender las incidencias comunicadas por el Ayuntamiento conforme a los 
+siguientes tiempos máximos:
+Por lo que respecta a los tiempos de respuesta y resolución se han establecido los siguientes 
+niveles de servicio:
+Tarea Tiempo máximo respuesta Tiempo máximo resolución
+Incidencia crítica 2 horas 4 horas
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 28 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 28 de 36 
+
+--- página 29 ---
+Incidencia grave 4 horas 8 horas
+Incidencia leve 24 horas 5 días laborales
+Se entenderá por tiempo de respuesta el periodo transcurrido desde la comunicación y registro 
+de la incidencia hasta que la adjudicataria confirma su recepción e inicia las actuaciones de 
+diagnóstico y atención.
+Se entenderá por tiempo de resolución el periodo transcurrido desde la comunicación y registro 
+de la incidencia hasta que esta queda completamente resuelta y se restablece el funcionamiento 
+normal de las funcionalidades afectadas.
+En aquellos casos en los que no resulte técnicamente posible alcanzar una solución definitiva 
+dentro del plazo establecido, la adjudicataria deberá comunicarlo al Ayuntamiento, justificar las 
+causas  y,  siempre  que  sea  técnicamente  viable,  proporcionar  una  solución  provisional  que 
+permita mantener la continuidad de la actividad afectada.
+e) Atención de peticiones de servicio
+Las solicitudes de asistencia técnica, consultas, aclaraciones y peticiones relacionadas con la 
+utilización y configuración de la plataforma deberán registrarse y atenderse mediante los canales 
+habilitados por la adjudicataria.
+El Centro de Atención a Usuarios (CAU) deberá estar disponible, como mínimo, de lunes a 
+viernes, en horario de 9:00 a 14:00 horas, sin perjuicio de la disponibilidad 24x7 de la plataforma 
+y de los tiempos de atención establecidos para las incidencias.
+Las peticiones deberán disponer de un sistema de seguimiento que permita conocer su estado 
+de tramitación y las actuaciones realizadas hasta su resolución.
+Tarea Tiempo de respuesta Tiempo de resolución
+Peticiones 16 horas 24 horas
+f) Seguimiento y control de los niveles de servicio
+La adjudicataria deberá mantener un registro de las incidencias y solicitudes recibidas, indicando 
+su fecha y hora de comunicación, tipología, prioridad asignada, actuaciones realizadas, tiempos 
+de respuesta y resolución y estado final.
+Asimismo, deberá facilitar al Ayuntamiento, cuando este lo solicite, información sobre el grado de 
+cumplimiento de los acuerdos de nivel de servicio, incluyendo los datos de disponibilidad de la 
+plataforma, las interrupciones producidas y las actuaciones correctivas y preventivas realizadas.
+El cumplimiento de los niveles de servicio establecidos en este apartado será exigible durante 
+toda la vigencia del contrato.
+4. Migración de datos y continuidad del servicio
+La adjudicataria deberá realizar la migración de la información de la aplicación actual a la nueva 
+herramienta, incluyendo los datos, documentos, históricos y relaciones entre registros que el 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 29 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 29 de 36 
+
+--- página 30 ---
+Ayuntamiento  facilite  o  autorice  a  extraer.  La  migración  deberá  garantizar  la  integridad, 
+confidencialidad, trazabilidad y disponibilidad de la información, evitando la pérdida de datos o la 
+alteración de su contenido y significado.
+Al inicio de la ejecución del contrato, la adjudicataria presentará, para su aprobación por el 
+Ayuntamiento, un plan de migración que incluirá el inventario y los formatos de los datos de 
+origen, la correspondencia entre campos, las reglas de transformación, las dependencias, los 
+responsables  y  el  cronograma  de  las  actuaciones.  El  plan  deberá  justificar  el  tiempo 
+técnicamente necesario para completar la migración, procurando reducir al mínimo la duración 
+del  cambio  de  sistema.  Asimismo,  la  adjudicataria  coordinará  con  el  Ayuntamiento  las 
+necesidades  de  acceso  y  colaboración  del  proveedor  de  la  aplicación  actual  e  identificará 
+anticipadamente las posibles limitaciones que pudieran afectar al proceso.
+Con carácter previo al cambio definitivo, se realizará una migración de prueba en un entorno 
+independiente del de producción, verificando la correspondencia entre los registros de origen y 
+destino, la integridad y accesibilidad de los documentos, la conservación de los históricos y las 
+relaciones entre registros, así como la ausencia de duplicidades no justificadas. La adjudicataria 
+deberá  presentar  un  informe  de  resultados  y  subsanar  las  incidencias  detectadas,  siendo 
+necesaria la validación municipal para autorizar la puesta en producción.
+La migración deberá planificarse y ejecutarse de forma que se garantice la continuidad del 
+servicio y se eviten interrupciones en la atención a las personas usuarias y en el trabajo del 
+personal municipal. A tal efecto, se mantendrá operativa la aplicación actual hasta que la nueva 
+herramienta haya sido validada y se encuentre disponible, debiendo realizarse una carga final de 
+los datos incorporados o modificados desde la migración de prueba. Cuando resulte necesaria la 
+coexistencia temporal de ambas aplicaciones, se establecerán los mecanismos de coordinación 
+y conciliación necesarios para evitar pérdidas de información, inconsistencias o duplicidades.
+El cambio definitivo se programará preferentemente en periodos de menor actividad y requerirá 
+autorización  municipal  previa.  No  se  admitirán  interrupciones  no  autorizadas  del  servicio. 
+Cuando  resulte  técnicamente  imprescindible  establecer  una  ventana  de  indisponibilidad,  la 
+adjudicataria deberá justificar su necesidad y duración mínima, así como proponer las medidas 
+de continuidad correspondientes, que deberán ser aprobadas por el Ayuntamiento. En todo caso, 
+antes del cambio se dispondrá de una copia de seguridad verificada y de un procedimiento de 
+reversión que permita restablecer la situación anterior.
+La  migración  se  considerará  finalizada  una  vez  que  el  Ayuntamiento  haya  verificado  la 
+integridad,  disponibilidad  y  accesibilidad  de  la  información  migrada,  así  como  el  correcto 
+funcionamiento de los procesos esenciales, y haya emitido su conformidad expresa. Hasta ese 
+momento, la adjudicataria deberá mantener un seguimiento reforzado y subsanar las incidencias 
+que pudieran producirse. No podrá eliminarse la información de origen ni procederse a la baja de 
+la aplicación anterior sin la previa conformidad municipal y la verificación de las medidas de 
+conservación y recuperación de los datos.
+En el supuesto de que resulte adjudicataria la empresa que actualmente presta el servicio y se 
+mantenga la misma aplicación, no será necesario realizar actuaciones de migración de datos, 
+siempre que el Ayuntamiento compruebe que la totalidad de la información existente permanece 
+íntegra, accesible y plenamente operativa. Esta circunstancia no eximirá a la adjudicataria del 
+cumplimiento de las restantes obligaciones establecidas en el presente pliego, de la realización 
+de las adaptaciones necesarias ni de las comprobaciones que permitan garantizar la continuidad 
+del servicio y la conservación de la información. En todo caso, cuando las modificaciones de la 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 30 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 30 de 36 
+
+--- página 31 ---
+plataforma o de la estructura de datos hagan necesaria una migración, la adjudicataria deberá 
+realizar  las  actuaciones  correspondientes  conforme  a  las  condiciones  anteriormente 
+establecidas, con independencia de que se trate de la actual empresa prestadora del servicio.
+5. Formación de las personas usuarias y acompañamiento inicial
+La  adjudicataria  deberá  impartir  la  formación  necesaria  para  que  el  personal  municipal 
+autorizado pueda utilizar la nueva herramienta con autonomía desde su puesta en servicio. 
+Presentará un plan de formación para aprobación del ayuntamiento que definirá los perfiles 
+destinatarios,  los  contenidos,  la  modalidad,  la  duración,  el  calendario  y  los  materiales.  La 
+planificación se adaptará a las necesidades del servicio y permitirá la participación del personal 
+que utilice las 30 licencias activas, mediante grupos y sesiones compatibles con la continuidad 
+de la atención a la ciudadanía.
+La  formación  se  adaptará  al  conocimiento  previo  del  personal  e  incluirá  las  nuevas 
+funcionalidades, los cambios de configuración y el refuerzo necesario para utilizar la herramienta 
+con autonomía. La continuidad con el mismo proveedor y la misma aplicación no eximirá de 
+estas obligaciones de formación.
+La formación se diferenciará, al menos, entre personas administradoras y personas operadoras. 
+Comprenderá el acceso seguro y la autenticación multifactor, la gestión de personas usuarias y 
+empresas, los expedientes e históricos migrados, las actuaciones e itinerarios, las ofertas de 
+empleo, la formación, el emprendimiento, la gestión documental, las comunicaciones, las citas y 
+tareas, y la elaboración y exportación de informes. La formación del perfil administrador incluirá 
+la configuración de la herramienta, la gestión de cuentas y permisos, los formularios y plantillas, 
+y los mecanismos de supervisión y trazabilidad.
+Las sesiones tendrán carácter práctico e incluirán ejercicios sobre los procesos habituales del 
+servicio, realizados con datos de prueba o debidamente anonimizados. La formación inicial y la 
+comprobación práctica de las operaciones esenciales se completarán antes del cambio definitivo 
+de aplicación. Se registrarán las sesiones realizadas, los contenidos impartidos y la participación, 
+y se atenderán las dudas e incidencias de aprendizaje detectadas.
+La adjudicataria entregará manuales de uso y administración, guías rápidas y materiales de 
+consulta en castellano  y en formato  electrónico  accesible.  Asimismo,  facilitará  instrucciones 
+dirigidas a las personas  usuarias  externas  para el acceso y la realización de las gestiones 
+disponibles en el entorno público, al menos en castellano y valenciano. La documentación se 
+mantendrá  actualizada  cuando  las  modificaciones  de  la  herramienta  afecten  a  los 
+procedimientos descritos.
+Durante  la  puesta  en  servicio,  la  adjudicataria  proporcionará  acompañamiento  al  personal 
+municipal para resolver dudas de utilización y comprobar la correcta ejecución de los procesos 
+sobre la información migrada. Este acompañamiento se coordinará con el soporte técnico y no 
+sustituirá los compromisos de atención y resolución establecidos en los ANS. Las modificaciones 
+funcionales que alteren de forma sustancial la operativa irán acompañadas de la documentación 
+y formación de actualización necesarias.
+Las actuaciones de migración, las pruebas, las subsanaciones, la formación, los materiales y el 
+acompañamiento previstos en los apartados 3.9 y 3.10 estarán incluidos en las prestaciones y en 
+el precio del contrato, sin facturación adicional por estos conceptos.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 31 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 31 de 36 
+
+--- página 32 ---
+6 .Identificación de la información tratada 
+6.1. Tipos de datos sujetos a tratamiento 
+En la prestación del servicio se tratarán datos personales de personas usuarias,  personas 
+emprendedoras, participantes en acciones formativas, candidatas a ofertas, representantes y 
+personas  de  contacto  de  empresas,  personal  docente  y  personal  operador  municipal.  De 
+acuerdo con las funcionalidades y campos previstos en el pliego, las categorías comprenden: 
+• Datos  identificativos  y  de  contacto:  nombre  y  apellidos,  DNI,  teléfonos,  correo 
+electrónico, dirección, población de residencia, país de origen y nacionalidad. 
+• Datos  académicos,  formativos  y  profesionales:  estudios,  cualificaciones,  idiomas, 
+competencias,  experiencia  laboral,  ocupaciones  y formación  demandadas,  carnés 
+profesionales y de conducir, situación laboral, demanda de empleo y currículum. Se 
+podrán adjuntar documentos y CV en PDF.
+• Datos relativos a la atención y al itinerario: actuaciones, fechas, duración y modalidad 
+de  atención,  proyectos,  necesidades,  citas,  tareas,  derivaciones,  candidaturas, 
+inscripciones, asistencia, seguimiento y resultados de formación o empleo. 
+• Datos económicos o sociales que el pliego contempla: percepción de prestaciones o 
+subsidios y situación familiar. Debe limitarse su recogida a los campos estrictamente 
+necesarios para cada finalidad y programa. 
+• Datos  de  empresas  y  entidades  y  de  sus  contactos:  denominación,  CIF,  sector, 
+tamaño, dirección, datos de contacto, persona de contacto, ofertas, necesidades y 
+actuaciones  asociadas.  Los  datos  de  personas  de  contacto  siguen  siendo  datos 
+personales. 
+• Documentación,  imagen  y  comunicaciones:  documentos  y  archivos  aportados  a 
+expedientes, fotografía de la ficha, firma electrónica o manuscrita de formularios de 
+protección de datos, comunicaciones por correo electrónico/SMS y su histórico. 
+• Datos  de  acceso  y  trazabilidad:  identificador  de  usuario/a  u  operador/a,  rol  y 
+permisos, fecha/hora de acceso, IP, área, función y acciones realizadas, según los 
+registros previstos en el pliego. No se presupone que se almacenen contraseñas en 
+texto legible. 
+• Datos  potencialmente  de  categoría  especial:  el  pliego  incluye  expresamente 
+discapacidad. Esta información puede constituir dato relativo a la salud conforme al 
+RGPD. Por tanto, no es correcto afirmar sin matices que nunca se tratan categorías 
+especiales.  El  pliego  debe  definir  si  se  registra  únicamente  una  condición  o 
+acreditación mínima, qué finalidad y base jurídica lo permiten, quién accede y durante 
+cuánto  tiempo  se  conserva;  no  deben  incorporarse  informes  médicos  ni  detalles 
+adicionales salvo necesidad y habilitación jurídica expresamente verificadas. 
+La plataforma permite campos y formularios configurables. Las categorías anteriores deben 
+revisarse cuando se creen nuevos campos, proyectos o formularios para evitar que se amplíen 
+las finalidades o los datos recogidos sin aprobación.
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 32 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 32 de 36 
+
+--- página 33 ---
+6.2 Origen de los datos 
+Los datos podrán proceder de: 
+1. Las  personas  interesadas,  al  registrarse,  actualizar  su  perfil,  presentar  CV  o 
+documentos, inscribirse en ofertas/cursos, solicitar citas o cumplimentar formularios 
+públicos. 
+2. Empresas, entidades y personal de contacto, al darse de alta, registrar ofertas o 
+facilitar información para la gestión del servicio. 
+3. El personal técnico y operador de ADL, al crear o actualizar expedientes, registrar 
+atenciones, actuaciones, necesidades, itinerarios, candidaturas, citas y seguimientos. 
+4. La migración de la plataforma actual y de sus registros históricos, documentos y 
+relaciones entre registros, en el alcance que autorice el Ayuntamiento. 
+5. Intercambios  o  importaciones  previstos  con  plataformas  externas,  en  particular 
+LABORA/SEPE, y exportaciones a ficheros CSV u otros sistemas. Cada intercambio 
+deberá limitarse a los campos necesarios y contar con la habilitación y controles 
+correspondientes. 
+6. La  propia  plataforma,  que  genera  registros  de  actividad,  logs,  históricos  de 
+comunicaciones, informes y datos de seguimiento. 
+6.3 Ubicación del tratamiento 
+La adjudicataria deberá declarar y mantener actualizados los países y centros de datos de 
+alojamiento y respaldo, la ubicación desde la que se presta soporte, los subencargados y los 
+flujos  de datos;  indicar  si hay  accesos  o  transferencias  fuera  del  EEE  y,  en  su caso,  su 
+mecanismo jurídico; describir si los documentos se almacenan en la plataforma, en repositorios 
+municipales o en ambos; y comunicar previamente cualquier cambio
+6.4 Análisis del impacto según ENS 
+Conforme a lo establecido en el Esquema Nacional de Seguridad (ENS), se ha llevado a cabo 
+un análisis del impacto de la plataforma informática especializada en el ámbito del empleo, la 
+formación  y  el  emprendimiento  en  cada  una  de  las  dimensiones  de  seguridad,  a  fin  de 
+determinar el nivel de seguridad requerido. A continuación se presenta la evaluación de impacto 
+de la información manejada por el servicio en las diferentes dimensiones de seguridad:
+Dimensión Impacto Justificación
+Confidencialidad MEDIO
+Se  tratan  datos  identificativos,  laborales  y  de 
+expedientes;  se  prevén  CV,  documentos  y  datos  de 
+discapacidad,  prestaciones  y  situación  familiar.  Una 
+divulgación  podría  afectar  a  la  privacidad  y  a  las 
+personas  usuarias,  y  comprometer  la  confianza  y  la 
+prestación del servicio. 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 33 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 33 de 36 
+
+--- página 34 ---
+Integridad MEDIO
+La  alteración,  pérdida  o  duplicación  de  expedientes, 
+candidaturas,  itinerarios,  actuaciones,  ofertas  o 
+inscripciones  podría  producir  decisiones  incorrectas, 
+afectar al seguimiento y generar perjuicios operativos. 
+Autenticidad MEDIO
+Es necesario asegurar que las solicitudes y accesos en 
+la  plataforma  de  soporte  corresponden  a  usuarios/as 
+legítimos/as  y  técnicos/as  autorizados/as.  La  falta  de 
+control  podría  permitir  alguna  suplantación  o  acceso 
+indebido, comprometiendo la fiabilidad del servicio y la 
+confianza de los/as usuarios/as.
+Trazabilidad MEDIO
+Se requiere históricos de conexiones y logs con fecha, 
+IP,  área,  función  y  acción;  deben  permitir  atribuir 
+acciones y analizar incidentes, con acceso limitado y 
+conservación definida. 
+Valoración del servicio — Disponibilidad  La disponibilidad de la plataforma de gestión de 
+empleo, formación y emprendimiento de la ADL es necesaria para el trabajo diario del personal 
+técnico y para que la ciudadanía pueda consultar ofertas, inscribirse en cursos, gestionar sus 
+candidaturas y realizar trámites relacionados con los servicios. Una interrupción prolongada 
+podría  retrasar  la  atención,  la  gestión  de  expedientes  e  itinerarios,  las  inscripciones  y  el 
+seguimiento de ofertas y acciones formativas. No obstante, su indisponibilidad temporal no 
+supondría por sí sola la paralización de toda la actividad municipal, aunque sí afectaría a la 
+continuidad y calidad de los servicios de la ADL. Por ello, se propone un impacto MEDIO en 
+disponibilidad, con medidas de continuidad y recuperación acordes con la importancia de la 
+plataforma. El pliego prevé disponibilidad 24×7 y recuperación ante situaciones críticas en un 
+plazo de cuatro horas.
+Nivel de seguridad global ENS:  Del análisis anterior se desprende que las dimensiones de 
+confidencialidad, integridad, autenticidad, trazabilidad y disponibilidad se valoran como impacto 
+MEDIO. En consecuencia, el nivel de seguridad exigible a la plataforma de gestión de empleo, 
+formación y emprendimiento de la ADL, conforme al Real Decreto 311/2022, será Nivel de 
+Seguridad MEDIO.
+6.5 Cumplimiento del ENS y medidas de seguridad
+La adjudicataria estará obligada a aplicar todas las medidas técnicas y organizativas necesarias 
+para garantizar el cumplimiento del Nivel MEDIO del ENS en los sistemas y componentes 
+afectados por el contrato. En particular, deberá implementar controles adecuados en las áreas 
+de control de accesos y autenticación, gestión de vulnerabilidades y parches, protección de la 
+información en reposo y en tránsito, gestión de copias de seguridad, plan de continuidad y 
+recuperación, trazabilidad de eventos de seguridad y registro de actividad, protección contra 
+código malicioso, así como cualquier otro control de seguridad aplicable según las guías del 
+Centro Criptológico Nacional (CCN) para sistemas de categoría MEDIO.
+Asimismo, la adjudicataria deberá proporcionar evidencias documentales de dichas medidas 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 34 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 34 de 36 
+
+--- página 35 ---
+(por ejemplo, políticas de seguridad, procedimientos específicos, registros de prueba de sus 
+sistemas de seguridad), y en caso de no contar con certificación acreditada en ENS Nivel 
+Medio,  deberá  aceptar  auditorías  o  verificaciones  por  parte  del  Ayuntamiento  o  entidad 
+designada que confirmen la adecuación del servicio a los requerimientos del ENS.
+6.7.Cumplimiento de la normativa de protección de datos
+En relación con los datos personales manejados en la plataforma, la adjudicataria asumirá la 
+condiciones de encargada del tratamiento, actuando por cuenta y siguiendo en todo momento 
+las instrucciones del Ayuntamiento, que ostenta la condición de responsable del tratamiento.
+Además,  en  cumplimiento  del  Reglamento  General  de  Protección  de  Datos  (RGPD)  y  la 
+normativa española aplicable (LOPDGDD), la adjudicataria deberá suscribir con el Ayuntamiento 
+un Contrato de Encargado de Tratamiento que recoja las obligaciones establecidas en el artículo 
+28 del RGPD, incluyendo, como mínimo, lo siguiente:
+• Uso y finalidad de los datos: Los datos personales a los que la adjudicataria tenga acceso en 
+virtud del contrato solo podrán ser tratados para la finalidad de prestar el servicio de soporte a 
+usuarios/as objeto del mismo, quedando estrictamente prohibido cualquier uso distinto o para 
+fines propios de la adjudicataria.
+• Confidencialidad: La adjudicataria y todo el personal asignado al contrato se comprometen a 
+guardar  secreto y confidencialidad  absoluta  sobre los datos  personales  a los que  accedan, 
+incluso después de la finalización del contrato. Esta obligación se hará extensiva a posibles 
+subcontratistas (que requerirán autorización previa del Ayuntamiento) y se formalizará mediante 
+compromisos escritos individuales de confidencialidad firmados por los técnicos. 
+• Medidas de seguridad: La adjudicataria aplicará medidas técnicas y organizativas adecuadas 
+para proteger los datos personales, de acuerdo con lo dispuesto en el ENS (Nivel MEDIO) y en 
+el RGPD, garantizando la seguridad, integridad, disponibilidad, resiliencia y confidencialidad de 
+la información. Se adoptarán medidas tales como gestión restringida de accesos (asegurando 
+que  los  técnicos  del  soporte  accedan  únicamente  a  los  datos  imprescindibles  para  sus 
+funciones), cifrado o protección equivalente de la información según corresponda, y registro de 
+actividades de tratamiento.
+• Otros aspectos RGPD: El contrato regulará, entre otros extremos, la posibilidad de subencargar 
+tratamientos  (exigiendo  siempre  autorización  expresa del  Ayuntamiento),  la asistencia  de  la 
+adjudicataria al responsable en el cumplimiento de sus obligaciones (atención de derechos de 
+los/as  interesados/as,  colaboración  en  evaluaciones  de  impacto  de  privacidad,  gestión  de 
+brechas de seguridad), así como el destino de los datos al finalizar el contrato (devolución o 
+destrucción segura, según instrucciones del Ayuntamiento, conforme a lo previsto en la Fase de 
+Devolución del Servicio).
+La adjudicataria será,  en todo momento,  responsable de cualquier  infracción en materia de 
+protección de datos que pudiera derivarse de sus actuaciones u omisiones, debiendo mantener 
+indemne al Ayuntamiento frente a reclamaciones de terceros o sanciones administrativas que 
+pudieran  imponerse  por  tal  motivo.  A  estos  efectos,  el  Ayuntamiento  se  reserva  plenas 
+facultades de supervisión y auditoría sobre el cumplimiento de las obligaciones en protección de 
+datos, pudiendo emitir instrucciones de mejora o corrección que la adjudicataria estará obligada 
+a  atender  de  forma  inmediata.  En  suma,  la  adjudicataria  deberá  garantizar  el  tratamiento 
+diligente y seguro de los datos personales involucrados en la plataforma, respetando la legalidad 
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 35 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 35 de 36 
+
+--- página 36 ---
+vigente (RGPD, LOPDGDD) y los estándares de seguridad definidos por el ENS, particularmente 
+los aplicables a un sistema clasificado con nivel de seguridad MEDIO.
+Minimización y datos de discapacidad 
+La recogida de datos se limitará a los necesarios para las finalidades públicas y programas 
+concretos.  Los  campos  relativos  a  discapacidad,  prestaciones  y  situación  familiar  solo  se 
+activarán y utilizarán cuando el Ayuntamiento haya determinado su necesidad, finalidad, base 
+jurídica,  personas autorizadas y plazo de conservación. En particular,  el sistema no deberá 
+solicitar ni conservar diagnósticos, informes médicos u otros detalles de salud que no sean 
+imprescindibles y legalmente habilitados. La adjudicataria configurará perfiles que restrinjan el 
+acceso a estos datos y permitirá su supresión o rectificación conforme a las instrucciones del 
+Ayuntamiento. 
+Migración y devolución del servicio 
+La adjudicataria presentará un plan de migración para aprobación municipal, con inventario de 
+datos  y  documentos,  correspondencia  de  campos,  reglas  de  transformación,  responsables, 
+calendario y controles de integridad. Realizará una migración de prueba, verificará registros, 
+documentos, históricos y relaciones, informará de incidencias y las corregirá antes de la puesta 
+en producción. La migración definitiva requerirá validación del Ayuntamiento y una copia de 
+seguridad verificada y procedimiento de reversión. No eliminará datos de origen antes de la 
+conformidad municipal. 
+A la finalización del contrato, facilitará la devolución de los datos en formatos estructurados, de 
+uso común y documentados, incluyendo documentos, históricos, logs que deban conservarse y 
+relaciones entre registros. Tras la confirmación municipal de recepción, suprimirá las copias bajo 
+su control, incluidas las de subencargados, y emitirá certificado de devolución y/o destrucción; 
+cualquier conservación legal excepcional se comunicará y quedará bloqueada para otros usos. 
+Funciones automatizadas y uso de IA en CV 
+La función prevista para importar PDF a CV podrá analizar e interpretar documentos mediante IA 
+generativa. Antes de habilitarla con datos reales, la adjudicataria documentará el flujo de datos, 
+finalidad, proveedor y ubicación del procesamiento, subencargados, conservación de entradas y 
+resultados, controles de acceso, medidas para evitar el uso de los datos para entrenar modelos y 
+mecanismos de revisión humana. La información extraída deberá poder verificarse y corregirse 
+por  personal  autorizado;  la  herramienta  no  adoptará  decisiones  con  efectos  jurídicos  o 
+significativamente  similares  sobre  las  personas  usuarias  sin  la  evaluación  y  garantías  que 
+determine el Ayuntamiento. 
+(Documento firmado electrónicamente)
+Negociado de Desarrollo de Aplicaciones
+Sección de Innovación y Desarrollo Tecnológico
+Expte 87127/2026
+Página 36 de 36
+Cód. Validación: 95E6RRGAMHGSRM5NANZGLEY7F 
+Verificación: https://sede.castello.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 36 de 36 

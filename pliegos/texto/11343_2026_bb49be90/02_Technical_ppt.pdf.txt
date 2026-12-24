@@ -1,0 +1,373 @@
+
+
+--- página 1 ---
+Pliego de Prescripciones Técnicas – Software y hardware 
+para gestión de citas y turnos
+Objeto y alcance..................................................................................................................................................................................
+Requisitos generales............................................................................................................................................................................
+Requisitos funcionales.........................................................................................................................................................................
+Accesibilidad........................................................................................................................................................................................
+Requisitos técnicos y de arquitectura..................................................................................................................................................
+Requisitos de Seguridad y protección de datos....................................................................................................................................
+Integraciones e interoperabilidad........................................................................................................................................................
+Soporte, mantenimiento y niveles de servicio.....................................................................................................................................
+Hardware necesario.............................................................................................................................................................................
+Ubicaciones y necesidades...................................................................................................................................................................
+Objeto y alcance
+El objeto del contrato es el suministro, implantación, mantenimiento y soporte de una solución 
+software y hardware para gestión de citas previas y turnos de espera para el Ayuntamiento de  
+Villajoyosa.
+Comprenderá la reserva de cita previa con todas las gestiones necesarias, la emisión y gestión de 
+turnos en los puntos de atención y la explotación estadística de la actividad.
+Requisitos generales
+El sistema de gestión de colas y cita previa se deberá alojar en una plataforma software centralizada, 
+desplegada en un entorno Cloud, bajo un modelo SAAS (Software As A Service), garantizando alta  
+disponibilidad en una infraestructura segura que permitirá actualizaciones continuas.
+La solución ofertada deberá contar con soporte técnico profesional garantizado durante toda la 
+ejecución  del  contrato,  con  compromisos  de  disponibilidad  y  tiempos  máximos  de  respuesta  y 
+resolución conforme a los niveles de servicio (SLA) establecidos en este pliego, sin que la continuidad, 
+el soporte y la evolución del producto dependan de comunidades abiertas o desarrollos sin respaldo  
+contractual.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 1 de 9 
+
+--- página 2 ---
+La plataforma será adaptable a las distintas modalidades de atención (cita previa presencial, cita 
+previa con llamada y cita previa para video asistencia), y dispondrá de una gestión completa de colas  
+o listas de espera. 
+El sistema deberá cumplir con el Esquema Nacional de Seguridad (ENS) en su categoría MEDIA, así 
+como con el Reglamento General de Protección de Datos (RGPD).
+Deberá permitir el alta de nuevos servicios municipales, así como un número de usuarios suficiente 
+para las necesidades actuales y futuras.
+Dispondrá de un interfaz de usuario para el ciudadano que ha de ser elegible entre entre castellano, 
+valenciano e inglés, como mínimo.
+Requisitos funcionales
+Gestión
+● La solución permitirá al Ayuntamiento configurar de forma autónoma y flexible sus distintas 
+sedes  (OAC,  Servicios  Sociales,  centros  municipales),  departamentos,  agendas,  trámites, 
+etc... El sistema gestionará tanto agendas de cita previa como colas de turno presencial, 
+permitiendo definir franjas horarias, tiempos de atención por gestión y asignación de puestos 
+o ventanillas. Asimismo, incluirá  reglas para limitar el número  de citas  por ciudadano  o 
+servicio  y  la  posibilidad  de  bloquear  franjas  horarias  para  prevenir  saturaciones  ante 
+campañas de alta demanda o indisponibilidad de personal. 
+● Panel de administración con posibilidad de creación de usuarios contemplando diferentes 
+niveles de acceso (roles administración, supervisión, atención) en función de las necesidades 
+de cada perfil.
+Cita previa
+● Gestión de citas (alta, cambio, anulación) por el personal autorizado y control de reservas  
+duplicadas.
+● Confirmación automática de citas por correo electrónico, posibilidad de remitir enlace en el 
+mismo medio para consulta, cancelación o cambio.
+● Cancelación masiva: se podrán anular en bloque las citas filtradas por oficina, servicio o 
+fecha, indicando un motivo que se comunicará automáticamente a la ciudadanía afectada.
+● Recordatorios de cita por email con antelación configurable, para reducir las ausencias.
+● Para los trámites que el organismo determine, la cita previa permitirá habilitar un espacio 
+web  en  el  que  la  persona  interesada  podrá  aportar  la  documentación  definida  por  el 
+Ayuntamiento,  con  carácter  obligatorio  u  opcional.  Esta  documentación  deberá  poder 
+diferenciarse según el trámite y almacenarse de manera segura según normativa vigente. 
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 2 de 9 
+
+--- página 3 ---
+● La solución permitirá activar un sistema antifraude que impida el acaparamiento y el uso 
+abusivo de las citas. Antes de confirmar una reserva, el sistema validará el correo electrónico 
+o el teléfono de la persona solicitante mediante un código de un solo uso enviado por ese 
+medio,  con  un  número  configurable  máximo  de  intentos  fallidos.  La  reserva  quedará 
+protegida frente a peticiones automatizadas (CAPTCHA o equivalente). Se podrá limitar el 
+número  de  citas  por  persona,  servicio  y  periodo  de  tiempo,  y  el  sistema  detectará  las 
+reservas duplicadas. Adicionalmente el sistema gestionará una lista de restricción y una lista 
+de confianza. Una persona podrá entrar en la lista de restricción de forma automática, por no  
+presentarse a una cita, con una suspensión temporal de duración configurable, o de forma 
+manual  y  permanente  por  decisión  del  responsable  del  servicio.  La  lista  de  confianza 
+recogerá a las personas exentas de restricciones. Ambas listas podrán administrarse por 
+oficina según el perfil del usuario y exportarse en formatos estándar. Todas las operaciones 
+sobre ellas quedarán registradas a efectos de auditoría y se conservará el histórico de altas y 
+bajas.
+● Asignación de profesional: en el caso de la atención por trabajador/a social, en Servicios 
+Sociales, en la primera cita o en el alta del tercero, se le asignará por personal interno a un/a  
+trabajador/a social, que será la que gestione sus citas en adelante.
+● Los formularios web de solicitud de cita previa serán adaptables a dispositivos móviles y 
+completamente configurables en diseño (logotipos, colores, textos y campos por trámite) 
+para mantener la imagen corporativa e integrarse visualmente en la web del Ayuntamiento. 
+Turnos
+● Integración con quioscos táctiles e impresoras de las oficinas municipales para emitir turnos 
+por trámite, ofreciendo además su obtención en formato digital (código QR).
+● Configuración de reglas dinámicas para priorizar automáticamente la atención según el perfil 
+del ciudadano (atención preferente a mayores, movilidad reducida, etc.) o la tipología del 
+servicio.
+● Panel de control para que los responsables municipales visualicen al instante el estado de las  
+colas, servicios y puestos de atención.
+● Registro completo del ciclo de vida de cada turno, midiendo los tiempos de espera y la  
+duración efectiva de la atención por trámite y agente.
+● El  dispensador  soportará  atención  con  cita  previa  (los  usuarios  deberán  validarse 
+presencialmente),  y  atenciones  sin  cita  previa  que  se  atenderán  en  el  momento  de  la 
+presencia en la oficina.
+● Trámites mixtos (turno condicionado a la agenda): cada trámite podrá configurarse como de 
+atención por turno, por cita previa o mixta. En los trámites mixtos, el ciudadano obtendrá el  
+turno en el momento, en el quiosco, desde su teléfono móvil o con ayuda del personal de 
+recepción, pero solo mientras queden huecos libres en la agenda del día. Cada turno ocupará 
+uno de esos huecos, con las mismas franjas, duraciones, puestos y capacidad que la cita 
+previa.  De  este  modo,  citas  y  turnos  comparten  una  única  capacidad  de  atención,  sin 
+solaparse ni generar más espera de la que la oficina puede asumir. Para cada trámite se  
+podrá elegir si el sistema asigna el primer hueco disponible o si el ciudadano escoge la hora  
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 3 de 9 
+
+--- página 4 ---
+entre los que queden libres. También se podrán fijar el horario de emisión de turnos y un  
+número máximo de turnos al día.
+● Cuando no queden huecos en el día, el trámite dejará de ofrecerse en el quiosco o mostrará  
+un aviso. Opcionalmente, el sistema podrá derivar al ciudadano a otro trámite configurado 
+como alternativo, asignándole el primer hueco disponible, u ofrecerle una cita para otro día. 
+El personal autorizado podrá abrir o bloquear huecos de la agenda en el momento, para 
+ajustar la capacidad a la  afluencia  real.  La  estadística distinguirá las  atenciones con cita 
+previa, con turno mixto y con turno libre.
+Atención
+● El sistema realizará el llamamiento de turnos mediante aviso visual en pantalla y acústico 
+(timbre o síntesis de voz), configurables por sala y puesto. Las pantallas mostrarán el turno 
+llamado  junto  con  los  tres  siguientes  en  espera,  permitiendo  proyectar  contenidos 
+multimedia institucionales de forma simultánea con superposición prioritaria automática al 
+producirse una llamada, todo ello gestionable desde el perfil administrador.
+● Los  agentes  podrán  gestionar  las  listas  de  espera  de  forma  colaborativa,  permitiendo 
+redistribuir colas entre puestos, derivar o reenviar un turno a otro servicio y cancelar turnos 
+ausentes. Asimismo, cada puesto o mesa podrá asignarse a uno o varios trámites, y un  
+agente podrá resolver múltiples gestiones distintas asociadas a un mismo tique sin que el 
+ciudadano deba volver a esperar.
+● La plataforma dispondrá de un cuadro de mando (dashboard) con métricas en tiempo real 
+sobre  el  estado  del  servicio,  y  permitirá  generar  informes  estadísticos  exportables 
+(Excel/CSV, PDF) sobre volúmenes de atención, demanda por trámite y tiempos de espera y 
+gestión.
+● El  sistema  incorporará  un  mecanismo  para  recoger  la  valoración  del  ciudadano  tras  la 
+atención  (en  el  propio  puesto,  quiosco  o  vía  móvil/QR)  y  explotar  estadísticamente  los 
+resultados para evaluar la calidad del servicio municipal.
+● El cuadro de mando permitirá definir valores objetivo e identificar fácilmente, mediante 
+códigos de colores, si las métricas se sitúan dentro de ellos. El sistema enviará avisos por 
+correo electrónico cuando se superen los umbrales configurados de personas en espera, 
+tiempo de espera o tiempo de atención.
+● La solución incluirá un módulo de cartelería digital que permita programar los contenidos 
+mediante parrilla horaria por día y hora, lanzar avisos urgentes que se muestren por encima 
+del resto de contenidos y obtener estadísticas de reproducción.
+● Desde  el  puesto  de  atención  se  podrá,  además:  devolver  a  la  cola  a  quien  le  falte  un 
+documento; reenviar el turno a otro puesto o servicio, con demora y comentario, sin perder 
+la prioridad; realizar llamadas y rellamadas automáticas, con prioridades entre servicios; y 
+generar un turno rápido, sin necesidad de emitirlo en el tótem, para registrar atenciones 
+procedentes de otros  canales o de ciudadanos que, en momentos de baja afluencia, no 
+hayan sacado turno en el tótem.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 4 de 9 
+
+--- página 5 ---
+Accesibilidad
+● El sistema completo de cita previa y gestión de turnos (incluyendo el portal web, la aplicación  
+móvil, los tótems expendedores, las impresoras de tickets y las pantallas de sala) deberá 
+cumplir con el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios 
+web y aplicaciones para dispositivos móviles del sector público, el Real Decreto 193/2023, y 
+los  requisitos  técnicos  de  la  norma  UNE-EN  301549  en  su  versión  vigente  (nivel  de 
+conformidad AA de las WCAG 2.1).
+● El tótem contará, al menos, con un software adaptado a personas con discapacidad visual. El 
+sistema irá locutando todas las opciones de la interfaz y el ciudadano podrá interaccionar  
+mediante gestos táctiles en pantalla.
+Requisitos técnicos y de arquitectura
+● Acceso del personal y ciudadanos mediante navegador web, sin instalar software cliente, 
+diseño responsive, para todas las gestiones de reserva, modificación y cancelación, así como 
+llamadas, derivaciones, etc.
+● La solución se prestará exclusivamente como servicio en la nube (SAAS), alojado en centros 
+de datos ubicados en la Unión Europea.
+● Actualizaciones  de  versión  y de  seguridad  desplegadas  por el adjudicatario,  sin  coste  ni 
+intervención del organismo.
+● Disponibilidad garantizada del servicio no inferior al 99,5 % mensual en horario de atención.
+● Registro  de  auditoría  de  las  acciones  de  usuarios  y  administradores,  con  conservación 
+mínima de 12 meses.
+● Hardware en sede (quioscos, pantallas, impresoras): los quioscos expendedores de turnos, 
+pantallas de llamada en sala y demás dispositivos físicos requeridos en las dependencias 
+municipales se detalla en el apartado [Hardware necesario] del presente pliego.
+● Los datos pertenecen al organismo; el adjudicatario garantizará su exportación en formato 
+abierto al finalizar el contrato.
+● Integración  con  la  pasarela  de  correo  (SMTP)  con  remitente  del  dominio  municipal 
+@villajoyosa.es.
+● La  aplicación  deberá  integrarse  nativamente  con  Microsoft  Active  Directory  mediante 
+protocolo seguro LDAPS, permitiendo buscar y seleccionar usuarios del directorio desde el 
+panel de administración para darlos de alta y asignarles sus roles internos. Asimismo, los 
+usuarios accederán al sistema validando en tiempo real sus credenciales corporativas de 
+Windows contra el Active Directory, sin almacenamiento local de contraseñas. 
+● Posibilidad de enlazar el portal de citas desde la web corporativa e incrustar el formulario de 
+reserva.
+● La aplicación contará con una  webapp responsive que permitirá al ciudadano consultar la 
+información  de  cada  oficina  (teléfono,  dirección  y cómo  llegar),  visualizar  el número  de 
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 5 de 9 
+
+--- página 6 ---
+personas en cola, obtener turno o cita  y confirmar su llegada una vez se encuentre dentro de 
+una  distancia  configurable  respecto  a  la  oficina.  Del mismo  modo  le  permitirá  seguir el 
+avance de las llamadas y ser notificado cuando llegue su turno para poder realizar una espera 
+de manera no presencial  
+● Las  solución  incluirá  un  módulo  de  inventario  que  permita  mantener  actualizada  la 
+información
+de todo el hardware que compone la instalación.
+Requisitos de Seguridad y protección de datos
+1. Cumplimiento del Esquema Nacional de Seguridad (Real Decreto 311/2022)
+● El sistema o servicio SAAS ofertado deberá disponer, en el momento de presentación de 
+ofertas (o antes de la adjudicación/inicio del servicio, según determine el PCAP) y mantener 
+en  vigor  durante  toda  la  ejecución  del contrato, la  Certificación  de  Conformidad  con  el  
+Esquema  Nacional de Seguridad (ENS) conforme  al Real Decreto 311/2022, de  categoría 
+MEDIA o superior, emitida por una entidad de certificación acreditada por ENAC (u órgano de 
+auditoría técnica reconocido conforme al art. 41 del RD 311/2022).
+● El  alcance  del  certificado  deberá  cubrir  expresamente  los  sistemas  de  información  que 
+soportan  el servicio  objeto  del contrato  (plataforma  SAAS  de  gestión  de  citas  y  turnos, 
+incluyendo su alojamiento, operación, mantenimiento y soporte).
+● En caso de que la plataforma SAAS se aloje sobre infraestructura en la nube de terceros, el 
+proveedor  de  dicha  infraestructura  deberá  contar  igualmente  con  su  correspondiente 
+Certificación de Conformidad con el ENS de categoría MEDIA o superior.
+● El  mantenimiento  de  la  certificación  en  vigor  tendrá  la  consideración  de  obligación 
+contractual esencial, debiendo el adjudicatario comunicar de inmediato al responsable del 
+contrato cualquier suspensión, retirada, caducidad o modificación de su alcance.
+2. Protección de datos personales (RGPD y LOPDGDD)
+● El adjudicatario tendrá la consideración de Encargado del Tratamiento, debiendo formalizar 
+el correspondiente contrato o acto jurídico conforme al artículo 28 del Reglamento (UE) 
+2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD). El adjudicatario no podrá recurrir a 
+otros  encargados  o  subencargados  del  tratamiento  sin  autorización  previa,  específica  o 
+general, por escrito del responsable del tratamiento,  en los términos previstos en el artículo 
+28 del RGPD.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 6 de 9 
+
+--- página 7 ---
+● Ubicación de los datos: Todos los sistemas de información, servidores principales y copias de 
+seguridad (backups) en los que se almacenen o traten datos personales objeto del contrato 
+deberán  almacenarse  y  tratarse  dentro  del  Espacio  Económico  Europeo.  Cualquier 
+transferencia  internacional  de  datos  fuera  del  EEE  requerirá  el  cumplimiento  de  los 
+mecanismos previstos en  los artículos 44 a 49 del RGPD, así como la autorización previa del 
+órgano de contratación cuando proceda.
+● Cifrado: Se garantizará el cifrado de las comunicaciones en tránsito mediante protocolos 
+seguros actualizados (TLS 1.2 o superior, deshabilitando versiones obsoletas) y el cifrado de 
+los datos en reposo mediante algoritmos criptográficos robustos conforme a las guías CCN-
+STIC.  La  gestión  y  custodia  de  claves  criptográficas  deberá  realizarse  mediante 
+procedimientos seguros y con acceso restringido.
+● Gestión  de incidentes: El adjudicatario  deberá  notificar al responsable  del contrato y  al 
+Delegado de Protección de Datos del organismo cualquier incidente de seguridad o brecha 
+que afecte o pueda afectar a los datos o a la disponibilidad del servicio en un plazo máximo 
+de 24 horas desde que tenga constancia de este, colaborando activamente en su gestión y 
+mitigación. La comunicación deberá incluir, al menos, una descripción de la naturaleza del 
+incidente, sistemas afectados, categorías de datos comprometidos, medidas adoptadas y 
+persona de contacto para la coordinación de la respuesta.
+● Devolución y borrado al finalizar el contrato: Una vez finalizada la prestación del servicio, el 
+adjudicatario deberá devolver al organismo la totalidad de los datos tratados en un formato 
+abierto, estructurado e interoperable, y procederá a su supresión segura, salvo aquellos  
+datos que deban conservarse por obligación legal o que permanezcan temporalmente en 
+copias de seguridad durante los ciclos de retención establecidos, quedando en todo caso 
+bloqueados y sin posibilidad de tratamiento de forma ordinaria.
+Integraciones e interoperabilidad
+● API  REST  documentada  y  disponible  para  el  organismo  sin  coste  adicional,  que  permita 
+explotar los datos desde aplicaciones externas. Debe cubrir, como mínimo, la lectura de 
+citas, turnos, servicios, sedes, puestos, profesionales y estadísticas (tiempos de espera y de 
+atención,  volumen,  ausencias,  satisfacción),  con  filtros  por  fecha,  sede  y  servicio  y 
+paginación, y la creación, modificación y cancelación de citas. Autenticación mediante token 
+(OAuth 2.0 o clave de API) con permisos de solo lectura o escritura por cliente, comunicación  
+cifrada con TLS 1.2 o superior, y límites de uso que no impidan la explotación habitual de los  
+datos. Entorno de pruebas para desarrollar la integración.
+● También permitirá la exportación de datos en formatos abiertos (CSV, JSON) para su carga en 
+herramientas  de  análisis.  Informes  históricos  exportables  (CSV/Excel/PDF)  de  volumen, 
+tiempos, ocupación, ausencias y calidad.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 7 de 9 
+
+--- página 8 ---
+Soporte, mantenimiento y niveles de servicio
+El  adjudicatario  prestará  soporte  técnico  en  horario  laboral  del  organismo,  por 
+teléfono y correo, con gestor de incidencias y un responsable técnico único.
+Gravedad Descripción Respuesta máxima Resolución máxima
+Crítica Servicio  caído  o  imposibilidad  de 
+emitir turnos o reservar citas 1 hora 4 horas
+Alta Función esencial degradada o fallo en 
+una sede 4 horas 1 día laborable
+Media Fallo con alternativa disponible 1 día laborable 5 días laborables
+Baja Consulta no urgente 1 día laborables 1 día
+Si la incidencia no pueda ser resuelta de forma remota y se requiera intervención técnica presencial 
+(in  situ),  el  adjudicatario  deberá  garantizar  la  personación  de  un  técnico  cualificado  en  las 
+instalaciones indicadas en un plazo máximo de tres horas, contadas a partir de la   notificación o 
+apertura de la incidencia.
+Mantenimiento correctivo, evolutivo y adaptativo incluido en el precio, con las actualizaciones de 
+versión y de seguridad.
+Parches de seguridad críticos aplicados en un plazo máximo de 72 horas desde su publicación.
+Ventanas de mantenimiento programado fuera del horario de atención y avisadas con 2 días de 
+antelación.
+Informe mensual de cumplimiento de los niveles de servicio.
+Penalizaciones por  incumplimiento  de  disponibilidad  o  tiempos  de  resolución,  según  el  pliego 
+administrativo.
+Hardware necesario
+● Tres quioscos dispensadores de tickets e impresión de justificantes, con:
+○ Pantalla táctil interactiva de gran formato (mínimo 15 y hasta 32 pulgadas), intuitiva 
+y accesible para personas de movilidad reducida.
+○ Estructura antivandálica con acabados de alta resistencia.
+○ Lector  de  código  de  barras  y  códigos  QR  integrado  (para  escaneo  rápido  del 
+justificante de cita en el móvil o en papel).
+○ Impresora  térmica  de  alta  velocidad  para  la  expedición  de  tickets  de  turno  y 
+justificantes.
+○ Atención  con  Cita  Previa:  Confirmación  inmediata  escaneando  el  código  QR  o 
+introduciendo DNI/localizador, generando el ticket con turno prioritario.
+○ Emisión de Justificantes de Asistencia.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 8 de 9 
+
+--- página 9 ---
+○ Compartimento tipo cajón con guías telescópicas que permita un fácil acceso a la 
+impresora para su mantenimiento diario y lo independice de la cpu, que deberá de 
+alojarse en compartimento independiente.
+○ Alturas mínima y máxima de los elementos accionables de 800 mm y 1200 mm, 
+respectivamente.
+○ Braille y relieve en los elementos accionables del dispensador.
+○ Módulo de audio accesible con botonera física y conexión mini jack de 3,5 mm. El 
+botón  permitirá  regular  el  volumen  de  salida  del  sistema  operativo  mediante 
+pulsaciones: cada pulsación incrementará el volumen en un porcentaje configurable 
+y, al alcanzar el 100 %, la siguiente pulsación lo reducirá a un volumen mínimo, 
+también configurable. El módulo permitirá además ejecutar acciones automáticas al 
+conectar  o  desconectar  el  mini  jack,  así  como  ajustar  el  volumen  al  mínimo 
+establecido al insertarlo.
+● Cuatro players profesionales preparados para funcionamiento continuo, emisión de vídeo y 
+avisos sonoros. Player es el dispositivo tipo nano-PC cuya finalidad es el buen funcionamiento 
+de las pantallas proyectoras, facilitadas por el Ayuntamiento, vía HDMI o conexión similar.
+Ubicaciones y necesidades
+OAC Centro, C/ Mayor 14
+● Siete puestos de atención con cita y sin cita.
+● Un administrador.
+● Un quiosco de atención y dispensador de tickets.
+● Un player.
+Servicios Sociales, Llar del Pensionista,C/ Huir de Maig, s/n
+● Nueve puestos de atención con cita y sin cita.
+● Dos administradores.
+● Un quiosco de atención y dispensador de tickets.
+● Dos players.
+OAC La Cala,Avda. Mariners, 3
+● Dos puestos de atención con cita y sin cita.
+● Un quiosco de atención y dispensador de tickets.
+● Un player.
+Ajuntament de la Vila Joiosa
+Carrer Mayor 14, La Vila Joiosa. 03570 (Alicante). Tfno. 966851001. Fax: 
+Cód. Validación: 3CJ736JDTA7Y3KE73JGEKK95S 
+Verificación: https://villajoyosa.sedelectronica.es/ 
+Documento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 9 de 9 

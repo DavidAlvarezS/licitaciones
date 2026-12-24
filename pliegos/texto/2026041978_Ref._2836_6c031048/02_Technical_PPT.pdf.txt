@@ -1,0 +1,275 @@
+
+
+--- página 1 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+PREGO TÉCNICO PARA A PRESTACIÓN DO SERVIZO DE MANTEMENTO
+DO XESTOR DE BASES DE DATOS ORACLE
+1. Introdución.
+O Concello de Ourense emprega desde fai varios anos o software de Oracle como
+xestor de BBDD, e coma tal, constitúe o soporte de datos para as súas aplicacións de
+nóminas, contabilidade, xestión tributaria, etc. Dispón dunha instalación de Oracle 19
+en RAC sobre dous servidores físicos sobre Red Hat Enterprise Linux 8.4 de 64 bits
+para o entorno de produción e dun entorno virtual, para o entorno de preproducción.
+2. Obxecto.
+O obxecto do presente prego é asegurar o óptimo funcionamento do software Oracle
+empregado, establecendo un soporte técnico do software, así como un mantemento de
+carácter preventivo, correctivo e perfectivo, na instalación do Concello, ademais de
+proporcionar  asistencia  técnica  necesaria  para  garantir  o  seu  uso  continuo,
+xestionando as situacións críticas que ponderan xurdir e realizando tarefas preventivas
+e unha adecuada xestión de cambios de software.
+3. Alcance
+A  continuación  indícanse,  a  modo  de  exemplo,  algunhas  das  tarefas  obxecto  do
+concurso:
+Consultaría en materia de seguridade e protección de datos, administración de bases
+de datos, análise da infraestrutura existente, estudio ante cambios de hardware ou
+software, política de backup, procedemento de arranque e parada, etc..
+Mantemento preventivo das bases de datos, instancias e clusterware: monitorización
+das alertas das instancias e seguimento diario do backup de datos, ocupación de
+tablespaces e datafiles, análise de índices, etc.
+Mantemento correctivo  das bases de datos: soporte e resolución de incidencias e
+xestión de problemas dentro dos tempos de resposta e de resolución definidos nos
+niveis de acordo de servizo, etc.
+Mantemento perfectivo  das bases de datos: análises e mellora do rendemento das
+instancias, das BDs, do sistema operativo e do sistema de almacenamento. Tuning
+SQL, uso memoria RAM e SWAP do SO, análise do SGA e PGA da BBDD, revisión
+configuración backup, etc.
+Mantemento evolutivo  das bases de datos: parcheados e cambios de versión de
+software de BD así como a xestión dos cambios e pases a produción nos esquemas
+de datos das aplicacións, creación novas BBDD, creación de esquemas, tablespaces,
+cambio de ubicación envío backup, datafiles, etc.
+Mantemento adaptativo  das bases de datos: adaptacións que sexa preciso realizar
+tanto en esquemas de bases de datos para adaptarse a cambios necesarios para as
+aplicacións, como no software Oracle debido a cambios en elementos de infraestrutura
+de base (sistema operativo, rede ou almacenamento), etc.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 2 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+En  cada  intervención  realizada  deberase  entregar  un  informe  onde  se  recolla  a
+información relacionada coas tarefas levadas a cabo. No caso de actualizacións ,
+sexan  ou  non  de  seguridade,  deberán  indicarse  os  módulos  actualizados/hotfixes
+correxidos.
+A continuación expóñense, a modo de exemplo, algúns traballos a realizar durante a 
+vixencia do servizo:
+ Monitorización  diaria  dos  recursos  de  base  de  datos  con  recepción  de
+alertas  ao  instante  de  estas  producirse  para  asegurar  o  correcto
+funcionamento, detección do balanceo de servidor, tanto presente como
+futuro, da mesma así como de ficheiros de log do sistema para previr a
+aparición de erros e problemas no entorno.
+ Redimensionamento e axuste da base de datos en caso de ser necesario.
+ Mantemento da política de xestión de copias de seguridade que inclúe a 
+realización de copias lóxicas o exports en quente e de copias físicas, ou 
+consistentes, coa base de datos parada.
+ Control e mellora da fragmentación da base de datos en caso de que fora 
+necesario.
+ Asesoramento para o axuste, o arranque e parada da base de datos.
+ Instalación de parches e novas versións do software de base de datos 
+según sexa liberado por Oracle.
+ Axuste da instalación a novos requirimentos que puideran ser necesarios 
+(novos espazos de táboa, nova ubicación dos ficheiros, etc.).
+ Recuperación parcial o total na instancia de base de datos de produción de 
+copias anteriores en caso de que fose necesario.
+ Asesoramento sobre licenciamento en xeral
+ Etc.
+4. Persoal 
+A empresa adxudicataria deberá dispor polo menos de dúas persoas certificadas en
+Oracle e con cinco (5) anos como mínimo de experiencia na administración de bases
+de datos Oracle.
+5. Horario e tipos de intervencións
+O horario habitual de prestación de servizos será de 08:00 a 20:00 horas. Os servizos
+poderán  prestarse  fora  de  dito  horario  no  caso  de  necesitarse  unha  intervención
+urxente  nos  contornos  de  produción  debido  a  unha  emerxencia  que  afecte  a
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 3 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+indispoñibilidade  dos  datos  de  produción  ou  sexa  necesario  un  corte  do  servizo
+imposíbel de realizar no horario habitual.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 4 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+As intervencións poderán ser de dous tipos:
+Planificadas: para a realización de tarefas previsibles. Solicitaranse con antelación
+suficiente para a súa pronta resolución.
+Non  planificadas: para  a  atención  e  resolución  de  incidencias  urxentes  que
+provoquen a indispoñibilidade dos datos no contorno de produción. Estas poderán ser
+solicitadas de inmediato.
+6. Mantementos preventivos
+O  adxudicatario  deberá  remitir  un  listado  das  actualizacións  recomendadas  polo
+fabricante Oracle, cun pequeno diagnóstico do seu impacto na instalación do Concello,
+e  a  súa  recomendación  sobre  a  instalación  das  mesmas.  A  periodicidade
+establecerase de acordo co adxudicatario.
+O Concello tomará a decisión da súa actualización en base a dito informe.
+No caso de actualizacións de seguridade críticas procederase a súa instalación no
+menor tempo posible. 
+7. Calidade e acordos de niveis de servizo
+Establécense os seguintes niveis mínimos de servizos:
+Dispoñibilidade 24x7 para intervencións non planificadas (de emerxencia que afecten
+á dispoñibilidade dos datos nas contornas de produción).
+Monitorización continuada da BD de produción con recepción de alertas ao instante
+de estas producirse.
+Tempos de resposta de 2 horas  para intervencións non planificadas con atención
+remota (de emerxencia que afecten á dispoñibilidade dos datos nas contornas de
+produción e preproduccion) e tempos de resposta de 5 horas para intervencións de
+igual natureza que requiran de atención presencial.
+Tempos  de  resposta  de  1  xornada  laboral  para  intervencións  remotas  ou
+presenciais derivadas de incidencias ou peticións non urxentes.
+Prognosticar  o  tempo  de  resolución  das incidencias  en  canto  se coñezan  as
+causas das mesmas e se teña planificada unha solución de continxencia ou definitiva e
+de execución das peticións en canto estas teñan un plano de execución.
+Tempo de resposta. Defínese como o tempo que lle levará a un DBA iniciar a intervención
+dende o momento en que esta foi recibida. Non confundir co tempo de resolución da incidencia
+o cal dependerá das características da incidencia e poderá ser valorábel ou pronosticábel logo
+da análise da incidencia.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 5 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+8. Lugar de prestación dos servizos
+Estes servizos serán prestados de xeito remoto a través de Internet por medio dun
+protocolo  de  conexión  seguro  (SSH  e/ou  VPN),  facilitado  polo  CONCELLO,  ou
+terceiros  autorizados  por  este.  O  sistema  usado  polo  Concello  é  compatible  con
+sistemas Windows.
+Asemade, tamén se contemplan realizar traballos in situ nas oficinas do CONCELLO,
+na  cidade  de  Ourense,  particularmente  aqueles  que  requiran  unha  execución  en
+equipo ou en colaboración co persoal propio do CONCELLO ou de terceiras partes.
+Para  a  xestión  do  proxecto,  será  preciso  manter  xuntanzas  de  coordinación  e
+seguimento que se poderán realizar tanto presencialmente como vía telemática.
+9. Xestión de incidencias/solicitudes
+A empresa adxudicataria  disporá  de varios mecanismos  para poder comunicar as
+incidencias  (teléfono,  email,  etc.).  Unha  vez  rematada  unha  incidencia/solicitude
+deberá enviarse ao Concello un informe onde se expliquen, de maneira detallada, os
+pasos realizados para resolver a mesma.
+O teléfono deberá ser un número de ámbito nacional non podendo ser do tipo 902 ou 
+similar.
+10. Protección de datos persoais
+A execución do contrato non implica o tratamento de datos por parte do licitador.
+No entanto, cando pola natureza das actuacións, a resolución de incidencias ou a
+execución  das  tarefas  de  mantemento  resulte  necesario  ou  posible  o  acceso  ou
+tratamento dos devanditos datos, o adxudicatario terá a condición de encargado do
+tratamento e quedará suxeito ás obrigacións establecidas no artigo 28 do RXPD. Para
+ese efecto, formalizarase o correspondente acordo de encarga do tratamento, que
+recollerá o obxecto, a duración, a natureza e a finalidade do tratamento, os tipos de
+datos privados e as categorías de interesados, así como as obrigacións e dereitos das
+partes
+En caso de actuar como encargado do tratamento, o adxudicatario comprométese, en
+particular, a:
+a) Tratar os datos privados  unicamente seguindo  as instrucións  documentadas do
+Concello e exclusivamente para a execución das prestacións obxecto do contrato, sen
+utilizalos para fins propios nin comunicalos a terceiros, salvo autorización expresa ou
+habilitación legal.
+b)  Garantir  que  as  persoas  autorizadas  para  acceder  aos  datos  privados  estean
+suxeitas a un deber de confidencialidade.
+c) Adoptar as medidas técnicas e organizativas apropiadas para garantir un nivel de
+seguridade adecuado ao risco, de conformidade co artigo 32 do RXPD.
+d)  Non  recorrer  a  outros  encargados  do  tratamento  sen  a  autorización  previa  do
+Concello, nos termos establecidos no artigo 28 do RXPD.
+e) Comunicar ao Concello, sen dilación indebida, calquera violación da seguridade dos
+datos privados de la que teña coñecemento.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 6 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+f) Asistir ao Concello, tendo en conta a natureza do tratamento, no cumprimento das
+súas obrigacións en materia de protección de datos privados.
+g)  Poñer  ao  dispor  do  Concello  toda  a  información  necesaria  para  demostrar  o
+cumprimento das súas obrigacións e permitir as actuacións de supervisión e auditoría
+que correspondan.
+O  adxudicatario  deberá  garantir  que  os  datos  privados  aos  que  puidese  acceder
+durante  a  execución  do  contrato  non  sexan  copiados,  extraídos,  descargados  nin
+incorporados  a  sistemas  ou  soportes  alleos  aos  autorizados  polo  Concello,  salvo
+autorización expresa e documentada deste.
+Unha  vez  finalizado  o  contrato,  o  adxudicatario  deberá,  a  elección  do  Concello,
+devolver ou destruír todos os datos privados e as copias existentes, incluídos os que
+puidesen atoparse en soportes, ficheiros temporais, envorcados de bases de datos,
+rexistros  ou  copias  de  seguridade,  salvo  que  exista  unha  obrigación  legal  de
+conservación. En todo caso, deberá garantirse a confidencialidade dos datos durante o
+período en que deban manterse.
+11. Esquema nacional de seguridade
+O adxudicatario estará obrigado a cumprir as disposicións do Real Decreto 311/2022,
+do 3 de maio, polo que se regula o Esquema Nacional de Seguridade (ENS), así como
+as instrucións técnicas de seguridade e las guías CCN-STIC que resulten de aplicación
+aos servizos obxecto do contrato.
+O adxudicatario deberá garantir que os sistemas de información que utilice para a
+prestación dos servizos obxecto do contrato, na medida que resulten de aplicación as
+esixencias do ENS, sexan conformes co devandito Esquema, de acordo coa categoría
+e o nivel de seguridade que correspondan aos sistemas afectados, determinados polo
+Concello.
+O adxudicatario deberá cumprir as políticas, normas, procedementos e instrucións de
+seguridade  establecidos  polo  Concello  para  o  acceso  e  a  intervención  nos  seus
+sistemas de información, especialmente no relativo á xestión de usuarios e permisos,
+identificación e autenticación, control de accesos, confidencialidade, rastrexabilidade
+das actuacións, xestión de incidencias e protección da información.
+O adxudicatario deberá garantir que o persoal que interveña na prestación do servizo
+coñece  e  cumpre  as  obrigas  de  seguridade  que  lle  sexan  aplicables,  e  deberá
+comunicar  ao  Concello  calquera  incidente  de  seguridade  que  poida  afectar  os
+sistemas de información ou á información xestionada, sen dilación indebida.
+O adxudicatario facilitará ao Concello, cando este o solicite, a documentación e as
+evidencias necesarias para acreditar o cumprimento dos requisitos de seguridade que
+resulten  exixibles,  incluídas  las  correspondentes  declaracións  ou  certificacións  de
+conformidade co ENS, cando procedan.
+Estas  obrigas  estenderanse,  na  medida  que  resulte  necesario,  aos  provedores  e
+subcontratistas que participen na prestación do servizo e poidan ter incidencia  na
+seguridade dos sistemas de información do Concello.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH
+
+--- página 7 ---
+Servizo de Sistemas de Información
+Praza Maior nº 1
+32005 – Ourense
+Tel. 988388147
+12. Confidencialidade
+A empresa comprometerase a tratar como estritamente confidencial toda a información
+de calquera  natureza que  lle  sexa entregada ou  á cal teña acceso por razón da
+realización dos servizos obxecto desta concurso.
+Asemade,  comprometerase  a  non  revelar  ningunha  información  sobre  equipos,
+tecnoloxías,  produtos  e  proxectos  os  cales  coñeza,  xa  sexa  de  forma  directa  ou
+indirecta,  ou  con  ocasión  de  visitas,  reunións  e  presentacións  nos  locais  do
+CONCELLO ou de terceiras partes.
+13. Documentación técnica a entregar.
+Deberá presentarse unha memoria técnica onde se detallen e xustifiquen os medios
+técnicos e humanos empregados para a prestación do servizo, a forma de levar a cabo
+o  alcance  solicitado  no  prego  técnico,  planificación  de  actualizacións,  persoal
+asignado, medios empregados para a monitorización da plataforma e parámetros a
+monitorizar, etc.
+Documento asinado electrónicamente conforme á Lei 6/2020.
+A versión impresa do documento electrónico ten a condición de COPIA. 
+Verificación do documento mediante código CSV no sitio http://sede.ourense.gob.es
+CÓDIGO CSV:MT76LN3LJNYKBHYH

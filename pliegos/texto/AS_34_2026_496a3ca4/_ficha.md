@@ -14,3 +14,4 @@
 - [Technical] AS_34-2026_PPT_OJS.pdf: 02_Technical_AS_34-2026_PPT_OJS.pdf (360 KB)
 - [Additional] AS_34-2026_Anexo_2_Proposicion_OJS.docx: 03_Additional_AS_34-2026_Anexo_2_Proposicion_OJS.docx (23 KB)
 - [Additional] AS_34-2026_Anexo_1_Declaracion_Responsable_OJS.docx: 04_Additional_AS_34-2026_Anexo_1_Declaracion_Responsable_OJS.docx (13 KB)
+- [Additional] AS 34 2026 Respuestas consultas licitadores .docx: 05_Additional_AS_34_2026_Respuestas_consultas_licitadores.docx (24 KB)

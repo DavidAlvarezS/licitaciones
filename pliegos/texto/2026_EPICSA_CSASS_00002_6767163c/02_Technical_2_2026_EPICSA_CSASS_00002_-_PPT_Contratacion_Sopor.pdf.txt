@@ -1,0 +1,428 @@
+
+
+--- página 1 ---
+     
+        
+ 
+EXPTE. 2026_EPICSA_CSASS_00002 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+PARTICULARES PARA LA CONTRATACIÓN  DEL 
+SOPORTE Y MANTENIMIENTO DE SISTEMAS DE 
+ALMACENAMIENTO Y SWITCHES IBM 
+ 
+ 
+ 
+PROCEDIMIENTO ABIERTO SIMPLIFICADO 
+ABREVIADO 
+ 
+ 
+ 
+ 
+CLASIFICACIÓN DE LA INFORMACIÓN:  
+SEGURIDAD  
+ 
+PÚBLICA/PUBLICABLE: X USO INTERNO: CONFIDENCIAL:   SECRETA: 
+ 
+CONTROL DE VERSIONES: 
+ 
+ 
+REVISIÓN Nº:  FECHA: AUTOR: CAUSA DEL CAMBIO: 
+V1 15/12/2026 Almudena Franco Cuevas Original 
+V1.1 21/12/2026 Rafael Jesús Díaz Arjona Revisado 
+    
+ 
+ 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  1 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 1/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 2 ---
+     
+        
+ 
+1. OBJETO DEL CONTRATO. 
+ 
+El presente Pliego de Prescripciones Técnicas (PPT) tiene por objeto definir las condiciones técnicas 
+que han de regir la contratación del servicio de soporte técnico y mantenimiento hardware y software 
+(SWMA) de la infraestructura de almacenamiento corporativo del fabricante IBM (switches SAN y 
+cabinas de almacenamiento) de la Empresa Provincial de Información de Cádiz, S.A. (EPICSA), 
+necesaria para garantizar la continuidad operativa de los servicios tecnológicos prestados a la 
+Diputación Provincial de Cádiz y a los ayuntamientos de la provincia. 
+La duración del contrato será de doce (12) meses, con fecha prevista de inicio el 1 de enero de 
+2027 (o desde el día siguiente a la formalización del contrato si esta fuera posterior). 
+ 
+2. SITUACIÓN ACTUAL. 
+Actualmente, para dar servicio a la Diputación Provincial de Cádiz, EPICSA tiene alojados tanto en su 
+CPD principal como en el CPD secundario una serie de elementos de almacenamiento corporativo del 
+fabricante IBM, adquiridos en el año 2020 mediante concurso público. 
+Con fecha 31 de diciembre de 2026 finaliza la vigencia de los servicios de soporte y mantenimiento 
+asociados a dicho equipamiento. 
+En el marco de la evolución tecnológica de la plataforma corporativa, se han desplegado nuevas 
+cabinas de almacenamiento que asumen los servicios de producción de alta criticidad. No obstante, en 
+la arquitectura resultante tras dicho despliegue, los elementos IBM objeto de este contrato continúan 
+desempeñando funciones esenciales con dos niveles diferenciados de criticidad operativa: 
+● Electrónica de red de área de almacenamiento (Switches SAN IBM): Continúan operando en 
+primera línea dentro de la red SAN corporativa, interconectando los servidores con las nuevas 
+cabinas de almacenamiento en producción, así como con el resto de la infraestructura. Su 
+disponibilidad y correcto funcionamiento resultan críticos para garantizar la continuidad de los 
+servicios públicos prestados a la Diputación Provincial de Cádiz. 
+● Cabinas de almacenamiento IBM: Pasan a destinarse a tareas no críticas (entornos de 
+desarrollo, preproducción, pruebas, histórico o almacenamiento secundario), manteniendo su 
+operatividad para optimizar la vida útil del equipamiento existente. 
+En consecuencia, resulta necesario contratar un servicio de mantenimiento y soporte técnico 
+especializado a partir del 1 de enero de 2027 que garantice la disponibilidad de repuestos, la 
+resolución de averías físicas y el acceso a actualizaciones de microcódigo/firmware, adecuando los 
+niveles de servicio a la criticidad real de cada grupo de equipos. 
+ 
+ 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  2 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 2/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 3 ---
+     
+        
+ 
+3. DESCRIPCIÓN Y REQUISITOS.  
+3.1. Equipamiento objeto de mantenimiento y niveles de servicio asignados 
+Se requiere la contratación de los servicios de soporte y mantenimiento para los siguientes elementos 
+de infraestructura de almacenamiento IBM, alojados en el CPD principal de EPICSA y en el CPD 
+secundario, diferenciados según su nivel de criticidad operativa: 
+ 
+TIPO DE EQUIPO MACHINE 
+TYPE-
+MODEL 
+PRODUCTO NÚMERO 
+DE 
+SERIE 
+NIVEL DE 
+SERVICIO (SLA) 
+Electrónica de red (Switches SAN IBM) 
+IBM Storage Networking 
+SAN24B-6 
+8960-F24 HWMA Storage 782547N On-site Repair, 
+ORT=SD, 24x7 
+IBM Storage Networking 
+SAN24B-6 
+8960-F24 HWMA Storage 782547P On-site Repair, 
+ORT=SD, 24x7 
+IBM Storage Networking 
+SAN24B-6 
+8960-F24 HWMA Storage 782547R On-site Repair, 
+ORT=SD, 24x7 
+Cabinas de almacenamiento IBM 
+IBM FlashSystem 7200 NVMe 
+Control Enclosure 
+2076-824 HWMA Storage 78E32P5 On-site Repair, 
+ORT=SBD, 9x5 
+9.6 TB NVMe FlashCore Module 
+(11 discos) 
+2076-ADS6 HWMA Storage  On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 7200 NVMe 
+Control Enclosure 
+2076 - 824 SWMA 
+FlashSystem 
+7000 CTL 
+78E32P5 Normal business 
+hours 
+Storage Device Base Software 2076 -824 SWMA 
+FlashSystem 
+7000 CTL 
+ Normal business 
+hours 
+IBM FlashSystem 5030 SFF 
+Control Enclosure 
+2072-3H4 HWSE Storage 781ZK12 On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 5030 SFF 
+Control Enclosure 
+2072-3H4 HWSE Storage 781ZF28 On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 5030 LFF 
+Control Enclosure 
+2072-3H2 HWSE Storage 781XL74 On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 5000 LFF 
+Expansion Enclosure 
+2072-12G HWMA Storage 7813TE0 On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 5000 LFF 
+Expansion Enclosure 
+2072-12G HWMA Storage 7813TN0 On-site Repair, 
+ORT=SBD, 9x5 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  3 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 3/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 4 ---
+     
+        
+ 
+IBM FlashSystem 5000 LFF 
+Expansion  Enclosure 
+2072-12G HWMA Storage 7813T50 On-site Repair, 
+ORT=SBD, 9x5 
+IBM FlashSystem 5000 LFF 
+Expansion  Enclosure 
+2072-12G HWMA Storage 7813T70 On-site Repair, 
+ORT=SBD, 9x5 
+ 
+ 
+3.2. Alcance técnico del mantenimiento y soporte oficial del fabricante 
+Dado que los equipos objeto del contrato forman parte de la arquitectura de almacenamiento 
+corporativo (incluyendo los switches SAN que interconectan las cabinas en producción) y requieren 
+acceso legal a actualizaciones de microcódigo, parches de seguridad propietarios y soporte de 
+ingeniería de nivel 3 para garantizar la estabilidad e interoperabilidad del sistema, el servicio de 
+soporte y mantenimiento deberá ser prestado directamente por el fabricante (IBM) o a 
+través de un partner oficial autorizado que acredite la contratación del soporte oficial del 
+fabricante para la totalidad de los números de serie relacionados. No se admitirán servicios de 
+mantenimiento prestados exclusivamente por terceros (Third Party Maintenance) sin respaldo 
+contractual directo del fabricante. 
+El servicio comprenderá las siguientes prestaciones: 
+● Suministro y sustitución de repuestos originales (Mantenimiento Correctivo): 
+Diagnóstico y reemplazo de cualquier componente físico averiado (discos, módulos NVMe 
+FlashCore, controladoras, fuentes de alimentación, ventiladores, placas base, módulos SFP/
+transceptores, baterías/BBU, etc.), incluyendo tanto el envío de repuestos originales 
+certificados por IBM como la mano de obra especializada on-site para su sustitución, sin coste 
+adicional alguno para EPICSA. 
+● Derecho de acceso a actualizaciones de Microcódigo y Firmware (Entitlement): 
+Acceso legal y habilitación de descarga en los portales oficiales del fabricante (IBM Fix 
+Central / Passport Advantage) de todas las actualizaciones de microcódigo, firmware (Fabric 
+OS, Storage Virtualize, etc.) y parches de seguridad publicados por IBM para los equipos 
+incluidos en el inventario, siendo el personal técnico de EPICSA el encargado de su aplicación. 
+● Soporte técnico remoto oficial (apertura de casos): Acceso directo al centro de soporte 
+técnico oficial de IBM para la apertura de incidencias (PMR / casos de soporte), análisis de 
+registros de error (logs), diagnóstico de alertas de hardware (Call Home) y escalado a 
+laboratorios de ingeniería de nivel fabricante. 
+3.3. Acuerdos de Nivel de Servicio (SLA) 
+Se establecen las siguientes modalidades de atención diferenciadas en función de la criticidad 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  4 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 4/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 5 ---
+     
+        
+ 
+asignada en la tabla del apartado 3.1, alineadas con los niveles estándar de soporte hardware del 
+fabricante IBM: 
+● (Switches SAN): On-site Repair, ORT=SD, 24x7 (Same Day On-Site Repair — 24x7). 
+● (Cabinas de almacenamiento): On-site Repair, ORT=SBD, 9x5 (Same Business Day 
+On-Site Repair — 9x5). 
+● (Software / SWMA): Normal business hours 
+3.4. Gestión de incidencias y soporte técnico 
+● El adjudicatario garantizará la activación de los contratos oficiales de soporte ante IBM 
+vinculados a los números de serie relacionados y asociados al número de cliente IBM (IBM 
+Customer Number — ICN) que EPICSA facilite al adjudicatario, habilitando el acceso directo al 
+canal oficial de apertura de incidencias de IBM (teléfono 24x7 y portal web de soporte oficial) 
+y a los portales de descarga de microcódigo/firmware, así como facilitando una matriz de 
+escalado del propio adjudicatario para el seguimiento administrativo o logístico de cualquier 
+caso 
+● Las intervenciones on-site de los técnicos certificados se realizarán indistintamente en el CPD 
+principal de EPICSA (Cádiz) o en el CPD secundario, según la ubicación física del equipo 
+afectado. 
+3.5. Seguridad de la información y acceso a los CPD 
+● Control de acceso y confidencialidad: El personal técnico designado por el fabricante/
+adjudicatario que deba acceder al CPD principal de EPICSA o al CPD secundario deberá 
+identificarse previamente, cumplir estrictamente las normas internas de seguridad física de 
+cada centro y estar acompañado en todo momento por personal autorizado de EPICSA. El 
+adjudicatario garantizará la confidencialidad absoluta sobre cualquier dato o configuración a la 
+que pudiera tener acceso, cumpliendo con lo dispuesto en el Esquema Nacional de Seguridad 
+(ENS) y la normativa vigente de protección de datos. 
+3.6. Nivel Partner y Certificación Esquema Nacional de Seguridad 
+Dado el carácter crítico de la infraestructura de almacenamiento corporativo objeto de mantenimiento 
+y su integración con los sistemas de información que prestan servicio a la Diputación Provincial de 
+Cádiz y a los ayuntamientos de la provincia, el adjudicatario deberá acreditar documentalmente, junto 
+con su oferta técnica, el cumplimiento de los siguientes requisitos: 
+ 
+● Certificación de Partner oficial del fabricante: Ostentar y mantener en vigor durante toda 
+la ejecución del contrato la categoría de IBM Platinum Business Partner (o nivel equivalente/
+superior dentro del programa oficial de canales del fabricante IBM), acreditado mediante 
+certificado o carta oficial emitida por el fabricante. 
+ 
+● Certificación en el Esquema Nacional de Seguridad (ENS): Disponer de certificación de 
+conformidad vigente con el Esquema Nacional de Seguridad (ENS), categoría ALTA, conforme 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  5 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 5/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 6 ---
+     
+        
+ 
+a lo dispuesto en el Real Decreto 311/2022, de 3 de mayo, emitida por una entidad de 
+certificación acreditada, cuyo alcance cubra los servicios de soporte y mantenimiento de 
+sistemas de información e infraestructuras objeto del contrato. 
+ 
+ 
+4. FORMATO Y CONTENIDO DE LA PROPUESTA. 
+4.1 Oferta técnica.  
+Con independencia de que el licitador pueda adjuntar a su oferta técnica cuanta información 
+complementaria considere de interés, ésta deberá estar obligatoriamente estructurada de la siguiente 
+forma: 
+● Índice. 
+● Características generales. 
+● Identificación de la oferta. 
+● Acatamiento de las condiciones y cláusulas del Pliego. 
+● Nivel de Partner y Certificación ENS (apartado 3.6): Documentación acreditativa en vigor 
+de la categoría IBM Platinum Business Partner (certificado o carta oficial emitida por el 
+fabricante) y del certificado de conformidad con el Esquema Nacional de Seguridad (ENS), 
+categoría ALTA, conforme al Real Decreto 311/2022, de 3 de mayo. 
+● Servicio Técnico y Acuerdos de Nivel de Servicio (ANS/SLA): Descripción detallada de la 
+modalidad de soporte ofertada para cada grupo de equipamiento (On-site Repair, ORT=SD, 
+24x7 para switches SAN, On-site Repair, ORT=SBD, 9x5 para cabinas de almacenamiento y 
+Normal business hours para el software SWMA), canales de apertura de incidencias y 
+tiempos de respuesta.  
+● Ejecución del contrato, seguridad y confidencialidad: Descripción de los procedimientos 
+de gestión de incidencias, acceso a los portales oficiales de descarga de microcódigo/firmware, 
+medidas de seguridad de la información, confidencialidad y cumplimiento de los protocolos de 
+acceso a los CPD de EPICSA. 
+● Contactos y matriz de escalado: Datos de contacto del coordinador/responsable del servicio 
+y matriz de escalado técnico y administrativo. 
+ 
+ 
+4.2. Oferta Económica 
+Todos los precios se deben proporcionar en Euros, con DOS decimales especificando como partida 
+independiente los impuestos indirectos aplicables.  
+El precio de la oferta no podrá exceder de la cantidad que aparece en el cuadro resumen del Pliego de 
+Cláusulas Administrativas Particulares en su apartado D.  
+ 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  6 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 6/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 7 ---
+     
+        
+ 
+5. LUGAR Y PLAZO DE ENTREGA. 
+El servicio objeto del contrato se prestará, en lo relativo a las intervenciones on-site y entrega de 
+repuestos hardware, en el CPD principal de EPICSA (sito en Plaza de Madrid, S/N; Edificio Estadio; 
+Fondo Sur; Local 2; 11010; Cádiz) y en el CPD secundario de la entidad, según la ubicación física del 
+equipo afectado. 
+Todos los costes derivados del transporte, logística y desplazamiento de técnicos o repuestos correrán 
+íntegramente a cargo del adjudicatario. 
+La duración del servicio será de doce (12) meses, con fecha prevista de inicio el 1 de enero de 
+2027 (o desde el día siguiente a la formalización del contrato si esta fuera posterior). La empresa 
+adjudicataria dispondrá de un plazo máximo de 15 días naturales, a contar desde el inicio de la 
+ejecución del contrato, para acreditar documentalmente ante EPICSA el alta y activación efectiva de 
+los contratos oficiales de soporte ante el fabricante (IBM) para la totalidad de los números de serie 
+relacionados en el apartado 3.1. 
+ 
+ 
+6. CONFIDENCIALIDAD DE LA INFORMACIÓN.  
+El adjudicatario se compromete de manera expresa, tanto durante la vigencia del presente contrato, 
+como después de su extinción, a no difundir, transmitir, revelar a terceras personas cualquier 
+información relativa a EPICSA, Diputación de Cádiz y sus Organismos dependientes y los 
+Ayuntamientos de la Provincia de Cádiz objeto del mismo, a la que tenga acceso como consecuencia 
+de la realización de los trabajos a desarrollar en el objeto del contrato, ni a utilizar tal información en 
+interés propio o de sus familiares o amigos.  
+La prohibición establecida en el párrafo anterior se extiende a la reproducción en cualquier soporte de 
+la información a la que tenga acceso sobre ciudadanos, procedimientos y sistemas de organización, 
+programas informáticos o cualquier otro tipo de información interna, salvo que tal información sea 
+estrictamente necesaria para el desarrollo del contenido inherente al objeto del contrato y se realice 
+dentro del ámbito del mismo.  
+Todas las notas, informes y cualesquiera de otros documentos (incluyendo los almacenados en 
+dispositivos informáticos), elaborados por los recursos asignados durante la vigencia del presente 
+contrato y que se refieran a la actividad de EPICSA, Diputación de Cádiz y sus Organismos 
+dependientes  y los Ayuntamientos, son propiedad, respectivamente, de EPICSA, Diputación de Cádiz 
+y sus Organismos dependientes y/o Ayuntamientos.  
+La vulneración de este compromiso será considerada como causa justificada de extinción de la 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  7 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 7/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==
+
+
+--- página 8 ---
+     
+        
+ 
+presente adjudicación, sin derecho a la percepción de indemnización alguna.  
+En el supuesto de incumplimiento del compromiso asumido y con independencia de la extinción del 
+contrato, EPICSA se reserva el derecho de reclamar los daños y perjuicios que le pudieran causar 
+como consecuencia de la vulneración del deber de confidencialidad y secreto profesional pactado en la 
+presente cláusula.  
+7. SEGURIDAD DE LA INFORMACIÓN Y DE LOS SISTEMAS DE INFORMACIÓN. 
+En aquellas tareas en las que el adjudicatario necesite acceder a los sistemas de información de 
+EPICSA deberá respetar la política de seguridad de la información del SGSI de la Excma. Diputación 
+Provincial de Cádiz, así como la normativa de seguridad en el uso de los recursos informáticos, 
+telefónicos y de redes de comunicación de la Excma. Diputación Provincial de Cádiz, con la finalidad de 
+garantizar la seguridad y eficiencia de los mismos, así como asegurar la confidencialidad, integridad y 
+disponibilidad de la información en ellos almacenada.  
+La Política de Seguridad está publicada en https://sede.dipucadiz.es 
+Es obligación de EPICSA, suministrar a la empresa adjudicataria la Normativa General y Particular de 
+Seguridad, así como los Procedimientos propios de EPICSA para su debido cumplimiento.  
+El adjudicatario y el personal adscrito a la ejecución del contrato deberá informar a  EPICSA de 
+aquellos incidentes de seguridad o debilidades potenciales que detecten durante la prestación del 
+mismo, con el objetivo de dar cumplimiento a lo previsto en esta materia en el Real Decreto 
+311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad en el ámbito de la 
+Administración Electrónica y su normativa de desarrollo así como, en su caso, el RGPD y la LOPDGDD. 
+ 
+El Responsable del Contrato 
+Jefa del Servicio de Sistemas y Redes 
+Almudena Franco Cuevas 
+Colegiada CPIIA Nº 2023/337 
+ 
+ 
+El Director Gerente de EPICSA 
+Antonio Galán Obregón 
+Colegiado CPIIA Nº: 2023/338 
+ 
+EPICSA.  Pz. Madrid, S/N. Edificio Estadio. Fondo Sur. Locales 2 y 10. 11010, Cádiz.  
+T 956 261 500   F 956 270 379   E epicsa@dipucadiz.es    dipucadiz.es  8 de 8 
+ 
+Código Seguro De Verificación tGKptmuVM7LjHkm2VUNGgw== Estado Fecha y hora
+Firmado Por Antonio Galan Obregon Firmado 22/12/2026 12:55:15
+Almudena Franco Cuevas Firmado 22/12/2026 07:27:52
+Observaciones Página 8/8
+Url De Verificación https://sede.dipucadiz.es/verifirma/code/tGKptmuVM7LjHkm2VUNGgw==

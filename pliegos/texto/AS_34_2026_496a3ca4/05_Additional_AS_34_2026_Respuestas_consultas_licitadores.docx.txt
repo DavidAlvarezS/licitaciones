@@ -1,0 +1,80 @@
+RESPUESTAS A CONSULTAS
+Consultas formuladas a través de la Plataforma de Contratación del Sector Público
+Servicio de mantenimiento, soporte, actualización y configuración de la plataforma de revistas científicas de la UNED
+Se recogen a continuación las respuestas propuestas por la Biblioteca a las consultas recibidas. Las referencias al PPT y al PCAP corresponden a los pliegos publicados del expediente.
+Licitador 1
+Antecedente expuesto por el licitador
+El apartado 4 del PPT indica que, en la fecha prevista de inicio del contrato, la instalación partirá de OJS 3.5, versión a la que la Universidad se encuentra actualmente actualizando, y que dicha versión «constituye la línea de base técnica del contrato y no se configura como una migración inicial a cargo de este expediente».
+A fecha de hoy (11-12), la instalación accesible en https://revistas.uned.es declara públicamente la versión OJS 3.3.0.20 en la metaetiqueta generator, y sirve el tema bootstrap3. Dado que el salto de la rama 3.3 a la 3.5 comprende dos versiones mayores, con cambios en el modelo de temas y en las API de plugins, la versión de partida efectiva condiciona de forma sustancial el dimensionamiento de la oferta.
+
+Pregunta 1
+¿En qué versión exacta de OJS se encontrarán los entornos de producción y preproducción en la fecha de inicio de la ejecución? ¿Tiene la Universidad previsto completar la actualización a OJS 3.5 con anterioridad a dicha fecha?
+
+Respuesta
+Conforme al apartado 4 del PPT, en la fecha prevista de inicio del contrato la instalación partirá de OJS 3.5, en la versión menor o de mantenimiento que esté implantada en ese momento en los entornos de producción y preproducción. La versión que figura actualmente en el portal corresponde a la instalación en servicio mientras se completa la actualización. La UNED la está realizando al margen de este expediente, y está previsto que finalice con carácter previo al inicio de la ejecución.
+La versión exacta instalada y el estado de compatibilidad de temas, plugins e integraciones se verificarán durante la fase de arranque del servicio y se recogerán en el informe inicial de situación (apartado 11.1 del PPT).
+Pregunta 2
+En caso de que al inicio de la ejecución la instalación no se encuentre en OJS 3.5, ¿se considera que la actualización desde la rama 3.3 queda comprendida en la cuota fija anual, conforme al apartado 5.4 del PPT, o constituye una actuación imputable a la bolsa de horas de configuración y parametrización?
+
+Respuesta
+La actualización de la rama 3.3 a OJS 3.5 no forma parte del objeto del contrato. Conforme al apartado 4 del PPT, la versión OJS 3.5 «constituye la línea de base técnica del contrato y no se configura como una migración inicial a cargo de este expediente». Por tanto, esa actualización no está comprendida en la cuota fija ni se imputará a la bolsa de horas de configuración y parametrización.
+La cuota fija comprende, según el apartado 5.4 del PPT, las actualizaciones menores y mayores y los cambios de versión principal necesarios para mantener la plataforma, a partir de esa línea de base, en una versión estable y con soporte vigente de PKP durante toda la ejecución, incluidas las adaptaciones de temas, plugins, configuraciones e integraciones existentes que esas actualizaciones requieran.
+Pregunta 3
+La adaptación o sustitución del tema actualmente implantado que resulte necesaria por incompatibilidad con la versión de destino, conservando la identidad visual institucional exigida en el apartado 6 del PPT, ¿se entiende incluida en la cuota fija o imputable a la bolsa de horas?
+
+Respuesta
+La adaptación del tema necesaria para el paso de la rama 3.3 a OJS 3.5 forma parte de la actualización que realiza la UNED al margen del contrato. La instalación de partida incluirá, por tanto, el tema institucional ya operativo en OJS 3.5.
+Durante la ejecución, las adaptaciones del tema necesarias para conservar su funcionamiento y la identidad visual institucional (apartado 6 del PPT) a consecuencia de actualizaciones o cambios de versión están incluidas en la cuota fija, conforme a los apartados 5.1 y 5.4 del PPT. Los ajustes y mejoras adicionales del tema que constituyan actuaciones de configuración, parametrización o adaptación de componentes existentes o disponibles, y que no estén comprendidos en la cuota fija, podrán imputarse a la bolsa de configuración y parametrización, previa solicitud y autorización expresa de la UNED. Quedan excluidos los desarrollos de software a medida en los términos establecidos en el apartado 12 del PPT.
+Pregunta 4
+A efectos de dimensionar la propuesta, ¿puede facilitarse la relación de plugins, temas, personalizaciones, desarrollos propios e integraciones actualmente implantados a los que se refiere el apartado 1 del PPT, con indicación de cuáles son de terceros y cuáles de desarrollo propio?
+
+Respuesta
+La instalación se basa en los componentes de OJS distribuidos por PKP y en plugins disponibles para la plataforma, con un tema institucional adaptado a la identidad visual de la UNED. Las integraciones y protocolos en uso son los indicados en los apartados 4 y 6 del PPT, entre ellos OAI-PMH, DOI/Crossref, ORCID, DOAJ y PN. Las configuraciones, personalizaciones o desarrollos propios a los que se refiere el apartado 1 del PPT tienen carácter complementario respecto de esos componentes.
+Sin perjuicio de lo anterior, y con carácter no exhaustivo, la instalación incorpora como personalización propia la anonimización del nombre de los ficheros en la fase de envío. Su conservación y adaptación en las sucesivas actualizaciones y cambios de versión forma parte de la cuota fija, conforme al apartado 5.4 del PPT.
+La relación detallada de temas, plugins, personalizaciones e integraciones, con su origen y su estado de compatibilidad con la versión implantada, se facilitará al adjudicatario y se verificará en la fase de arranque, conforme al apartado 11.1 del PPT. Su mantenimiento y adaptación se regirán por el reparto entre parte fija y variable de los apartados 5.1, 5.4, 5.5 y 12 del PPT.
+Pregunta 5
+¿Puede facilitarse el volumen aproximado de incidencias y solicitudes de soporte registradas durante el último ejercicio, con su distribución entre graves y leves conforme a la clasificación del apartado 5.7 del PPT?
+
+Respuesta
+Con carácter orientativo, durante el último año se atendieron aproximadamente 60 incidencias y solicitudes de soporte. Este dato no constituye un compromiso de volumen.
+La UNED no dispone de un registro histórico de incidencias con la clasificación del apartado 5.7 del PPT, ya que hasta ahora el servicio se ha prestado con un modelo distinto. La cuota fija anual comprende la atención de las consultas y la gestión y resolución de las incidencias incluidas en su ámbito, sin que se establezca un número máximo de estas. Su alcance es el definido en los apartados 5.1 a 5.4 y 5.7 del PPT, con los tiempos de respuesta y diagnóstico allí establecidos y, en su caso, los ofertados por el adjudicatario.
+Licitador 2 
+Pregunta 1
+[Empresa licitadora] se constituyó el 13 de octubre de 2026 y todavía no ha cerrado ni depositado ningún ejercicio, por lo que no puede acreditar el volumen anual de negocios con cuentas anuales depositadas. ¿Se admite que acredite su solvencia económica y financiera con un seguro de responsabilidad civil profesional en vigor de 300.000 euros por siniestro, como permiten los artículos 86.1 y 87.1.b) de la Ley 9/2017 de Contratos del Sector Público a la empresa que por una razón válida no puede aportar la documentación exigida?
+
+Respuesta
+El apartado 7.1 del Cuadro Resumen del PCAP establece como medio de acreditación de la solvencia económica y financiera un volumen anual de negocios igual o superior a 24.975,00 euros.
+No obstante, de conformidad con el artículo 86.1, párrafo tercero, de la LCSP, cuando un operador económico acredite la existencia de una razón válida que le impida presentar la documentación exigida, podrá acreditar su solvencia económica y financiera mediante otro medio que el órgano de contratación considere apropiado.
+La reciente constitución de una empresa que todavía no haya cerrado ningún ejercicio económico podrá considerarse una razón válida a estos efectos.
+En estas circunstancias, podrá admitirse como medio alternativo un seguro de responsabilidad civil por riesgos profesionales, siempre que su cobertura, cuantía y vigencia resulten adecuadas y suficientes en relación con el objeto del contrato.
+La documentación correspondiente se examinará en el trámite de acreditación de la solvencia, sin perjuicio de que los requisitos exigibles deban concurrir en la fecha de finalización del plazo de presentación de ofertas.
+Pendiente de validación por el Servicio de Contratación, en particular el importe mínimo del seguro.
+Pregunta 2
+El pliego pide a las empresas de menos de cinco años un coordinador con tres años de experiencia acreditable en OJS o en otras plataformas de revistas científicas. ¿Se admite acreditar esa experiencia con el mantenimiento y soporte de otras aplicaciones web desarrolladas en PHP con bases de datos MySQL o PostgreSQL, aunque no sean plataformas de revistas científicas?
+
+Respuesta
+No. El apartado 7.3 del Cuadro Resumen del PCAP exige una persona responsable o coordinadora técnica con una experiencia mínima acreditable de tres años en la administración, mantenimiento, soporte, actualización, integración o desarrollo de plataformas OJS u otras plataformas de gestión y publicación de revistas científicas, que incluya la asistencia funcional a los equipos técnicos de la Biblioteca y a los equipos editoriales de las revistas.
+La experiencia en el mantenimiento y soporte de otras aplicaciones web en PHP con bases de datos MySQL o PostgreSQL no cumple este requisito, aunque se trate de la misma tecnología. El servicio exige experiencia especializada en plataformas de gestión y publicación de revistas científicas, así como conocimientos de los procesos editoriales y de las necesidades de soporte técnico y funcional asociados a estas plataformas.
+Este requisito se aplica a todos los licitadores, con independencia de su antigüedad. Para las empresas de nueva creación, conforme al artículo 90.4 de la LCSP, no se exigirá la relación de servicios realizados en los tres últimos años (primer guion del apartado 7.2 del Cuadro Resumen). Su solvencia técnica se acreditará con los restantes medios del apartado 7.2 y con el compromiso de adscripción de la persona coordinadora del apartado 7.3.
+Licitador 3
+Pregunta 1
+El apartado 4 del PPT indica que, en la fecha prevista de inicio del contrato, la instalación partirá de OJS 3.5, versión a la que la Universidad se encuentra actualmente actualizando, y que dicha versión «constituye la línea de base técnica del contrato y no se configura como una migración inicial a cargo de este expediente».
+A fecha de hoy (11-12), la instalación accesible en https://revistas.uned.es declara públicamente la versión OJS 3.3.0.20 en la metaetiqueta generator, y sirve el tema bootstrap3. Dado que el salto de la rama 3.3 a la 3.5 comprende dos versiones mayores, con cambios en el modelo de temas y en las API de plugins, la versión de partida efectiva condiciona de forma sustancial el dimensionamiento de la oferta.
+
+Respuesta
+La consulta reproduce el antecedente planteado por el Licitador 1 sin formular cuestiones adicionales. Se remite a las respuestas dadas a las preguntas 1, 2 y 3 del Licitador 1 sobre la versión de partida de OJS, la imputación de la actualización desde la rama 3.3 y la adaptación del tema.
+Pregunta 2
+En relación con el requisito de experiencia mínima de tres años exigido al coordinador técnico del servicio, ¿se admitiría como equivalente la experiencia acreditada en el desarrollo, mantenimiento, soporte, actualización e integración de plataformas web, aplicaciones SaaS, sistemas de gestión de contenidos (CMS) u otros sistemas de información, siempre que el equipo adscrito al contrato disponga, en su conjunto, de los conocimientos específicos en OJS y demás tecnologías exigidas en el pliego?
+En caso contrario, ¿se valoraría ampliar dicho requisito atendiendo a los principios de proporcionalidad y libre concurrencia, de conformidad con los artículos 74.2 y 76.3 de la LCSP?
+
+Respuesta
+No se admite como equivalente. Como se ha indicado en la respuesta a la pregunta 2 del Licitador 2, el apartado 7.3 del Cuadro Resumen del PCAP exige que la persona responsable o coordinadora técnica tenga una experiencia mínima acreditable de tres años en plataformas OJS u otras plataformas de gestión y publicación de revistas científicas, incluida la asistencia funcional a los equipos técnicos de la Biblioteca y a los equipos editoriales. La experiencia en plataformas web, aplicaciones SaaS, CMS u otros sistemas de información no cumple ese requisito. Tampoco puede suplirse con los conocimientos del resto del equipo, porque es esta persona quien actúa como interlocutora principal ante la UNED y asume la coordinación y supervisión general del servicio.
+El requisito de experiencia profesional de la persona coordinadora constituye un compromiso de adscripción de medios personales conforme al artículo 76 de la LCSP y se considera justificado y proporcionado atendiendo a los artículos 74.2 y 76.3 de dicha ley.
+El servicio consiste en el mantenimiento, la actualización y el soporte técnico y funcional de una instalación OJS multirrevista con 41 revistas activas. La persona coordinadora, como interlocutora principal ante la UNED y responsable de la supervisión general del servicio, debe contar con experiencia especializada que le permita comprender las necesidades técnicas y funcionales de la plataforma y de sus procesos editoriales (apartados 1, 4, 5 y 7 del PPT).
+Además, el requisito tiene una formulación amplia:
+admite la experiencia en cualquier plataforma de gestión y publicación de revistas científicas, no solo en OJS;
+se limita a tres años;
+no exige titulación determinada, plantilla mínima ni estructura empresarial predeterminada;
+admite a empresarios individuales, que pueden asumir directamente la coordinación;
+no obliga a la persona coordinadora a ejecutar personalmente todas las actuaciones.
+Por todo ello, no se considera procedente modificar el requisito.

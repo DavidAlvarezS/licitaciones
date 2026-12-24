@@ -1,0 +1,3762 @@
+
+
+--- página 1 ---
+ 
+ Calle León y Castillo, 57- 4ª planta 
+35003 - Las Palmas de Gran Canaria 
+TELÉFONO: 928 277530 
+FAX: 928 277690 
+C/ Puerta Canseco, 49 – 2ª planta 
+38003 - Santa Cruz de Tenerife 
+TELÉFONO: 922 531101 
+FAX: 922 242419 
+C.I.F. A-35077817 
+ 
+Expte.: L1167-26 
+ 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARA LA CONTRATACIÓN DEL 
+SERVICIO DE ALOJAMIENTO, SEGURIDAD, MANTENIMIENTO, SOPORTE 
+TÉCNICO Y DESARROLLO EVOLUTIVO, INCLUIDO EL REDISEÑO Y 
+ADAPTACIÓN DE LA PLATAFORMA WEB DEL PROGRAMA MARES, 
+GESTIONADO POR EL INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A., 
+MEDIANTE PROCEDIMIENTO ABIERTO SIMPLIFICADO ORDINARIO Y 
+TRAMITACIÓN ORDINARIA. 
+ 
+ÍNDICE 
+ 
+1.- OBJETO DEL CONTRATO .............................................................................................. 2 
+2.- CARACTERÍSTICAS TÉCNICAS DEL CONTRATO .................................................... 4 
+3.- RESPONSABLE DE LOS SERVICIOS .......................................................................... 27 
+4.- MEDIOS PERSONALES, TÉCNICOS Y MATERIALES ADSCRITOS A LA EJECUCIÓN 
+DEL CONTRATO .................................................................................................................. 27 
+5.- OBLIGACIONES DE LA CONTRATISTA .................................................................... 30 
+6.- CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS ................................................. 34 
+7.- DOCUMENTACIÓN TÉCNICA, INFORMES Y SEGUIMIENTO ............................... 35 
+ANEXO I. MODELOS DE SOLICITUD, AUTORIZACIÓN Y RECEPCIÓN DE ENCARGOS
+ ................................................................................................................................................ 38 
+ANEXO II. MODELOS DE DOCUMENTACIÓN TÉCNICA E INFORMES .................... 42 
+  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 2 ---
+ 
+2 
+ 
+C.I.F. A-35077817 
+1.- OBJETO DEL CONTRATO 
+ 
+El objeto del presente pliego es establecer las condiciones técnicas que han de regir la contratación 
+del servicio de alojamiento, seguridad, mantenimiento, soporte técnico y desarrollo evolutivo, 
+incluido el rediseño y adaptación de la plataforma web del Programa MARES, gestionado por el 
+Instituto Canario de Desarrollo Cultural, S.A. (en adelante, ICDC). 
+ 
+El Programa MARES impulsa la programación y difusión de las artes escénicas y la música en 
+Canarias, facilita la movilidad de las propuestas artísticas y la cooperación con los espacios 
+escénicos públicos, y contribuye al acceso de la ciudadanía a una oferta cultural profesional. Su 
+plataforma digital constituye la herramienta de difusión, coordinación y tramitación de la actividad 
+del programa. 
+ 
+El servicio tiene por finalidad preservar la disponibilidad, seguridad, integridad y continuidad de 
+la plataforma existente y mejorar progresivamente su funcionalidad, usabilidad y accesibilidad, 
+evitando la necesidad de sustituirla integralmente. El ICDC carece de medios personales y 
+materiales propios especializados suficientes para asumir estas prestaciones. 
+ 
+1.1. Entornos y funcionalidades existentes 
+ 
+La contratación comprende, como una unidad tecnológica y funcional, los dos entornos siguientes: 
+ 
+• Portal público (https://mares.icdcultural.org/): agenda de programación, catálogo de 
+espectáculos, directorios de profesionales y empresas y de espacios escénicos, memorias de 
+actividad, información institucional, contacto, soporte y acceso al área privada. 
+ 
+• Entorno privado de gestión (https://gestionmares.icdcultural.org/): extranet autenticada, 
+repositorios de información y documentación y procedimientos de gestión de programaciones, 
+expedientes y datos administrativos, económicos y laborales del programa. 
+ 
+El entorno privado comprende tres perfiles diferenciados:  
+ 
+1) gestores y programadores de espacios escénicos públicos;  
+2) empresas, compañías y profesionales;  
+3) y equipo gestor del ICDC.  
+ 
+Deberá mantenerse la separación de sus permisos y el acceso a las funciones y datos que 
+correspondan a cada perfil. 
+ 
+A efectos del dimensionamiento de la infraestructura tecnológica y de los servicios objeto del 
+contrato, la plataforma web del Programa MARES cuenta actualmente con 907 espectáculos 
+activos, 435 registros activos de profesionales y empresas y aproximadamente 271 espacios 
+escénicos. Estas cifras tienen carácter orientativo y no constituyen límites máximos de usuarios, 
+registros o contenidos, debiendo garantizarse la capacidad de la infraestructura para atender el 
+crecimiento ordinario de la plataforma durante la vigencia del contrato.  
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 3 ---
+ 
+3 
+ 
+C.I.F. A-35077817 
+1.1.1. Características tecnológicas de la plataforma existente 
+ 
+La plataforma web del Programa MARES está constituida por dos entornos diferenciados que 
+presentan características tecnológicas propias, cuyo funcionamiento deberá preservarse durante la 
+ejecución del contrato. 
+ 
+- El portal público se encuentra desarrollado sobre el gestor de contenidos WordPress y 
+utiliza tecnologías web basadas en PHP, HTML, CSS y JavaScript. Su diseño se sustenta 
+en el tema Salient y su correspondiente tema hijo (Salient Child). Entre los componentes 
+utilizados para su creación se encuentra WPBakery Page Builder, destinado a la edición de 
+contenidos. 
+ 
+- El entorno privado de gestión presenta una interfaz de administración basada en la plantilla 
+Metronic, desarrollada sobre Bootstrap 4. Incorpora bibliotecas de JavaScript como 
+jQuery, DataTables y Select2, utilizadas para facilitar la interacción de los usuarios con las 
+funcionalidades de la aplicación. Asimismo, también se usa tecnología web basada en PHP.  
+ 
+La adjudicataria podrá proponer su actualización o sustitución cuando resulte técnicamente 
+aconsejable y se garantice la continuidad de las funcionalidades de la plataforma, con sujeción a 
+las condiciones de ejecución del contrato. 
+ 
+1.2. Configuración de las prestaciones 
+ 
+La contratación se estructura en dos bloques de prestaciones coordinadas, que integran un único 
+objeto contractual y no constituyen lotes independientes. 
+ 
+BLOQUE PRESTACIÓN RÉGIMEN ECONÓMICO 
+A Alojamiento, seguridad, mantenimiento y 
+soporte técnico de ambos entornos. 
+Cuota fija mensual; 12 mensualidades 
+por período anual. 
+B Rediseño, adaptación funcional y desarrollo 
+evolutivo a demanda de ambos entornos. 
+Precio unitario por hora; máximo de 110 
+horas por cada período de doce meses. 
+ 
+El servicio se prestará sobre la plataforma existente, preservando su información y 
+funcionalidades. Las prescripciones del presente pliego constituyen mínimos obligatorios; las 
+mejoras eventualmente ofertadas y adjudicadas serán igualmente exigibles, en los términos del 
+Pliego de Cláusulas Administrativas Particulares (en adelante, PCAP). Los códigos del 
+Vocabulario Común de Contratos Públicos (CPV) correspondientes son: 
+ 
+• 72262000-9: Servicios de desarrollo de software. 
+• 72267000-4: Servicios de mantenimiento y reparación de software. 
+• 72413000-8: Servicios de diseño de sitios web. 
+• 72415000-2: Servicios de hospedaje de operación de sitios web. 
+• 72253000-3: Servicios de unidad de asistencia y apoyo. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 4 ---
+ 
+4 
+ 
+C.I.F. A-35077817 
+2.- CARACTERÍSTICAS TÉCNICAS DEL CONTRATO 
+ 
+A) CARACTERÍSTICAS DE LA PRESTACIÓN 
+A.1. BLOQUE A. ALOJAMIENTO, SEGURIDAD, MANTENIMIENTO Y SOPORTE 
+TÉCNICO 
+El servicio tendrá carácter continuado desde la fecha de inicio de la ejecución contractual y 
+comprenderá tanto el portal público como el entorno privado de gestión del Programa MARES, 
+extendiéndose a la totalidad de los componentes tecnológicos que integran la plataforma o de los 
+que depende su funcionamiento. 
+La cuota mensual fija comprenderá todos los costes derivados de la ejecución de las prestaciones 
+incluidas en el Bloque A, así como los medios y recursos que resulten necesarios para garantizar 
+el correcto funcionamiento de la plataforma durante la vigencia del contrato, sin que pueda 
+repercutirse a la entidad contratante ningún coste adicional por dichos conceptos ni imputarse las 
+actuaciones realizadas a las horas de desarrollo evolutivo previstas en el Bloque B. 
+La contratista podrá disponer de infraestructura propia o recurrir a medios proporcionados por 
+terceros, siempre que la solución tecnológica adoptada resulte compatible con la plataforma 
+existente y permita garantizar el cumplimiento de las condiciones técnicas y demás obligaciones 
+establecidas en el presente pliego. La intervención de terceros proveedores no eximirá a la 
+contratista de las obligaciones y responsabilidades asumidas frente al Instituto Canario de 
+Desarrollo Cultural, S.A. 
+A.1.1. RECEPCIÓN DE LOS SISTEMAS, TRANSICIÓN Y EVENTUAL MIGRACIÓN 
+INICIAL 
+El ICDC dispone, en virtud del contrato menor correspondiente al expediente S1161-26, cuya 
+vigencia comprende el período transcurrido entre el 1 de enero y el 12 de febrero de 2027, de 
+cobertura contractual para la transferencia y, en su caso, migración de la plataforma web del 
+Programa MARES, incluida la asistencia técnica del proveedor saliente durante el proceso de 
+transición a la empresa que resulte adjudicataria del presente contrato. 
+La adjudicataria deberá colaborar en el proceso de transición bajo la supervisión de la persona 
+responsable del contrato y en coordinación, cuando proceda, con el proveedor saliente, asumiendo 
+las actuaciones necesarias para la recepción de los sistemas y su puesta en funcionamiento en la 
+infraestructura tecnológica destinada a la prestación del servicio. 
+En particular, las actuaciones que deberá asumir la adjudicataria durante el proceso de transición 
+comprenderán las siguientes prestaciones: 
+a) Preparación y configuración de la infraestructura tecnológica. 
+La adjudicataria deberá disponer de una infraestructura tecnológica preparada para recibir y alojar 
+ambos entornos del Programa MARES, atendiendo a las características tecnológicas descritas en 
+el apartado 1.1.1 del presente pliego. Esta actuación comprenderá la contratación o puesta a 
+disposición de los recursos de alojamiento necesarios, así como su configuración y adecuación a 
+las características técnicas de ambos entornos, de manera que el proveedor saliente pueda efectuar 
+la transferencia de los sistemas en condiciones adecuadas. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 5 ---
+ 
+5 
+ 
+C.I.F. A-35077817 
+b) Recepción y verificación de los recursos tecnológicos. 
+La adjudicataria deberá recibir y comprobar que dispone de la totalidad de los recursos necesarios 
+para asumir la administración y el mantenimiento de la plataforma con plena autonomía respecto 
+del anterior proveedor. 
+A estos efectos, deberá verificar, entre otros, los siguientes elementos: 
+• El código fuente de las aplicaciones y de los desarrollos específicos de la plataforma. 
+• Las bases de datos y su correspondiente estructura. 
+• Los archivos y contenidos multimedia alojados en ambos entornos. 
+• La documentación técnica disponible. 
+• Los accesos necesarios para la administración de los sistemas. 
+• Las licencias de los componentes tecnológicos utilizados. 
+En caso de detectar deficiencias en la información o en los recursos recibidos, deberá comunicarlo 
+a la persona responsable del contrato para que el ICDC pueda adoptar las medidas oportunas. 
+c) Compatibilidad tecnológica de la infraestructura. 
+La solución de alojamiento adoptada deberá reunir las características técnicas necesarias para 
+garantizar el funcionamiento de los sistemas existentes, teniendo en cuenta las tecnologías sobre 
+las que se encuentran desarrollados ambos entornos. 
+La adjudicataria deberá comprobar la compatibilidad de las versiones de los lenguajes de 
+programación y de las bases de datos, así como de las extensiones y demás dependencias utilizadas 
+por la plataforma. 
+Esta prestación tiene por finalidad preservar la operatividad de los sistemas existentes, sin que 
+comporte necesariamente la reconstrucción de su arquitectura tecnológica. 
+d) Configuración de los servicios asociados a la plataforma. 
+La adjudicataria deberá realizar las actuaciones necesarias para garantizar que los servicios 
+vinculados a la plataforma continúen funcionando correctamente tras su eventual traslado a la 
+nueva infraestructura. 
+En particular, esta prestación comprenderá: 
+• La configuración de los subdominios mares.icdcultural.org y gestionmares.icdcultural.org. 
+• La configuración y funcionamiento de los certificados digitales que permiten establecer 
+conexiones seguras. 
+• El funcionamiento de los formularios y de los sistemas de envío de comunicaciones y 
+notificaciones por correo electrónico. 
+• La comunicación entre el portal público y el entorno privado de gestión. 
+• La conservación de las integraciones con servicios externos que se encuentren operativas 
+en el momento de la transferencia. 
+e) Verificación de la integridad de la información y del funcionamiento de la plataforma. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 6 ---
+ 
+6 
+ 
+C.I.F. A-35077817 
+Una vez efectuada la transferencia, la adjudicataria deberá realizar las comprobaciones necesarias 
+para verificar que la plataforma conserva la información preexistente y que sus funcionalidades 
+continúan operativas. 
+A tal efecto, deberán comprobarse, como mínimo, los siguientes extremos: 
+ENTORNO O PERFIL 
+DE USUARIO 
+COMPROBACIONES MÍNIMAS 
+Portal público Correcta visualización del catálogo de espectáculos, agenda de 
+programación, directorios y demás contenidos publicados. 
+Gestores y programadores 
+de espacios escénicos 
+Acceso al entorno privado, consulta del catálogo, gestión de las fichas de 
+espacios escénicos y tramitación de propuestas de programación. 
+Empresas y profesionales Acceso al entorno privado, gestión de sus fichas y espectáculos, consulta y 
+aceptación de propuestas de programación y aportación de 
+documentación. 
+Equipo gestor del 
+Programa MARES 
+Acceso a las herramientas de administración, validación de registros, 
+seguimiento de programaciones y expedientes, control presupuestario y 
+explotación de la información. 
+Integridad de la 
+información 
+Conservación de los registros existentes y de la documentación asociada a 
+estos, incluida la información histórica de la plataforma. 
+f) Seguridad y continuidad del servicio durante la transición. 
+La adjudicataria deberá adoptar las medidas necesarias para garantizar que el proceso de transición 
+no comprometa la disponibilidad de la plataforma ni la integridad y confidencialidad de la 
+información alojada en ella. 
+A tal efecto, deberá participar en la planificación de las intervenciones técnicas que puedan afectar 
+al funcionamiento del servicio, verificar la disponibilidad de copias de seguridad recuperables y 
+establecer, en coordinación con el proveedor saliente cuando proceda, un procedimiento de 
+recuperación que permita restablecer la operatividad de la plataforma ante eventuales incidencias 
+derivadas de la migración. Cualquier intervención que implique una interrupción programada del 
+servicio deberá contar con la conformidad previa de la persona responsable del contrato. 
+La totalidad de las prestaciones descritas en el presente apartado se entenderá comprendida en la 
+cuota mensual del Bloque A, sin que pueda generar costes adicionales para la entidad contratante 
+ni imputarse a las horas de desarrollo evolutivo previstas en el Bloque B. 
+En el supuesto de que la adjudicataria coincida con la anterior prestadora del servicio y no resulte 
+necesario efectuar la migración de la plataforma, no será exigible la realización de aquellas 
+actuaciones que resulten innecesarias por la continuidad de la infraestructura existente. No 
+obstante, la adjudicataria deberá verificar que los sistemas reúnen las condiciones técnicas 
+establecidas en el presente pliego y efectuar las actuaciones de adecuación que, en su caso, resulten 
+necesarias. 
+ 
+Con independencia de que se produzca o no un cambio de proveedor, durante el primer mes de 
+ejecución del contrato la adjudicataria deberá entregar al ICDC un inventario técnico actualizado 
+de la plataforma, que refleje su configuración y estado de funcionamiento, así como las posibles 
+deficiencias detectadas y las medidas que se propongan para su corrección. Dicho inventario 
+formará parte de la documentación inicial prevista en el apartado 7. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 7 ---
+ 
+7 
+ 
+C.I.F. A-35077817 
+Dentro de ese mismo plazo, y en coordinación con el equipo del Programa MARES, la 
+adjudicataria elaborará una propuesta de planificación inicial de las actuaciones de rediseño, 
+adaptación funcional y desarrollo evolutivo correspondientes al Bloque B, atendiendo a las 
+necesidades del programa y a los límites económicos y temporales establecidos en el presente 
+pliego, con especial atención a la adaptación a dispositivos móviles y a la integración con Podio. 
+Dicha planificación no supondrá por sí misma la autorización de los trabajos propuestos. 
+ 
+La totalidad de las actuaciones previstas en el presente apartado se entenderá comprendida en la 
+cuota mensual del Bloque A, sin que su ejecución pueda dar lugar a una facturación adicional a la 
+entidad contratante ni imputarse a las horas de desarrollo evolutivo previstas en el Bloque B. 
+ 
+A.1.2. INFRAESTRUCTURA DE ALOJAMIENTO Y ADMINISTRACIÓN DE 
+SISTEMAS 
+ 
+La adjudicataria deberá proporcionar y administrar la infraestructura tecnológica necesaria para 
+garantizar el funcionamiento de los dos entornos de la plataforma web del Programa MARES, de 
+conformidad con las prescripciones técnicas del presente apartado y con las características 
+descritas en el apartado A.1.1. 
+ 
+La solución de alojamiento deberá reunir, como mínimo, las siguientes características: 
+ 
+CARACTERÍSTICA PRESCRIPCIÓN TÉCNICA MÍNIMA 
+Capacidad y 
+dimensionamiento 
+La infraestructura deberá disponer de recursos suficientes para soportar el 
+volumen de información existente y la actividad ordinaria de ambos 
+entornos, teniendo especialmente en cuenta los períodos de mayor 
+demanda vinculados a los procesos de programación del Programa 
+MARES. 
+Administración de 
+sistemas 
+La adjudicataria asumirá la gestión técnica de la infraestructura y de los 
+servicios sobre los que opera la plataforma, realizando las actuaciones 
+necesarias para preservar su rendimiento y garantizar su correcto 
+funcionamiento durante la vigencia del contrato. 
+Entorno de ejecución y 
+compatibilidad 
+tecnológica 
+La infraestructura deberá permitir la ejecución de aplicaciones 
+desarrolladas en PHP y disponer de un sistema de gestión de bases de datos 
+compatible con la plataforma existente. Deberá admitir las extensiones y 
+dependencias necesarias para el funcionamiento de WordPress y de la 
+aplicación privada de gestión, garantizando que las actualizaciones 
+tecnológicas no comprometan su operatividad. 
+Dominios y 
+comunicaciones 
+Se garantizará el funcionamiento de los subdominios mares.icdcultural.org 
+y gestionmares.icdcultural.org, así como la gestión y renovación de los 
+certificados digitales necesarios para establecer comunicaciones seguras. 
+El ICDC conservará el control sobre sus dominios y deberá disponer de 
+los accesos necesarios para garantizar la continuidad del servicio ante un 
+eventual cambio de proveedor. 
+Entorno de pruebas La adjudicataria deberá disponer de un entorno diferenciado del de 
+producción que permita comprobar el funcionamiento de las 
+actualizaciones y desarrollos antes de su implantación definitiva, evitando 
+que estas actuaciones afecten a los usuarios de la plataforma. El entorno 
+deberá contar con acceso restringido y utilizar, preferentemente, datos 
+ficticios o anonimizados. 
+Escalabilidad La solución de alojamiento deberá permitir la adaptación de los recursos 
+tecnológicos al crecimiento ordinario de la plataforma. Cuando se detecten 
+necesidades extraordinarias que excedan del alcance contractual, la 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 8 ---
+ 
+8 
+ 
+C.I.F. A-35077817 
+adjudicataria deberá comunicarlas de forma motivada a la persona 
+responsable del contrato. 
+Licencias y 
+dependencias 
+tecnológicas 
+La adjudicataria deberá garantizar la disponibilidad y vigencia de las 
+licencias necesarias para el funcionamiento de la solución tecnológica 
+empleada, evitando la introducción de dependencias que puedan dificultar 
+injustificadamente el mantenimiento posterior de la plataforma por parte 
+del ICDC o de terceros autorizados. 
+ 
+Los costes derivados del alojamiento y de los recursos tecnológicos necesarios para la ejecución 
+de las prestaciones comprendidas en este bloque, así como las licencias necesarias para su 
+funcionamiento, se entenderán incluidos en la cuota mensual ofertada por la adjudicataria. 
+ 
+Queda excluido del objeto del presente contrato el suministro y la renovación de las licencias de 
+Podio, cuya contratación corresponde directamente al ICDC, sin perjuicio de las actuaciones de 
+integración e interoperabilidad que, en su caso, puedan encargarse a la adjudicataria en el marco 
+del Bloque B. 
+ 
+La contratación de servicios tecnológicos con terceros no eximirá a la adjudicataria de las 
+responsabilidades asumidas frente al ICDC. En particular, deberá garantizar la adecuada gestión 
+de sus proveedores y la renovación de las licencias a su cargo, sin que la falta de cumplimiento de 
+estas obligaciones pueda repercutir económicamente sobre la entidad contratante. 
+ 
+A.1.3. DISPONIBILIDAD Y MONITORIZACIÓN 
+ 
+La adjudicataria deberá garantizar una disponibilidad mínima mensual del 99,5 % en cada uno 
+de los dos entornos de la plataforma web del Programa MARES, calculada de forma 
+independiente sobre el tiempo efectivo de prestación del servicio durante cada mes. A tal efecto, 
+deberá disponer de herramientas de monitorización automatizada que permitan supervisar 
+permanentemente el funcionamiento de ambos entornos y detectar aquellas incidencias que puedan 
+comprometer su disponibilidad. 
+ 
+Se considerará que existe indisponibilidad cuando los usuarios no puedan acceder a cualquiera de 
+los dos entornos de la plataforma o utilizar sus funcionalidades esenciales. A efectos del cálculo 
+de la disponibilidad mensual, no se tendrán en cuenta las interrupciones del servicio previamente 
+autorizadas por la persona responsable del contrato para realizar labores de mantenimiento, ni 
+aquellas cuya causa sea acreditadamente ajena a la responsabilidad de la adjudicataria y aceptada 
+por la persona responsable del contrato. En todo caso, esta responderá de las interrupciones 
+imputables a los proveedores tecnológicos que haya contratado para la prestación del servicio. 
+ 
+Cuando resulte necesario efectuar actuaciones de mantenimiento que impliquen una interrupción 
+temporal del servicio, la adjudicataria deberá comunicarlo previamente al ICDC, indicando el 
+alcance de la intervención y su duración estimada. Dichas actuaciones deberán realizarse, 
+preferentemente, en períodos de menor actividad de la plataforma, evitando interferir en los 
+procesos de programación del Programa MARES. 
+ 
+La adjudicataria deberá reflejar en los informes mensuales de seguimiento los períodos de 
+indisponibilidad registrados, indicando su duración, sus causas, las exclusiones aplicadas y las 
+actuaciones realizadas para restablecer el servicio, o dejar constancia expresa de la ausencia de 
+interrupciones durante el período objeto de seguimiento. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 9 ---
+ 
+9 
+ 
+C.I.F. A-35077817 
+A.1.4. MANTENIMIENTO PREVENTIVO, CORRECTIVO Y ADAPTATIVO 
+ 
+La adjudicataria deberá garantizar el mantenimiento de ambos entornos de la plataforma web del 
+Programa MARES durante toda la vigencia del contrato, realizando tanto las actuaciones 
+destinadas a prevenir posibles incidencias como aquellas necesarias para corregir las deficiencias 
+que puedan afectar a las funcionalidades existentes. 
+ 
+El servicio comprenderá las siguientes modalidades de mantenimiento: 
+ 
+a) Mantenimiento preventivo. 
+ 
+Comprenderá las actuaciones periódicas destinadas a anticipar posibles fallos y preservar el 
+correcto funcionamiento de la plataforma, sin necesidad de que medie una solicitud previa por 
+parte del ICDC. 
+ 
+En particular, la adjudicataria deberá: 
+ 
+• Supervisar el estado de la infraestructura de alojamiento y su capacidad para atender las 
+necesidades de la plataforma. 
+• Mantener actualizados los componentes tecnológicos utilizados, previa comprobación de 
+su compatibilidad con los sistemas existentes. 
+• Comprobar la vigencia de las licencias y certificados digitales necesarios para la prestación 
+del servicio. 
+• Optimizar el funcionamiento de las aplicaciones y las bases de datos cuando se detecten 
+deficiencias de rendimiento. 
+• Identificar posibles riesgos derivados de la obsolescencia de los componentes tecnológicos 
+y adoptar las medidas preventivas que correspondan. 
+ 
+b) Mantenimiento correctivo. 
+ 
+Comprenderá las actuaciones necesarias para diagnosticar y subsanar los errores técnicos que 
+afecten al funcionamiento de las aplicaciones o impidan a los usuarios utilizar adecuadamente las 
+funcionalidades existentes. 
+ 
+A título enunciativo, se entenderán comprendidas en esta modalidad las siguientes actuaciones: 
+ 
+• Corrección de errores que impidan a los usuarios acceder a sus cuentas. 
+• Resolución de fallos en los formularios de alta o modificación de espectáculos y espacios 
+escénicos. 
+• Subsanación de incidencias que impidan presentar o tramitar propuestas de programación. 
+• Corrección de errores en la visualización del catálogo público y de los contenidos de la 
+plataforma. 
+• Restablecimiento del funcionamiento de las herramientas de gestión y exportación de 
+información utilizadas por el equipo del Programa MARES. 
+• Recuperación de la información afectada por incidencias técnicas, cuando resulte 
+necesaria. 
+ 
+La resolución de estas incidencias se entenderá comprendida en la cuota mensual, con 
+independencia de que hayan sido detectadas directamente por la adjudicataria o comunicadas por 
+los usuarios de la plataforma. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 10 ---
+ 
+10 
+ 
+C.I.F. A-35077817 
+ 
+c) Mantenimiento adaptativo. 
+ 
+Comprenderá las intervenciones técnicas necesarias para preservar el funcionamiento de las 
+funcionalidades existentes ante los cambios que puedan producirse en el entorno tecnológico de la 
+plataforma. 
+ 
+Se incluyen en esta modalidad, entre otras, las adaptaciones necesarias para mantener la 
+compatibilidad de las aplicaciones tras la actualización de WordPress o de las versiones de PHP, 
+así como las derivadas de cambios en las dependencias tecnológicas sobre las que opera la 
+plataforma. 
+ 
+El mantenimiento adaptativo no comprenderá la incorporación de nuevas funcionalidades ni la 
+modificación sustancial de las existentes, que podrán ser objeto de encargo en el marco del Bloque 
+B. 
+ 
+d) Condiciones de ejecución de las intervenciones técnicas. 
+ 
+La adjudicataria deberá adoptar las precauciones necesarias para evitar que las actuaciones de 
+mantenimiento afecten al funcionamiento de la plataforma o comprometan la información alojada 
+en ella. 
+ 
+Cuando la naturaleza de la intervención lo requiera, deberá comprobar previamente su viabilidad 
+en el entorno de pruebas y disponer de un procedimiento de recuperación que permita restablecer 
+el estado anterior del sistema en caso de producirse algún fallo. Las actuaciones que puedan afectar 
+a la disponibilidad del servicio deberán ajustarse a las condiciones de mantenimiento programado 
+establecidas en el apartado anterior. 
+ 
+Cuando se detecten vulnerabilidades de seguridad que puedan comprometer la plataforma, la 
+adjudicataria deberá adoptar las medidas de protección necesarias e informar al ICDC de aquellas 
+que, por su gravedad, requieran una intervención urgente. 
+ 
+La totalidad de las prestaciones de mantenimiento comprendidas en el presente apartado se 
+entenderá incluida en la cuota mensual del Bloque A. En ningún caso podrán imputarse a las horas 
+de desarrollo evolutivo las actuaciones destinadas a preservar o restablecer el funcionamiento de 
+las funcionalidades existentes. 
+ 
+A.1.5. COPIAS DE SEGURIDAD, RECUPERACIÓN Y CONTINUIDAD 
+ 
+La adjudicataria deberá disponer de un sistema de copias de seguridad que permita preservar la 
+información almacenada en ambos entornos de la plataforma web del Programa MARES y 
+garantice su recuperación ante cualquier incidencia que pueda comprometer su integridad o 
+disponibilidad. 
+ 
+El sistema de copias de seguridad deberá cumplir, como mínimo, las siguientes prescripciones: 
+ 
+CONCEPTO PRESCRIPCIÓN TÉCNICA MÍNIMA 
+Periodicidad Se realizarán copias de seguridad recuperables con un intervalo máximo de 24 
+horas. En caso de que la adjudicataria haya ofertado una frecuencia superior como 
+criterio de adjudicación, deberá respetar el compromiso adquirido. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 11 ---
+ 
+11 
+ 
+C.I.F. A-35077817 
+Contenido Las copias deberán comprender la información almacenada en ambos entornos, así 
+como los componentes tecnológicos necesarios para recuperar las aplicaciones y 
+restablecer su funcionamiento. Deberá garantizarse especialmente la conservación 
+de la documentación vinculada a los procedimientos de gestión del Programa 
+MARES. 
+Período de 
+conservación 
+Las copias de seguridad deberán conservarse durante un período mínimo de 30 
+días. Podrán utilizarse sistemas de copias completas, incrementales o diferenciales, 
+siempre que permitan recuperar íntegramente la información correspondiente a los 
+puntos de restauración conservados. 
+Almacenamiento 
+y protección 
+Las copias deberán almacenarse de forma cifrada y separada del entorno principal 
+de producción, adoptándose las medidas de seguridad necesarias para evitar que 
+una incidencia en los sistemas principales comprometa igualmente la información 
+respaldada. 
+Supervisión La adjudicataria deberá comprobar el correcto funcionamiento del sistema de 
+copias de seguridad y adoptar las medidas necesarias para subsanar los errores que 
+se produzcan durante su ejecución, garantizando el cumplimiento de la 
+periodicidad establecida. 
+Pruebas de 
+recuperación 
+Se realizará, como mínimo, una prueba efectiva de restauración durante cada 
+período de doce meses de ejecución contractual, incluida la eventual prórroga. Esta 
+prueba deberá permitir comprobar que la información respaldada puede 
+recuperarse y que los sistemas restaurados conservan sus funcionalidades 
+esenciales. 
+ 
+En caso de producirse una incidencia que requiera la recuperación total o parcial de la información, 
+la adjudicataria deberá realizar las actuaciones necesarias para restablecer el funcionamiento de la 
+plataforma, respetando los tiempos máximos establecidos en el presente pliego. 
+ 
+La adjudicataria deberá disponer de un procedimiento de recuperación que permita restablecer los 
+sistemas ante una eventual pérdida de información. Las pruebas de restauración deberán realizarse 
+en condiciones que no comprometan la seguridad de los datos ni interfieran injustificadamente en 
+el funcionamiento ordinario de la plataforma. En los informes mensuales de seguimiento deberá 
+dejarse constancia del cumplimiento de la periodicidad de las copias de seguridad y de las 
+eventuales incidencias detectadas durante su realización, o de la ausencia de estas. Asimismo, 
+deberán documentarse las pruebas y actuaciones de recuperación efectivamente realizadas. 
+ 
+La totalidad de las prestaciones comprendidas en este apartado se entenderá incluida en la cuota 
+mensual del Bloque A, sin que su ejecución pueda generar costes adicionales para la entidad 
+contratante. 
+ 
+A.1.6. SOPORTE TÉCNICO Y GESTIÓN DE INCIDENCIAS 
+ 
+La adjudicataria deberá prestar asistencia técnica a los usuarios de la plataforma web del Programa 
+MARES, atendiendo las consultas e incidencias relativas al funcionamiento de ambos entornos. A 
+tal efecto, deberá designar una persona de contacto y facilitar al ICDC una dirección de correo 
+electrónico y un número de teléfono a través de los cuales puedan comunicarse las incidencias y 
+formularse las consultas de carácter técnico. 
+ 
+El servicio de asistencia ordinaria se prestará de lunes a viernes, entre las 9:00 y las 17:00 horas, 
+conforme al horario oficial de Canarias, excluidos los días festivos oficiales aplicables. No 
+obstante, la adjudicataria deberá garantizar la atención permanente de las incidencias críticas, 
+mediante un canal específico de emergencia disponible las 24 horas del día, todos los días del año. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 12 ---
+ 
+12 
+ 
+C.I.F. A-35077817 
+ 
+A efectos de determinar los tiempos de atención, se distinguirán las siguientes categorías de 
+incidencias: 
+ 
+TIPO DE 
+INCIDENCIA 
+DEFINICIÓN TIEMPO 
+MÁXIMO DE 
+RESPUESTA 
+RESTABLECIMIENTO 
+Crítica Incidencia que provoque la 
+indisponibilidad de cualquiera 
+de los entornos, impida el 
+funcionamiento de sus 
+funcionalidades esenciales o 
+comprometa gravemente la 
+seguridad de la plataforma. 
+4 horas naturales. 12 horas naturales. 
+Ordinaria Cualquier otra incidencia o 
+consulta técnica que no 
+comprometa gravemente el 
+funcionamiento de la 
+plataforma. 
+8 horas dentro del 
+horario ordinario 
+de asistencia. 
+En función de su naturaleza y 
+complejidad, manteniendo 
+informado al usuario afectado. 
+ 
+En caso de que la adjudicataria haya ofertado una reducción de los tiempos de respuesta y 
+restablecimiento de las incidencias críticas, resultarán exigibles los plazos comprometidos en su 
+oferta. 
+ 
+Los plazos comenzarán a computarse desde la detección de la incidencia por la adjudicataria o 
+desde su comunicación a través de los canales habilitados, atendiendo al hecho que se produzca 
+en primer lugar. Se entenderá por respuesta el inicio efectivo de la atención técnica y por 
+restablecimiento la recuperación de las funcionalidades esenciales afectadas. 
+ 
+La adjudicataria deberá mantener informado al ICDC sobre la evolución de las incidencias críticas 
+hasta su resolución. Asimismo, incorporará a los informes mensuales de seguimiento una relación 
+de las incidencias atendidas, indicando los tiempos de respuesta y, cuando proceda, de 
+restablecimiento, así como las actuaciones realizadas, o dejando constancia de la ausencia de 
+incidencias durante el período correspondiente. 
+ 
+La prestación del servicio de asistencia técnica y resolución de incidencias se entenderá 
+comprendida en la cuota mensual del Bloque A, sin que pueda generar costes adicionales para la 
+entidad contratante. 
+ 
+A.1.7. SEGURIDAD DE LA INFORMACIÓN 
+ 
+a) Cumplimiento del Esquema Nacional de Seguridad. 
+ 
+La adjudicataria deberá garantizar la seguridad de los sistemas de información utilizados para la 
+prestación del servicio, adoptando las medidas técnicas y organizativas necesarias para proteger la 
+plataforma web del Programa MARES, de conformidad con lo dispuesto en el Real Decreto 
+311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad. A efectos de la 
+presente contratación, la categoría de seguridad de referencia será la BÁSICA. 
+ 
+De conformidad con lo dispuesto en los artículos 2.3 y 38 del Real Decreto 311/2022, de 3 de 
+mayo, la adjudicataria deberá acreditar la conformidad con el Esquema Nacional de Seguridad de 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 13 ---
+ 
+13 
+ 
+C.I.F. A-35077817 
+los sistemas de información bajo su responsabilidad que sustenten la prestación del servicio. 
+Atendiendo a la categoría BÁSICA establecida para la presente contratación, dicha conformidad 
+podrá acreditarse mediante la correspondiente declaración de conformidad, sustentada en una 
+autoevaluación realizada conforme a la normativa aplicable y a las instrucciones del Centro 
+Criptológico Nacional. Cuando la adjudicataria recurra a proveedores de servicios tecnológicos, 
+deberá acreditar igualmente la conformidad de los sistemas y servicios contratados con terceros en 
+aquellos supuestos en que resulte exigible. 
+ 
+b) Requisitos técnicos mínimos de seguridad. 
+ 
+Sin perjuicio de las medidas que resulten exigibles conforme al Esquema Nacional de Seguridad, 
+la adjudicataria deberá garantizar el cumplimiento de las siguientes prescripciones: 
+ 
+ÁMBITO REQUISITOS TÉCNICOS MÍNIMOS 
+Seguridad de las 
+comunicaciones 
+Ambos entornos deberán funcionar mediante conexiones cifradas a través del 
+protocolo HTTPS. La adjudicataria garantizará la vigencia de los certificados 
+digitales y la utilización de protocolos seguros para la administración de los 
+sistemas. 
+Identificación y 
+autenticación de 
+usuarios 
+El acceso al entorno privado deberá efectuarse mediante credenciales 
+individualizadas. Se establecerán mecanismos de protección frente a intentos 
+reiterados de acceso no autorizado y autenticación mediante doble factor para 
+las cuentas con privilegios de administración. 
+Gestión de permisos Los usuarios únicamente podrán acceder a la información y funcionalidades 
+correspondientes a su perfil. La comprobación de los permisos deberá 
+realizarse desde el servidor, sin depender exclusivamente de las restricciones 
+establecidas en la interfaz de usuario. 
+Protección de las 
+credenciales 
+Las contraseñas deberán almacenarse mediante procedimientos criptográficos 
+seguros. En ningún caso podrán enviarse al navegador las contraseñas, sus 
+valores criptográficos de verificación (hashes) ni otras credenciales cuya 
+gestión deba efectuarse exclusivamente en el servidor. 
+Protección de la 
+documentación 
+Los documentos aportados a través del entorno privado deberán permanecer 
+protegidos frente al acceso de personas no autorizadas. Su almacenamiento y 
+recuperación deberán garantizar que cada usuario únicamente pueda consultar 
+la documentación para la que disponga de los correspondientes permisos. 
+Seguridad de los 
+archivos adjuntos 
+La plataforma deberá disponer de mecanismos de validación de los archivos 
+aportados por los usuarios, evitando la incorporación de contenidos 
+potencialmente dañinos para los sistemas. 
+Protección de la 
+infraestructura 
+La adjudicataria deberá adoptar las medidas de protección necesarias frente a 
+accesos no autorizados y actividades maliciosas, mediante cortafuegos u otras 
+soluciones tecnológicas que proporcionen un nivel de protección adecuado. 
+Actualizaciones de 
+seguridad 
+Deberán mantenerse actualizados los componentes tecnológicos de ambos 
+entornos, prestando especial atención a las vulnerabilidades que puedan 
+afectar al gestor de contenidos WordPress y a las tecnologías empleadas en la 
+aplicación privada. 
+Gestión de sesiones Deberán establecerse mecanismos seguros de gestión de las sesiones de los 
+usuarios, incluyendo su cierre efectivo y la expiración automática tras 
+períodos de inactividad adecuados a la naturaleza de cada perfil. 
+Registro de 
+actividad 
+Se mantendrán registros que permitan identificar los accesos y las actuaciones 
+relevantes realizadas mediante cuentas con permisos de administración. 
+Dichos registros deberán estar protegidos frente a modificaciones y accesos 
+no autorizados. 
+Separación de 
+entornos 
+Las intervenciones que requieran pruebas deberán efectuarse en un entorno 
+diferenciado del de producción. Se evitará la utilización de datos personales 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 14 ---
+ 
+14 
+ 
+C.I.F. A-35077817 
+reales, salvo que resulte imprescindible y haya sido previamente autorizada 
+por el ICDC. 
+Seguridad de las 
+integraciones 
+Las comunicaciones con otros sistemas deberán efectuarse mediante 
+mecanismos seguros de autenticación y autorización, limitando el acceso a la 
+información estrictamente necesaria para cada integración. 
+ 
+c) Revisión de seguridad y gestión de vulnerabilidades. 
+ 
+Durante el primer mes de ejecución del contrato, la adjudicataria deberá efectuar una revisión 
+inicial de las condiciones de seguridad de ambos entornos, identificando las posibles 
+vulnerabilidades y deficiencias técnicas existentes. Los resultados de esta revisión deberán 
+incorporarse al inventario técnico inicial, acompañado de una propuesta de medidas correctoras 
+que atienda a la gravedad de los riesgos detectados. 
+ 
+Durante la vigencia del contrato, la adjudicataria deberá supervisar la aparición de nuevas 
+vulnerabilidades y adoptar las actuaciones de mantenimiento necesarias para evitar que estas 
+comprometan el funcionamiento o la seguridad de la plataforma. La detección de una 
+vulnerabilidad grave deberá comunicarse al ICDC sin demora indebida, adoptándose las medidas 
+de protección que resulten necesarias hasta su subsanación. 
+ 
+d) Gestión de incidentes de seguridad. 
+ 
+La adjudicataria deberá colaborar con el ICDC en la gestión de cualquier incidente de seguridad 
+que afecte o pueda afectar a la plataforma del Programa MARES. 
+ 
+Cuando tenga conocimiento de un incidente, deberá comunicarlo sin demora indebida a la persona 
+responsable del contrato, facilitando la información disponible sobre su naturaleza y alcance. 
+Asimismo, deberá adoptar las medidas necesarias para contener sus efectos y recuperar el 
+funcionamiento seguro de los sistemas. Cuando el incidente pueda afectar a datos personales, se 
+estará, adicionalmente, a las obligaciones establecidas en el apartado del presente pliego relativo 
+a la protección de datos. 
+ 
+En los informes mensuales de seguimiento se dejará constancia de las actuaciones efectuadas en 
+materia de seguridad, así como de los incidentes detectados o de la ausencia de estos durante el 
+período correspondiente. 
+ 
+e) Certificaciones adicionales de seguridad. 
+ 
+La certificación conforme a la norma ISO/IEC 27001 o equivalente tendrá carácter de compromiso 
+contractual adicional cuando haya sido ofertada y valorada conforme a los criterios de adjudicación 
+establecidos en el Pliego de Cláusulas Administrativas Particulares. Su ámbito deberá comprender 
+las prestaciones objeto de valoración y mantenerse vigente durante la ejecución del contrato, sin 
+que dicha certificación sustituya las obligaciones derivadas del Esquema Nacional de Seguridad. 
+ 
+Las actuaciones ordinarias de prevención, mantenimiento y subsanación de vulnerabilidades 
+comprendidas en el Bloque A se entenderán incluidas en la cuota mensual ofertada, sin que puedan 
+generar costes adicionales para la entidad contratante. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 15 ---
+ 
+15 
+ 
+C.I.F. A-35077817 
+A.1.8. DOCUMENTACIÓN TÉCNICA Y SEGUIMIENTO MENSUAL 
+ 
+La contratista mantendrá actualizada la documentación técnica necesaria para la administración y 
+el mantenimiento de ambos entornos. La elaboración y entrega de los inventarios, informes y 
+demás documentos de seguimiento se ajustará a lo dispuesto en el apartado 7. Las contraseñas y 
+otras credenciales se facilitarán exclusivamente mediante un canal seguro y separado. 
+ 
+Al finalizar cada mes, la contratista presentará el informe de seguimiento previsto en el apartado 
+7.2, que permitirá comprobar la ejecución del Bloque A y, cuando proceda, las actuaciones 
+autorizadas del Bloque B. 
+ 
+Se facilitarán los registros o evidencias pertinentes para la comprobación por la responsable del 
+contrato, con las limitaciones de acceso que procedan por razones de seguridad o protección de 
+datos. El informe mensual será soporte necesario para la conformidad de la prestación, sin 
+perjuicio de las comprobaciones específicas y del régimen de penalidades previsto en el PCAP. 
+ 
+A.2. BLOQUE B. REDISEÑO, ADAPTACIÓN FUNCIONAL Y DESARROLLO 
+EVOLUTIVO A DEMANDA 
+ 
+El presente bloque comprende los trabajos técnicos necesarios para incorporar nuevas 
+funcionalidades a la plataforma del Programa MARES o modificar sustancialmente las existentes. 
+Su ejecución se realizará mediante encargos sucesivos, en función de las necesidades que 
+determine el ICDC, y se retribuirá mediante la aplicación del precio unitario por hora ofertado por 
+la adjudicataria. 
+ 
+Se establece una previsión máxima de CIENTO DIEZ (110) horas de trabajo durante el período 
+inicial de doce meses de ejecución del contrato. En caso de acordarse la prórroga, se dispondrá de 
+otras CIENTO DIEZ (110) horas para el período adicional, sin que puedan acumularse las no 
+consumidas durante el período inicial. Estos límites se establecen sin perjuicio de las 
+modificaciones contractuales previstas en el Pliego de Cláusulas Administrativas Particulares. 
+ 
+La entidad contratante determinará las actuaciones que deban ejecutarse en función de las 
+prioridades del Programa MARES y de la disponibilidad de horas y presupuesto. No existirá 
+obligación de consumir la totalidad de las horas previstas ni derecho de la adjudicataria a percibir 
+compensación alguna por las que no hayan sido requeridas. 
+ 
+Las actuaciones descritas en los apartados siguientes delimitan el ámbito material de los servicios 
+susceptibles de encargo, sin que la adjudicación comporte la obligación de ejecutar íntegramente 
+todas ellas. No obstante, la adjudicataria estará obligada a realizar los trabajos que le sean 
+válidamente requeridos dentro del objeto y los límites del contrato, de conformidad con el 
+procedimiento establecido en el presente pliego. 
+ 
+La prestación se desarrollará sobre la plataforma existente, preservando la continuidad y 
+operatividad de ambos entornos. No se exige la reconstrucción integral de la plataforma, el 
+desarrollo de una aplicación móvil nativa ni la sustitución completa de los sistemas de gestión 
+utilizados por el ICDC. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 16 ---
+ 
+16 
+ 
+C.I.F. A-35077817 
+A.2.1. PORTAL PÚBLICO: REDISEÑO, AGENDA CULTURAL, CATÁLOGO Y 
+DIRECTORIOS 
+ 
+El portal público del Programa MARES constituye el principal medio de difusión de la 
+programación y de consulta de los espectáculos y espacios escénicos vinculados al programa. Las 
+actuaciones de rediseño estarán orientadas a mejorar su presentación y facilitar el acceso a la 
+información por parte de la ciudadanía y de los profesionales del sector cultural. 
+ 
+Podrán ser objeto de encargo las siguientes actuaciones: 
+ 
+• Rediseño de la página de inicio y de las interfaces del portal. Adaptación de las plantillas y 
+de la organización de los contenidos para dar mayor visibilidad a la programación cultural y 
+facilitar el acceso a los apartados de participación en MARES. Los trabajos respetarán la 
+identidad visual institucional facilitada por el ICDC. Cuando la naturaleza del encargo lo 
+aconseje, podrá requerirse la presentación de una propuesta gráfica previa a su implementación. 
+ 
+• Mejora de la agenda cultural. Adaptación de los mecanismos de consulta y visualización del 
+calendario de actividades. Podrán incorporarse o mejorarse los filtros por isla, municipio, fecha 
+y disciplina artística, siempre que los datos disponibles permitan su aplicación. Se procurará 
+facilitar la consulta de las próximas actividades y el acceso a la ficha de cada evento. 
+ 
+• Mejora del catálogo de espectáculos y profesionales. Adaptación de las herramientas 
+existentes de búsqueda, filtrado y ordenación de resultados. Podrán incorporarse criterios 
+relativos a la disciplina y al género artístico, así como al público destinatario. También podrán 
+atender al formato y a la duración del espectáculo o a su fecha de estreno. Los filtros se definirán 
+en función de la información disponible y de los campos que autorice el ICDC. 
+ 
+• Rediseño de las fichas públicas. Mejora de la organización y presentación de la información 
+de los espectáculos, profesionales y espacios escénicos, favoreciendo la consulta de sus 
+características y de los materiales gráficos asociados. Podrán incorporarse mecanismos de 
+visualización o descarga de fichas cuando lo autorice la entidad contratante. 
+ 
+• Mejora del directorio de espacios escénicos. Adaptación de las fichas de los recintos, con 
+especial atención a la información técnica y a su localización, incluida la mejora de los 
+mecanismos de geolocalización sobre los datos disponibles. Podrán mejorarse las galerías de 
+imágenes y las herramientas que permitan a los usuarios autorizados actualizar la información 
+de cada espacio. 
+ 
+• Mejora de la autonomía del equipo gestor. Adaptación de las herramientas de edición y 
+publicación para facilitar que el personal autorizado del ICDC pueda actualizar los contenidos 
+institucionales y los apartados informativos sin necesidad de solicitar al proveedor una 
+intervención técnica para cada cambio ordinario. 
+ 
+• Optimización técnica para buscadores. Mejora del posicionamiento orgánico mediante la 
+adaptación de la estructura de las páginas intervenidas y de sus metadatos. Cuando se 
+modifiquen direcciones de páginas existentes, se adoptarán las medidas necesarias para 
+preservar el acceso a los contenidos y evitar enlaces rotos. No se incluye la gestión de campañas 
+publicitarias ni se exige la obtención de posiciones concretas en los buscadores. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 17 ---
+ 
+17 
+ 
+C.I.F. A-35077817 
+• Optimización del rendimiento de las interfaces. Adaptación de los elementos gráficos y de 
+los mecanismos de carga de los contenidos afectados por el rediseño, con el fin de evitar 
+demoras innecesarias en su visualización. La optimización ordinaria de la infraestructura y la 
+corrección de fallos de rendimiento comprendidos en el Bloque A no serán objeto de facturación 
+por este concepto. 
+ 
+La selección y aprobación de los contenidos institucionales corresponderá al ICDC. La obtención 
+de derechos y autorizaciones de uso de los materiales facilitados corresponderá a la entidad 
+contratante o a los titulares que procedan. Las herramientas de publicación deberán respetar los 
+permisos y criterios de visibilidad establecidos por la entidad contratante, sin permitir la 
+exposición de información reservada del entorno privado. 
+ 
+La incorporación de materiales facilitados por el ICDC podrá formar parte de un encargo concreto 
+cuando resulte necesaria para la puesta en funcionamiento de la mejora solicitada.  
+ 
+A.2.2. ENTORNO PRIVADO DE PROGRAMADORES Y ESPACIOS ESCÉNICOS 
+(PERFIL A) 
+ 
+Los desarrollos destinados a este perfil tendrán por finalidad facilitar a las entidades participantes 
+la gestión de sus espacios escénicos y la planificación de su programación dentro del Programa 
+MARES. Podrán comprender las siguientes actuaciones: 
+ 
+• Gestión de espacios escénicos. Mejora de los formularios de alta y actualización de los 
+recintos, permitiendo ampliar o modificar la información técnica disponible sobre sus 
+instalaciones. Podrán adaptarse los mecanismos de incorporación de imágenes y documentos 
+para facilitar la actualización de las fichas. 
+ 
+• Consulta del catálogo y selección de espectáculos. Incorporación o mejora de filtros que 
+permitan identificar propuestas en función del caché, del público destinatario, de la fecha de 
+estreno o de las necesidades técnicas. Cuando la información disponible lo permita, podrán 
+desarrollarse herramientas de consulta que faciliten valorar la compatibilidad de los 
+espectáculos con las características de cada recinto. 
+ 
+• Planificación de la programación cultural. Mejora de las herramientas para consultar las 
+fechas de programación y gestionar las propuestas. Podrán incorporarse avisos sobre 
+coincidencias de fechas o posibles incompatibilidades, sin sustituir la decisión de las entidades 
+responsables de la programación. 
+ 
+• Seguimiento de propuestas y expedientes. Adaptación de los mecanismos de consulta para 
+conocer el estado de cada propuesta y las actuaciones pendientes, favoreciendo el acceso a la 
+información vinculada a cada programación. 
+ 
+• Consulta de los recursos económicos. Mejora de las herramientas que permitan visualizar el 
+crédito asignado a cada entidad y las cantidades comprometidas o disponibles. Podrán 
+incorporarse avisos o controles relativos a la cofinanciación de actuaciones y a los límites 
+económicos establecidos por el programa. 
+ 
+Los cálculos y validaciones de carácter económico se efectuarán conforme a los parámetros y 
+reglas aprobados por el ICDC. Su funcionamiento deberá comprobarse mediante casos de prueba 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 18 ---
+ 
+18 
+ 
+C.I.F. A-35077817 
+previamente definidos. El acceso a la información de otras entidades quedará limitado a los 
+permisos que correspondan a cada usuario. 
+ 
+A.2.3. ENTORNO PRIVADO DE EMPRESAS, COMPAÑÍAS Y PROFESIONALES 
+(PERFIL B) 
+ 
+Las actuaciones dirigidas a este perfil tendrán por objeto facilitar la participación de las empresas 
+y profesionales en MARES, reduciendo las dificultades en la presentación de información y en el 
+seguimiento de las propuestas de programación. 
+ 
+Podrán encargarse las siguientes mejoras: 
+ 
+• Gestión del perfil y de los espectáculos. Adaptación de los formularios utilizados para 
+incorporar y actualizar la información de las entidades y de sus espectáculos. Podrán 
+incorporarse nuevos campos y mecanismos de validación que faciliten la correcta 
+cumplimentación de los datos. 
+ 
+• Presentación y actualización de documentación. Mejora de los mecanismos de carga de 
+archivos, con indicaciones sobre los requisitos que deban reunir los documentos. Podrán 
+incorporarse avisos relativos a la documentación pendiente o próxima a caducar, siempre que 
+el sistema disponga de la información necesaria. 
+ 
+• Seguimiento y aceptación de las propuestas de programación. Adaptación de las 
+funcionalidades que permitan consultar las propuestas recibidas y acceder a las condiciones de 
+cada actuación. Deberá favorecerse la identificación de los datos de la propuesta aceptada y del 
+estado en que se encuentre su tramitación. 
+ 
+• Subsanación de documentación. Mejora de las herramientas que permitan identificar la 
+información que deba corregirse o completarse, procurando evitar que los usuarios tengan que 
+volver a introducir datos válidos que ya consten en la plataforma. 
+ 
+• Comunicaciones y avisos. Adaptación de los mecanismos que permitan trasladar al usuario 
+información sobre las actuaciones pendientes o los cambios en el estado de sus propuestas. 
+Podrá habilitarse la consulta del historial de comunicaciones vinculadas a cada actuación, 
+dentro de los permisos que correspondan. 
+ 
+A.2.4. ENTORNO PRIVADO DEL EQUIPO GESTOR DEL ICDC (PERFIL C).  
+ 
+Los desarrollos destinados al equipo gestor tendrán por finalidad mejorar el seguimiento de la 
+actividad del Programa MARES y reducir la necesidad de realizar tareas manuales de gestión fuera 
+de la plataforma. Podrá encargarse la adaptación progresiva de las siguientes funcionalidades, de 
+forma independiente o coordinada con las mejoras de los perfiles A y B. 
+ 
+• Gestión y seguimiento de propuestas y expedientes. Mejora de las herramientas de consulta 
+y validación que permitan conocer el estado de las distintas actuaciones. Podrán incorporarse 
+identificadores únicos de expediente o el equivalente funcional que proceda, así como controles 
+para evitar duplicidades y facilitar la localización de la información relacionada. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 19 ---
+ 
+19 
+ 
+C.I.F. A-35077817 
+• Adaptación de los flujos de tramitación. Automatización parcial de las operaciones que se 
+producen a partir de la presentación y aceptación de una propuesta de programación. Los 
+desarrollos procurarán facilitar la reutilización de la información ya disponible en la plataforma 
+y conservar la vinculación entre cada propuesta y las actuaciones derivadas de ella. El ICDC 
+determinará los estados y las condiciones que deban aplicarse en cada procedimiento. 
+ 
+• Control de documentación y subsanaciones. Incorporación o mejora de funcionalidades que 
+permitan identificar la documentación pendiente de revisión y consultar las actuaciones de 
+subsanación. Podrán desarrollarse avisos internos para informar al equipo gestor de los trámites 
+pendientes o de las fechas que requieran especial atención. 
+ 
+• Trazabilidad de las actuaciones. Mejora de los mecanismos que permitan conocer las 
+actuaciones realizadas sobre un expediente y la fecha en que se produjeron, identificando al 
+usuario responsable cuando proceda. Los nuevos registros funcionales no sustituirán los 
+registros de seguridad exigidos en el Bloque A. 
+ 
+• Seguimiento económico del programa. Adaptación de las herramientas de consulta y de los 
+indicadores que permitan conocer el crédito disponible y las cantidades comprometidas. Podrán 
+incorporarse mecanismos de cálculo de cofinanciación y avisos sobre posibles desviaciones 
+respecto de los límites establecidos. Las reglas económicas serán las facilitadas o aprobadas por 
+el ICDC. 
+ 
+• Informes y estadísticas. Mejora de las herramientas destinadas a obtener información sobre la 
+programación y la actividad del programa. Los informes podrán permitir consultas por períodos, 
+ámbitos territoriales u otros criterios disponibles, facilitando la elaboración de memorias de 
+actividad. 
+ 
+• Exportación de datos. Incorporación o adaptación de mecanismos de descarga de información 
+en formatos estructurados y reutilizables, como CSV o XLSX. Las exportaciones deberán 
+respetar las restricciones de acceso y permitir identificar los campos correspondientes a cada 
+registro. 
+ 
+En función del alcance del encargo, se realizarán pruebas que permitan comprobar que los datos 
+se trasladan correctamente y que las operaciones fallidas pueden identificarse y recuperarse de 
+forma segura. 
+ 
+A.2.4.1. INTEGRACIÓN DE LA PLATAFORMA MARES CON PODIO 
+ 
+El intercambio de información entre el entorno privado de gestión del Programa MARES y Podio 
+constituye una de las líneas prioritarias del Bloque B, junto con la adaptación de la plataforma a 
+dispositivos móviles. Su finalidad es reducir la introducción manual y repetida de información y 
+facilitar el seguimiento de las propuestas y expedientes del programa. 
+ 
+Las actuaciones podrán comprender el estudio de viabilidad y el desarrollo de conexiones mediante 
+la interfaz de programación de aplicaciones (API) oficial de Podio. La integración podrá permitir, 
+según las necesidades del ICDC y las posibilidades del servicio contratado, la consulta, creación 
+o actualización de registros de las aplicaciones de Podio a partir de datos de MARES, incluidos 
+los correspondientes a propuestas de programación y expedientes. Se dará prioridad a los flujos 
+que actualmente requieran exportaciones o incorporaciones manuales de información. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 20 ---
+ 
+20 
+ 
+C.I.F. A-35077817 
+ 
+La conexión deberá utilizar los mecanismos de autenticación autorizados por Podio, mediante 
+OAuth 2.0 y, cuando resulte apropiado para el alcance de la integración, el identificador de 
+aplicación y su token de autenticación (App ID y App Token). Se emplearán credenciales con los 
+permisos estrictamente necesarios, administradas bajo control del ICDC. En ningún caso se 
+incorporarán tokens o secretos al código público, a los informes ni a la documentación no 
+protegida. Las credenciales y los accesos deberán poder revocarse o sustituirse sin comprometer 
+el control de la entidad contratante. 
+ 
+Previamente a cada encargo se determinarán los datos y campos que deban relacionarse. Se 
+preverán mecanismos para evitar duplicidades. Las pruebas deberán verificar la correspondencia 
+de los registros y el respeto de los permisos de acceso. La documentación de entrega permitirá al 
+ICDC o a un tercero autorizado mantener posteriormente la conexión. 
+ 
+El ICDC facilitará los accesos y permisos de Podio que resulten necesarios para el encargo 
+autorizado. La adjudicataria deberá advertir de las limitaciones de las interfaces o del servicio 
+contratado y proponer, cuando proceda, una solución parcial o alternativa. El desarrollo de nuevas 
+integraciones se tramitará con cargo a las horas autorizadas del Bloque B.  
+ 
+A.2.5. ADAPTACIÓN A DISPOSITIVOS MÓVILES Y TABLETAS. ACCESIBILIDAD Y 
+EXPERIENCIA DE USUARIO 
+ 
+La adaptación de la plataforma a teléfonos móviles y tabletas constituirá, junto con la integración 
+con Podio, una de las líneas prioritarias del desarrollo evolutivo. Durante la planificación inicial 
+se identificarán las pantallas y funcionalidades que presenten mayores dificultades de utilización 
+desde estos dispositivos, a fin de determinar las actuaciones que deban abordarse. 
+ 
+En el portal público se prestará especial atención a la página de inicio y a las herramientas de 
+consulta de la programación cultural. Se procurará facilitar la navegación por el catálogo y el 
+acceso a las fichas de los espectáculos y espacios escénicos. En el entorno privado se priorizará la 
+adaptación de las funcionalidades de uso frecuente, como el acceso de usuarios y la 
+cumplimentación de formularios, así como la consulta de propuestas y la presentación de 
+documentos.  
+ 
+Todo desarrollo que implique la creación o modificación de interfaces deberá incorporar técnicas 
+de diseño web responsivo (responsive web design). La disposición de los contenidos se adaptará a 
+las dimensiones de la pantalla y permitirá utilizar las funcionalidades afectadas tanto mediante 
+teclado como mediante interacción táctil. Los textos deberán ser legibles y los controles de 
+navegación y formularios serán accesibles. Se evitará el desplazamiento horizontal de la página, 
+salvo en aquellos contenidos cuya naturaleza requiera un mecanismo específico de consulta, como 
+determinadas tablas de datos. 
+ 
+Se comprobará el funcionamiento de las interfaces modificadas en navegadores de uso 
+generalizado y en tamaños de pantalla representativos de teléfonos móviles, tabletas y 
+ordenadores. Como referencia para las pruebas podrán emplearse anchuras de 360, 768 y 1.280 
+píxeles, sin que dichos valores constituyan un límite a la obligación de adaptación.  
+ 
+Los trabajos deberán ajustarse a los requisitos de accesibilidad aplicables conforme al Real Decreto 
+1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para 
+dispositivos móviles del sector público, y a los estándares armonizados que correspondan. Se 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 21 ---
+ 
+21 
+ 
+C.I.F. A-35077817 
+realizarán comprobaciones manuales y, cuando proceda, mediante herramientas automatizadas, 
+prestando especial atención a la navegación mediante teclado y a la correcta identificación de los 
+controles de los formularios. También se comprobará la legibilidad y el contraste de los contenidos 
+afectados, así como la existencia de alternativas textuales cuando proceda. 
+ 
+A.2.6. PLANIFICACIÓN, PROPUESTA Y AUTORIZACIÓN DE CADA ENCARGO 
+ 
+Durante el primer mes de ejecución del contrato, la persona responsable del contrato establecerá, 
+con la colaboración técnica de la adjudicataria, una planificación inicial de las actuaciones 
+prioritarias. Dicha planificación tendrá especialmente en cuenta las necesidades de adaptación a 
+dispositivos móviles y tabletas, la integración con Podio, la mejora del portal público y las 
+funcionalidades que permitan agilizar la gestión del Programa MARES. Dicha planificación podrá 
+actualizarse durante la vigencia del contrato sin alterar su objeto ni los precios y límites 
+establecidos. 
+ 
+Con carácter previo al inicio de cada actuación, el ICDC, a través del Programa MARES, trasladará 
+a la adjudicataria la correspondiente solicitud, identificando la necesidad que deba atenderse. En 
+el plazo máximo de CINCO (5) DÍAS hábiles desde su recepción, la adjudicataria presentará una 
+propuesta de ejecución, salvo que la complejidad de la actuación justifique un plazo superior 
+previamente acordado con la persona responsable del contrato. 
+ 
+A efectos de homogeneizar las solicitudes de actuación y las correspondientes propuestas de 
+ejecución, así como de facilitar su seguimiento técnico y económico, ambas partes utilizarán los 
+modelos que figuran a continuación y se reproducen en el ANEXO I. Podrán utilizarse documentos 
+electrónicos equivalentes que recojan su contenido mínimo. 
+MODELO 1. SOLICITUD DE ACTUACIÓN DEL ICDC 
+CONCEPTO CONTENIDO 
+Número y fecha de solicitud  
+Denominación de la actuación  
+Entorno o perfil afectado  
+Descripción de la necesidad  
+Resultado esperado  
+Fecha de entrega deseada (si 
+procede) 
+ 
+Observaciones o documentación 
+adjunta 
+ 
+ 
+A partir de la solicitud formulada por el ICDC, corresponderá a la adjudicataria determinar la 
+solución técnica que considere más adecuada para atender la necesidad planteada y presentar la 
+correspondiente propuesta de ejecución, conforme al siguiente modelo: 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 22 ---
+ 
+22 
+ 
+C.I.F. A-35077817 
+MODELO 2. PROPUESTA DE EJECUCIÓN Y AUTORIZACIÓN 
+CONCEPTO CONTENIDO 
+Número de solicitud / fecha de 
+propuesta 
+ 
+Solución técnica y alcance 
+(entorno y perfil) 
+ 
+Resultado previsto y condiciones 
+de recepción 
+ 
+Horas estimadas y desglose de las 
+tareas 
+ 
+Precio unitario adjudicado sin 
+IGIC 
+__________ €/hora 
+Importe máximo sin IGIC __________ € 
+Plazo de ejecución y entrega  
+Condicionantes técnicos (si 
+procede) 
+ 
+Saldo de horas y presupuesto 
+disponible (ICDC) 
+__________ h / __________ € sin IGIC 
+Decisión de la responsable del 
+contrato 
+☐  Autorizada   ☐ No autorizada   ☐ Requiere ajustes 
+Fecha y observaciones de 
+autorización 
+ 
+ 
+La persona responsable del contrato autorizará expresamente cada encargo antes del inicio de su 
+ejecución, previa comprobación de su adecuación al objeto contractual y de la disponibilidad de 
+horas y presupuesto. Tanto la solicitud como la propuesta y su autorización podrán documentarse 
+mediante correo electrónico u otro medio escrito que permita conservar constancia de las 
+actuaciones, conforme al modelo 2 del ANEXO I. 
+ 
+El número de horas autorizado constituirá el límite máximo de facturación de cada encargo. Si 
+durante su ejecución se advierte que resulta necesario superar la estimación inicial, la adjudicataria 
+deberá comunicarlo de forma justificada y obtener autorización expresa mediante el modelo 3 del 
+ANEXO I, o documento equivalente, antes de realizar los trabajos adicionales, siempre dentro de 
+los límites contractuales. No se abonarán las horas que excedan de lo autorizado ni las actuaciones 
+iniciadas sin la autorización previa del ICDC. Si se prevé agotar el límite contractual de horas o 
+presupuesto, se advertirá al ICDC con antelación suficiente. La ejecución de trabajos que excedan 
+de dicho límite requerirá, en su caso, la previa aprobación de la modificación contractual 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 23 ---
+ 
+23 
+ 
+C.I.F. A-35077817 
+correspondiente. Asimismo, las tareas de planificación general o coordinación, así como la 
+elaboración de las propuestas de ejecución no tendrán facturación independiente.  
+ 
+En ningún caso podrán imputarse a las horas de desarrollo las operaciones de alojamiento, soporte 
+o mantenimiento comprendidas en el Bloque A, incluidas las actuaciones ordinarias de migración, 
+recuperación y reversibilidad. Tampoco se imputarán a la bolsa los trabajos necesarios para 
+subsanar deficiencias atribuibles a la adjudicataria. 
+ 
+A.2.7. DESARROLLO, PRUEBAS, ENTREGA Y RECEPCIÓN DE LOS TRABAJOS 
+ 
+Una vez autorizada la propuesta de ejecución, la adjudicataria deberá realizar los trabajos 
+conforme a las condiciones aprobadas por la persona responsable del contrato, respetando el 
+alcance de la actuación y el plazo establecido para su entrega. 
+ 
+Los desarrollos deberán ajustarse a buenas prácticas de programación web y resultar compatibles 
+con la arquitectura tecnológica de la plataforma. En las actuaciones que afecten a las interfaces de 
+usuario se empleará código HTML semántico y se procurará una adecuada separación entre la 
+presentación visual mediante hojas de estilo CSS y la lógica de funcionamiento de las aplicaciones. 
+La utilización de JavaScript y de bibliotecas o frameworks de terceros deberá responder a las 
+necesidades del desarrollo, evitando la incorporación de dependencias innecesarias o de 
+componentes obsoletos que puedan dificultar su posterior mantenimiento. 
+ 
+Antes de incorporar los desarrollos a la plataforma en funcionamiento, la adjudicataria deberá 
+realizar las pruebas necesarias en el entorno habilitado a tal efecto, comprobando que las nuevas 
+funcionalidades operan correctamente y que su incorporación no afecta negativamente a las 
+prestaciones existentes. La adjudicataria deberá adoptar las medidas necesarias para garantizar 
+que, en caso de producirse errores durante la implantación de un desarrollo, pueda recuperarse el 
+estado anterior de la plataforma. Cuando la puesta en funcionamiento de una nueva funcionalidad 
+pueda afectar temporalmente a la disponibilidad del servicio, deberá coordinarse previamente con 
+la persona responsable del contrato. 
+ 
+Finalizados los trabajos, la adjudicataria deberá comunicar al ICDC su conclusión y facilitar, 
+atendiendo a la naturaleza de la actuación, los siguientes elementos: 
+ 
+• El resultado del desarrollo realizado, de conformidad con las condiciones autorizadas. 
+• El código fuente correspondiente a los desarrollos efectuados y la documentación necesaria 
+para su posterior mantenimiento. 
+• Las instrucciones de utilización de las nuevas funcionalidades, mediante manuales o 
+tutoriales cuando resulten necesarios. 
+• Una relación de las comprobaciones realizadas por la adjudicataria y de sus resultados. 
+• El registro de las horas efectivamente empleadas en la ejecución del encargo. 
+ 
+El código fuente y la documentación deberán quedar a disposición de la entidad contratante en 
+condiciones que permitan su posterior utilización y mantenimiento por el ICDC o por terceros 
+autorizados, de conformidad con el régimen de propiedad intelectual establecido en los pliegos. 
+ 
+La recepción de los trabajos requerirá la conformidad expresa de la persona responsable del 
+contrato, quien comprobará que el resultado obtenido responde a la necesidad planteada y se ajusta 
+a las condiciones previamente autorizadas. Para ello, podrá solicitar a la adjudicataria las 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 24 ---
+ 
+24 
+ 
+C.I.F. A-35077817 
+aclaraciones o demostraciones que resulten necesarias. La entrega, el registro de horas y la 
+recepción podrán documentarse mediante el modelo 4 del ANEXO I o un documento equivalente. 
+ 
+Cuando se detecten errores o deficiencias imputables a la adjudicataria, esta deberá proceder a su 
+subsanación sin coste adicional para la entidad contratante y sin que las horas destinadas a su 
+corrección puedan imputarse a la bolsa de desarrollo evolutivo. Las solicitudes posteriores que 
+impliquen una ampliación del alcance inicialmente autorizado deberán tramitarse mediante un 
+nuevo encargo. 
+ 
+Cuando la complejidad de una actuación aconseje su ejecución por fases, podrán establecerse 
+entregas parciales, siempre que los resultados de cada fase y sus plazos hayan sido previamente 
+determinados en la propuesta de ejecución autorizada. 
+ 
+A.2.8. REGISTRO DE HORAS, FACTURACIÓN Y GARANTÍA DE LOS 
+DESARROLLOS 
+ 
+La adjudicataria llevará un registro individualizado por cada encargo, en el que consten la 
+descripción de las tareas realizadas, la fecha, el tiempo efectivamente empleado y el resultado 
+obtenido. El tiempo de ejecución se registrará en minutos y se convertirá en horas a efectos de 
+aplicar el precio unitario adjudicado. Únicamente se redondeará a dos decimales el importe 
+económico resultante de cada actuación. 
+ 
+En los informes mensuales de seguimiento se incluirá el estado de consumo de la bolsa de horas, 
+incluso cuando no se hayan ejecutado actuaciones durante el período correspondiente. Esta 
+información permitirá al ICDC conocer el saldo disponible y las horas comprometidas mediante 
+encargos que aún no hayan sido finalizados. El informe recogerá, como mínimo: 
+ 
+• Número máximo de horas disponibles en el período contractual, incluidas, en su caso, las 
+adicionales que hayan sido objeto de modificación aprobada. 
+• Horas ejecutadas y recibidas de conformidad, con indicación del encargo al que correspondan. 
+• Horas comprometidas en los encargos autorizados que se encuentren pendientes de recepción, 
+sin duplicar las horas ya conformadas. 
+• Saldo de horas y presupuesto disponible para la autorización de nuevos encargos. 
+ 
+Solo serán objeto de facturación las horas previamente autorizadas, efectivamente ejecutadas y 
+recibidas de conformidad, sin superar el límite máximo correspondiente a cada encargo. La 
+facturación se ajustará a las condiciones establecidas en los pliegos y a los importes resultantes del 
+precio unitario adjudicado. 
+ 
+Cada desarrollo dispondrá de un plazo mínimo de garantía de DOCE (12) meses, computado desde 
+su recepción de conformidad, o del plazo superior que, en su caso, se haya ofertado y adjudicado. 
+Durante dicho período, incluso después de la finalización de la prestación continuada, la 
+adjudicataria estará obligada a subsanar sin coste adicional los defectos imputables a los trabajos 
+realizados. Asimismo, no tendrán la consideración de actuaciones comprendidas en la garantía las 
+solicitudes que impliquen nuevas necesidades funcionales ajenas a las condiciones aceptadas, ni 
+los deterioros posteriores derivados de intervenciones de terceros cuya falta de imputabilidad a la 
+adjudicataria quede debidamente acreditada. 
+ 
+Las actuaciones cubiertas por la garantía no podrán facturarse como horas de desarrollo evolutivo 
+ni generar abonos adicionales en concepto de mantenimiento. La adjudicataria conservará un 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 25 ---
+ 
+25 
+ 
+C.I.F. A-35077817 
+registro de la fecha de recepción de cada desarrollo y del plazo de garantía aplicable, con el 
+seguimiento de las correcciones que, en su caso, resulten necesarias hasta su vencimiento. 
+ 
+B) LUGAR, CONDICIONES DE PRESTACIÓN, PLAZOS, RECEPCIÓN Y PAGO 
+ 
+B.1. Lugar y plazo de prestación 
+ 
+El servicio se prestará, con carácter general, por medios telemáticos sobre los sistemas y entornos 
+de la plataforma del Programa MARES. Las reuniones de coordinación y seguimiento y las 
+actuaciones de formación vinculadas a los desarrollos se efectuarán ordinariamente por medios 
+telemáticos, salvo necesidad justificada de presencialidad. 
+ 
+El plazo inicial de ejecución será de DOCE (12) meses desde la fecha de inicio que se fije en el 
+documento contractual, previa formalización. Podrá acordarse expresamente una única prórroga 
+de DOCE (12) meses, hasta una duración máxima ordinaria de VEINTICUATRO (24) meses, de 
+conformidad con el artículo 29.2 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público (LCSP) y el PCAP. Se mantendrán las condiciones técnicas, precios adjudicados y 
+compromisos de mejora durante la prórroga. 
+ 
+B.2. Recepción, seguimiento y pago 
+ 
+La conformidad del Bloque A se efectuará mensualmente, previa comprobación del informe de 
+ejecución y de los registros y niveles de servicio que procedan. La del Bloque B requerirá 
+comprobar las actuaciones autorizadas, las horas efectivas y los resultados de cada encargo, de 
+acuerdo con el apartado A.2. 
+ 
+Se presentará una única factura mensual, expedida a mes vencido, que identificará por separado la 
+cuota fija correspondiente al Bloque A y, si procede, las horas del Bloque B autorizadas, ejecutadas 
+y recibidas de conformidad, con identificación de las órdenes de trabajo correspondientes y el 
+IGIC como partida independiente cuando resulte aplicable. El pago se sujetará al régimen 
+establecido en el PCAP y a los artículos 198.4 y 319.1 de la LCSP. 
+ 
+A efectos de la delimitación económica del servicio, los máximos previstos para el período inicial 
+son: 
+ 
+PRESTACIÓN UNIDADES PRECIO UNITARIO MÁXIMO SIN IGIC IMPORTE MÁXIMO SIN IGIC 
+Bloque A 12 meses 675,00 € 8.100,00 € 
+Bloque B 110 horas 65,00 € 7.150,00 € 
+Total período inicial   15.250,00 € 
+ 
+Los precios definitivos serán los que resulten de la adjudicación.  
+ 
+B.3. Transición y reversibilidad a la finalización 
+ 
+La adjudicataria deberá garantizar, a la finalización del contrato, la continuidad del servicio y la 
+transferencia ordenada de la plataforma al ICDC o al proveedor que designe la entidad contratante. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 26 ---
+ 
+26 
+ 
+C.I.F. A-35077817 
+Con antelación suficiente al vencimiento del contrato, la adjudicataria deberá presentar un plan de 
+transición previsto en el apartado 7.4 en el que se determinen las actuaciones necesarias para 
+efectuar el traspaso de los sistemas y de la información, identificando los medios requeridos y los 
+plazos previstos para su ejecución. Dicho plan deberá coordinarse con la persona responsable del 
+contrato y contemplar las comprobaciones necesarias para garantizar que el traspaso se realiza 
+correctamente, sin pérdida de información ni interrupciones injustificadas del servicio. 
+ 
+Como parte de las actuaciones de transición, la adjudicataria deberá poner a disposición del ICDC 
+o del proveedor que este designe la totalidad de los recursos y de la información necesarios para 
+asumir la administración y el mantenimiento de la plataforma. En particular, deberá garantizar la 
+entrega de los siguientes elementos: 
+ 
+• Bases de datos y archivos de la plataforma. Deberán facilitarse en formatos que permitan 
+su recuperación e incorporación a otra infraestructura tecnológica, preservando la 
+integridad de la información y su estructura. 
+• Código fuente de la plataforma. Se entregará el código fuente preexistente sobre el que 
+el ICDC disponga de derechos de acceso y utilización, así como el correspondiente a los 
+desarrollos realizados durante la ejecución del contrato. Se facilitará igualmente el historial 
+de cambios necesario para su posterior mantenimiento. 
+• Documentación técnica. Deberá permitir al nuevo proveedor conocer la arquitectura de la 
+plataforma y reproducir su configuración, facilitando la instalación y puesta en 
+funcionamiento de los sistemas en otra infraestructura tecnológica. Comprenderá también 
+los procedimientos necesarios para la realización de copias de seguridad y la recuperación 
+del servicio. 
+• Licencias y servicios tecnológicos asociados. Se facilitará un inventario actualizado que 
+permita conocer las condiciones de utilización de los componentes incorporados a la 
+plataforma y, cuando proceda, gestionar su renovación o sustitución. 
+• Accesos y credenciales. Se proporcionarán mediante mecanismos seguros los accesos 
+necesarios para asumir el control de los sistemas y servicios que deban permanecer a 
+disposición del ICDC. 
+ 
+La adjudicataria deberá prestar la colaboración técnica necesaria durante el proceso de transición 
+y participar en las comprobaciones destinadas a verificar que la información transferida se 
+encuentra íntegra y que la plataforma puede continuar funcionando correctamente bajo la 
+responsabilidad del nuevo proveedor. 
+ 
+La existencia de discrepancias o controversias derivadas de la ejecución del contrato no podrá 
+justificar la retención de información, código fuente cuya entrega resulte exigible o recursos 
+tecnológicos cuya titularidad o control corresponda al ICDC. 
+ 
+Una vez completada y verificada la transferencia, la adjudicataria procederá, conforme a las 
+instrucciones de la entidad contratante, a la devolución o supresión de los datos que permanezcan 
+en su poder o en el de sus subencargados del tratamiento, incluidas las copias de seguridad, salvo 
+que exista una obligación legal de conservación. Deberá dejar constancia documental del 
+cumplimiento de esta obligación. 
+ 
+Las actuaciones ordinarias de transición y transferencia comprendidas en el presente apartado se 
+entenderán incluidas en la cuota mensual del Bloque A, sin que puedan generar costes adicionales 
+para el ICDC ni imputarse a las horas de desarrollo evolutivo del Bloque B. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 27 ---
+ 
+27 
+ 
+C.I.F. A-35077817 
+3.- RESPONSABLE DE LOS SERVICIOS 
+ 
+En cumplimiento de lo dispuesto en el artículo 62 de la Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público, el Instituto Canario de Desarrollo Cultural, S.A. designa como 
+responsable del contrato a D.ª Lorena Matute Rojas, Coordinadora de la Unidad de Artes Escénicas 
+y responsable del Programa MARES, quien deberá supervisar su ejecución y adoptar las decisiones 
+y dictar las instrucciones necesarias con el fin de asegurar la correcta realización de la prestación 
+pactada, dentro del ámbito de facultades que el órgano de contratación le atribuya. 
+ 
+La empresa contratista deberá designar al menos una persona como coordinadora responsable de 
+la ejecución del contrato cuyo nombramiento deberá realizarse a la firma del contrato y notificarse 
+a la entidad contratante y que tendrá entre sus obligaciones las siguientes: 
+ 
+• Actuar como única interlocutora de la empresa contratista frente a la entidad contratante, 
+canalizando la comunicación entre la empresa contratista y la entidad contratante, en todo 
+lo relativo a las cuestiones derivadas de la ejecución del contrato. 
+• Dirigir la prestación del servicio y, cuando proceda, distribuir el trabajo entre el personal 
+encargado de la ejecución del contrato e impartir a dichos trabajadores las órdenes e 
+instrucciones de trabajo que sean necesarias en relación con la prestación del servicio 
+contratado. 
+• Supervisar el correcto desempeño por parte del personal integrante del equipo de trabajo 
+de las funciones que tienen encomendadas, cuando proceda. 
+ 
+Cualquier comunicación que deba mantener el personal de la contratista con los responsables de 
+los órganos o entes contratantes habrá de hacerse, en todo caso, a través de la responsable del 
+contrato o interlocutora designada al efecto por la entidad. 
+ 
+4.- MEDIOS PERSONALES, TÉCNICOS Y MATERIALES ADSCRITOS A LA 
+EJECUCIÓN DEL CONTRATO 
+De conformidad con lo dispuesto en el artículo 76.2 de la Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público, la contratista deberá adscribir a la ejecución del contrato los medios 
+personales, técnicos y materiales necesarios para garantizar la correcta realización de las 
+prestaciones objeto de contratación, debiendo mantener su efectiva disponibilidad durante toda la 
+vigencia del contrato, incluida, en su caso, su prórroga. 
+En particular, deberán adscribirse a la ejecución del contrato los siguientes medios: 
+MEDIOS COMPROMISO MÍNIMO 
+Perfil técnico de sistemas Un profesional encargado de la administración de la 
+infraestructura tecnológica, responsable de garantizar el 
+correcto funcionamiento de la plataforma y de atender las 
+obligaciones correspondientes al Bloque A. 
+Perfil técnico de desarrollo Un profesional encargado de la ejecución de las actuaciones 
+de rediseño, adaptación funcional y desarrollo evolutivo de 
+la plataforma correspondientes al Bloque B. 
+Infraestructura de alojamiento Infraestructura tecnológica adecuada a las características de 
+la plataforma y que reúna las prescripciones técnicas 
+mínimas establecidas en el presente pliego. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 28 ---
+ 
+28 
+ 
+C.I.F. A-35077817 
+Herramientas y recursos 
+tecnológicos 
+Herramientas necesarias para garantizar el mantenimiento y 
+la seguridad de la plataforma, así como para la ejecución de 
+los desarrollos contratados. Deberá disponerse de un 
+entorno de pruebas separado del entorno de producción. 
+Ambos perfiles técnicos podrán recaer sobre una misma persona, siempre que quede garantizada 
+la correcta ejecución de las prestaciones y el cumplimiento de los niveles de servicio establecidos 
+en el presente pliego. No se exige un número mínimo adicional de trabajadores ni una determinada 
+forma empresarial. Los medios adscritos podrán ser propios o ajenos, siempre que la contratista 
+acredite su efectiva disponibilidad durante la ejecución del contrato. 
+a) Acreditación de la adscripción de medios 
+El compromiso de adscripción de los medios personales, técnicos y materiales exigidos en el 
+presente apartado se formalizará mediante declaración responsable, conforme al modelo 
+incorporado al Pliego de Cláusulas Administrativas Particulares. 
+Una vez la persona licitadora sea propuesta como adjudicataria, entonces deberá acreditar 
+documentalmente, con carácter previo a la adjudicación del contrato, la disponibilidad efectiva de 
+los medios comprometidos, de conformidad con lo dispuesto en el artículo 159.4.f).4.º de la Ley 
+9/2017, de 8 de noviembre, de Contratos del Sector Público. 
+A estos efectos, deberá aportar la siguiente documentación: 
+MEDIOS ADSCRITOS FORMA DE ACREDITACIÓN 
+Perfil técnico de sistemas Identificación del profesional propuesto, currículum profesional y 
+acreditación de su disponibilidad mediante alguno de los 
+documentos previstos en el presente apartado. 
+Perfil técnico de 
+desarrollo 
+Identificación del profesional propuesto, currículum profesional y 
+acreditación de su disponibilidad mediante alguno de los 
+documentos previstos en el presente apartado. 
+Infraestructura de 
+alojamiento 
+Descripción de la solución de alojamiento propuesta, acompañada 
+de documentación técnica que permita comprobar su adecuación 
+a las prescripciones del presente pliego. Su disponibilidad podrá 
+acreditarse mediante documentación relativa a su titularidad, 
+contratación o compromiso de puesta a disposición por parte de 
+un tercero. 
+Herramientas y recursos 
+tecnológicos 
+Relación descriptiva de las herramientas que se destinarán a la 
+ejecución del contrato, acompañada de documentación que 
+permita acreditar su disponibilidad y adecuación a las prestaciones 
+exigidas. 
+Cuando ambos perfiles técnicos recaigan sobre una misma persona, bastará con presentar una 
+única vez la documentación correspondiente a dicho profesional. 
+La disponibilidad de los profesionales propuestos podrá acreditarse mediante contratos laborales 
+o mercantiles, compromisos escritos de colaboración u otros documentos equivalentes que 
+permitan comprobar su efectiva adscripción a la ejecución del contrato. Cuando el licitador sea un 
+empresario o profesional individual que vaya a ejecutar personalmente las prestaciones, bastará 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 29 ---
+ 
+29 
+ 
+C.I.F. A-35077817 
+con la presentación de una declaración responsable en la que manifieste expresamente dicho 
+compromiso.  
+Cuando los medios tecnológicos necesarios para la ejecución del contrato no se encuentren 
+previamente contratados, su disponibilidad podrá acreditarse mediante ofertas comerciales 
+vigentes, reservas, compromisos de suministro u otros documentos equivalentes que permitan 
+identificar los recursos que se pondrán a disposición del contrato y comprobar su adecuación a las 
+prescripciones técnicas exigidas. La adjudicataria deberá garantizar que dichos medios se 
+encuentren efectivamente disponibles y operativos en el momento en que resulten necesarios para 
+la correcta ejecución de las prestaciones contratadas. Se admitirán otros medios de prueba 
+equivalentes que permitan comprobar la disponibilidad de los recursos comprometidos y su 
+adecuación a las prescripciones técnicas exigidas. 
+b) Mantenimiento de los medios adscritos durante la ejecución del contrato 
+La contratista deberá garantizar la efectiva disponibilidad de los medios comprometidos durante 
+toda la vigencia del contrato, de forma que quede asegurado el cumplimiento de las obligaciones 
+asumidas, incluida la atención de las incidencias críticas en los términos establecidos en el presente 
+pliego. Cualquier modificación de los medios adscritos que pueda afectar a la ejecución de las 
+prestaciones deberá comunicarse a la persona responsable del contrato. Los medios que sustituyan 
+a los inicialmente comprometidos deberán reunir características y capacidades equivalentes o 
+superiores. 
+Cuando la experiencia del profesional adscrito haya sido objeto de valoración como criterio de 
+adjudicación, su sustitución requerirá la autorización previa del ICDC, debiendo acreditarse que 
+el profesional sustituto reúne una experiencia equivalente o superior a la que determinó la 
+puntuación obtenida. 
+El compromiso de adscripción de medios se integrará en el contrato y su incumplimiento dará 
+lugar a la aplicación del régimen de penalidades establecido en el Pliego de Cláusulas 
+Administrativas Particulares. 
+c) Organización y dirección de los medios personales 
+La contratista conservará las facultades de organización, dirección y gestión de los medios 
+personales a su servicio, asumiendo las obligaciones laborales y de Seguridad Social, así como las 
+responsabilidades en materia de prevención de riesgos laborales y demás obligaciones legalmente 
+exigibles. 
+El personal de la contratista no podrá integrarse en la estructura organizativa del Instituto Canario 
+de Desarrollo Cultural, S.A., ni recibir órdenes directas de este, sin perjuicio de las instrucciones 
+técnicas que pueda impartir la persona responsable del contrato en relación con la correcta 
+ejecución de las prestaciones contratadas. No existirá relación laboral, funcionarial o estatutaria 
+alguna entre el personal de la contratista y la entidad contratante. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 30 ---
+ 
+30 
+ 
+C.I.F. A-35077817 
+5.- OBLIGACIONES DE LA CONTRATISTA 
+ 
+5.1. Obligaciones mínimas y compromisos de calidad 
+ 
+La contratista estará obligada al cumplimiento de todas las prescripciones técnicas mínimas, en 
+particular las siguientes, cuyo coste se entiende incluido en los precios ofertados: 
+ 
+CONCEPTO REQUISITO MÍNIMO 
+Alojamiento y 
+mantenimiento 
+Prestación continuada de ambos entornos y sus componentes; transición, 
+soporte, mantenimiento y recuperación ordinarios sin facturación 
+adicional. 
+Disponibilidad 99,5 % mensual en cada entorno. 
+Monitorización Automatizada y permanente de ambos entornos. 
+Incidencias críticas Atención permanente; respuesta en 4 horas naturales y restablecimiento 
+en 12 horas naturales, como máximo. 
+Copias de seguridad Intervalo máximo de 24 horas; conservación mínima de 30 días, cifrado 
+y almacenamiento separado. 
+Prueba de restauración Al menos una efectiva y documentada por cada período de doce meses. 
+Seguridad Cifrado, parches, permisos por perfil, doble factor en cuentas 
+privilegiadas, registros, conformidad ENS aplicable. 
+Entorno de pruebas Separado del entorno de producción. 
+Garantía de desarrollos 12 meses desde la recepción de conformidad de cada desarrollo. 
+Seguimiento Informe mensual y registro de incidencias, disponibilidad, horas, copias, 
+cambios y mejoras. 
+Reversibilidad Entrega de resultados, documentación, código y datos correspondientes 
+al ICDC; transferencia segura y continuidad. 
+ 
+El incumplimiento de las obligaciones técnicas y de los compromisos ofertados se comunicará a 
+la contratista para su subsanación cuando corresponda, sin perjuicio de las penalidades y demás 
+consecuencias previstas en el PCAP.  
+ 
+5.2. Obligaciones específicas de ejecución 
+ 
+• Ejecutar la prestación conforme a las prescripciones de este pliego, las condiciones del PCAP, 
+la oferta adjudicada y las órdenes autorizadas por la responsable del contrato. 
+• Preservar el funcionamiento, integridad y confidencialidad de ambos entornos y sus datos; 
+comunicar las incidencias, riesgos y limitaciones que puedan afectar al servicio, incluyendo 
+los de sus proveedores. 
+• Mantener la documentación y licencias necesarias, y respetar la titularidad de los dominios, 
+contenidos, datos y demás recursos del ICDC. 
+• No introducir modificaciones funcionales no autorizadas ni facturar trabajos ajenos a la forma 
+de retribución de cada bloque o actuaciones no conformadas. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 31 ---
+ 
+31 
+ 
+C.I.F. A-35077817 
+• Entregar las evidencias de las pruebas, el registro de horas, los informes mensuales y los 
+resultados de los encargos; corregir sin coste los defectos que le sean imputables y cumplir 
+los plazos de garantía. 
+• Garantizar una transición ordenada al principio y fin del contrato y colaborar con la 
+responsable del contrato en las comprobaciones de ejecución. 
+• Utilizar, en su caso, herramientas de inteligencia artificial como recurso auxiliar para la 
+ejecución de las prestaciones contratadas, garantizando en todo momento la supervisión 
+humana y la adecuada revisión de los resultados obtenidos antes de su entrega o puesta en 
+funcionamiento. Su utilización deberá respetar la normativa en materia de protección de datos 
+personales, así como los derechos de propiedad intelectual e industrial de terceros y las 
+obligaciones de seguridad y confidencialidad establecidas en el presente pliego. No podrán 
+facilitarse a dichas herramientas datos personales ni información confidencial del ICDC sin 
+su previa autorización expresa y sin las garantías legalmente exigibles. La utilización de estas 
+herramientas no eximirá a la adjudicataria de las responsabilidades derivadas de la correcta 
+ejecución del contrato. 
+ 
+5.3. Propiedad intelectual y control de los recursos 
+ 
+A) Control de la plataforma y de los recursos del ICDC 
+ 
+El ICDC mantendrá durante toda la vigencia del contrato el control sobre la plataforma web del 
+Programa MARES y sobre los recursos tecnológicos cuya titularidad o administración le 
+corresponda. La adjudicataria deberá garantizar que la entidad contratante pueda disponer de 
+dichos recursos y encomendar su administración y mantenimiento a terceros autorizados, sin que 
+puedan establecerse restricciones que generen una situación de dependencia respecto de la 
+adjudicataria. 
+ 
+La información y los contenidos facilitados por el ICDC para la ejecución del contrato únicamente 
+podrán utilizarse para el cumplimiento de las prestaciones contratadas. Su puesta a disposición no 
+comportará la cesión de derechos de propiedad intelectual ni de explotación a favor de la 
+adjudicataria. 
+ 
+B) Derechos de propiedad intelectual sobre los desarrollos específicos 
+ 
+Los derechos de explotación sobre los desarrollos específicos realizados en ejecución del presente 
+contrato serán objeto de cesión al Instituto Canario de Desarrollo Cultural, S.A., de conformidad 
+con lo establecido en el Pliego de Cláusulas Administrativas Particulares. 
+ 
+La cesión comprenderá el código fuente correspondiente a los desarrollos realizados y las 
+creaciones originales específicamente elaboradas para la plataforma, incluida su documentación 
+técnica y gráfica, en cuanto sean susceptibles de protección conforme a la normativa de propiedad 
+intelectual. 
+ 
+La cesión tendrá carácter exclusivo respecto de dichos desarrollos específicos, se extenderá a todo 
+el ámbito territorial mundial y comprenderá la totalidad del período de protección legal de los 
+derechos cedidos. 
+ 
+En particular, deberá permitir al ICDC: 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 32 ---
+ 
+32 
+ 
+C.I.F. A-35077817 
+• Utilizar los desarrollos para el cumplimiento de sus fines institucionales. 
+• Reproducirlos e incorporarlos a otros sistemas de su titularidad. 
+• Modificarlos y adaptarlos a nuevas necesidades. 
+• Comunicarlos públicamente y distribuirlos cuando proceda. 
+• Encargar su mantenimiento, actualización y desarrollo posterior a terceros autorizados. 
+ 
+La cesión se entenderá comprendida en el precio de las prestaciones contratadas, sin que pueda 
+generar una remuneración adicional a cargo del ICDC, sin perjuicio de los derechos irrenunciables 
+que correspondan legalmente a los autores. 
+ 
+La adjudicataria deberá garantizar que dispone de los derechos necesarios para efectuar dicha 
+cesión, incluso cuando en la elaboración de los desarrollos hayan intervenido trabajadores, 
+profesionales externos o empresas subcontratistas. 
+ 
+Quedarán excluidos de la cesión exclusiva los componentes preexistentes y aquellos 
+pertenecientes a terceros, respecto de los cuales deberán garantizarse los derechos de utilización y 
+mantenimiento necesarios para la continuidad de la plataforma. 
+ 
+C) Incorporación de plantillas y componentes de terceros 
+ 
+Queda expresamente prohibida la incorporación a la plataforma de plantillas web, 
+componentes informáticos o recursos gráficos respecto de los cuales la adjudicataria no 
+disponga de los derechos o licencias necesarios para su utilización en el marco del presente 
+contrato. 
+ 
+No se admitirá la utilización de copias no autorizadas de productos comerciales ni de recursos 
+cuyas licencias estén limitadas al uso personal, doméstico o a finalidades incompatibles con la 
+actividad institucional del ICDC. 
+ 
+La incorporación de nuevas plantillas comerciales o componentes que puedan condicionar 
+significativamente el diseño, funcionamiento o mantenimiento posterior de la plataforma requerirá 
+la previa autorización de la persona responsable del contrato. 
+ 
+A tal efecto, la adjudicataria deberá informar previamente al ICDC sobre las características del 
+componente y justificar la conveniencia de su incorporación, indicando las condiciones de 
+utilización que resulten aplicables y las posibles consecuencias económicas derivadas de su 
+mantenimiento o renovación. 
+ 
+Cuando se encomienden actuaciones de diseño original o desarrollo específico, la adjudicataria no 
+podrá sustituir unilateralmente dichos trabajos por la mera instalación o adaptación superficial de 
+soluciones comerciales preexistentes. Si propone utilizar alguna de estas soluciones, deberá 
+identificarla expresamente en la propuesta de ejecución del encargo. 
+ 
+En ningún caso podrá presentarse como desarrollo original de la adjudicataria un componente 
+elaborado por terceros, ni facturarse como trabajo de creación propia una actuación que se haya 
+limitado a su instalación o configuración. 
+ 
+D) Identificación y acreditación de las licencias 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 33 ---
+ 
+33 
+ 
+C.I.F. A-35077817 
+La adjudicataria deberá mantener actualizado, como parte del inventario técnico de la plataforma, 
+un registro de los componentes de terceros utilizados y de las licencias que resulten aplicables, 
+conforme al apartado 7.3 y al modelo 6 del ANEXO II. 
+ 
+Dicho registro deberá contener, como mínimo, la siguiente información: 
+ 
+CONCEPTO INFORMACIÓN EXIGIDA 
+Identificación del componente Denominación, versión y proveedor o desarrollador. 
+Finalidad Funcionalidad que desempeña dentro de la plataforma. 
+Tipo de licencia Licencia comercial, de código abierto u otra modalidad 
+aplicable. 
+Titularidad Identificación del titular de la licencia o de los derechos de 
+utilización. 
+Vigencia Duración de la licencia y fecha de vencimiento, cuando 
+proceda. 
+Coste Coste de adquisición o renovación, cuando exista. 
+Acreditación Certificado de licencia, justificante de adquisición o 
+documentación equivalente. 
+Continuidad Condiciones que permitan su utilización y mantenimiento por 
+el ICDC tras la finalización del contrato. 
+ 
+Las licencias adquiridas específicamente para la plataforma deberán quedar, siempre que sus 
+condiciones lo permitan, bajo la titularidad o el control del ICDC. Cuando ello no resulte posible, 
+la adjudicataria deberá acreditar que la solución propuesta garantiza la continuidad del uso 
+autorizado por parte de la entidad contratante. 
+ 
+Los costes de las licencias necesarias para la ejecución de las prestaciones contratadas se 
+entenderán incluidos en los precios ofertados, con la excepción de la suscripción de Podio 
+contratada directamente por el ICDC, conforme al apartado A.1.2. No podrán incorporarse nuevas 
+dependencias que generen obligaciones económicas para la entidad contratante al margen de las 
+condiciones contractuales establecidas. 
+ 
+E) Revisión de los componentes preexistentes 
+ 
+Durante las actuaciones iniciales de recepción de los sistemas, la adjudicataria deberá comprobar 
+las condiciones de utilización de los componentes tecnológicos existentes, identificando aquellos 
+respecto de los cuales no se disponga de documentación suficiente para acreditar la 
+correspondiente licencia. 
+ 
+Las posibles irregularidades detectadas deberán comunicarse al ICDC, indicando sus 
+consecuencias sobre la continuidad del servicio y, cuando proceda, proponiendo las medidas 
+necesarias para su regularización o sustitución. La adjudicataria no podrá utilizar conscientemente 
+componentes que carezcan de una licencia válida para su utilización contractual. de sustitución o 
+regularización que no estén comprendidos en las prestaciones contratadas. 
+ 
+F) Responsabilidad por infracción de derechos de terceros 
+ 
+La adjudicataria responderá del cumplimiento de la normativa sobre propiedad intelectual e 
+industrial respecto de los elementos que incorpore a la plataforma durante la ejecución del contrato. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 34 ---
+ 
+34 
+ 
+C.I.F. A-35077817 
+Cuando se detecte la utilización de componentes sin la correspondiente autorización o licencia por 
+causa imputable a la adjudicataria, esta deberá proceder a su regularización o sustitución sin coste 
+adicional para el ICDC, garantizando que dichas actuaciones no comprometan la continuidad del 
+servicio. 
+ 
+Asimismo, responderá de los daños y perjuicios que se deriven de las infracciones de derechos de 
+terceros que le resulten imputables, conforme al régimen de responsabilidad establecido en los 
+pliegos y en la normativa aplicable. 
+ 
+5.4. Condiciones especiales de ejecución 
+ 
+De conformidad con los artículos 202 y 319 de la LCSP, los manuales, informes y demás 
+documentación de la ejecución contractual se entregarán en formatos electrónicos reutilizables y 
+las reuniones ordinarias se celebrarán por medios telemáticos, salvo necesidad justificada de 
+presencialidad, con el fin de reducir el consumo de papel y las emisiones asociadas a 
+desplazamientos. 
+ 
+La contratista deberá someterse a la normativa nacional y de la Unión Europea en materia de 
+protección de datos personales, condición especial de ejecución que tendrá carácter de obligación 
+contractual esencial en los términos del artículo 202.1 de la LCSP. Ambas condiciones especiales 
+serán asimismo exigibles a los subcontratistas que participen en la ejecución del contrato. 
+ 
+6.- CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS 
+ 
+6.1. Confidencialidad 
+ 
+El adjudicatario se comprometerá a mantener en secreto todos los datos e informaciones facilitados 
+por INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. y que sean concernientes a 
+la prestación del Servicio aquí regulado.  En particular, será considerado como Información 
+Confidencial todo el know how o saber hacer resultante de la ejecución de los servicios contratados 
+(“los Servicios”), debiendo el adjudicatario mantener dicha información en reserva y secreto y no 
+revelarla de ninguna forma, en todo o en parte, a ninguna persona física o jurídica que no sea parte 
+del contrato.  
+ 
+1. PROTECCIÓN DE DATOS 
+1.1. Normativa aplicable 
+ 
+Ley Orgánica 03/2018, de 5 de diciembre, de Protección de datos Personales y garantía de los 
+derechos digitales (LOPDGDD) REGLAMENTO (UE) 2016/679 DEL PARLAMENTO 
+EUROPEO Y DEL CONSEJO de 27 de abril de 2016 relativo a la protección de las personas 
+físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos 
+y por el que se deroga la Directiva 95/46/CE (RGPD). 
+ 
+El adjudicatario se someterá a la normativa nacional y de la Unión Europea en materia de 
+protección de datos vigente, así como a aquella que pueda sustituirla en un futuro. 
+ 
+1.2. Tratamiento de datos personales  
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 35 ---
+ 
+35 
+ 
+C.I.F. A-35077817 
+Para el cumplimiento del objeto de este pliego, el adjudicatario deberá tratar los datos personales 
+de los cuales INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. es Responsable del 
+Tratamiento, tal y como se especifica en el Anexo “Tratamiento de datos personales anexo a este 
+pliego, adquiriendo la condición de Encargado del Tratamiento y, por tanto, debiendo cumplir con 
+la normativa vigente en cada momento en materia de protección de datos, tratando y protegiendo 
+debidamente los datos de carácter personal. 
+ 
+Sobre INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. recaen las 
+responsabilidades del Responsable del Tratamiento y sobre el adjudicatario las de Encargado de 
+Tratamiento. Si el adjudicatario destinase los datos a otra finalidad, los comunicara o los utilizara 
+incumpliendo las estipulaciones del contrato y/o la normativa vigente, será considerado también 
+como Responsable del Tratamiento, respondiendo de las infracciones en que hubiera incurrido 
+personalmente.  
+ 
+El Anexo “Tratamiento de Datos Personales” describe en detalle los Datos Personales a proteger, 
+así como el tratamiento a realizar y las medidas a implementar por el adjudicatario.  
+ 
+En caso de que como consecuencia de la ejecución del contrato, resultara necesario en algún 
+momento la modificación de lo estipulado en el Anexo “Tratamiento de Datos Personales”, el 
+adjudicatario lo requerirá razonadamente y señalará los cambios que solicita. En caso de que 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. estuviese de acuerdo con lo 
+solicitado emitiría un Anexo “Tratamiento de Datos Personales” actualizado, de modo que el 
+mismo siempre recoja fielmente el detalle del tratamiento.  
+ 
+1.3. Estipulaciones como Encargado de Tratamiento  
+ 
+Las presentes estipulaciones constituyen el contrato de encargo de tratamiento entre 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. y el adjudicatario a que 
+hace referencia el artículo 28.3 RGPD, que se completan con los establecido en el Anexo 
+“Tratamiento de datos personales” 
+ 
+Las obligaciones y prestaciones que aquí se contienen no son retribuibles de forma distinta de lo 
+previsto en el presente pliego y demás documentos contractuales y tendrán la misma duración que 
+la prestación de servicios objeto de este pliego y su contrato, prorrogándose en su caso por períodos 
+iguales a éste.  
+ 
+No obstante, a la finalización del contrato, el deber de secreto continuará vigente, sin límite de 
+tiempo, para todas las personas involucradas en la ejecución del contrato.  
+ 
+De conformidad con lo previsto en los artículos 28 del RGPD y 33 de la LOPDGDD, el 
+adjudicatario garantiza el cumplimiento de las siguientes obligaciones:  
+ 
+1.3.1.1. Finalidad del tratamiento de datos 
+ 
+El adjudicatario tratará los datos personales conforme a las instrucciones documentadas en el 
+presente pliego o demás documentos contractuales aplicables a la ejecución del contrato y aquellas 
+que, en su caso, reciba de INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. por 
+escrito en cada momento.  El adjudicatario informará inmediatamente a INSTITUTO CANARIO 
+DE DESARROLLO CULTURAL, S.A. cuando, en su opinión, una instrucción sea contraria a la 
+normativa de protección de datos personales, no pudiendo aplicar los datos personales con una 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 36 ---
+ 
+36 
+ 
+C.I.F. A-35077817 
+finalidad distinta a la ejecución del objeto del contrato.  No utilizará ni aplicará los datos personales 
+con una finalidad distinta a la ejecución del objeto del Contrato.  
+ 
+1.3.1.2. Medidas de seguridad 
+ 
+El adjudicatario tratará los datos personales de conformidad con los criterios de seguridad y el 
+contenido previsto en el artículo 32 del RGPD, así como observará y adoptará las medidas técnicas 
+y organizativas de seguridad necesarias o convenientes para asegurar la confidencialidad, 
+disponibilidad e integridad de los datos personales a los que tenga acceso. En particular, se obliga 
+a aplicar las medidas de seguridad detalladas en el Anexo "Tratamiento de Datos Personales", así 
+como las que resulten exigibles atendiendo a la categoría de seguridad de los sistemas de 
+información que sustentan la prestación del servicio, de conformidad con el Real Decreto 
+311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad. 
+ 
+1.3.1.3. Confidencialidad 
+ 
+El adjudicatario deberá mantener la más absoluta confidencialidad sobre los datos personales a los 
+que tenga acceso para la ejecución del contrato, así como sobre los que resulten de su tratamiento, 
+cualquiera que sea el soporte en el que se hubieren obtenido. Esta obligación se extiende a toda 
+persona que pudiera intervenir en cualquier fase del tratamiento por cuenta del adjudicatario, 
+siendo deber del adjudicatario instruir a las personas que de él dependan, de este deber de secreto, 
+y del mantenimiento de dicho deber aún después de la terminación de la prestación del servicio o 
+de su desvinculación y del resto de sus obligaciones en materia de protección de datos.  
+ 
+1.3.1.4. Personas autorizadas 
+El adjudicatario llevará un listado de personas autorizadas para tratar los datos personales y 
+garantizará que las mismas se comprometen, de forma expresa y por escrito, a respetar la 
+confidencialidad, y a cumplir con las medidas de seguridad correspondientes, de las que les debe 
+informar convenientemente. Y deberá mantener a disposición de INSTITUTO CANARIO DE 
+DESARROLLO CULTURAL, S.A. dicha documentación acreditativa.  
+ 
+1.3.1.5. Prohibición de comunicación de los datos personales  
+ 
+Salvo que cuente en cada caso con la autorización expresa del Responsable del Tratamiento, el 
+adjudicatario no podrá comunicar (ceder) ni difundir los datos personales a terceros, ni siquiera 
+para su conservación.  
+ 
+1.4. Delegado de Protección de Datos  
+ 
+El adjudicatario deberá nombrar un Delegado de Protección de Datos, en los supuestos en que 
+resulte necesario de conformidad con lo establecido en el RGPD y en el artículo 34 de la 
+LOPDGDD, y comunicarlo a INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A., 
+incluso cuando la designación sea voluntaria a la siguiente dirección de correo-e 
+protecciondedatos@icdcultural.org  cumpliendo los requerimientos de cualificación y posición 
+que debe mantener el delegado (artículo 34 a 37 LOPDGDD). También deberá comunicar por el 
+mismo medio la identidad y datos de contacto de la(s) persona(s) física(s) designada(s) por el 
+adjudicatario como su(s) representante(s) a efectos de protección de los datos personales 
+(representantes del Encargado de Tratamiento), responsable(s) del cumplimiento de la regulación 
+del tratamiento de datos personales, tanto en las vertientes legales/formales como en las de 
+seguridad. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 37 ---
+ 
+37 
+ 
+C.I.F. A-35077817 
+ 
+1.4.1.1. Destino de los datos al finalizar el encargo 
+ 
+Una vez finalizada la prestación contractual el adjudicatario se compromete, según corresponda: a 
+devolver o destruir (i) los datos personales a los que haya tenido acceso; (ii) los datos personales 
+generados como consecuencia del tratamiento; y (iii) y los soportes y documentos en que 
+cualquiera de estos datos conste, sin conservar copia alguna; salvo que se permita o requiera por 
+ley o por norma de derecho comunitario su conservación, en cuyo caso no procederá la destrucción. 
+Esto se hará de conformidad con las indicaciones establecidas en el Anexo III. 
+ 
+El Encargado del Tratamiento podrá conservar los datos durante el tiempo que puedan derivarse 
+responsabilidades de su relación con el Responsable del Tratamiento debidamente bloqueados y 
+por el tiempo mínimo, destruyéndose de forma segura y definitiva al final de dicho plazo, pudiendo 
+exigir INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. un certificado seguro de 
+destrucción.  
+ 
+En particular, la adjudicataria deberá garantizar la transferencia segura de los datos personales 
+contenidos en la plataforma web del Programa MARES al ICDC o al nuevo encargado del 
+tratamiento que este designe. Una vez comprobada la correcta transferencia de la información y 
+conforme a las instrucciones de la entidad contratante, deberá proceder a la supresión de los datos 
+y de las copias de seguridad que permanezcan bajo su control o el de sus subencargados, sin 
+perjuicio de los supuestos de conservación y bloqueo legalmente previstos. 
+ 
+1.4.1.2. Sistemas de tratamiento y ubicación de los servidores 
+ 
+Según corresponda y se indique en el Anexo “Tratamiento de Datos Personales”, el adjudicatario 
+llevará a cabo el tratamiento de los datos personales en los sistemas/dispositivos de tratamiento, 
+manuales y automatizados, y en las ubicaciones que en el citado Anexo se especifican, 
+equipamiento que podrá estar bajo el control de INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A. o bajo el control directo o indirecto del adjudicatario, u otros que hayan sido 
+expresamente autorizados por escrito por INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A., según se establezca en dicho Anexo en su caso, y únicamente por los usuarios 
+o perfiles de usuarios asignados a la ejecución del objeto de este Pliego.  
+ 
+La adjudicataria, antes de la formalización del contrato, deberá presentar una declaración en la que 
+identifique la ubicación de los servidores destinados al alojamiento de la plataforma, incluidos 
+aquellos utilizados para la conservación de las copias de seguridad, así como el lugar desde el que 
+se prestarán los servicios asociados. Asimismo, deberá comunicar cualquier cambio que se 
+produzca durante la vigencia del contrato. 
+ 
+En el supuesto de que el licitador tenga previsto subcontratar los servidores o los servicios 
+asociados a los mismos deberá indicar en su oferta el nombre o el perfil empresarial, definido por 
+referencia a las condiciones de solvencia profesional o técnica, de los subcontratistas a los que se 
+vaya a encomendar su realización. 
+ 
+1.4.1.3. Prohibición de transferencias internacionales de datos a países sin nivel de 
+protección adecuado 
+ 
+Salvo que se instruya así expresamente por INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A., el adjudicatario deberá tratar los datos personales dentro del Espacio 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 38 ---
+ 
+38 
+ 
+C.I.F. A-35077817 
+Económico Europeo u otro espacio considerado por la normativa aplicable como de seguridad 
+equivalente, no tratándolos fuera de este espacio, ni directamente, ni a través de cualesquiera 
+subcontratistas autorizados conforme a lo establecido en este Pliego o demás documentos 
+contractuales.  
+ 
+Esta prohibición no procederá cuando esté obligado a ello en virtud del Derecho de la Unión o del 
+Estado miembro que le resulte de aplicación.  
+ 
+En el caso de que por causa de Derecho nacional o de la Unión Europea el adjudicatario se vea 
+obligado a llevar a cabo alguna transferencia internacional de datos, el adjudicatario informará por 
+escrito a INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. de esa exigencia legal, 
+con antelación suficiente a efectuar el tratamiento, y garantizará el cumplimiento de cualesquiera 
+requisitos legales que sean aplicables a INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A., salvo que el Derecho aplicable lo prohíba por razones importantes de interés 
+público.  
+ 
+1.4.1.4. Comunicación de brechas de seguridad 
+ 
+La adjudicataria deberá comunicar por escrito al ICDC, sin dilación indebida y, en todo caso, 
+dentro del plazo máximo de VEINTICUATRO (24) horas desde que tenga conocimiento de ella, 
+cualquier violación de la seguridad de los datos personales cuyo tratamiento le haya sido 
+encomendado. 
+ 
+Deberá aportar, junto con la comunicación de la brecha, toda la información relevante para la 
+documentación y comunicación de la incidencia, así como cualquier fallo en su sistema de 
+tratamiento y gestión de la información, que haya tenido o pueda tener, que ponga en peligro la 
+seguridad de los datos personales, su integridad, su disponibilidad, o cualquier posible vulneración 
+de la confidencialidad, como consecuencia de la puesta en conocimiento de terceros de los datos 
+e informaciones obtenidos durante la ejecución del contrato.  
+ 
+Comunicará con diligencia la información detallada al respecto, incluso concretando qué 
+interesados sufrieron una pérdida de confidencialidad. Se facilitará como mínimo la siguiente 
+información: 
+ 
+a) Descripción de la naturaleza de la violación de la seguridad de los datos personales, 
+inclusive, cuando sea posible, las categorías y el número aproximado de interesados 
+afectados, y las categorías y el número aproximado de registros de datos personales 
+afectados. 
+b) El nombre y los datos de contacto del delegado de protección de datos o de otro punto de 
+contacto en el que pueda obtenerse más información.  
+c) Descripción de las posibles consecuencias de la violación de la seguridad de los datos 
+personales.  
+d) Descripción de las medidas adoptadas o propuestas para poner remedio a la violación de la 
+seguridad de los datos personales, incluyendo, si procede, las medidas adoptadas para 
+mitigar los posibles efectos negativos. Si no es posible facilitar la información 
+simultáneamente, y en la medida en que no lo sea, la información se facilitará de manera 
+gradual, sin dilación indebida. 
+ 
+1.4.1.5. Ejercicio de derechos 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 39 ---
+ 
+39 
+ 
+C.I.F. A-35077817 
+Cuando un afectado ejerza sus derechos ante el Encargado del Tratamiento, éste debe comunicarlo 
+a INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. con la mayor prontitud. La 
+comunicación debe hacerse de forma inmediata y en ningún caso más allá del día laborable 
+siguiente al de la recepción del ejercicio de derecho, juntamente, en su caso, con la documentación 
+y otras informaciones que puedan ser relevantes para resolver la solicitud que obre en su poder, e 
+incluyendo la identificación fehaciente de quien ejerce el derecho.  
+ 
+El Encargado del Tratamiento asistirá a INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A., siempre que sea posible, para que ésta pueda cumplir y dar respuesta a los 
+ejercicios de Derechos y deberá conservar los documentos y/o soportes que acrediten el ejercicio 
+del derecho. 
+ 
+1.4.1.6. Consulta previa  
+El adjudicatario deberá dar apoyo a INSTITUTO CANARIO DE DESARROLLO CULTURAL, 
+S.A.en la realización de las consultas previas a la autoridad de control, cuando proceda. 
+ 
+1.4.1.7. Colaboración e información a facilitar a INSTITUTO CANARIO DE 
+DESARROLLO CULTURAL, S.A.  
+ 
+El adjudicatario deberá colaborar con INSTITUTO CANARIO DE DESARROLLO CULTURAL, 
+S.A., en el cumplimiento de sus obligaciones en materia de (i) medidas de seguridad, (ii) 
+comunicación y/o notificación de brechas (logradas e intentadas) de medidas de seguridad a las 
+autoridades competentes o los interesados, y (iii) colaborar en la realización de evaluaciones de 
+impacto relativas a la protección de datos personales y consultas previas al respecto a las 
+autoridades competentes; teniendo en cuenta la naturaleza del tratamiento y la información de la 
+que disponga.  
+ 
+Asimismo, pondrá a disposición de INSTITUTO CANARIO DE DESARROLLO CULTURAL, 
+S.A., a su requerimiento, toda la información necesaria para demostrar el cumplimiento de las 
+obligaciones previstas en este Pliego y demás documentos contractuales y colaborará en la 
+realización de auditoras e inspecciones llevadas a cabo, en su caso, por INSTITUTO CANARIO 
+DE DESARROLLO CULTURAL, S.A. 
+ 
+1.4.1.8. Registro de actividades de tratamiento 
+ 
+En los casos en que la normativa así lo exija (ver art. 30.5 RGPD y artículo 31 LOPDGDD), el 
+adjudicatario deberá llevar, por escrito, incluso en formato electrónico, y de conformidad con lo 
+previsto en el artículo 30.2 del RGPD un registro de todas las categorías de actividades de 
+tratamiento efectuadas por cuenta de INSTITUTO CANARIO DE DESARROLLO CULTURAL, 
+S.A., que contenga, al menos, las circunstancias a que se refiere dicho artículo.  
+ 
+1.4.1.9. Certificaciones y auditorías de cumplimiento 
+ 
+El adjudicatario deberá conservar las evidencias que demuestren su cumplimiento de la normativa 
+de protección de datos personales y del deber de responsabilidad activa, como, a título de ejemplo, 
+certificados previos sobre el grado de cumplimiento o resultados de auditorías, que habrá de poner 
+a disposición de INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A.a requerimiento 
+de ésta.  Asimismo, durante la vigencia del contrato, pondrá a disposición de INSTITUTO 
+CANARIO DE DESARROLLO CULTURAL, S.A. toda información, certificaciones y auditorías 
+realizadas en cada momento.  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 40 ---
+ 
+40 
+ 
+C.I.F. A-35077817 
+ 
+La adjudicataria deberá acreditar la conformidad con el Esquema Nacional de Seguridad de los 
+sistemas de información que sustenten los servicios contratados, en los términos establecidos en 
+el apartado A.1.7 del Pliego de Prescripciones Técnicas. 
+ 
+1.4.1.10. Información a los titulares de los datos 
+ 
+Cuando entre los tratamientos que deba realizar el Encargado del Tratamiento por cuenta de 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A., especificados en el Anexo 
+“Tratamiento de Datos Personales” se encuentre la recogida de datos, el Encargado del 
+Tratamiento, en el momento de la recogida, deberá facilitar la información relativa a los 
+tratamientos de datos que se van a realizar. La redacción y el formato en que se facilitará la 
+información se debe consensuar con INSTITUTO CANARIO DE DESARROLLO CULTURAL, 
+S.A. antes del inicio de la recogida de los datos. 
+ 
+1.4.1.11. Prohibición de subcontratación  
+ 
+El adjudicatario no podrá subcontratar la realización de los tratamientos que le hubiera 
+encomendado INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A.. No obstante, si 
+se permite la subcontratación en el pliego y el adjudicatario pretende subcontratar con terceros la 
+ejecución del contrato, y el subcontratista, si fuera contratado, debe acceder a Datos Personales, el 
+adjudicatario lo pondrá en conocimiento previo de INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A., identificando qué tratamiento de datos personales conlleva, para que 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A.  decida, en su caso, si otorgar o 
+no su autorización a dicha subcontratación.  En todo caso, para autorizar la contratación, es 
+requisito imprescindible que se cumplan las siguientes condiciones y se cuente con la autorización 
+expresa de INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A.   
+ 
+a) Que el tratamiento de datos personales por parte del subcontratista se ajuste a la legalidad 
+vigente, lo contemplado en este pliego y a las instrucciones de INSTITUTO CANARIO 
+DE DESARROLLO CULTURAL, S.A. 
+b) Que el adjudicatario y la empresa subcontratista formalicen un contrato de encargo de 
+tratamiento de datos en términos no menos restrictivos a los previstos en el presente 
+pliego, el cual será puesto a disposición de INSTITUTO CANARIO DE DESARROLLO 
+CULTURAL, S.A. a su mera solicitud para verificar su existencia y contenido.  
+ 
+El adjudicatario informará a INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. de 
+cualquier cambio previsto en la incorporación o sustitución de subcontratistas. La no respuesta de 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. a la solicitud por el contratista 
+equivale a oponerse a dichos cambios.  
+ 
+A efectos del presente contrato, podrán autorizarse como subencargados del tratamiento los 
+proveedores de servicios de alojamiento y aquellos otros proveedores tecnológicos cuya 
+intervención resulte necesaria para la ejecución de las prestaciones contratadas, siempre que se 
+cumplan las condiciones establecidas en el presente apartado. 
+ 
+1.4.1.12. 3. Incidencias y cambios  
+ 
+Para el cumplimiento del objeto de este pliego no se requiere que el adjudicatario acceda a ningún 
+otro Dato Personal responsabilidad de INSTITUTO CANARIO DE DESARROLLO 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 41 ---
+ 
+41 
+ 
+C.I.F. A-35077817 
+CULTURAL, S.A., y por tanto no está autorizado en caso alguno al acceso o tratamiento de otro 
+dato, que no sean los especificados en el Anexo “Tratamiento de Datos Personales”.  
+ 
+Si se produjera una incidencia durante la ejecución del contrato que conllevará un acceso 
+accidental o incidental a datos personales responsabilidad de INSTITUTO CANARIO DE 
+DESARROLLO CULTURAL, S.A. no contemplados en el Anexo “Tratamiento de Datos 
+Personales”, el adjudicatario deberá ponerlo en conocimiento de INSTITUTO CANARIO DE 
+DESARROLLO CULTURAL, S.A. , en concreto de su Delegado de Protección de Datos, con la 
+mayor diligencia y a más tardar en el plazo de 24 horas.  
+ 
+1.4.1.13. 3. Entornos de desarrollo y pruebas: 
+ 
+La adjudicataria deberá utilizar, preferentemente, datos ficticios o debidamente anonimizados en 
+las actuaciones de desarrollo y prueba de la plataforma. La utilización de datos personales reales 
+para estas finalidades requerirá autorización previa del ICDC y la adopción de las medidas de 
+seguridad que resulten exigibles. 
+ 
+1.4.1.14. 3. Integración con servicios externos: 
+ 
+La incorporación de integraciones con servicios externos que implique el tratamiento o la 
+transferencia de datos personales requerirá la previa autorización del ICDC. La adjudicataria 
+deberá limitar el intercambio de información a los datos estrictamente necesarios para la finalidad 
+autorizada, garantizando que las conexiones se realicen mediante mecanismos seguros y que los 
+permisos de acceso se ajusten a las funciones encomendadas. 
+ 
+ 
+2. INFORMACIÓN BÁSICA DE PROTECCIÓN DE DATOS 
+ 
+Responsable del tratamiento: Los datos derivados del contrato serán tratados por: 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A.  
+CIF A35077817 
+Domicilio: Calle Puerta Canseco, 49, 2, 38003 - Santa Cruz de Tenerife / Calle León y Castillo, 
+57, 4ª. 35002 - Las Palmas de Gran Canaria 
+Web: www.icdcultural.org 
+Correo-e: protecciondedatos@icdcultural.org   
+Puede contactar con el Delegado de Protección en: protecciondedatos@icdcultural.org  
+Finalidad: La tramitación de los expedientes de contratación y gasto y la formalización, desarrollo 
+y ejecución del contrato.  
+Conservación: Se conservarán durante el tiempo necesario para cumplir con la finalidad para la 
+que se recabaron y para determinar las posibles responsabilidades que se pudieran derivar de dicha 
+finalidad y del tratamiento de los datos, conforme a la Ley 58/2003, de 17 de diciembre, General 
+Tributaria, además de los periodos establecidos en la normativa de archivos.  
+Legitimación: Ejecución de un contrato, ejercicio de poderes públicos y cumplimiento de una 
+obligación legal. 
+Destinatarios: Los datos de carácter personal serán comunicados a Entidades financieras, Agencia 
+de Administracion Tributaria competente, Tribunal de Cuentas y otros organismos obligados por 
+Ley.  
+Derechos: Los derechos de acceso, rectificación, supresión y portabilidad de sus datos, de 
+limitación y oposición a su tratamiento, así como a no ser objeto de decisiones basadas únicamente 
+en el tratamiento automatizado de sus datos, cuando procedan, se pueden ejercitar ante 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 42 ---
+ 
+42 
+ 
+C.I.F. A-35077817 
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. en la siguiente dirección Calle 
+Puerta Canseco, 49, 2, 38003 - Santa Cruz de Tenerife / Calle León y Castillo, 57, 4ª. 35002 - Las 
+Palmas de Gran Canaria como en la dirección de correo electrónico 
+protecciondedatos@icdcultural.org . 
+Información adicional1: Puede consultar la información adicional y detallada sobre protección 
+de datos al pie de página del presente documento. 
+ 
+1 INFORMACIÓN ADICIONAL DE PROTECCIÓN DE DATOS 
+¿Quién es el responsable del tratamiento de sus datos?  
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. 
+CIF: A35077817 
+Dirección: Calle Puerta Canseco, 49, 2, 38003 - Santa Cruz de Tenerife / Calle León y Castillo, 57, 4ª. 35002 - Las Palmas de Gran Canaria 
+Teléfono: 922531101 
+Fax:  
+Web: www.icdcultural.org 
+Correo-e: protecciondedatos@icdcultural.org   
+Puede contactar con el Delegado de Protección de datos en protecciondedatos@icdcultural.org  
+¿Qué datos tratamos? 
+▪ Nombre y apellidos, DNI/NIF/Documento identificativo, dirección, firma y teléfono. 
+▪ Datos de formación, licencias, acreditaciones y autorizaciones 
+▪ Datos de negocio y empresariales 
+▪ Datos de detalle de empleo: puesto de trabajo. 
+▪ Datos económico financieros y de seguros: Datos bancarios. 
+¿Con qué finalidad tratamos sus datos personales? 
+En INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. tratamos los datos de licitadores, adjudicatarios y contratistas para: la tramitación de los expedientes 
+de contratación y gasto y la formalización, desarrollo y ejecución del contrato. 
+Las categorías de afectados de los que tratamos datos son:  
+▪ Personas de contacto y representantes legales 
+▪ Adjudicatarios de los contratos de servicio y que serán los encargados del tratamiento de los datos por cuenta del responsable para la gestión de servicios 
+proveedores y/o prestadores de servicios.  
+▪ Licitadores  
+▪ Contratistas 
+¿Cuál es la legitimación para el tratamiento de sus datos?: 
+Estamos legitimados a tratar sus datos en base a: 
+RGPD 6.1.b) Tratamiento es necesario para la ejecución de un contrato en el que el interesado es parte o para la aplicación a petición de este de medidas precontractuales;  
+RGPD 6.1. c) Tratamiento es necesario para el cumplimiento de una obligación legal aplicable al responsable del tratamiento. 
+RGPD 6.1. d) Tratamiento es necesario para el ejercicio de poderes públicos conferidos al responsable del tratamiento. 
+▪ Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. 
+▪ Ley 47/2003, de 26 de noviembre, General Presupuestaria. 
+▪ Ley 58/2003, de 17 de diciembre, General Tributaria. 
+▪ Ley 40/2005, de 1 de octubre, de Régimen Jurídico del Sector Público. 
+¿Por cuánto tiempo conservaremos sus datos? 
+Se conservarán durante el tiempo necesario para cumplir con la finalidad para la que se recabaron y para determinar las posibles responsabilidades que se pudieran 
+derivar de dicha finalidad y del tratamiento de los datos, conforme a la Ley 58/2003, de 17 de diciembre, General Tributaria, además de los periodos establecidos en la 
+normativa de archivos y documentación. 
+¿A qué destinatarios se comunicarán sus datos?:  
+De manera general, no se cederán datos a terceros salvo obligación legal o en el supuesto que sea necesario para la prestación del servicio. 
+▪ Agencia Estatal de Administracion Tributaria. 
+▪ Intervención General.  
+▪ Tribunal de Cuentas. 
+▪ Plataforma de contratación del Estado. 
+▪ Registro público de contratos. 
+▪ Entidades financieras. 
+▪ Otros organismos obligados por Ley. 
+¿Qué derechos le asisten y cómo puede ejercitarlos? 
+Los derechos que puede solicitar ante INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. 
+▪ Acceder a sus datos personales. 
+▪ Rectificarlos cuando son inexactos o incompletos. 
+▪ Solicitar la supresión o cancelación de los datos cuando, entre otros motivos hayan dejado de ser necesarios para los fines para los que fueron recogidos. 
+▪ Oponerse a su tratamiento  
+▪ Pedir la limitación del tratamiento de sus datos cuando se den alguna de las condiciones previstas en la normativa 
+▪ Solicitar la portabilidad de sus datos en los casos previstos en la normativa  
+▪ Impedir ser objeto de decisiones automatizadas 
+▪ Revocar los consentimientos otorgados 
+Para ejercer sus derechos, deberá enviar un escrito en el que indique el derecho que desea ejercitar y acompañar documento acreditativo de su identidad y dirección 
+postal o electrónica a efectos de notificación. Esta solicitud puede realizarla a INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A., bien mediante correo 
+postal a Calle Puerta Canseco, 49, 2, 38003 - Santa Cruz de Tenerife / Calle León y Castillo, 57, 4ª. 35002 - Las Palmas de Gran Canaria o por correo-e a 
+protecciondedatos@icdcultural.org  o en la sede electrónica.   
+INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. contestará la solicitud del ejercicio de derechos en el plazo de un mes a partir de la recepción de la 
+solicitud. Dicho plazo podrá prorrogarse dos meses en caso necesario, teniendo en cuenta la complejidad y el número de solicitudes. Le informaremos de cualquier 
+prórroga en el plazo de un mes a partir de la recepción de la solicitud indicando los motivos de la dilación.  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 43 ---
+ 
+43 
+ 
+C.I.F. A-35077817 
+ 
+7.- DOCUMENTACIÓN TÉCNICA, INFORMES Y SEGUIMIENTO 
+ 
+La adjudicataria pondrá a disposición del ICDC la información necesaria para conocer el estado 
+de la plataforma y comprobar la correcta ejecución del contrato. Los documentos se entregarán en 
+formato electrónico reutilizable y tendrán una extensión proporcionada al alcance de las 
+actuaciones. Se admitirán los modelos del ANEXO II u otros formatos equivalentes que recojan 
+su contenido mínimo; no se exigirá duplicar información ya facilitada y actualizada. 
+ 
+7.1. Informe inicial de situación y planificación 
+ 
+Durante el primer mes de ejecución, la adjudicataria presentará un informe inicial que permita 
+conocer la situación de ambos entornos una vez realizadas las comprobaciones de recepción y, en 
+su caso, de migración. El informe comprenderá, como mínimo: 
+ 
+• Estado de funcionamiento de los entornos y de sus principales funcionalidades, con indicación 
+de las comprobaciones realizadas durante la recepción. 
+• Inventario técnico actualizado de la infraestructura y los componentes de la plataforma. Se 
+reflejarán los recursos de alojamiento y su utilización conocida, el volumen de información 
+almacenada, las versiones de los componentes y los servicios externos de los que dependa su 
+funcionamiento. 
+• Identificación de las deficiencias y riesgos que puedan afectar a la prestación, en particular 
+los relativos a la seguridad, obsolescencia y continuidad del servicio. Se indicarán las medidas 
+de mantenimiento que correspondan al Bloque A. 
+• Valoración inicial de las posibilidades de adaptación a dispositivos móviles y tabletas y de 
+interoperabilidad con Podio, junto con una propuesta de prioridades del Bloque B.  
+• Identificación de los datos o recursos cuya recepción no haya podido completarse, con 
+indicación de las actuaciones necesarias para obtenerlos o comprobarlos. 
+ 
+Podrá incorporarse a este informe, como documento adjunto, el inventario de licencias previsto en 
+el apartado 7.3. Cuando no proceda la migración, se mantendrá la obligación de realizar las 
+comprobaciones iniciales. 
+ 
+7.2. Informe mensual de ejecución 
+ 
+Dentro de los CINCO (5) primeros días hábiles del mes siguiente al de la prestación y, en todo 
+caso, antes de la conformidad de la factura correspondiente, la adjudicataria remitirá un informe 
+de seguimiento que comprenda ambos bloques. Deberá permitir verificar, como mínimo: 
+ 
+• Disponibilidad de cada entorno: porcentaje mensual, tiempo computable y, cuando existan 
+interrupciones, duración, causa, actuaciones realizadas y exclusiones autorizadas. Si no se han 
+registrado interrupciones, deberá indicarse expresamente. 
+• Soporte técnico: relación resumida de las incidencias del mes, estado y cumplimiento de los 
+plazos exigibles. En particular, constarán los tiempos de atención efectiva y de 
+restablecimiento de las incidencias críticas, así como cualquier situación pendiente de 
+resolución. 
+ 
+Asimismo, tiene derecho a reclamar ante la Autoridad de Control competente (Agencia Española de Protección de Datos) cuando 
+considere vulnerados los derechos que la normativa de protección de datos le reconoce en www.aepd.es. 
+Puede ampliar esta información aquí.   
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 44 ---
+ 
+44 
+ 
+C.I.F. A-35077817 
+• Mantenimiento y seguridad: actuaciones realizadas, actualizaciones aplicadas y estado de 
+los recursos de alojamiento. Se reflejarán las alertas o deficiencias relevantes, el estado de las 
+medidas correctoras y cualquier circunstancia que afecte a la conformidad con los requisitos 
+de seguridad. 
+• Copias de seguridad: periodicidad efectivamente alcanzada, conservación y resultado de la 
+comprobación de las copias. Se indicarán los fallos, las actuaciones de recuperación y, cuando 
+proceda, el resultado de la prueba de restauración. 
+• Bloque B: relación de los encargos autorizados y su estado. Respecto de los trabajos recibidos 
+de conformidad se indicarán las horas efectivas, importe sin IGIC y saldo disponible de horas 
+y presupuesto, distinguiendo lo facturable de los trabajos pendientes de recepción. Se recogerá 
+el estado de consumo de la bolsa conforme al apartado A.2.8, incluso cuando no se hayan 
+ejecutado actuaciones durante el mes. 
+• Cumplimiento de las mejoras adjudicadas y estado de las garantías de los desarrollos, 
+cuando proceda. Se identificarán las desviaciones y las medidas adoptadas para su corrección. 
+• Actuaciones pendientes y previsiones del mes siguiente, indicando los riesgos o 
+necesidades que requieran una decisión del ICDC. 
+ 
+Cuando en un apartado no se haya producido actividad o incidencia alguna, bastará con hacerlo 
+constar. La adjudicataria conservará los registros de soporte de la información y los facilitará a la 
+persona responsable del contrato cuando sean necesarios para verificar el cumplimiento de los 
+niveles de servicio. 
+  
+7.3. Inventario de componentes y licencias 
+ 
+Junto con el informe inicial, y a más tardar durante el primer mes de ejecución, la adjudicataria 
+entregará un inventario de los componentes tecnológicos utilizados en ambos entornos y de las 
+licencias, gratuitas o de pago, que condicionen su funcionamiento. Se distinguirán los 
+componentes preexistentes de los que se incorporen durante la ejecución, y los servicios asumidos 
+por la adjudicataria de los contratados directamente por el ICDC, como Podio. 
+ 
+Para cada elemento se indicará su denominación, proveedor o titular de los derechos cuando sea 
+conocido, versión y condiciones de uso. Se identificará la persona o entidad titular de la licencia, 
+el coste de adquisición o renovación, cuando exista, y quién lo asume, su vigencia y las condiciones 
+que puedan afectar al uso por el ICDC o a la transferencia a otro proveedor. Se aportará una 
+referencia a la documentación acreditativa disponible, sin reproducir claves de activación u otros 
+secretos. El registro recogerá los campos establecidos en el apartado 5.3.D). 
+ 
+Las licencias cuya situación no pueda acreditarse se identificarán como pendientes de 
+comprobación, explicando la circunstancia y las medidas propuestas. El inventario se mantendrá 
+actualizado durante toda la vigencia del contrato y se entregará al ICDC en su versión definitiva 
+al término de la prestación. Los cambios relevantes se reflejarán en el informe mensual, sin 
+necesidad de remitir de nuevo el inventario completo si no ha sufrido modificaciones. 
+ 
+7.4. Documentación de transición y cierre del servicio 
+ 
+Al finalizar la prestación se entregará la documentación de cierre correspondiente a las actuaciones 
+de reversibilidad del apartado B.3. Incluirá el plan de transición acordado y una relación de los 
+recursos efectivamente entregados, con referencia a las verificaciones efectuadas y a las 
+actuaciones que, en su caso, queden pendientes. Se incorporará el inventario técnico y de licencias 
+actualizado, así como el estado de los desarrollos, las garantías vigentes y los accesos transferidos 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 45 ---
+ 
+45 
+ 
+C.I.F. A-35077817 
+o pendientes de revocación. La devolución o supresión de los datos se acreditará cuando proceda, 
+una vez comprobada la transferencia de acuerdo con las instrucciones del ICDC. 
+ 
+7.5. Documentación de actuaciones específicas 
+ 
+La adjudicataria documentará las pruebas de restauración, las incidencias críticas y las actuaciones 
+del Bloque B conforme a los apartados A.1.5, A.1.6 y A.2.7. Estas evidencias podrán integrarse 
+en el informe mensual o en la documentación de cada encargo, sin perjuicio de la comunicación 
+inmediata que corresponda en caso de incidencia. Se utilizarán los modelos de los anexos I y II 
+cuando resulten pertinentes. 
+ 
+El informe inicial, el informe mensual, el mantenimiento de los inventarios y la documentación 
+ordinaria de cierre forman parte de las prestaciones comprendidas en la cuota mensual del Bloque 
+A. La documentación y las pruebas propias de un desarrollo se incluirán en su encargo autorizado. 
+No se facturarán separadamente los documentos de seguimiento ni las actuaciones de garantía. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 46 ---
+ 
+46 
+ 
+C.I.F. A-35077817 
+ANEXO I. MODELOS DE SOLICITUD, AUTORIZACIÓN Y RECEPCIÓN DE 
+ENCARGOS 
+ 
+Estos modelos podrán cumplimentarse y transmitirse por medios electrónicos o sustituirse por 
+documentos equivalentes que recojan su contenido mínimo. En todos los casos se conservará la 
+referencia de la solicitud y la autorización previa de la persona responsable del contrato. 
+ 
+MODELO 1. SOLICITUD DE ACTUACIÓN DEL ICDC 
+ 
+A cumplimentar por el Programa MARES.  
+ 
+CONCEPTO CONTENIDO 
+Número y fecha de solicitud  
+Denominación de la actuación  
+Entorno o perfil afectado  
+Descripción de la necesidad  
+Resultado esperado  
+Prioridad ☐  Alta   ☐ Media ☐ Baja 
+Observaciones o documentación 
+adjunta 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 47 ---
+ 
+47 
+ 
+C.I.F. A-35077817 
+MODELO 2. PROPUESTA DE EJECUCIÓN Y AUTORIZACIÓN 
+ 
+A cumplimentar por la adjudicataria, con referencia a la solicitud del ICDC. La parte de 
+autorización corresponde a la persona responsable del contrato. 
+ 
+CONCEPTO CONTENIDO 
+Número de solicitud / fecha de 
+propuesta 
+ 
+Solución técnica y alcance 
+(entorno y perfil) 
+ 
+Resultado previsto y condiciones 
+de recepción 
+ 
+Horas estimadas y desglose de las 
+tareas 
+ 
+Precio unitario adjudicado sin 
+IGIC 
+__________ €/hora 
+Importe máximo sin IGIC __________ € 
+Plazo de ejecución y entrega  
+Condicionantes técnicos (si 
+procede) 
+ 
+Saldo de horas y presupuesto 
+disponible (ICDC) 
+__________ h / __________ € sin IGIC 
+Decisión de la responsable del 
+contrato 
+☐  Autorizada   ☐ No autorizada   ☐ Requiere ajustes 
+Fecha y observaciones de 
+autorización 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 48 ---
+ 
+48 
+ 
+C.I.F. A-35077817 
+MODELO 3. SOLICITUD DE AMPLIACIÓN DE UN ENCARGO 
+ 
+Solo cuando concurra una necesidad justificada de ampliar las horas de una actuación ya 
+autorizada. No podrán iniciarse los trabajos adicionales sin conformidad previa. 
+ 
+CONCEPTO CONTENIDO 
+Número de solicitud / fecha  
+Motivo de la ampliación y 
+alcance 
+ 
+Horas inicialmente autorizadas / 
+ejecutadas 
+__________ h / __________ h 
+Horas adicionales solicitadas e 
+importe sin IGIC 
+__________ h / __________ € 
+Nuevo límite total de horas e 
+importe sin IGIC 
+__________ h / __________ € 
+Nuevo plazo de entrega (si 
+procede) 
+ 
+Saldo disponible (ICDC) __________ h / __________ € sin IGIC 
+Decisión de la responsable del 
+contrato 
+☐  Autorizada   ☐ No autorizada 
+Fecha y observaciones  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 49 ---
+ 
+49 
+ 
+C.I.F. A-35077817 
+MODELO 4. ENTREGA, REGISTRO DE HORAS Y RECEPCIÓN 
+ 
+A cumplimentar por la adjudicataria y conformar por el ICDC.. 
+ 
+CONCEPTO CONTENIDO 
+Número de solicitud / fecha de 
+entrega 
+ 
+Resultado entregado y ubicación 
+de la documentación 
+ 
+Pruebas efectuadas y resultado  
+Registro de trabajo adjunto 
+(fecha, tarea y minutos efectivos) 
+ 
+Horas autorizadas / tiempo 
+efectivo ejecutado 
+__________ h / __________ min 
+Horas admitidas a facturación __________ h 
+Importe a facturar sin IGIC __________ € 
+Recepción por la responsable del 
+contrato 
+☐  Conforme   ☐ Pendiente de subsanación   ☐ No conforme 
+Fecha de conformidad / fin de 
+garantía 
+ 
+Observaciones y, en su caso, 
+correcciones 
+ 
+ 
+Registro de horas del encargo (añadir las filas necesarias o adjuntar registro equivalente). 
+ 
+FECHA TAREA REALIZADA MINUTOS RESULTADO / EVIDENCIA 
+    
+    
+    
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 50 ---
+ 
+50 
+ 
+C.I.F. A-35077817 
+ANEXO II. MODELOS DE DOCUMENTACIÓN TÉCNICA E INFORMES 
+ 
+La adjudicataria podrá utilizar estos modelos o cualquier formato electrónico equivalente. El 
+contenido debe ajustarse a las obligaciones del apartado 7. Las evidencias extensas podrán 
+incorporarse como archivos adjuntos. No se incluirán contraseñas, tokens ni claves de licencia. 
+ 
+MODELO 5. INFORME INICIAL E INVENTARIO TÉCNICO 
+ 
+Plazo de entrega: durante el primer mes de ejecución del contrato. 
+ 
+A. Identificación del servicio 
+CONCEPTO CONTENIDO 
+Empresa adjudicataria 
+ 
+Persona responsable de la coordinación técnica 
+ 
+Fecha de emisión del informe 
+ 
+Estado de las actuaciones de recepción y eventual migración de la plataforma 
+ 
+ 
+B. Inventario técnico de la plataforma 
+CONCEPTO INFORMACIÓN QUE DEBERÁ FACILITARSE 
+Infraestructura de alojamiento Identificación del proveedor de alojamiento y descripción 
+de la solución utilizada. 
+Capacidad de alojamiento Recursos disponibles, grado de utilización y capacidad 
+para atender las necesidades de la plataforma. 
+Arquitectura y tecnologías 
+utilizadas 
+Identificación de las tecnologías sobre las que se 
+encuentran desarrollados el portal público y el entorno 
+privado de gestión, indicando sus versiones. 
+Bases de datos y almacenamiento Identificación del sistema de gestión de bases de datos y 
+volumen de información almacenada. 
+Dominios y certificados digitales Identificación de los dominios asociados a la plataforma y 
+situación de los certificados digitales. 
+Código fuente Disponibilidad del código fuente y sistema utilizado para 
+su custodia y control de versiones. 
+Entorno de pruebas Descripción del entorno disponible para comprobar los 
+desarrollos antes de su puesta en funcionamiento. 
+Copias de seguridad Sistema empleado para su realización y recuperación, 
+indicando su periodicidad y conservación. 
+Seguridad de la información Descripción de las medidas de seguridad implantadas y 
+evaluación de su adecuación a las prescripciones del 
+pliego. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 51 ---
+ 
+51 
+ 
+C.I.F. A-35077817 
+Integraciones con otros sistemas Identificación de las integraciones existentes y descripción 
+de su funcionamiento, con especial referencia a Podio, si 
+existe integración previa. 
+Componentes y licencias Incorporación del inventario correspondiente al Modelo 
+6. 
+ 
+C. Diagnóstico de la situación inicial 
+ÁMBITO DE EVALUACIÓN RESULTADO Y ACTUACIONES 
+PROPUESTAS 
+Estado general del portal público 
+ 
+Estado general del entorno privado de gestión 
+ 
+Rendimiento y velocidad de carga 
+ 
+Compatibilidad con navegadores web 
+ 
+Adaptación a dispositivos móviles y tabletas 
+ 
+Accesibilidad de la plataforma 
+ 
+Estado de actualización de los componentes 
+tecnológicos 
+ 
+Estado de las fichas técnicas e imágenes de los 
+espacios escénicos y del filtrado del catálogo 
+ 
+Deficiencias técnicas y riesgos de seguridad 
+detectados 
+ 
+Actuaciones de mantenimiento necesarias 
+comprendidas en el Bloque A 
+ 
+Propuesta de actuaciones prioritarias 
+correspondientes al Bloque B 
+ 
+Viabilidad técnica y propuesta inicial de 
+integración con Podio 
+ 
+Comprobaciones pendientes y motivos 
+ 
+Observaciones y recomendaciones 
+ 
+ 
+El informe deberá permitir al ICDC conocer el estado de la plataforma al inicio de la ejecución 
+contractual y disponer de información suficiente para establecer las prioridades del servicio.  
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 52 ---
+ 
+52 
+ 
+C.I.F. A-35077817 
+MODELO 6. FICHA DE COMPONENTE Y LICENCIA 
+La adjudicataria deberá identificar los componentes tecnológicos utilizados en la plataforma web 
+del Programa MARES, tanto los preexistentes como los incorporados durante la ejecución del 
+contrato, con independencia de que su utilización sea gratuita o esté sujeta al pago de una licencia. 
+El inventario podrá presentarse mediante fichas individuales o mediante una hoja de cálculo 
+consolidada que recoja, como mínimo, la siguiente información: 
+CONCEPTO CONTENIDO 
+Denominación del componente 
+ 
+Versión instalada o utilizada 
+ 
+Tipo de componente ☐ Plantilla  
+☐ Plugin o extensión  
+☐ Biblioteca de software  
+☐ Framework  
+☐ Servicio externo  
+☐ Otro 
+Autor, desarrollador o proveedor 
+ 
+Entorno en el que se utiliza ☐ Portal público  
+☐ Entorno privado  
+☐ Ambos 
+Finalidad del componente dentro de la plataforma 
+ 
+Origen ☐ Preexistente  
+☐ Incorporado durante el 
+contrato 
+Régimen de licencia ☐ Código abierto  
+☐ Comercial  
+☐ Gratuita de carácter 
+propietario  
+☐ Desarrollo propio  
+☐ Otro 
+Denominación y condiciones de la licencia aplicable, cuando 
+proceda 
+ 
+Titular de la licencia o cuenta, cuando proceda 
+ 
+¿Permite su utilización en la plataforma del Programa 
+MARES? 
+☐ Sí  
+☐ No  
+☐ Pendiente de comprobación 
+¿Permite la continuidad de su utilización tras un cambio de 
+proveedor? 
+☐ Sí  
+☐ No  
+☐ Sujeto a condiciones 
+Coste de adquisición o renovación, en su caso 
+ 
+Fecha de vencimiento o renovación, en su caso 
+ 
+Documentación acreditativa de la licencia 
+ 
+Restricciones o limitaciones de uso 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 53 ---
+ 
+53 
+ 
+C.I.F. A-35077817 
+Estado y actuaciones necesarias ☐ Conforme  
+☐ Pendiente de comprobación 
+☐ Requiere regularización  
+☐ Requiere sustitución 
+ 
+MODELO 7. INFORME MENSUAL DE EJECUCIÓN 
+Plazo de entrega: dentro de los CINCO (5) primeros días hábiles del mes siguiente al de la 
+prestación y antes de la conformidad de la factura correspondiente. 
+ 
+Datos identificativos 
+CONCEPTO CONTENIDO 
+Empresa adjudicataria 
+ 
+Persona responsable de la coordinación del servicio 
+ 
+Mes y año de referencia 
+ 
+Fecha de emisión del informe 
+ 
+ 
+A. Alojamiento, seguridad, mantenimiento y soporte técnico 
+CONCEPTO CONTENIDO 
+Disponibilidad del 
+portal público 
+______ % 
+Disponibilidad del 
+entorno privado 
+______ % 
+Interrupciones del 
+servicio 
+Indicación de la duración computable de las interrupciones y de 
+sus causas. Se identificarán las exclusiones autorizadas o 
+admitidas conforme al apartado A.1.3 y el tiempo efectivo sobre el 
+que se calcula la disponibilidad. En caso de ausencia de 
+interrupciones, se hará constar expresamente. 
+Mantenimiento 
+preventivo y adaptativo 
+Descripción de las actuaciones realizadas durante el mes. 
+Mantenimiento 
+correctivo y soporte 
+técnico 
+Relación resumida de las incidencias atendidas, indicando cuáles 
+han sido resueltas y cuáles permanecen pendientes. 
+Cumplimiento de los 
+tiempos de respuesta y 
+restablecimiento 
+Indicación del cumplimiento de los plazos contractuales y 
+justificación de las posibles desviaciones. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 54 ---
+ 
+54 
+ 
+C.I.F. A-35077817 
+Copias de seguridad Periodicidad aplicada y confirmación de su correcta realización. 
+Indicación de las deficiencias detectadas, en su caso. 
+Seguridad de la 
+información 
+Actuaciones realizadas y riesgos o vulnerabilidades detectados 
+durante el período. 
+Licencias y servicios 
+tecnológicos 
+Altas, bajas, renovaciones y próximos vencimientos, cuando 
+proceda. 
+B. Rediseño, adaptación funcional y desarrollo evolutivo 
+N.º DE 
+ENCARGO 
+ACTUACIÓN ESTADO HORAS 
+AUTORIZADAS 
+HORAS 
+EJECUTADAS 
+EN EL MES 
+IMPORTE SIN 
+IGIC DE LAS 
+HORAS 
+EJECUTADAS 
+TOTAL 
+     
+ 
+A efectos de facturación, se identificarán las horas previamente autorizadas y recibidas de conformidad 
+durante el mes, así como su importe sin IGIC. Las horas ejecutadas pendientes de recepción no tendrán 
+carácter facturable. 
+ 
+C. Seguimiento económico del Bloque B 
+CONCEPTO HORAS / € 
+Horas máximas correspondientes al período contractual 
+ 
+Horas ejecutadas y recibidas de conformidad hasta la fecha 
+ 
+Horas ejecutadas pendientes de recepción 
+ 
+Horas autorizadas pendientes de ejecución 
+ 
+Horas disponibles para nuevos encargos 
+ 
+Presupuesto disponible para nuevos encargos, IGIC excluido ____ € 
+ 
+El saldo disponible deberá descontar tanto las horas ya ejecutadas como las comprometidas en encargos 
+autorizados que permanezcan pendientes de ejecución. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 55 ---
+ 
+55 
+ 
+C.I.F. A-35077817 
+D. Seguimiento general del contrato 
+CONCEPTO CONTENIDO 
+Cumplimiento de las mejoras ofertadas y adjudicadas 
+ 
+Actuaciones realizadas en período de garantía, sin coste para el ICDC 
+ 
+Actuaciones pendientes de ejecución 
+ 
+Previsión de trabajos para el mes siguiente 
+ 
+Observaciones y recomendaciones técnicas 
+ 
+ 
+El informe deberá reflejar expresamente la ausencia de incidencias, desviaciones o actuaciones cuando 
+corresponda. Podrán incorporarse referencias a los informes específicos y a las órdenes de trabajo 
+emitidas durante la ejecución contractual, sin necesidad de reproducir nuevamente su contenido. 
+  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 56 ---
+ 
+56 
+ 
+C.I.F. A-35077817 
+MODELO 8.A. INFORME DE RESOLUCIÓN DE INCIDENCIAS CRÍTICAS 
+Este modelo permitirá comprobar, entre otras cuestiones, el cumplimiento de los tiempos de 
+respuesta y restablecimiento exigidos en el pliego o mejorados por la adjudicataria en su oferta. 
+CONCEPTO CONTENIDO 
+Fecha y hora de detección o comunicación de la incidencia 
+ 
+Entorno afectado ☐ Portal público /  
+☐ Entorno privado /  
+☐ Ambos 
+Descripción de la incidencia 
+ 
+Causa de la incidencia, si se conoce 
+ 
+Fecha y hora de inicio de la atención técnica 
+ 
+Actuaciones realizadas para resolver la incidencia 
+ 
+Fecha y hora de restablecimiento del servicio 
+ 
+Tiempo de respuesta  
+Tiempo de restablecimiento  
+Estado de la incidencia ☐ Resuelta /  
+☐ Solución provisional 
+Medidas adoptadas o previstas para evitar que vuelva a producirse 
+ 
+ 
+ 
+MODELO 8.B. INFORME DE PRUEBA DE RESTAURACIÓN DE COPIAS DE 
+SEGURIDAD 
+ 
+CONCEPTO CONTENIDO 
+Fecha de realización de la prueba 
+ 
+Entorno objeto de la prueba ☐ Portal público /  
+☐ Entorno privado /  
+☐ Ambos 
+Fecha de la copia de seguridad utilizada 
+ 
+Información y elementos tecnológicos recuperados 
+ 
+Tiempo empleado en la restauración 
+ 
+Comprobación de la integridad de la información recuperada ☐ Satisfactoria /  
+☐ No satisfactoria 
+Comprobación del funcionamiento de la plataforma restaurada ☐ Satisfactoria /  
+☐ No satisfactoria 
+Incidencias o deficiencias detectadas durante la prueba 
+ 
+Medidas correctivas adoptadas o previstas 
+ 
+ 
+Este segundo informe se emitirá con ocasión de la prueba de restauración que, como mínimo, 
+deberá realizarse una vez cada doce meses de ejecución contractual. 
+ 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 57 ---
+ 
+57 
+ 
+C.I.F. A-35077817 
+MODELO 9. ACTA DE ENTREGA FINAL DEL SERVICIO 
+ 
+A la finalización del contrato, la adjudicataria deberá cumplimentar el presente documento a 
+efectos de dejar constancia de la entrega de la plataforma web del Programa MARES al ICDC o 
+al proveedor que este designe. 
+ 
+CONCEPTO CONTENIDO 
+Fecha de entrega 
+ 
+Persona o empresa destinataria de la entrega 
+ 
+Entrega del código fuente de la plataforma ☐ Sí / ☐ No 
+Entrega de las bases de datos y archivos de la plataforma ☐ Sí / ☐ No 
+Entrega de la documentación técnica y del inventario 
+actualizado de licencias 
+☐ Sí / ☐ No 
+Entrega y transferencia segura de los accesos necesarios 
+para administrar la plataforma 
+☐ Sí / ☐ No 
+Comprobación del correcto funcionamiento de ambos 
+entornos 
+☐ Conforme / ☐ No conforme 
+Identificación de los desarrollos que permanezcan en 
+período de garantía 
+ 
+Actuaciones pendientes de completar, en su caso 
+ 
+Devolución o supresión de los datos personales, cuando 
+proceda 
+Fecha y referencia al documento 
+acreditativo 
+Observaciones 
+ 
+Conformidad de la persona responsable del contrato Fecha y firma 
+ 
+La adjudicataria deberá justificar cualquier entrega pendiente o incompleta e indicar las 
+actuaciones necesarias para completarla. Las credenciales de acceso se facilitarán mediante 
+canales seguros, sin incorporarlas al presente documento. 
+  
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 58 ---
+ 
+58 
+ 
+C.I.F. A-35077817 
+ANEXO III. TRATAMIENTO DE DATOS PERSONALES 
+ 
+Descripción general del tratamiento de datos personales a efectuar 
+El tratamiento de datos personales se realizará con ocasión de la prestación del servicio de 
+alojamiento, seguridad, mantenimiento, soporte técnico y desarrollo evolutivo de la plataforma web 
+del Programa MARES, gestionado por el Instituto Canario de Desarrollo Cultural, S.A. 
+El tratamiento comprenderá las operaciones necesarias para garantizar el correcto funcionamiento 
+del portal público y del entorno privado de gestión del programa, así como aquellas actuaciones 
+que resulten necesarias para la administración de la infraestructura tecnológica, la resolución de 
+incidencias y la ejecución de los desarrollos autorizados por la entidad contratante. 
+La finalidad del tratamiento será exclusivamente la ejecución de las prestaciones objeto del 
+contrato, garantizando la disponibilidad, integridad, confidencialidad y seguridad de la información 
+contenida en la plataforma. 
+El tratamiento tendrá la duración prevista para la ejecución del contrato, incluida, en su caso, su 
+prórroga, sin perjuicio de las actuaciones posteriores que resulten necesarias para la devolución o 
+supresión de los datos conforme a las instrucciones del responsable del tratamiento. 
+ 
+El personal adscrito por el adjudicatario  para proporcionar los servicios establecidos en el contrato 
+puede tratar datos personales. Los datos personales se tratarán únicamente por el personal adscrito 
+y al único fin de efectuar el alcance contratado. El personal asignado es (indicar tipo de personal 
+y/o personas concretas con acceso a los datos): 
+ 
+• Perfil técnico de sistemas: determinar. 
+• Perfil técnico de desarrollo: determinar 
+• Personal encargado de las labores de soporte técnico: determinar 
+• Persona responsable de la coordinación técnica del servicio, cuando sus funciones requieran 
+dicho acceso: determinar 
+ 
+ 
+Colectivos y datos tratados:  
+Los colectivos de interesados y categorías de datos personales tratados a los que puede tener acceso 
+el adjudicatario son: 
+ 
+- Profesionales y artistas participantes en el Programa MARES. 
+- Representantes y personal de empresas, compañías y entidades culturales. 
+- Programadores y personal de los espacios escénicos. 
+- Personas usuarias de la plataforma. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 59 ---
+ 
+59 
+ 
+C.I.F. A-35077817 
+- Personal del Instituto Canario de Desarrollo Cultural, S.A. 
+- Personas cuyos datos figuren en la documentación administrativa vinculada a la gestión del 
+programa. 
+ 
+Colectivos afectados Categorías de datos 
+  Salud 
+ Afiliación sindical 
+ Creencias 
+ Ideología 
+ Vida sexual 
+ Religión 
+ Origen racial o étnico 
+ Datos biométricos 
+ Datos genéticos 
+ Condenas o infracciones penales  
+X Nombre y apellidos  
+X D.N.I./N.I.F. 
+X Nº de S.S./ Mutualidad  
+X Dirección 
+X Teléfono  
+X Firma  
+X Imagen/ voz 
+ Marcas físicas 
+X Firma electrónica 
+ Nº de registro personal 
+ Datos de características personales 
+ Datos de circunstancias sociales 
+X Datos académicos y profesionales 
+X Datos de detalle de empleo 
+X Información comercial 
+X Datos económicos, financieros y de seguros  
+X Otros datos: identificadores de usuario, información relativa a los 
+permisos de acceso, registros de actividad de la plataforma y 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 60 ---
+ 
+60 
+ 
+C.I.F. A-35077817 
+datos contenidos en la documentación administrativa aportada 
+para participar en el Programa MARES 
+ 
+ 
+Elementos del tratamiento 
+El tratamiento de los datos personales comprenderá: 
+    
+ X Recogida (Captura de datos) X Interconexión (Cruce) 
+ X Registro (Grabación) X Cotejo 
+ X Estructuración X Limitación 
+ X Modificación X Supresión 
+ X Extracción (retrieval)   X Destrucción (De copias temporales) 
+ X Consulta  X Conservación (almacenamiento) 
+  Cesión  X Copias (copias temporales) 
+ X Difusión X Conservación (en sus sistemas información)  
+ X Recuperación X Duplicado 
+ 
+X Copia de seguridad X 
+Otros: transferencia y migración de datos entre 
+infraestructuras tecnológicas autorizadas, así como 
+anonimización y restauración de la información 
+cuando resulte necesario. 
+     
+ 
+Disposición de los datos al terminar el servicio. Marcar con una “X” lo que proceda 
+Una vez finalizado el encargo el adjudicatario debe: 
+ 
+X 
+Devolver al responsable del tratamiento los datos de carácter personal y, si procede, los 
+soportes donde consten, una vez cumplida la prestación. La devolución debe comportar el 
+borrado total de los datos existentes en los equipos informáticos utilizados por el encargado. 
+No obstante, el encargado puede conservar una copia, con los datos debidamente bloqueados, 
+mientras puedan derivarse responsabilidades de la ejecución de la prestación. 
+   
+ 
+X 
+Devolver al encargado que designe por escrito el responsable del tratamiento, los datos de 
+carácter personal y, si procede, los soportes donde consten, una vez cumplida prestación. La 
+devolución debe comportar el borrado total de los datos existentes en los equipos informáticos 
+utilizados por el encargado. No obstante, el encargado puede conservar una copia, con los 
+datos debidamente bloqueados, mientras puedan derivarse responsabilidades de la ejecución 
+de la prestación. 
+   
+ 
+ 
+Destruir los datos, una vez cumplida la prestación. Una vez destruidos, el encargado debe 
+certificar su destrucción por escrito y debe entregar el certificado al responsable del 
+tratamiento. No obstante, el encargado puede conservar una copia, con los datos debidamente 
+boqueados, mientras puedan derivarse responsabilidades de la ejecución de la prestación. 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 61 ---
+ 
+61 
+ 
+C.I.F. A-35077817 
+   
+ 
+Sistemas de tratamiento 
+El sistema de tratamiento en el que se tratarán los dato es el que se describe a continuación: 
+Localización de los servidores 
+ 
+Ubicación desde la que se van a prestar los servicios 
+ 
+Subcontración de servidores (perfil o nombre)  
+ 
+ 
+ 
+Medidas de seguridad 
+Las medidas de seguridad a implantar son las establecidas son las que corresponden a la categoría 
+del sistema en INSTITUTO CANARIO DE DESARROLLO CULTURAL, S.A. en base al ENS: 
+X Básico 
+ Medio  
+ Alto 
+  
+ 
+Plazo de conservación de la información 
+Soporte papel 
+No se prevé la conservación de documentación en soporte papel por parte de la adjudicataria. 
+Soporte informático 
+Durante la vigencia del contrato, conforme a las instrucciones del responsable del tratamiento y sin 
+alterar los plazos de conservación establecidos por el ICDC para la información gestionada 
+mediante la plataforma. Las copias de seguridad se conservarán durante el período mínimo 
+establecido en el Pliego de Prescripciones Técnicas. 
+Lugar de conservación de la documentación 
+La documentación en soporte papel con datos de carácter personal será conservada en: NO 
+PROCEDE. 
+ 
+   Las instalaciones del Encargado del Tratamiento 
+   Las dependencias del Responsable del Tratamiento: Indicar las dependencias  
+ 
+ 
+ 
+ 
+Devolución o destrucción de la documentación tras el plazo de conservación 
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
+
+--- página 62 ---
+ 
+62 
+ 
+C.I.F. A-35077817 
+ 
+Finalizado el contrato, la adjudicataria procederá a la devolución o transferencia de los datos 
+personales conforme a las instrucciones del ICDC y a la posterior supresión de aquellos que 
+permanezcan bajo su control, en los términos establecidos en el presente anexo y en las 
+cláusulas reguladoras del encargo del tratamiento. 
+ 
+ 
+ 
+*En caso de que como consecuencia de la prestación de servicios resultara necesario en algún 
+momento la modificación de lo estipulado en este Anexo, el adjudicatario lo requerirá 
+razonadamente y señalará los cambios que solicita. En caso de que INSTITUTO CANARIO DE 
+DESARROLLO CULTURAL, S.A. estuviese de acuerdo con lo solicitado, INSTITUTO CANARIO 
+DE DESARROLLO CULTURAL, S.A. emitiría un modelo actualizado, de modo que el mismo 
+siempre recoja fielmente el detalle del tratamiento. 
+ 
+Powered by TCPDF (www.tcpdf.org)
+Este documento ha sido firmado eletrónicamente por:
+LORENA MATUTE ROJAS - DIRECTOR/A UNIDAD Fecha: 22/12/2026 a las 09:15:48
+En la dirección
+https://portafirmas.icdcultural.org/modules.php?mod=portal&file=verificar_doc puede ser
+comprobada la autenticidad de esta copia mediante el número de documento electrónico
+siguiente:
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798
+DTUH3VMHDYVJUYOW3PBUPYSUP0000047798 
+Este documento ha sido descargado el 22-12-2026 09:49:02
